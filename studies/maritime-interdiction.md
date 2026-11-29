@@ -4,8 +4,8 @@ area = "maritime interdiction"
 slug = "maritime-interdiction"
 tags = ["INFIL.sea", "SANCT.cambodia", "TRAIL.tonnage_arriving", "ENEMY.regeneration", "INTL.communist_aid"]            # variables and facets from schema/VARIABLES.toml that this area covers; a variable covers its facets
 written = "ST01"     # the study run that wrote this text
-as_of = "015"       # the last memorandum the text reflects
-folded = "CP04"          # the last checkpoint (or revision) that folded since-entries into the text
+as_of = "017"       # the last memorandum the text reflects
+folded = "CP05"          # the last checkpoint (or revision) that folded since-entries into the text
 rerun = true        # set by a checkpoint when the study has drifted enough to need a fresh STUDY run
 rerun_reason = "R03 retired the −10..+10 scale: every study value was on it, and judging them in natural units is a new study rather than a fold (CP03). CP04 folded the entries of memoranda 014 and 015 and carried three values in units; the 21 retired values are still unjudged, so the re-run stays advised"
 
@@ -21,7 +21,7 @@ rerun_reason = "R03 retired the −10..+10 scale: every study value was on it, a
 [values.P4]
 "SANCT.cambodia" = { dlow = -2, dhigh = 0, conf = "low", note = "main-force battalions based in Cambodia at the end of 1971: Delta's 61 foot missions of 1969 counted the caches the incursion took in days, and COSVN had gone to Kratie on 19 March 1970 regardless (EV014-7, EV000-66); carried from the air-war study's entry for memorandum 014" }
 +++
-# maritime interdiction — the war as it stands after memorandum 011
+# maritime interdiction — the war as it stands after memorandum 017
 
 ## Summary — the state of the area now
 
@@ -61,6 +61,8 @@ What this phase changed was the route of heavy weapons into the coastal province
 
 **Memorandum 013 (folded at CP03).** Haiphong's port took its one strike on the night of 2–3 March 1965. About forty cranes, the transit sheds and the port's substation were destroyed, no ship was hit, and the port worked by lighter thereafter, unmined until Pocket Money in May 1972 (EV013-1). Moscow and Beijing answered faster than they had answered history's gradual campaign. Beijing refused Moscow an air corridor and slowed its shipments by rail (EV013-2).
 
+Revision R05 merged the sea route's closing into Operation TIDE TABLE (EV003-1), which now tells in one event, from January 1964 to June 1965, the trawlers turned back, the Central Military Commission's decision to move the southern supply to Cambodia and the first arms cargo at Sihanoukville in late June 1965. EV003-2 remains as a stub pointing to it, and nothing this study holds changed with the merge.
+
 ## P2 · Phase II — The main force war (Aug 1965 – Dec 1967)
 
 Phase II is the phase of the port. The sea is quiet in the record from the summer of 1965, and the maritime war moves in two directions at once: south and west into Cambodia, where it can only watch, and north into the estuaries of the North's panhandle, where for the first time it can strike.
@@ -82,6 +84,8 @@ The enemy's initiative in the phase was the decision not to return to the sea. N
 **Memorandum 013 (folded at CP03).** With the North's own rail and road struck without pause, Hanoi leaned harder on the Sihanoukville route for the B-2 Front (F013-6). That adds perhaps a tenth to a fifth to what the count of 1966–67 measured, inside the range the record already gives that count (EV003-4). The study's judgment that the provisions changed the route of the external supply, not its volume, stands.
 
 **Folded at CP04: the apparatus moves to the sanctuary.** Delta's raids took 61 province and region committee members out of the Saigon belt and the upper Delta in 1966–67 (EV014-3). In April 1967 COSVN issued the three-sentence rule, and by September the committees of the upper Delta were found to be living at Memot, inside Cambodia, and visiting their districts four or five nights every second month (EV014-5). This raised what Cambodia was worth to the enemy. It was now the seat of the B-2 Front's administration of the provinces closest to Saigon, as well as the end of the Sihanoukville route the study traces. The time to replace a province committee member did not change: it was weeks, as before, with region cadres sent down. The study's judgment that the route was counted and not stopped is unchanged; what the route fed now included the government of the Front's best provinces.
+
+Memorandum 017 changed nothing at sea and nothing in the supply through Cambodia; it changed what the allies knew about the sanctuary, not its value to the enemy. From the end of 1966 the Activity listened to COSVN and the regions across the border, and it never located a cache or a depot on the Sihanoukville route, which the radar and the teams had already counted (F017-10) [X-017]. The committees COSVN's order of 20 October 1966 sent to Memot were cadres and couriers, which this study's count of battalions in Cambodia does not hold, and the Trail's slightly higher net loss in 1966–67 came from collection in Laos, not Cambodia (EVCP05-1).
 
 ## P3 · Phase III — Tet and its aftermath (Jan 1968 – Dec 1968)
 
@@ -110,6 +114,8 @@ The enemy's answer was his own and was the historical one. The loss of the port 
 From the summer of 1970 there was nothing at sea or in the Cambodian ports for anyone to interdict, in either war. The record carries none of the historical transfer of the Market Time cutters and craft to Vietnamese crews, which ran from May 1969 to August 1970 [S1], and none of the Vietnamese Navy's riverine war of the drawdown years (Q-4). The study judges the sea route's value at nil from 1970 because both wars had closed it, not because the record shows the patrols that kept it closed.
 
 **Folded at CP04: the counting from the ground, and the 817th on Route 7.** From September 1967 American teams could enter Cambodia on foot, without tactical air, without a forward air controller and with no exploitation force behind them [M014]. Delta ran 61 such missions in 1969 beside SOG's 454 and counted 94 cache sites, 31 of them under permanent roofing, 11 field hospitals, 4 vehicle parks and the Memot complex's three bunker belts (EV014-7). The record's position that the southern supply moved to Sihanoukville from June 1965 and was counted rather than stopped until Lon Nol closed the port (POS003-2) is confirmed from the ground. The folders are part of why the incursion found the caches in days, and COSVN had moved to Kratie on 19 March 1970, six weeks before the incursion crossed. The 817th flew Route 7 and Route 13 for four months from May 1970 and was withdrawn to the Delta after losing an aircraft near Snuol (EV015-7). By then Sihanoukville was closed and the sea route long given up.
+
+By 1969 the Activity held a file of twelve of COSVN's section sites and their schedules. It put eleven of Delta's sixty-one missions into the base areas on a section's station, gave Menu nine aimpoints and reported COSVN's move to Kratie section by section from 19 March 1970 (EV014-7, EV000-58, EV000-66) [X-017]. The sanctuary's value did not change, because nothing could act on what the Activity heard there before 1969, and COSVN moved on its own schedule when something could.
 
 ## P5 · Phase V — The Easter Offensive and Linebacker (Jan 1972 – Dec 1972)
 
@@ -170,15 +176,3 @@ The phase ends with the sanctuary worth to the enemy what it was worth historica
 [S2] "Sihanouk Trail" — Wikipedia, https://en.wikipedia.org/wiki/Sihanouk_Trail — seaborne share of supply estimated as high as 70 percent before the Cambodian route; first shipments to Sihanoukville in October (1965 by context); Unit K-20 credited with 29,000 tons of cargo December 1966 – April 1969; Sihanouk suspended the North's arms shipments through his ports by the summer of 1969.
 
 ## Since this study
-
-### R05 — Revision · 2026-11-25
-<!-- since R05 -->
-R05 merged the sea route's closing (EV003-2) into TIDE TABLE (EV003-1), which now runs from January 1964 to June 1965 and tells the turned-back trawlers, the Central Military Commission's decision and the first arms cargo at Sihanoukville in late June 1965 in one event. The Sihanoukville count (EV003-4) is unchanged in substance and shorter. The old ID remains as a stub. No study-held value changes.
-<!-- /since -->
-
-### Memo 017 — US Army Intelligence Support Activity (ISA) at undivided commitment, attached to MACV-JSOC from September 1964, with eight cleared heritage Vietnamese interpreters · 2026-11-29
-<!-- since 017 -->
-Memorandum 017 changes nothing at sea and nothing in the supply through Cambodia; its effect in this study's area is on what the allies knew about the Cambodian sanctuary, not on the sanctuary's value to the enemy. From the end of 1966 the Activity listened to COSVN and the regions across the border, and by 1969 held a file of twelve section sites and their schedules that put eleven of Delta's sixty-one missions into the base areas on a section's station, gave Menu nine aimpoints, and reported COSVN's move to Kratie section by section from 19 March 1970 (EV014-7, EV000-58, EV000-66). It never located a cache or a depot on the Sihanoukville route, which the radar and the teams had already counted. The sanctuary's value is unchanged, because nothing could act on what the Activity heard there before 1969, and COSVN moved on its own schedule when something could (F017-10). The Trail's net loss in 1966–67 is about a point higher in the chapters, from collection in Laos, not Cambodia.
-
-*Chapter values Memo 017 moved on this study's variables: P2 TRAIL.tonnage_arriving -12% to -1% against history (low) → -13% to -2% against history (low).*
-<!-- /since -->

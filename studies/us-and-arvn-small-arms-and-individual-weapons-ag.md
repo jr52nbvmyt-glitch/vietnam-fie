@@ -4,8 +4,8 @@ area = "US and ARVN small arms and individual weapons against the enemy's and ag
 slug = "us-and-arvn-small-arms-and-individual-weapons-ag"
 tags = ["ARVN.effectiveness", "RFPF.effectiveness", "ARVN.self_sufficiency", "ENEMY.engagement_control", "FIX.capability", "US.casualties", "VC.main_force", "VC.local_force", "INTL.communist_aid"]            # variables and facets from schema/VARIABLES.toml that this area covers; a variable covers its facets
 written = "ST03"     # the study run that wrote this text
-as_of = "015"       # the last memorandum the text reflects
-folded = "CP04"          # the last checkpoint (or revision) that folded since-entries into the text
+as_of = "017"       # the last memorandum the text reflects
+folded = "CP05"          # the last checkpoint (or revision) that folded since-entries into the text
 rerun = false        # set by a checkpoint when the study has drifted enough to need a fresh STUDY run
 rerun_reason = ""
 
@@ -39,7 +39,7 @@ rerun_reason = ""
 "RFPF.effectiveness" = { dlow = 4, dhigh = 11, conf = "low", note = "measured by outpost defence: in 1973–74 the Republic's posts fought with radios on the air and Vietnamese gunships over the Delta, which history's posts after the cease-fire did not have; the rifle itself is equal to history's", ind = "Chuong Thien in the spring of 1974: about 46 of 64 attacked canal posts holding [X-015]" }
 "RFPF.effectiveness.outpost_defence" = { dlow = 4, dhigh = 11, conf = "low", note = "the margin of 1974–75 is the radio and the gunship, not the carbine; the ration of 1974 fell hardest on the squad gun, which the posts never had (EV000-89, EV015-8)" }
 +++
-# US and ARVN small arms and individual weapons against the enemy's and against history — the war as it stands after memorandum 015
+# US and ARVN small arms and individual weapons against the enemy's and against history — the war as it stands after memorandum 017
 
 ## Summary — the state of the area now
 
@@ -47,7 +47,7 @@ The Vietnam War was fought, at its bottom, by men carrying a rifle, a few grenad
 
 History's soldiers did not fight evenly armed. In January 1964 the Republic's regular infantry carried the American weapons of the Second World War and Korea: the eight-round M1 Garand, the light M1 and M2 carbines, the Browning Automatic Rifle (BAR) and the M1919 machine gun [M004] [M010]. Its Regional and Popular Forces carried the same weapons or older, and its CIDG strikers, police and hamlet militia carried what was left [S4] [S12]. Against them the Front was part-way through a rearmament with the Chinese and Soviet 7.62x39mm family: the AK-47 and its Chinese copy the Type 56, the SKS carbine, the RPD light machine gun, and the B40 rocket launcher [S1] [S3]. Historically the ARVN's infantry did not draw the M16, the M60 machine gun, the M79 grenade launcher and the M72 LAW until 1968, and the territorials until 1969 [S1]. The American soldier was better armed than either, but his M16 jammed in 1966–67 until a congressional inquiry forced the fixes of the M16A1 [S2].
 
-This war changed three weapons and left the rest of the soldier's load alone. From 6 January 1964 every rifle and carbine in American and RVNAF hands, including those of the Regional and Popular Forces, was replaced by the M4A1 carbine with a red-dot sight. Every American and ARVN regular infantry squad also gained a belt-fed M249 light machine gun in place of its automatic rifle, and a marksman with a scoped M110A2 rifle (P004a, P004b, P004c) [M004]. The territorials kept the BAR as their automatic weapon (E04). The pistol, the grenade, the M60, the M79, the LAW, the Claymore, the shotgun, the mortar and the mine were history's, on both sides, throughout. So were the weapons of everyone the provision did not cover: the CIDG, the police, the Combat Youth and the People's Self-Defense Force, who inherited the Garands and carbines the army handed in. The enemy's weapons were history's too, with one addition: the 10,000–30,000 of the Republic's new carbines he had taken by the end of 1965 (F004-7) [X-004].
+This war changed four weapons and left the rest of the soldier's load alone. From 6 January 1964 every rifle and carbine in American and RVNAF hands, including those of the Regional and Popular Forces, was replaced by the M4A1 carbine with a red-dot sight. Every American and ARVN regular infantry squad also gained a belt-fed M249 light machine gun in place of its automatic rifle, and a marksman with a scoped M110A2 rifle (P004a, P004b, P004c) [M004]. From the same month every pistol and revolver in American and RVNAF hands, and every policeman's, was a Glock 21 with glowing sights and a light on its rail (P016a) [M016]. The territorials kept the BAR as their automatic weapon (E04). The pistol, the grenade, the M60, the M79, the LAW, the Claymore, the shotgun, the mortar and the mine were history's, on both sides, throughout. So were the weapons of everyone the provision did not cover: the CIDG, the police, the Combat Youth and the People's Self-Defense Force, who inherited the Garands and carbines the army handed in. The enemy's weapons were history's too, with one addition: the 10,000–30,000 of the Republic's new carbines he had taken by the end of 1965 (F004-7) [X-004].
 
 The record's verdict, stated in memorandum 004 and never reversed, is that the small arms changed how the fights the enemy accepted went, and never which fights he accepted (POS004-1). The margin over history was large for the territorials, who were not outgunned in the five years in which history's countryside was lost. It was large for the ARVN's regular infantry until history's army caught up in 1968, and modest for the Americans, whose own historical rifle was fixable and was fixed. The record puts the lives saved at about 1,000–2,500 American and 10,000–25,000 South Vietnamese over the war (F004-13) [X-004]. Those are judgments built on rates, not counts.
 
@@ -121,11 +121,14 @@ The table gives each weapon's characteristics. What they meant in a fight is in 
 
 | Weapon | Who carried it | Note | Source |
 |---|---|---|---|
-| M1911A1 .45 pistol | US and ARVN officers, machine gunners, crews | The standard sidearm of both armies throughout | [S4] |
+| M1911A1 .45 pistol | US and ARVN officers, machine gunners, crews | History's standard sidearm of both armies throughout; in this war replaced from January 1964 | [S4] |
+| Glock 21 Gen5 MOS .45 pistol, tritium night sights, SureFire X300T light | US and RVNAF officers, gunners, crews and tunnel teams; every National Policeman and Field Force man | This war's sidearm from January 1964: 13 rounds, 1,095 g loaded, 650 lumens on two 123A lithium cells; the same .45 ball as the M1911A1 and M3A1 | [M016·S1] [M016·S2] |
 | .38 revolvers (Smith & Wesson Model 10 and others) | Police, aircrew, the American tunnel rats, ARVN officers | Lighter than the .45; a policeman's weapon | [S4] [M002·S1] |
 | M3 "grease gun" and Thompson | US crews and support troops; ARVN and police in station armouries | .45 sub-machine guns of 1942 and 1928 | [S4] |
 | Swedish K and other special weapons | CIA-armed raiding units, special forces | Chosen for raiding, not issued to line units | [M006] [S4] |
 | Pump shotguns (Ithaca 37, Remington 870, Stevens 77E) | US point men, Marines, ARVN units; the Stevens was popular with the ARVN for its size | About 70,000 Stevens 77Es were bought for Southeast Asia | [S4] |
+
+Memorandum 016 replaced the pistol row of this table from January 1964. About 60,000–65,000 Glocks were issued by the end of 1964 and about 235,000–245,000 were in hands at the peak (EV004-1, F016-1) [M016]. The police kept the carbine and the shotgun (E05), the CIDG, the PRUs, the militia and the PSDF kept what they had, and about 9,000 of the old pistols went down to village chiefs and the Combat Youth. The pistol's effects were at the door, the tunnel and the last few metres, and they are told in the phases below.
 
 ### Mines and directional mines
 
@@ -150,7 +153,8 @@ History's American sniper worked in a two-man team at battalion level with an M2
 | Platoon machine gun | M1919 then M60 (ARVN, 1968); M60 (US) | Unchanged | — |
 | Grenade launcher | M79, then M203 from 1969 (US); M79 from 1968 (ARVN) | Unchanged; whether the M203 fitted the new carbine is unrecorded (Q-7) | — |
 | Rocket and anti-armour weapon | M72 LAW (US throughout; ARVN from 1968); TOW from 1972 | Unchanged | — |
-| Pistol, sub-machine gun, shotgun | M1911A1, .38s, M3, pump shotguns | Unchanged | — |
+| Pistol | M1911A1, M1917 and .38 revolvers | The Glock 21 with night sights and light from January 1964 | US forces, RVNAF, RF, PF, National Police and Field Force. Not the CIDG, PRUs, militia or PSDF |
+| Sub-machine gun, shotgun | M3, pump shotguns | Unchanged | — |
 | Grenade, Claymore, mines | M26, M18A1 Claymore, M14 and M16 mines | Unchanged; from 1965 the Bien Hoa arsenal made grenade coils, Claymore back plates and mine bodies | [M008] |
 | The enemy's weapons | AK-47, SKS, RPD, B40, B41, K-50, mortars, mines | Unchanged, plus 10,000–30,000 captured M4A1s by the end of 1965 | (F004-7) [X-004] |
 
@@ -214,6 +218,8 @@ In the main-force battles the squad weapons changed the losses and not the resul
 
 Each is still a defeat, because the enemy chose the field and the corps fed its reliefs in piecemeal. Where the rearmament did not reach, nothing changed. At Nam Dong the CIDG strikers carried the carbines and BARs they had always carried, more than 100 deserted or went over, and the inner perimeter of Americans and Nungs held (EVCP01-3) [H4]. At Song Be the Rangers, with carbines and squad guns since February 1964, took their losses in the first hour to mortars, recoilless rifles and sappers inside the wire, which no rifle reaches (EVCP01-3). By the end of 1965 the Front held between 10,000 and 30,000 of the Republic's new carbines, the best rifles any guerrilla in the country carried (F004-7) [X-004].
 
+The pistol's first season, 1964–65, was paid for at the bottom of the war. The light used as a torch sprang ambushes on its owners, about 100–120 more negligent discharges happened at the holster in 1964 than history's, and by the end of 1965 about 1,000–1,200 Glocks were with the Front, taken from overrun posts, killed officials and deserters (EV016-1, EV002-2, F016-7, F016-14) [X-016]. One of them, taken at Long Dinh in October 1964, killed the district chief of Cai Be in his bedroom in March 1966 (EV002-3). Every pistol lost went to the Front's security sections, and it changed the manner of their killings, not their number (POS016-2).
+
 ## P2 · Phase II — The main force war (Aug 1965 – Dec 1967)
 
 The American rifleman arrived in this phase, and what he carried is the clearest difference from history. History's American infantry landed with the M14 and took the M16 in 1965–67, a rifle delivered without chromed chambers, cleaning kits or instructions and on a powder that fouled it [S2]. The stoppages that followed led to a House subcommittee's hearings from May to August 1967 and to the M16A1 [S2]. In this war every American battalion landed with the M4A1 and its 2026 upper, two squad guns in every Army squad, three in every Marine squad and a marksman in each [M004]. The rest of his load was history's.
@@ -226,7 +232,7 @@ The American rifleman arrived in this phase, and what he carried is the clearest
 | Marksman | None in the squad | M110A2 with 1–6x scope | [M004] |
 | Platoon machine gun | M60 | M60 | [S5] [M004] |
 | Each man | M26 grenades, often a Claymore, an M72 LAW in the squad | the same | [S4] [S10] [S11] |
-| Officers and gunners | M1911A1 pistol | the same | [S4] |
+| Officers and gunners | M1911A1 pistol | Glock 21 with night sights and light | [S4] [M016] |
 
 The squad gun was built for the Ia Drang and helped less there than it should have. At X-Ray, 14–16 November 1965, the perimeter held as it held historically. At Albany on 17 November the 2nd Battalion, 7th Cavalry was ambushed in column in tall grass, and the companies strung out behind the head were broken into knots of men who could not see each other at 20 metres (EV000-23). The record's restated figure for the campaign's American dead is about 165–170 against 237, of which the squad guns account for about 30 [X-R05]. The B3 Front's after-action study noted that the Americans now carried "a light machine gun in every cell", so the assault must be made from closer still, at night, or not at all (F004-10). That is the enemy reading the weapon correctly, and choosing.
 
@@ -269,6 +275,8 @@ The weapons also became evidence. Every crate under IRON GATE carried its lot nu
 The enemy's biggest decision about the area in this phase was his own. The Quang Da Special Zone's directive for 1966 concluded that its companies lost more than they gained in firefights with units that returned aimed fire in the first seconds. It ordered every lowland guerrilla platoon to make mines and booby traps its principal work (EV009-2) [X-009]. In Dien Ban the 1st Battalion, 26th Marines lost about two-thirds of its dead to devices in its first year, against about two-fifths before the directive. The rifles had won the firefight, and the enemy stopped offering it. In Hanoi in the spring of 1967 a study group of the General Staff concluded that the ARVN, "re-equipped from the first year with American automatic weapons of a new type", no longer broke in close combat; its officers were arrested in December for reasons unconnected with the study, and the offensive was planned on the assumption that the ARVN would dissolve (EV000-37) [X-004].
 
 By the autumn of 1967 every VC battalion had been re-equipped with Soviet-design weapons, the AK-47 and the B40 among them [S4]. The SKS passed down to the guerrillas, and the K-50 stayed with couriers and cadres [S3] [S14].
+
+In 1966–67 the light did its work in two places the study's other weapons never reached. The tunnel teams of Cu Chi went down able to see what they were shooting at and lost about a third fewer men, and about 10–15 fewer Americans died in 1967 (EVCP05-2) [X-016]. At the night check the constable lit the face at the door before he decided, and about 150–200 fewer civilians a year were shot by mistake while more cadres were taken alive at their doors, about 25–35 a year of them listed cadre of district rank or above (EVCP05-2, POS016-1) [X-CP05]. Memorandum 017 changed nothing in either army's small arms. The Activity's own men carried their 2026 weapons in the few close-target reconnaissances and raids they joined, no event turned on them, and three of them were killed in 1967, two at An Ninh Tay on 15 March and one by a mine west of Trang Bang on 27 October (EVCP05-1).
 
 ## P3 · Phase III — Tet and its aftermath (Jan 1968 – Dec 1968)
 
@@ -373,6 +381,8 @@ The last campaign took the area's material with it in the north and left it in t
 
 At the end of 1975 the Republic holds III and IV Corps and the coast from Nha Trang south, with the Bien Hoa arsenal loading its rifle and squad-gun cartridges, and an infantry that has carried better individual weapons than its enemy for twelve years. Five PAVN corps are assembled against it, and its fall is expected between February and May 1976 (EV011-3). The area's last word is the record's first: the rifle acts only in a contact, and the enemy still chooses most contacts.
 
+The pistol's light lived on two 123A lithium cells, and the record does not say where those came from after 1973. The battery works at Bien Hoa made dry cells and storage batteries, not lithium primaries, and steel containers in the sun shorten a lithium cell's shelf life (CP05 Part 1 §3). A constable's light in 1974–75 is therefore a question the record cannot answer, and it is carried in G-20 beside the gunship's spares and the optics' batteries.
+
 ## Judgments
 
 This re-run rewrites the study's text and judges nothing new. It re-reads every value the study holds and every headline facet ST02 judged in the chapters, and finds each consistent with the record after revision R05. It folds R05's entry into the text: R05's restated figures for Dong Xoai, the Ia Drang, Tet and Hue appear once each, with the rifles' share named, and no study-held value changes.
@@ -413,8 +423,8 @@ This re-run rewrites the study's text and judges nothing new. It re-reads every 
 - **Q-3** · RESOLVED · CP04 reversed POS004-3 (REVCP04-1): the Hue hoard was destroyed in place on 17 April 1975, what the Highlands and Quang Ngai held went with them in April, and the stocks of III and IV Corps remain the Republic's.
 - **Q-4** · STANDS · carried to the gap register under G-10: the record holds no ledger of the Republic's small arms lost after 1966, or of how long the Front kept the captured carbines once the North's 7.62x39mm reached the village level.
 - **Q-5** · STANDS · carried to the gap register as G-20: whether Bien Hoa loaded the M855A1 or a simpler ball round, and whether the CompM5's batteries and the TANGO6T scopes were kept up after 1973, is untraced.
-- **Q-6** · ERRATUM · the police's weapons disagree across the record. Memorandum 002, Part 1, P002a's weapons field, stipulated [U], arms each village constable with the M4 carbine and a Remington 870-class pump shotgun, puts an M60 in every village post, and gives the Police Field Force the M16A1 from the start. Memorandum 004 (P004a negative specification, F004-1 and its interaction with P002a) says the rearmament "does not arm the National Police, the Police Field Force" and that the constables "keep their carbines". The chapters follow memorandum 004: EV002-2 gives the posts "ten constables carrying the carbines of 1950", and EV004-1 sends a third of the handed-in weapons to the police. Memorandum 006 Part 1 arms the PRUs with "what the Police Field Force carries in this war: M1 and M2 carbines, the M1918A2 automatic rifle and M79 grenade launchers". One account must give way, and because P002a's weapons were stipulated by the user, the user's ruling decides which. If memorandum 002 stands, the constables' deaths of 1964–65 and the Front's choice of police posts as soft targets (F004-1) need re-reading.
-- **Q-7** · CHECKPOINT · the reach of P004a beyond the line rifle is unrecorded. Memorandum 004 replaces "every M16, M1 Garand, M1 and M2 carbine and M14", which on its words includes the M21 sniper rifle, a scoped M14, yet memorandum 004 itself treats the M21 and the M40 as history's snipers still serving. It also notes that the M203 will not mount on the URG-I rail without an adaptor and leaves open whether grenadiers kept a separate M16A1 or the depots made an interface. A checkpoint should say what history's snipers and, from 1969, history's grenadiers carried in this war.
+- **Q-6** · RESOLVED · erratum E05 (the user's ruling of 25 Nov 2026): the National Police and the Police Field Force keep their historical weapons, the carbine or the pump shotgun and, from memorandum 016, the Glock 21 in place of the revolver; memorandum 004's account and the chapters stand, and the constables' deaths of 1964–65 and the Front's choice of police posts as soft targets (F004-1) need no re-reading.
+- **Q-7** · STANDS · CP05 settles the snipers and leaves the grenadiers. P004a replaced the line rifles and carbines, and memorandum 004 itself treats the M21 and the M40 as history's sniper rifles still serving; the record reads the provision that way, and the squad's M110A2 marksman is not a sniper. Whether history's grenadiers of 1969 carried an M203 on an adapted M4A1 or a separate weapon is in no event and decides none; it is left for a re-run.
 - **Q-8** · RESOLVED · ST02's own text said the Long Huu post's BARs "had been replaced by carbines with 30-round magazines", which EV004-1 ("the outposts kept the Browning as their automatic rifle") and erratum E04 contradict; this re-run tells the night with the platoon's BAR.
 
 Also checked and found consistent: the American historical baseline (the M14, the M16's 1966–67 failures, the 1967 subcommittee and the M16A1; EVCP02-3 against [S2]); the ARVN's historical rearmament dates (EV000-51 and memorandum 004 against [S1]); the squad-gun counts (one per ARVN squad, two per Army squad, three per Marine squad, against P004c); the marksman ranges in the events (300–800 m) against P004b's practical range; and the weapons the record gives the enemy in each event against [S3] and [S4].
@@ -438,17 +448,3 @@ Also checked and found consistent: the American historical baseline (the M14, th
 [S15] Wikipedia, "RPG-2" (40mm tube, 80–82mm warhead, effective range 100–150 m, up to about 180 mm of armour; the Vietnamese B40), https://en.wikipedia.org/wiki/RPG-2
 
 ## Since this study
-
-### Memo 016 — Glock 21 pistol with tritium night sights and SureFire X300 Turbo light: every US and RVNAF handgun replaced from 1964, and the standard handgun of the National Police · 2026-11-26
-<!-- since 016 -->
-Memorandum 016 changed the pistol row of this study's tables from January 1964. Every M1911A1, M1917, .38 revolver, French pistol and special-purpose pistol of the US forces and the RVNAF, and the National Police's revolvers, gave way to the Glock 21 Gen5 in .45 Auto with Glock's tritium night sights and a SureFire X300T Turbo light: 13 rounds, 1,095 g loaded, 650 lumens and 66,000 candela on two 123A cells [M016·S1] [M016·S2]. About 60,000–65,000 were issued by the end of 1964 and about 235,000–245,000 were in hands at the peak (EV004-1, F016-1). The police keep the carbine and shotgun (E05); the CIDG, PRUs, militia and PSDF keep what they had; about 9,000 of the old pistols went to village chiefs and the Combat Youth (EV004-1). The cartridge is the same .45 ball as the M1911A1 and M3A1. The pistol's effects are at the door, the tunnel and the last metres: the tunnel teams lost about a third fewer men in 1966–67 (EV016-2), about 10–15 fewer Americans died in 1967, about 150–200 fewer civilians a year were shot at night, and about 100–150 more cadres a year were taken alive (EV016-3, F016-15). The costs were the light used as a torch on ambush, about 100–120 more negligent discharges in 1964 (EV016-1, F016-7), and about 1,000–1,200 Glocks with the Front by the end of 1965, some used to kill district chiefs (EV002-2, EV002-3, F016-14). POS004-1 holds for the pistol more strongly than for the rifle. The study holds no value the pistol moves.
-
-*Chapter values Memo 016 moved on this study's variables: P2 US.casualties 8,450–9,070 (history 9,378; low) → 8,435–9,060 (history 9,378; low).*
-<!-- /since -->
-
-### Memo 017 — US Army Intelligence Support Activity (ISA) at undivided commitment, attached to MACV-JSOC from September 1964, with eight cleared heritage Vietnamese interpreters · 2026-11-29
-<!-- since 017 -->
-Memorandum 017 changes nothing in the small arms of either army. The Activity's own men carried their 2026 weapons in the few close-target reconnaissances and raids they joined, and no event turned on them. Its one mark on this study's area is in the American dead: three of its men were killed in 1967, two at An Ninh Tay on 15 March and one by a mine west of Trang Bang on 27 October, and the Phase II end vector carries them (EV017-5).
-
-*Chapter values Memo 017 moved on this study's variables: P2 US.casualties 8,435–9,060 (history 9,378; low) → 8,437–9,063 (history 9,378; low).*
-<!-- /since -->

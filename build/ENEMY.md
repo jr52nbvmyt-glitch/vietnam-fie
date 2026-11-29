@@ -243,7 +243,7 @@ In July 1969 COSVN issued Resolution 9, which accepted that the 1968 offensives 
 ### Commando Hunt and the growth of the Trail
 *10 Oct 1970 – Dec 1971 · The Laotian panhandle and northeastern Cambodia · P4 · changed from history · EV000-68*
 
-The dry-season phases of Commando Hunt were the main US effort against the North's logistics after 1968. Phase V, from 10 October 1970 to 30 April 1971, claimed 16,266 trucks destroyed, a figure Seventh Air Force itself lowered to 11,000; in Phase VII the AC-130E gunships were credited with 7,335 of 10,689 trucks claimed²⁸.
+The dry-season phases of Commando Hunt were the main US effort against the North's logistics after 1968. Phase V, from 10 October 1970 to 30 April 1971, claimed 16,266 trucks destroyed, a figure Seventh Air Force itself lowered to 11,000; in history's Phase VII the AC-130E gunships, which this war never had, were credited with 7,335 of 10,689 trucks claimed²⁸; in this war the Ghostriders' own count for that season is the one EV000-68 gives below.
 
 ### The Easter Offensive opens: the DMZ front
 *30 Mar – 2 Apr 1972 · Quang Tri Province, from the DMZ to the Cua Viet and Camp Carroll · P5 · changed from history · EV000-74*
@@ -347,6 +347,7 @@ The Republic that entered the rains of 1975 had lost the Highlands, Quang Tri, T
 - **POS015-3** · vars: RFPF.effectiveness, POP.night_control, STRIKE.responsiveness, ENEMY.engagement_control · In this war from 1964 the Front does not assault a covered post on a clear night within the gunship net, and it moves its night attacks to the monsoon cloud, to the posts beyond the net and into the hamlets; on the coast of I and II Corps the monsoon nights are the Front's until the VNAF's radar gunships cover them from 1969 (015 EV015-1, EV015-2, EV015-4)
 - **POS016-2** · vars: VCI.strength, RFPF.effectiveness · Every pistol lost with a post, an official or a deserter goes to the Front's security sections; it changes the manner of the killings of officials and not their number, which the Front's decisions and intelligence set (016 F016-14; EV002-3)
 - **POS017-1** · vars: FIND.vci, VCI.strength, SANCT.cambodia, SUBVERT.defection · In this war an American finder unit from September 1964 supplied the address between the file and the raid: Delta's raids reaching their target rose from about a third to about a half in 1965–66, about 160–200 more listed cadre of district rank or above were taken in 1966 and 80–100 in 1967, and COSVN's order of 20 October 1966 put the standing committees of the Saigon belt and the upper Delta at Memot about five months sooner than the raid force alone; the falling yield of 1967 measures that displacement, as POS014-1 (017 F017-1, F017-8, F017-22; EV017-2, EVR05-4)
+- **POSCP05-2** · vars: FIND.vci, VCI.strength, POP.night_control · The halving of the night checks' yield of strangers in the held belt from 1966 to 1967 had two causes, the constable's light and COSVN's order of 20 October 1966 sending the committees to Memot, and the record attributes it to neither alone; the province chiefs who read the fall as the checks' success were right for the wrong share, and a fall in a count of arrests is read, as POS002-1 requires, as displacement before it is read as success (CP05 Part 1 §4; C016-3, C017-1)
 
 ## Notes
 
