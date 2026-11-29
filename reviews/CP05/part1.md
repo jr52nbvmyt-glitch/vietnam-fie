@@ -58,7 +58,7 @@ Found and not fixed here:
 
 ### Consolidation of Phases I and II
 
-Phase I stood at 15,271 words and Phase II at 18,709. By the script's count they now stand at 14,986 and 14,995. Phase II was consolidated in two steps under DIRCP02-1.
+Phase I stood at 15,271 words and Phase II at 18,709. By the script's count the staged chapters now stand at 14,989 and 14,992. Phase II was consolidated in two steps under DIRCP02-1.
 
 - **EVCP05-1**, "The Activity's war in the Saigon belt: the traitor hunt, Thanh's net, the listeners and the house on the Vam Co Dong" (NEW). It merges memorandum 017's four Phase II events. **EV017-2, EV017-3, EV017-4 and EV017-5** are CANCELLED, each with a pointer to it. It keeps every fact POS017-1, POS017-2, POS017-4 and POS017-5 cite: Hai Tan, the 34 dead, the fixes on Thanh's net and their fall after his death, the Boi Loi station, the order of 20 October 1966 and An Ninh Tay.
 - **EVCP05-2**, "The light in the dark: the tunnels of Cu Chi and the night check at Tan Thoi Nhi" (NEW). It merges memorandum 016's two Phase II events. **EV016-2 and EV016-3** are CANCELLED, each with a pointer to it. It keeps what POS016-1 cites (F016-15) and recalibrates one figure (§5).
