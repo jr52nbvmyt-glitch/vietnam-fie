@@ -441,3 +441,13 @@ Memorandum 016 touches this study's area only through civilian harm, and from th
 - value · POP.civilian_harm · P3 · Δ0.6..0.85 · low · the same reduction carried through 1968; Tet's civilian harm came from fire in the towns, which a pistol does not touch
 - value · POP.civilian_harm · P4 · Δ0.4..0.65 · low · the study's +0.6 to +0.8 less the same 150–200 a year in a wider held belt
 <!-- /since -->
+
+### Memo 017 — US Army Intelligence Support Activity (ISA) at undivided commitment, attached to MACV-JSOC from September 1964, with eight cleared heritage Vietnamese interpreters · 2026-11-29
+<!-- since 017 -->
+Memorandum 017 reaches the air war in three places. Its King Airs fixed headquarters' transmitters to 30–80 metres in 10–20 minutes from September 1964, five to ten times more precisely and ten times faster than the RU-6As and RU-8Ds of history's direction finding, and the first strike on a fix, by four VNAF A-1Hs on 30 December 1964 north of Binh Gia, hit an empty signals site; from that week a fix was a target only when a team, a track or a source confirmed it (EV000-9, F017-3). Its collection on the binh tram nets in Laos from October 1965 cued strikes on truck parks and added about a point to the Trail's net loss in the dry seasons of 1966–67, which the Phase II end vector carries. And its file on COSVN's radio in Cambodia gave Menu nine of its first night's aimpoints on 18 March 1969, two of which caught a station on its schedule and cost COSVN's military staff its communications section for nineteen days (EV000-58, EV014-7, F017-19). The responsiveness of strike to a fix is unchanged, because a confirmed fix reached the same coordinate cell and the same aircraft the record already had. The sanctuary in Laos is unchanged. The thin-file raids replaced by confirmed packages cost fewer civilians from 1967.
+- value · POP.civilian_harm · P2 · Δ0.55..0.8 · low · the study's figure as memorandum 016 left it, less about 40–60 a year fewer civilians killed or wounded in raids on the wrong house or on a house whose target had left, by 1967 (EVR05-4)
+- value · POP.civilian_harm · P3 · Δ0.55..0.8 · low · the same reduction carried through 1968; Tet's civilian harm came from fire in the towns, which a better address does not touch
+- value · POP.civilian_harm · P4 · Δ0.37..0.62 · low · the same 40–60 a year less in 1969–71, the Activity's sources still working in the held belt though its electronics were spent
+
+*Chapter values Memo 017 moved on this study's variables: P2 TRAIL.tonnage_arriving -12% to -1% against history (low) → -13% to -2% against history (low).*
+<!-- /since -->

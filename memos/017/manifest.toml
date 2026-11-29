@@ -4,9 +4,9 @@
 memo = "017"
 title = "US Army Intelligence Support Activity (ISA) at undivided commitment, attached to MACV-JSOC from September 1964, with eight cleared heritage Vietnamese interpreters"
 received = "2026-11-26"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P4"]
 links = ["002", "003", "006", "012", "014"]
 
 [deviation]

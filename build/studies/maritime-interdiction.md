@@ -23,7 +23,7 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 |---|---|---|---|---|---|---|---|---|
 | INFIL.sea | — | — | — | — | — | — | | study, not yet judged |
 | SANCT.cambodia | — | 0 to +1 against history (low) | — | -2 to 0 against history (low) | — | — | | study (CP04) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -12% to -1% against history (low) | -17% to -5% against history (low) | -10% to -2% against history (low) | -10% to 0% against history (low) | -20% to +20% against history (low) | -5% to 0% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -13% to -2% against history (low) | -17% to -5% against history (low) | -10% to -2% against history (low) | -10% to 0% against history (low) | -20% to +20% against history (low) | -5% to 0% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | | study (CP04) |
 | INTL.communist_aid | — | — | — | — | — | — | | study, not yet judged |
 
@@ -164,6 +164,13 @@ The phase ends with the sanctuary worth to the enemy what it was worth historica
 #### R05 — Revision · 2026-11-25
 <!-- since R05 -->
 R05 merged the sea route's closing into TIDE TABLE, which now runs from January 1964 to June 1965 and tells the turned-back trawlers, the Central Military Commission's decision and the first arms cargo at Sihanoukville in late June 1965 in one event. The Sihanoukville count is unchanged in substance and shorter. The old ID remains as a stub. No study-held value changes.
+<!-- /since -->
+
+#### Memo 017 — US Army Intelligence Support Activity (ISA) at undivided commitment, attached to MACV-JSOC from September 1964, with eight cleared heritage Vietnamese interpreters · 2026-11-29
+<!-- since 017 -->
+Memorandum 017 changes nothing at sea and nothing in the supply through Cambodia; its effect in this study's area is on what the allies knew about the Cambodian sanctuary, not on the sanctuary's value to the enemy. From the end of 1966 the Activity listened to COSVN and the regions across the border, and by 1969 held a file of twelve section sites and their schedules that put eleven of Delta's sixty-one missions into the base areas on a section's station, gave Menu nine aimpoints, and reported COSVN's move to Kratie section by section from 19 March 1970. It never located a cache or a depot on the Sihanoukville route, which the radar and the teams had already counted. The sanctuary's value is unchanged, because nothing could act on what the Activity heard there before 1969, and COSVN moved on its own schedule when something could. The Trail's net loss in 1966–67 is about a point higher in the chapters, from collection in Laos, not Cambodia.
+
+*Chapter values Memo 017 moved on this study's variables: P2 TRAIL.tonnage_arriving -12% to -1% against history (low) → -13% to -2% against history (low).*
 <!-- /since -->
 
 ---

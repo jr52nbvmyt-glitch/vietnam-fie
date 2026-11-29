@@ -445,3 +445,10 @@ Memorandum 016 changed the pistol row of this study's tables from January 1964. 
 
 *Chapter values Memo 016 moved on this study's variables: P2 US.casualties 8,450–9,070 (history 9,378; low) → 8,435–9,060 (history 9,378; low).*
 <!-- /since -->
+
+### Memo 017 — US Army Intelligence Support Activity (ISA) at undivided commitment, attached to MACV-JSOC from September 1964, with eight cleared heritage Vietnamese interpreters · 2026-11-29
+<!-- since 017 -->
+Memorandum 017 changes nothing in the small arms of either army. The Activity's own men carried their 2026 weapons in the few close-target reconnaissances and raids they joined, and no event turned on them. Its one mark on this study's area is in the American dead: three of its men were killed in 1967, two at An Ninh Tay on 15 March and one by a mine west of Trang Bang on 27 October, and the Phase II end vector carries them (EV017-5).
+
+*Chapter values Memo 017 moved on this study's variables: P2 US.casualties 8,435–9,060 (history 9,378; low) → 8,437–9,063 (history 9,378; low).*
+<!-- /since -->

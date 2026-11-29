@@ -6,8 +6,8 @@
 
 | Phase | Enemy | Allied | Both | Neither | Untagged |
 |---|---|---|---|---|---|
-| P1 | 5 | 5 | 9 | 3 | 36 |
-| P2 | 8 | 13 | 9 | 1 | 31 |
+| P1 | 5 | 6 | 9 | 3 | 36 |
+| P2 | 11 | 14 | 9 | 1 | 31 |
 | P3 | 12 | 7 | 1 | 0 | 5 |
 | P4 | 1 | 13 | 1 | 7 | 7 |
 | P5 | 6 | 3 | 0 | 0 | 3 |
@@ -63,7 +63,7 @@ Six months of Saigon's politics were one process: the generals unmaking every go
 ### The battle of Binh Gia
 *28 Dec 1964 – 1 Jan 1965 · Binh Gia, Phuoc Tuy Province · P1 · changed from history · EV000-9*
 
-The 271st and 272nd Regiments, the nucleus of the forming 9th Division, about 1,800 men, took the Catholic refugee village of Binh Gia on 28 December 1964 and waited for the relief. The ARVN fed in four Ranger battalions and the 4th Marine Battalion of the general reserve piecemeal, with artillery badly placed and air support thin, as historically¹⁰.
+The battle was signalled and not prevented. From 19 December the Activity's King Airs fixed a new high-frequency net of one control station and two outstations moving out of the May Tao mountains toward the rubber north of Binh Gia, and Colonel Gorman's analysts reported on 23 December that a headquarters of division size was forming in Phuoc Tuy and going toward the coast road¹⁰.
 
 ### The American escalation: Flaming Dart, the opening strike, the Marines and the July decision
 *7 Feb – 28 Jul 1965 · Pleiku and Qui Nhon; North Vietnam; Da Nang; Washington · P1 · changed from history · EVCP01-2*
@@ -98,7 +98,7 @@ From August 1965 the Combined Targeting Cell ran the northern campaign on one li
 ### The committees driven out: FOLLOW THROUGH, NIGHT LANTERN and the empty beds
 *2 Aug 1965 – 31 Dec 1967 · Hoc Mon, Cu Chi and Trang Bang; Can Giuoc and Can Duoc, Long An; Cai Lay, Cai Be and Giao Duc, Dinh Tuong; Memot, Cambodia; the towns of the Delta · P2 · new · EVR05-4*
 
-Three operations in the held belt, by the task force, the province and Delta, did the same thing in three places, and together they are the story of what happened to the Front's district government before Tet: it was driven out of the villages it governed and went on governing them from further away. The first followed the Hoc Mon committee to Cu Chi.
+Three operations in the held belt, by the task force, the province and Delta, did the same thing in three places, and together they are the story of what happened to the Front's district government before Tet: it was driven out of the villages it governed and went on governing them from further away. Behind all three, from the autumn of 1965, stood the Activity's sources and aircraft, which gave the file an address.
 
 ### The big-unit war: Starlite, A Shau, Hastings, Long Tan, Attleboro, Cedar Falls and Junction City
 *18 Aug 1965 – 14 May 1967 · The Van Tuong peninsula and the DMZ in I Corps; the A Shau valley; Phuoc Tuy; War Zone C and the Iron Triangle in III Corps · P2 · changed from history · EVCP01-4*
@@ -115,6 +115,11 @@ The Bien Hoa melt shop drew about half its power down 250 kilometres of line fro
 
 On 19 October 1965 Major General Chu Huy Man's B3 Front attacked the camp at Plei Me and ambushed the relief by day; the 33rd Regiment's night assaults on the camp were met by Ghostriders from Nha Trang within about forty minutes, and its third, on the southern wall, was broken in the open². The PAVN withdrew toward the Chu Pong, and the newly arrived 1st Cavalry Division followed.
 
+### The traitor hunt in the Saigon–Gia Dinh Region
+*12 Nov 1965 – 20 Oct 1966 · The Ho Bo woods and the Filhol rubber, Binh Duong Province; Cu Chi, Hau Nghia Province; Hoc Mon and Go Vap Districts, Gia Dinh Province; Memot, Kampong Cham Province, Cambodia · P2 · new · EV017-2*
+
+The Activity's best year was paid for, in part, by the Front's own hand, and in the wrong coin. Between 19 October and 30 December 1965 four raids in Hoc Mon, Cu Chi and the Filhol rubber went to houses that only members of the Saigon–Gia Dinh Region's standing committee were supposed to know, on nights only they were supposed to know: the tunnel at Phu Hoa Dong where the finance section's deputy chief was taken, a rubber-tapper's house where the region's propaganda chief had slept twice, and two meeting places on the Saigon River¹⁰.
+
 ### The II Corps list and its abandonment
 *15 Nov 1965 – 2 Apr 1966 · Tuy An and Song Cau Districts, Phu Yen Province; Phu My and Phu Cat Districts, Binh Dinh Province; Qui Nhon · P2 · new · EV012-5*
 
@@ -124,6 +129,11 @@ The II Corps task group formed at Qui Nhon in November 1965 on the thinnest grou
 *24 Dec 1965 – Dec 1967 · Hanoi and Haiphong; the northeast railway and the frontier at Pingxiang; the DMZ and the Laotian panhandle; Nakhon Phanom, Thailand; Washington · P2 · changed from history · EVCP02-4*
 
 The northern campaign of 1966–67 was measured at every step and changed nothing in the South. The 37-day pause of Christmas 1965 did not happen, nor the May halt and MAYFLOWER before it; Johnson sent his envoys to forty capitals with the fourteen points and words alone, and Hanoi answered with its four points as historically¹².
+
+### Thanh's net: the COSVN military staff on the air
+*10 Jan 1966 – 6 Jul 1967 · War Zone C, Tay Ninh Province; the Long Nguyen secret zone and the Minh Thanh rubber, Binh Long and Binh Duong Provinces; the 9th Division's command posts north of Dau Tieng; Lai Khe, Binh Duong Province; Tan Son Nhut · P2 · new · EV017-3*
+
+The enemy's commander in the South chose, for reasons of his own, to put his command on the air, and for eighteen months the Activity heard it. General Nguyen Chi Thanh, head of COSVN's Military Affairs Committee and the Politburo's man in the South, had argued since 1965 against Vo Nguyen Giap that the main forces of the B-2 Front should seek the Americans out and fight them at close quarters, and that the South could be won by the South's own offensive rather than by waiting for the North's.
 
 ### The frontier battles of 1966–67: Masher/White Wing, the Hill Fights, Con Thien and Dak To
 *24 Jan 1966 – 23 Nov 1967 · The Bong Son plain and the An Lao valley, Binh Dinh Province; the hills northwest of Khe Sanh and Con Thien, Quang Tri Province; Dak To, Kontum Province · P2 · changed from history · EVCP02-3*
@@ -164,6 +174,11 @@ The raid at Duc Thanh was what the method became where the night was not held. W
 *9–10 Mar 1967 · The PF post at Ap My Loi and the canal road to Cai Lay district town, My Phuoc Tay village, Cai Lay District, Dinh Tuong Province · P2 · new · EV008-4*
 
 By 1967 every PF post in the held belt of Dinh Tuong had a PRC-25 on the district net and a fresh battery every Thursday, and the Front had stopped assaulting them; that spring the provincial unit decided to use the radio against the men it called¹⁶. At 2220 on 9 March a company of the 261st Battalion attacked the post at Long Dinh, 25 kilometres east, and the province's Ghostrider went there, as the call told it to; it was the first diversion the Front made to draw the gunship off².
+
+### The house on the Vam Co Dong
+*14–16 Mar 1967 · An Ninh Tay village, Duc Hue District, Hau Nghia Province, on the Vam Co Dong; the Duc Hoa district town; Cu Chi · P2 · new · EV017-5*
+
+The Front's answer to a package it could trust was to write one. In January 1967 the Hau Nghia province security section arrested a rice broker of Duc Hoa who had been the Activity's source on the province committee's deputy secretary for fourteen months, and did not kill him¹⁰.
 
 ### Hanoi decides on a general offensive
 *6 Jul 1967 – Jan 1968 · Hanoi and COSVN · P2 · changed from history · EV000-37*
@@ -341,6 +356,7 @@ The Republic that entered the rains of 1975 had lost the Highlands, Quang Tri, T
 - **POS014-1** · vars: FIND.vci, VCI.strength, SANCT.cambodia · In this war a night raid force on the Front's senior apparatus from 1964 drove that apparatus out of the provinces it administered and across the Cambodian border by 1967, where no allied instrument could reach it; the raid force's falling yield from 1967 measures that success and not its failure, and the displacement is never reported as a reduction in the Front's organisation (014 §4.P2, F014-19, F014-21; EV014-5, EV014-7)
 - **POS015-3** · vars: RFPF.effectiveness, POP.night_control, STRIKE.responsiveness, ENEMY.engagement_control · In this war from 1964 the Front does not assault a covered post on a clear night within the gunship net, and it moves its night attacks to the monsoon cloud, to the posts beyond the net and into the hamlets; on the coast of I and II Corps the monsoon nights are the Front's until the VNAF's radar gunships cover them from 1969 (015 EV015-1, EV015-2, EV015-4)
 - **POS016-2** · vars: VCI.strength, RFPF.effectiveness · Every pistol lost with a post, an official or a deserter goes to the Front's security sections; it changes the manner of the killings of officials and not their number, which the Front's decisions and intelligence set (016 F016-14; EV002-3)
+- **POS017-1** · vars: FIND.vci, VCI.strength, SANCT.cambodia, SUBVERT.defection · In this war an American finder unit from September 1964 supplied the address between the file and the raid: Delta's raids reaching their target rose from about a third to about a half in 1965–66, about 160–200 more listed cadre of district rank or above were taken in 1966 and 80–100 in 1967, and COSVN's order of 20 October 1966 put the standing committees of the Saigon belt and the upper Delta at Memot about five months sooner than the raid force alone; the falling yield of 1967 measures that displacement, as POS014-1 (017 F017-1, F017-8, F017-22; EV017-2, EVR05-4)
 
 ## Notes
 
@@ -353,7 +369,7 @@ The Republic that entered the rains of 1975 had lost the Highlands, Quang Tri, T
 7. Source: "325th Division (Vietnam)" — Wikipedia, https://en.wikipedia.org/wiki/325th_Division_(Vietnam) — 95th Regiment in Kontum Dec 1964, 101st Feb 1965, 18th later; 33rd Regiment lineage; 95B at A Shau
 8. Source: "Brinks Hotel bombing" — Wikipedia, https://en.wikipedia.org/wiki/Brinks_Hotel_bombing — date, charge, killed and wounded (sources differ), Johnson's refusal to retaliate
 9. Source: "September 1964 South Vietnamese coup attempt" — Wikipedia, https://en.wikipedia.org/wiki/September_1964_South_Vietnamese_coup_attempt — triumvirate, coup of 13–14 Sep, aftermath
-10. Source: "Battle of Binh Gia" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Binh_Gia (draws on MACV reporting and A. J. Birtle, US Army Center of Military History, 2024) — dates, VC 271st/272nd Regiments, ARVN Ranger and 4th Marine Battalion losses, US helicopter losses, VC claims
+10. The exercise's own judgment (memo 017), not a measured figure.
 11. Source: "Attack on Camp Holloway" — Wikipedia, https://en.wikipedia.org/wiki/Attack_on_Camp_Holloway — 409th Battalion attack, US casualties, aircraft losses, Flaming Dart strikes, Qui Nhon bombing
 12. The exercise's own judgment (memo 013), not a measured figure.
 13. Source: "Battle of Ba Gia" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Ba_Gia (draws on Birtle, US Army Center of Military History) — units, sequence, casualties by source, July 1965 loss of the post
