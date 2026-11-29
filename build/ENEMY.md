@@ -7,7 +7,7 @@
 | Phase | Enemy | Allied | Both | Neither | Untagged |
 |---|---|---|---|---|---|
 | P1 | 5 | 6 | 9 | 3 | 36 |
-| P2 | 11 | 14 | 9 | 1 | 31 |
+| P2 | 8 | 12 | 10 | 1 | 37 |
 | P3 | 12 | 7 | 1 | 0 | 5 |
 | P4 | 1 | 13 | 1 | 7 | 7 |
 | P5 | 6 | 3 | 0 | 0 | 3 |
@@ -28,7 +28,7 @@ The 14th Air Commando Wing (Gunship) flew its first sortie on the night of 8–9
 ### The first posts and the Front's answer
 *1 Mar 1964 – 31 Jul 1965 · The Delta along the Bassac and the Mekong, the provinces around Saigon, and the coastal Centre from Quang Nam to Binh Dinh · P1 · new · EV002-2*
 
-The first village police post was settled at Phu Tan in An Giang on 1 March 1964, and the posts followed the titling line into villages the government held at night³. Each was a brick house with a radio and ten constables carrying the carbines of 1950, and from the summer each constable's revolver was a Glock with a light on it⁴.
+The first village police post was settled at Phu Tan in An Giang on 1 March 1964, and the posts followed the titling line³. Each was a brick house with a radio and ten constables with the carbines of 1950 and, from the summer, a Glock with a light on it⁴.
 
 ### The lamps on the guns: the first season
 *1 Apr – 31 Dec 1964 · The PF posts and police posts of Long An, Dinh Tuong and Kien Hoa; the National Police stations of the Delta towns; the COSVN security directorate in Tay Ninh; Bien Hoa air base · P1 · new · EV016-1*
@@ -98,7 +98,7 @@ From August 1965 the Combined Targeting Cell ran the northern campaign on one li
 ### The committees driven out: FOLLOW THROUGH, NIGHT LANTERN and the empty beds
 *2 Aug 1965 – 31 Dec 1967 · Hoc Mon, Cu Chi and Trang Bang; Can Giuoc and Can Duoc, Long An; Cai Lay, Cai Be and Giao Duc, Dinh Tuong; Memot, Cambodia; the towns of the Delta · P2 · new · EVR05-4*
 
-Three operations in the held belt, by the task force, the province and Delta, did the same thing in three places, and together they are the story of what happened to the Front's district government before Tet: it was driven out of the villages it governed and went on governing them from further away. Behind all three, from the autumn of 1965, stood the Activity's sources and aircraft, which gave the file an address.
+Three operations, by the task force, the province and Delta, tell what happened to the Front's district government before Tet: it was driven out of the villages it governed and went on governing them from further away, while the Activity's sources and aircraft gave the file an address. The first followed the Hoc Mon committee to Cu Chi.
 
 ### The big-unit war: Starlite, A Shau, Hastings, Long Tan, Attleboro, Cedar Falls and Junction City
 *18 Aug 1965 – 14 May 1967 · The Van Tuong peninsula and the DMZ in I Corps; the A Shau valley; Phuoc Tuy; War Zone C and the Iron Triangle in III Corps · P2 · changed from history · EVCP01-4*
@@ -113,12 +113,12 @@ The Bien Hoa melt shop drew about half its power down 250 kilometres of line fro
 ### Plei Me and the Ia Drang
 *19 Oct – 18 Nov 1965 · Plei Me CIDG camp and the Ia Drang valley below the Chu Pong massif, Pleiku Province · P2 · changed from history · EV000-23*
 
-On 19 October 1965 Major General Chu Huy Man's B3 Front attacked the camp at Plei Me and ambushed the relief by day; the 33rd Regiment's night assaults on the camp were met by Ghostriders from Nha Trang within about forty minutes, and its third, on the southern wall, was broken in the open². The PAVN withdrew toward the Chu Pong, and the newly arrived 1st Cavalry Division followed.
+On 19 October 1965 Chu Huy Man's B3 Front attacked the camp at Plei Me and ambushed the relief; Ghostriders from Nha Trang met the 33rd Regiment's night assaults within about forty minutes, and the third was broken in the open². The 1st Cavalry Division followed the PAVN toward the Chu Pong.
 
-### The traitor hunt in the Saigon–Gia Dinh Region
-*12 Nov 1965 – 20 Oct 1966 · The Ho Bo woods and the Filhol rubber, Binh Duong Province; Cu Chi, Hau Nghia Province; Hoc Mon and Go Vap Districts, Gia Dinh Province; Memot, Kampong Cham Province, Cambodia · P2 · new · EV017-2*
+### The Activity's war in the Saigon belt: the traitor hunt, Thanh's net, the listeners and the house on the Vam Co Dong
+*12 Nov 1965 – 27 Oct 1967 · The Ho Bo and Boi Loi woods and the Filhol rubber, Binh Duong and Tay Ninh Provinces; Cu Chi and An Ninh Tay, Hau Nghia Province; Hoc Mon and Go Vap, Gia Dinh Province; War Zone C and Lai Khe; Memot, Cambodia; Tan Son Nhut · P2 · new · EVCP05-1*
 
-The Activity's best year was paid for, in part, by the Front's own hand, and in the wrong coin. Between 19 October and 30 December 1965 four raids in Hoc Mon, Cu Chi and the Filhol rubber went to houses that only members of the Saigon–Gia Dinh Region's standing committee were supposed to know, on nights only they were supposed to know: the tunnel at Phu Hoa Dong where the finance section's deputy chief was taken, a rubber-tapper's house where the region's propaganda chief had slept twice, and two meeting places on the Saigon River¹⁰.
+The Activity's two years in the Saigon belt were a contest of listeners, and each side's worst mistakes were made reading the other. Between 19 October and 30 December 1965 four raids in Hoc Mon, Cu Chi and the Filhol rubber went to houses and nights only members of the Saigon–Gia Dinh Region's standing committee were supposed to know¹⁰.
 
 ### The II Corps list and its abandonment
 *15 Nov 1965 – 2 Apr 1966 · Tuy An and Song Cau Districts, Phu Yen Province; Phu My and Phu Cat Districts, Binh Dinh Province; Qui Nhon · P2 · new · EV012-5*
@@ -130,15 +130,10 @@ The II Corps task group formed at Qui Nhon in November 1965 on the thinnest grou
 
 The northern campaign of 1966–67 was measured at every step and changed nothing in the South. The 37-day pause of Christmas 1965 did not happen, nor the May halt and MAYFLOWER before it; Johnson sent his envoys to forty capitals with the fourteen points and words alone, and Hanoi answered with its four points as historically¹².
 
-### Thanh's net: the COSVN military staff on the air
-*10 Jan 1966 – 6 Jul 1967 · War Zone C, Tay Ninh Province; the Long Nguyen secret zone and the Minh Thanh rubber, Binh Long and Binh Duong Provinces; the 9th Division's command posts north of Dau Tieng; Lai Khe, Binh Duong Province; Tan Son Nhut · P2 · new · EV017-3*
-
-The enemy's commander in the South chose, for reasons of his own, to put his command on the air, and for eighteen months the Activity heard it. General Nguyen Chi Thanh, head of COSVN's Military Affairs Committee and the Politburo's man in the South, had argued since 1965 against Vo Nguyen Giap that the main forces of the B-2 Front should seek the Americans out and fight them at close quarters, and that the South could be won by the South's own offensive rather than by waiting for the North's.
-
 ### The frontier battles of 1966–67: Masher/White Wing, the Hill Fights, Con Thien and Dak To
 *24 Jan 1966 – 23 Nov 1967 · The Bong Son plain and the An Lao valley, Binh Dinh Province; the hills northwest of Khe Sanh and Con Thien, Quang Tri Province; Dak To, Kontum Province · P2 · changed from history · EVCP02-3*
 
-Four frontier battles were each won on the ground, and none changed who chose the next. In **Masher/White Wing**, 24 January – 6 March 1966, the 1st Cavalry Division with the ARVN and the Koreans swept the Bong Son plain against the PAVN 3rd Division, lost 228 killed, and displaced more than 27,000 civilians; the division slipped away and was back within a week¹⁸.
+Four frontier battles were each won on the ground, and none changed who chose the next. In **Masher/White Wing**, 24 January – 6 March 1966, the 1st Cavalry Division with the ARVN and the Koreans swept the Bong Son plain against the PAVN 3rd Division, lost 228 killed, and displaced more than 27,000 civilians; the division was back within a week¹⁸.
 
 ### The mines of Dien Ban
 *1 Mar 1966 – 31 Dec 1967 · Dien Ban, Dai Loc and Duy Xuyen Districts, Quang Nam Province, south of Da Nang between Route 1 and the Song Thu Bon; Son Tinh and Binh Son Districts, Quang Ngai Province · P2 · new · EV009-2*
@@ -148,12 +143,12 @@ The enemy's answer to the trained soldier was to kill him without fighting him. 
 ### Operation OPEN ROAD
 *3–21 May 1966 · Route 13 from Chon Thanh to An Loc, the Xa Cam rubber and the Tau O crossing, Binh Long Province; Bau Bang, Binh Duong Province · P2 · new · EV007-3*
 
-The ambush that was never sprung on Route 13 is the clearest case in this war of what the reforms did and why no report showed it. In April 1966 the VC 9th Division ordered Lieutenant Colonel Dang Huu Thoi's 272nd Regiment, about 1,500 men, to lay an ambush in the Xa Cam rubber south of An Loc for the next ARVN convoy, on the ground every regiment on that road had chosen, an L of two battalions along the eastern side and the Tau O crossing to stop the head of the column²⁰.
+The ambush never sprung on Route 13 is this war's clearest case of what the reforms did and why no report showed it. In April 1966 the VC 9th Division ordered Lieutenant Colonel Dang Huu Thoi's 272nd Regiment, about 1,500 men, to lay an L-shaped ambush in the Xa Cam rubber south of An Loc for the next ARVN convoy²⁰.
 
 ### The relief at Dien Ban
 *8–31 Aug 1966 · Dien Ban and Dai Loc Districts, Quang Nam Province, south of Da Nang between Route 1 and the Song Thu Bon · P2 · new · EV006-3*
 
-The relief at Dien Ban was the first time the enemy attacked an American battalion in the week it changed over. The 1st Battalion, 9th Marines had spent a year in Dien Ban as a unit, and the 1st Battalion, 26th Marines, formed and trained together for nine months under Lieutenant Colonel Walter K.
+The relief at Dien Ban was the first time the enemy attacked an American battalion in the week it changed over. The 1st Battalion, 26th Marines, formed and trained together for nine months under Lieutenant Colonel Walter K.
 
 ### The monsoon nights of Binh Dinh and the first Vietnamese gunships
 *15 Oct 1966 – 31 Dec 1967 · Hoai Nhon, Phu My and Tam Quan Districts, Binh Dinh Province; Bien Hoa air base and the Air Training Centre at Nha Trang; Duc Hue District, Hau Nghia Province · P2 · new · EV015-4*
@@ -173,12 +168,7 @@ The raid at Duc Thanh was what the method became where the night was not held. W
 ### The night of the relief at My Phuoc Tay
 *9–10 Mar 1967 · The PF post at Ap My Loi and the canal road to Cai Lay district town, My Phuoc Tay village, Cai Lay District, Dinh Tuong Province · P2 · new · EV008-4*
 
-By 1967 every PF post in the held belt of Dinh Tuong had a PRC-25 on the district net and a fresh battery every Thursday, and the Front had stopped assaulting them; that spring the provincial unit decided to use the radio against the men it called¹⁶. At 2220 on 9 March a company of the 261st Battalion attacked the post at Long Dinh, 25 kilometres east, and the province's Ghostrider went there, as the call told it to; it was the first diversion the Front made to draw the gunship off².
-
-### The house on the Vam Co Dong
-*14–16 Mar 1967 · An Ninh Tay village, Duc Hue District, Hau Nghia Province, on the Vam Co Dong; the Duc Hoa district town; Cu Chi · P2 · new · EV017-5*
-
-The Front's answer to a package it could trust was to write one. In January 1967 the Hau Nghia province security section arrested a rice broker of Duc Hoa who had been the Activity's source on the province committee's deputy secretary for fourteen months, and did not kill him¹⁰.
+By 1967 every PF post in Dinh Tuong's held belt had a PRC-25 on the district net and a fresh battery every Thursday, and the Front, which had stopped assaulting them, decided that spring to use the radio against the men it called¹⁶. At 2220 on 9 March a company of the 261st Battalion attacked the post at Long Dinh, 25 kilometres east, and drew the province's Ghostrider there, the Front's first diversion against the gunship².
 
 ### Hanoi decides on a general offensive
 *6 Jul 1967 – Jan 1968 · Hanoi and COSVN · P2 · changed from history · EV000-37*
