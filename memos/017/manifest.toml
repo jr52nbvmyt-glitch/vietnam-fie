@@ -4,7 +4,7 @@
 memo = "017"
 title = "US Army Intelligence Support Activity (ISA) at undivided commitment, attached to MACV-JSOC from September 1964, with eight cleared heritage Vietnamese interpreters"
 received = "2026-11-26"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["002", "003", "006", "012", "014"]
@@ -89,6 +89,15 @@ at = "P1"
 conf = "medium"
 note = "370–450 more US personnel in Vietnam from September 1964, the whole unit and its eight interpreters"
 
+[[push]]
+provision = "P017a"
+var = "POP.civilian_harm"
+dlow = -0.06
+dhigh = -0.04
+at = "P2"
+conf = "low"
+note = "40–60 fewer South Vietnamese civilians killed or wounded a year by 1967 in raids on the wrong house or on a house whose target had left: a package confirmed by two sources or a source and a signal, and a close-target reconnaissance that sees the man in the house before the raid, replaces part of the thin-file raiding of the held belt's edge; low confidence, it could plausibly be half or double"
+
 # ------------------------------------------------------------------ depends
 [[depend]]
 provision = "P017a"
@@ -134,3 +143,13 @@ note = "arrests that follow its findings inside the South go through the Nationa
 provision = "P017a"
 var = "US.political_tolerance"
 note = "clandestine American collection in Laos, Cambodia and the North is decided in Washington and is a standing exposure risk"
+
+[[depend]]
+provision = "P017a"
+var = "SANCT.cambodia"
+note = "from 1966–67 the senior apparatus it reports on lives across the Cambodian border, where its aircraft can hear COSVN and nothing may act on the ground until September 1967 or from the air until 1969 [M014]"
+
+[[depend]]
+provision = "P017a"
+var = "SUBVERT.defection"
+note = "a package can serve an offer to rally as well as a raid; the raid force and the offer work from the same names and against each other at province level (POSCP04-2)"

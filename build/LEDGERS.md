@@ -24,6 +24,7 @@
 - P015b (memo 015) pushes +1 to +4 [% of IV Corps' rural population in hamlets the GVN holds after dark] by the end of P6 (low) on POP.night_control.IV_corps — 1–4 points more of the Delta's rural population in hamlets held after dark at the end of 1974: the land-grabbing attacks of 1973–74 on the posts meet a Vietnamese gunship with a radar on most nights the Americans used to cover
 - P015a (memo 015) depends — a post that holds keeps its hamlet only if the PF leave the wire at night; the gunship protects the post, not the hamlet
 - P016a (memo 016) depends — the constable's night work in the hamlet happens only where the GVN already holds it after dark
+- P017a (memo 017) depends — recruiting and meeting sources needs hamlets the government enters; outside the held belt the Activity has signals and nothing else
 
 ## POP.civilian_harm — Civilian harm from all sides' operations
 *Higher means more civilian deaths and injuries.*
@@ -43,6 +44,7 @@
 - P015a (memo 015) pushes +0.2 to +1.5 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 200–1,500 more civilian dead and wounded a year by 1967: the Front fights its night attacks from inside the hamlets and from their edges, and a 105mm and a 30mm fired at night beside a hamlet kill the people in it; partly offset by posts that do not fall and the reprisals that do not follow
 - P015b (memo 015) depends — a 105mm and 40mm night gun in Vietnamese hands over populated hamlets: discipline of fire decides whether it holds or loses the hamlet
 - P016a (memo 016) pushes -0.2 to -0.15 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 150–200 fewer civilian dead and wounded a year by 1967 from night shootings by allied soldiers and police: the man at the checkpoint, the curfew patrol and the searcher in a hut at night now see who is in front of them before they fire; against tens of thousands a year from all causes, a trace; low confidence, it could plausibly be half or double
+- P017a (memo 017) pushes -0.06 to -0.04 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 40–60 fewer South Vietnamese civilians killed or wounded a year by 1967 in raids on the wrong house or on a house whose target had left: a package confirmed by two sources or a source and a signal, and a close-target reconnaissance that sees the man in the house before the raid, replaces part of the thin-file raiding of the held belt's edge; low confidence, it could plausibly be half or double
 
 ## POP.gvn_legitimacy — Legitimacy of the Saigon government in the countryside
 *Higher means more rural acceptance of the GVN.*
@@ -152,6 +154,7 @@
 - P012b (memo 012) depends — the police-based half acts through the Special Branch and the Police Field Force of P002a
 - P014b (memo 014) depends — arrests inside the South go through the National Police and the 1964 police statute; the headquarters needs them for warrants and detention
 - P016a (memo 016) depends — the police half of the issue scales with National Police strength, about 16,000 in 1963 [S6]
+- P017a (memo 017) depends — arrests that follow its findings inside the South go through the National Police and the 1964 police statute [M002]
 
 ## VCI.strength — The VC infrastructure
 *Higher means a stronger, better-functioning VCI.*
@@ -161,6 +164,7 @@
 - P012b (memo 012) pushes -5..-2 [v1.0.6 scale] (medium) — a raid force acting on fused intelligence within hours, night after night, removes cadres faster than the province committee can re-form a network, where night security lets it reach them
 - P014a (memo 014) pushes -0.4 to 0 [VCI cadre in the South, thousands] by the end of P2 (low) — 0–400 fewer VCI cadre in the South by the end of 1967: the senior cadre Delta takes, less those the task force would have taken anyway and less the replacements the Front promotes within weeks
 - P016a (memo 016) depends — the pistol is the assassin's and the cadre's weapon: captured Glocks go to the Front's security sections
+- P017a (memo 017) pushes -0.35 to -0.28 [VCI cadre in the South, thousands] by the end of P2 (low) — 280–350 fewer VCI cadre in the South by the end of 1967, the senior layer taken faster than the Front can promote and train replacements, against an infrastructure in the tens of thousands
 
 ## VCI.tax_take — VC taxation
 *Higher means more revenue to the VC.*
@@ -236,6 +240,7 @@
 - P013b (memo 013) pushes -2..+0 [v1.0.6 scale] (low) — No pauses means no resupply surges in the stand-downs of May 1965, December 1965–January 1966 and the Tet truces; the panhandle approaches are struck continuously
 - P014a (memo 014) pushes -4% to 0% of history's figure by the end of P2 (low) — 0–4% less tonnage arriving by 1967 from road-watch and target-cueing teams in Laos from October 1965 within history's depth limits, added to SOG's; the teams find targets, the air strikes them
 - P015a (memo 015) pushes -10% to -3% of history's figure by the end of P4 (low) — 3–10% fewer tons a year arrive by the Trail by 1971: more gunships, on the Trail from 1965–66 rather than 1967–69, with standoff Griffin and SDB shots at night against trucks the radar of P003 cues; the Trail's slack and its repair absorb most of it, as they absorbed history's claims
+- P017a (memo 017) pushes -2% to -1% of history's figure by the end of P2 (low) — 1–2% less tonnage arriving by 1967 from collection against the binh tram and Group 559 nets in Laos from October 1965, cueing strikes on truck parks and storage; the Trail's own landlines and couriers carry most of its control traffic
 
 ## INFIL.sea — Seaborne and Sihanoukville infiltration
 *Higher means more supply arriving by sea or through Cambodian ports.*
@@ -250,6 +255,7 @@
 - P005d (memo 005) depends — Sihanoukville and the Mekong into Cambodia are neutral waters
 - P013b (memo 013) pushes +0..+1 [v1.0.6 scale] (low) — With the North's rail and road south battered without pause, Hanoi's freight for B-2 leans harder on the Chinese-flag ships to Sihanoukville that the record already opened in June 1965; the southern route gains as the northern one costs more
 - P014a (memo 014) pushes -2 to 0 [enemy main-force battalions based in Cambodia] by the end of P4 (low) — 0–2 fewer main-force battalions based in Cambodia by 1971, revised down against the maritime study and POS003-2, which hold that the sanctuary's value lay in the ground bar that nothing in the force changes, from reconnaissance from 1967 and target-finding for the bombing of 1969 and the incursion of May 1970; Delta cannot enter Cambodia on the ground except as history's forces did
+- P017a (memo 017) depends — from 1966–67 the senior apparatus it reports on lives across the Cambodian border, where its aircraft can hear COSVN and nothing may act on the ground until September 1967 or from the air until 1969 [M014]
 
 ## SANCT.laos — Value of the Laotian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -259,6 +265,7 @@
 - P013b (memo 013) depends — Laos targets stay with the ambassador; what the North sends past the 17th parallel is fought there under the old rules
 - P014a (memo 014) depends — the size and density of Group 559's security forces in Laos set what a team can do there before it is found
 - P015a (memo 015) depends — Trail interdiction depends on the ambassador in Vientiane clearing the gunships' armed reconnaissance areas in Laos
+- P017a (memo 017) depends — collection and teams in Laos operate within the ambassador's limits and against Group 559's security
 
 ## FIND.main_force — Finding the main force
 *Higher means better ability to locate PAVN and VC main-force units.*
@@ -275,6 +282,8 @@
 - P014a (memo 014) pushes 0 to +2 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 0–2 points more of main-force contacts begun on units already located, from long-range reconnaissance in the base areas inside the South; a few dozen teams against the whole PAVN and VC order of battle
 - P014a (memo 014) depends — reconnaissance tasking and raids on headquarters depend on the U-2S and RQ-4B imagery and the signals intelligence already in the record
 - P015a (memo 015) depends — a gunship kills what is found; at night over a contact the finding is done by the men in contact, but on the Trail and over base areas it needs the radar and sensors of P003 to cue it
+- P017a (memo 017) pushes +1.5 to +2 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 1.5–2 points more of main-force contacts begun on units already located by the end of 1967: 2026 direction-finding and collection against regimental and division radio nets from the Activity's own aircraft, added to history's ARDF; the radio net locates the headquarters, not the battalions under canopy (POS003-1), and the enemy's radio discipline caps the gain
+- P017a (memo 017) depends — its collection is tasked and fused with the U-2S and RQ-4B imagery and moving-target data [M003] and history's ARDF
 
 ## FIND.vci — Identifying the VCI
 *Higher means better ability to identify VCI members inside the population.*
@@ -288,6 +297,8 @@
 - P014b (memo 014) pushes 0 to +0.1 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 0–100 more listed cadre taken a year by 1967 from deconfliction with the combined task force, so that Delta and the task force do not raid the same target or burn each other's sources
 - P014a (memo 014) depends — Delta's targets come from the combined task force's files and the National Fusion Centre; it finishes targets others find
 - P016a (memo 016) pushes +0.1 to +0.15 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 100–150 more listed VCI a year taken alive or killed in night cordons and house searches by 1967, because the constable at the door now has a light on his pistol and can see whom he is arresting; the list, not the pistol, decides who is taken, so the effect is small
+- P017a (memo 017) pushes +0.08 to +0.1 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 80–100 more listed cadre at district level or above neutralised a year by 1967: the Activity supplies the addresses the raid force lacked (F014-4) from recruited sources, courier tracking and close-target reconnaissance; by 1967 the senior apparatus has largely moved beyond reach (POS014-1), so the 1967 gain is about half the 1965–66 rate; low confidence, it could plausibly be half or double
+- P017a (memo 017) depends — its human intelligence feeds and is fed by the combined task force's files [M012] and the Phung Hoang centres [M006]
 
 ## INTEL.penetration — Enemy penetration of the GVN and RVNAF
 *Higher means more enemy agents inside the GVN and RVNAF.*
@@ -306,6 +317,8 @@
 - P012b (memo 012) depends — a penetrated task force warns its targets
 - P014a (memo 014) depends — a raid force acting on targets shared with Vietnamese services is compromised in proportion to the enemy agents inside them; history's SOG lost teams to this
 - P016a (memo 016) depends — the pistols, cells and magazines in police and district armouries are as safe as the men who sign for them
+- P017a (memo 017) pushes -4% to -3% of history's figure by the end of P2 (low) — 3–4% fewer enemy agents inside the GVN and RVNAF by 1967: the Activity's source validation and its reading of the enemy's own reporting traffic expose agents in the channels the task force and Delta use; it is not a counter-intelligence service and the mass of penetration is untouched
+- P017a (memo 017) depends — sources run through Vietnamese hands, and interpreters drawn from the RVNAF, are compromised in proportion to the enemy agents inside the GVN and RVNAF
 
 ## FIX.capability — Fixing an enemy who chooses whether to fight
 *Higher means better ability to hold an enemy in place once found.*
@@ -334,6 +347,7 @@
 - P013a (memo 013) depends — The opening strike needs the JDAM and B-52J of memo 005 to put weight on the whole list at once in the northeast monsoon
 - P014a (memo 014) depends — teams that find a target in the base areas or on the Trail depend on air and artillery reaching it before it moves
 - P015a (memo 015) pushes -20 to -5 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (medium) — 5–20 minutes faster median from an outpost or unit in night contact to fire on the attacker: a standing night orbit over each corps answers from overhead in minutes where history's AC-47 answered from ground alert or a distant orbit; daylight fire support unchanged
+- P017a (memo 017) depends — a fix on a moving headquarters is worth what reaches it before the next move
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -513,6 +527,7 @@
 - P014b (memo 014) pushes +0.25 to +0.45 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 250–450 more US personnel in the headquarters and its liaison cells from August 1964
 - P015a (memo 015) pushes +1.1 to +1.5 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — 1,100–1,500 more US personnel in RVN for the in-country gunship squadrons and their maintenance, against history's gunship force
 - P015b (memo 015) pushes +0.15 to +0.3 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — 150–300 more US military in RVN for the gunship training and advisory detachment from 1967
+- P017a (memo 017) pushes +0.37 to +0.45 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 370–450 more US personnel in Vietnam from September 1964, the whole unit and its eight interpreters
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -529,6 +544,7 @@
 - P014a (memo 014) pushes +5 to +25 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 5–25 more Americans killed by hostile action in 1967: Delta's own losses on raids, on cross-border reconnaissance from October 1965 and in helicopter losses, against SOG's 79 Special Forces killed or missing in 1968 scaled to Delta's smaller teams; the unit prevents no American deaths elsewhere
 - P015a (memo 015) pushes -400 to -80 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 80–400 fewer Americans killed by hostile action in 1967: night fire over US units and Special Forces camps in contact, less the gunship crews' own losses
 - P016a (memo 016) pushes -15 to -10 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 10–15 fewer Americans killed by hostile action in 1967: tunnel and bunker clearers who now carry 13 rounds with a light on the gun and a free hand, and the few men in each close fight whose rifle is empty or jammed at arm's length; low confidence, it could plausibly be half or double
+- P017a (memo 017) pushes +2 to +3 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 2–3 more Americans killed by hostile action in 1967: the Activity's losses on low-level aircraft sorties, close-target reconnaissance and cross-border work
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -587,6 +603,7 @@
 - P012a (memo 012) depends — combined reaction across sectors runs on lift
 - P012b (memo 012) depends — the raid cycle runs on dedicated lift at night
 - P014a (memo 014) depends — beyond its own aviation squadron, insertion, extraction and recovery need theater lift; without the 160th SOAR it competes for Army and Air Force helicopters
+- P017a (memo 017) depends — close-target reconnaissance and source meetings off the road net need theater lift beyond its own fixed-wing aircraft
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
@@ -626,6 +643,7 @@
 - P013a (memo 013) depends — Washington still decides whether the bombing happens
 - P014b (memo 014) depends — raids into the North and across the borders are decided in Washington; the headquarters works within what Washington grants
 - P015b (memo 015) depends — the aid appropriation pays for its fuel, ammunition and spares after the Americans leave
+- P017a (memo 017) depends — clandestine American collection in Laos, Cambodia and the North is decided in Washington and is a standing exposure risk
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
@@ -675,6 +693,7 @@
 - P012b (memo 012) depends — ralliers are the richest source on the infrastructure
 - P014a (memo 014) pushes 0 to +0.3 [Chieu Hoi ralliers, thousands a year] by the end of P2 (low) — 0–300 more Chieu Hoi ralliers a year by 1967: a raid that takes a province committee member alive with his files produces named approaches to the cadre under him, which a killing does not
 - P016a (memo 016) depends — a rallier who comes in at night meets a light and a man who can see his empty hands
+- P017a (memo 017) depends — a package can serve an offer to rally as well as a raid; the raid force and the offer work from the same names and against each other at province level (POSCP04-2)
 
 ## NEGOT.position — US and GVN negotiating position
 *Higher means stronger position against Hanoi.*
