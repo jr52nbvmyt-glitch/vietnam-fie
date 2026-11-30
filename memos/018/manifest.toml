@@ -4,9 +4,9 @@
 memo = "018"
 title = "Sixty-four MQ-1C Gray Eagle Extended Range at corps and division level with a programme to transfer them to the RVNAF, and forty-eight MQ-9A Reaper"
 received = "2026-11-29"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3", "P4", "P5", "P6"]
 links = ["003", "012", "014", "015", "017"]
 
 [deviation]

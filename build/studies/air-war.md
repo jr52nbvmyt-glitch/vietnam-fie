@@ -17,20 +17,20 @@ The margin over history is therefore large inside the air war and small outside 
 |---|---|---|---|---|---|---|---|---|
 | AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +20 against history (low) | 0 against history (low) | — | 0 against history (low) | | study (CP05) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7.4 (history 7.1; low) | — | — | — | — | | study (CP05) |
-| AIR.losses | -28 to -22 against history (low) | -90 to -70 against history (low) | +30 to +40 against history (low) | -2 to +2 against history (low) | -32 to -24 against history (low) | 0 against history (medium) | | study (CP05) |
+| AIR.losses | -30 to -24 against history (low) | -97 to -77 against history (low) | +30 to +40 against history (low) | -2 to +2 against history (low) | -32 to -24 against history (low) | 0 against history (medium) | | study (CP05, since 018) |
 | VNAF.capability | 0 against history (medium) | +0.02 to +0.03 against history (low) | — | +0.4 to +0.5 against history (low) | +0.4 to +0.5 against history (low) | — | | study (CP05) |
 | VNAF.capability.close_support | — | +0.02 to +0.03 against history (low) | — | +0.5 to +0.6 against history (medium) | +0.4 to +0.5 against history (low) | — | | study (CP05) |
 | VNAF.capability.lift | — | — | — | — | — | — | | study, not yet judged |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -3 to -1 against history (low) | — | — | | study (CP05) |
 | VNAF.capability.survivability | — | — | — | — | — | — | | study, not yet judged |
-| STRIKE.responsiveness | -13 to -10 against history (low) | -14 to -11 against history (medium) | -14 to -11 against history (medium) | -12 to -9 against history (low) | -12 to -9 against history (low) | -10 to -8 against history (low) | | study (CP05) |
+| STRIKE.responsiveness | -13 to -10 against history (low) | -17 to -13 against history (low) | -16 to -13 against history (low) | -13 to -10 against history (low) | -12 to -9 against history (low) | -10 to -8 against history (low) | | study (CP05, since 018) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | | study (CP05) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -9% to -6% against history (low) | -13% to -9% against history (low) | -10% to -2% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | -5% to 0% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -11% to -8% against history (low) | -13% to -9% against history (low) | -10% to -2% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | -5% to 0% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +1 to +2 against history (low) | — | +1 to +2 against history (low) | — | — | | study (CP05) |
 | SANCT.cambodia | — | — | — | — | — | — | | study, not yet judged |
-| ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -10 to 0 against history (low) | -6 to -4 against history (low) | unjudged | -5 to -3 against history (low) | chapters |
-| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -3 to +6 against history (low) | -5 to -3 against history (low) | +7 to +10 against history (low) | +5 to +10 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.62 to +0.72 against history (low) | +0.62 to +0.72 against history (low) | +0.45 to +0.55 against history (low) | -0.4 to -0.3 against history (low) | +1 to +1.2 against history (low) | | study (CP05) |
+| ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -10 to -7 against history (low) | -6 to -4 against history (low) | unjudged | -6 to -4 against history (low) | chapters |
+| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1.5 to +3 against history (low) | -5 to -3 against history (low) | +7 to +10 against history (low) | +5 to +10 against history (low) | chapters |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.3 to +0.44 against history (low) | +0.44 to +0.54 against history (low) | +0.3 to +0.4 against history (low) | -0.4 to -0.3 against history (low) | +1 to +1.2 against history (low) | | study (CP05, since 018) |
 | LOG.helicopter_hours | — | — | — | — | — | — | | study, not yet judged |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -401,6 +401,21 @@ From 1973 the comparison of civilian harm changes its meaning (Q-4, CP05). Histo
 ¹⁷ "Vietnam: The Helicopter War" — The Vietnam Center and Archive, Texas Tech University, https://www.vietnam.ttu.edu/exhibits/helicopter/overview.php — nearly 12,000 helicopters, more than 7,000 Hueys, over 5,000 lost.
 
 ## Since this study
+
+#### Memo 018 — Sixty-four MQ-1C Gray Eagle Extended Range at corps and division level with a programme to transfer them to the RVNAF, and forty-eight MQ-9A Reaper · 2026-11-30
+<!-- since 018 -->
+Memorandum 018 reaches the air war in four places. Over the panhandle, PATIENT EYE put six armed Reaper lines over the fords every dry-season night from December 1965 on routes the ambassador cleared, killed trucks one or two at a time, and took about two points off the tonnage arriving in 1965–67, because it overlapped the Ghostriders at the same fords; Group 559 put a 37mm battery at every open ford by February 1966, and the group lost 10–14 Reapers over Laos, one of which reached Moscow. The Reapers' rescue overwatch and their armed reconnaissance in place of manned aircraft cost 6–8 fewer manned aircraft over Laos and the North in 1965–67. In the South the Gray Eagles' ten orbits gave fires a watched target in the open: a battery or gunship on a column the aircraft held, about 20–25 percent faster for small groups, vehicles and boats inside an orbit, which moves the theater median by two or three minutes. The Reapers' single strike into an occupied house, at Tan Thong Hoi on 19 March 1966, produced the standing rule of 28 March against strikes into dwellings. In 1972 the last American Reapers killed about seven tanks at An Loc and five on the Kontum front, and the ARVN's companies learned at An Loc's edges and on the DMZ what the gunship wing had learned: they could not hold a sky the enemy contested.
+- value · STRIKE.responsiveness · P2 · Δ-17..-13 · low · minutes faster than history's median from request to rounds on target: the study's figure plus about two or three minutes from the orbits over columns, boats and vehicles in the open and the Reapers over the fords
+- value · STRIKE.responsiveness · P3 · Δ-16..-13 · low · the same orbits through 1968, less where Tet was fought in the towns and under the crachin
+- value · STRIKE.responsiveness · P4 · Δ-13..-10 · low · the corps' own Gray Eagles over the district guns' targets, four to six minutes call to round at Long My on the evenings they flew
+- value · AIR.losses · P1 · Δ-30..-24 · low · the study's figure and about two more manned aircraft not lost over Laos in 1965 to Reaper armed reconnaissance and rescue overwatch
+- value · AIR.losses · P2 · Δ-97..-77 · low · the study's figure and 6–8 more manned aircraft not lost over Laos and the North in 1965–67; the Reapers lost instead are not counted as US aircrew losses
+- value · POP.civilian_harm · P2 · Δ0.3..0.44 · low · thousands a year: the study's figure less about 0.3–0.4 from observed fire in place of fire on map grids and guesses on the roads, plus 0.04–0.06 from the Reapers' strikes on armed men in the open after the rule of March 1966
+- value · POP.civilian_harm · P3 · Δ0.44..0.54 · low · the same reduction through 1968 at about half its rate, because Tet's civilian harm came from fire in the towns
+- value · POP.civilian_harm · P4 · Δ0.3..0.4 · low · the corps' own companies keep the orbits and the observed fire through the drawdown
+
+*Chapter values Memo 018 moved on this study's variables: P2 TRAIL.tonnage_arriving -9% to -6% against history (low) → -11% to -8% against history (low); P4 ARVN.effectiveness.fire_coordination -10 to 0 against history (low) → -10 to -7 against history (low); P4 ARVN.self_sufficiency.fire_support -3 to +6 against history (low) → +1.5 to +3 against history (low); P6 snapshot ARVN.effectiveness.fire_coordination -5 to -3 against history (low) → -6 to -4 against history (low).*
+<!-- /since -->
 
 ---
 

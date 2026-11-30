@@ -17,26 +17,26 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|
-| ARVN.effectiveness | -20% to -14% against history (low) | -30% to -22% against history (low) | -35% to -15% against history (low) | -30% to -10% against history (low) | -18% to -12% against history (low) | -28% to -22% against history (low) | -19% to -14% against history (low) | chapters |
+| ARVN.effectiveness | -21% to -15% against history (low) | -30% to -22% against history (low) | -35% to -15% against history (low) | -30% to -10% against history (low) | -19% to -13% against history (low) | -28% to -22% against history (low) | -19% to -14% against history (low) | chapters |
 | ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +2 to +7 against history (low) | +3 to +8 against history (low) | +1 to +5 against history (low) | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.combined_arms | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.anti_armor | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
-| ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -10 to 0 against history (low) | -6 to -4 against history (low) | unjudged | -5 to -3 against history (low) | chapters |
-| ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | -3 to +3 against history (low) | +1 to +2 against history (low) | +8 to +11 against history (low) | unjudged | chapters |
+| ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -10 to -7 against history (low) | -6 to -4 against history (low) | unjudged | -6 to -4 against history (low) | chapters |
+| ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +0.5 to +1.5 against history (low) | +2 to +3 against history (low) | +8 to +11 against history (low) | unjudged | chapters |
 | ARVN.effectiveness.night_ops | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
-| RFPF.effectiveness | +4 to +10 against history (low) | +6 to +14 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | | study (CP05) |
-| RFPF.effectiveness.outpost_defence | +4 to +10 against history (low) | +6 to +14 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | | study (CP05) |
+| RFPF.effectiveness | +4 to +10 against history (low) | +10 to +12.5 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | | study (CP05, since 018) |
+| RFPF.effectiveness.outpost_defence | +4 to +10 against history (low) | +10 to +12.5 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | | study (CP05, since 018) |
 | RFPF.effectiveness.night_patrol | — | — | — | — | — | — | | study, not yet judged |
-| RFPF.effectiveness.reaction | — | — | — | — | — | — | | study, not yet judged |
-| ARVN.self_sufficiency | 0 to +1 against history (low) | -2 to -1 against history (low) | -3 to +2 against history (low) | -2 to +5 against history (low) | -4 to -3 against history (low) | +6 to +12 against history (low) | +4 to +10 against history (low) | chapters |
+| RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | | study (since 018) |
+| ARVN.self_sufficiency | 0 to +1 against history (low) | -2 to -1 against history (low) | -3 to +2 against history (low) | +1.5 to +3 against history (low) | -4 to -3 against history (low) | +6 to +12 against history (low) | +4 to +10 against history (low) | chapters |
 | ARVN.self_sufficiency.maintenance | unjudged | unjudged | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | chapters |
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +3 to +8 against history (low) | +3 to +8 against history (low) | chapters |
-| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -3 to +6 against history (low) | -5 to -3 against history (low) | +7 to +10 against history (low) | +5 to +10 against history (low) | chapters |
+| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1.5 to +3 against history (low) | -5 to -3 against history (low) | +7 to +10 against history (low) | +5 to +10 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | unjudged | unjudged | unjudged | 0 to +3 against history (low) | unjudged | unjudged | unjudged | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 61–66 (history 66; low) | 63–68 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -5 to +2 against history (low) | 0 to +3 against history (low) | chapters |
-| FIX.capability | — | — | — | — | — | — | | study, not yet judged |
-| US.casualties | 1,250–1,335 (history 1,369; low) | 8,437–9,063 (history 9,378; low) | 14,450–14,560 (history 14,592; low) | 1,340–1,385 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 60–65 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -5 to +2 against history (low) | 0 to +3 against history (low) | chapters |
+| FIX.capability | — | +4 to +5 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | | study (since 018) |
+| US.casualties | 1,220–1,310 (history 1,369; low) | 8,300–8,950 (history 9,378; low) | 14,410–14,520 (history 14,592; low) | 1,340–1,385 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | | study, not yet judged |
@@ -438,6 +438,19 @@ Also checked and found consistent: the American historical baseline (the M14, th
 ²⁴ Wikipedia, "RPG-2" (40mm tube, 80–82mm warhead, effective range 100–150 m, up to about 180 mm of armour; the Vietnamese B40), https://en.wikipedia.org/wiki/RPG-2
 
 ## Since this study
+
+#### Memo 018 — Sixty-four MQ-1C Gray Eagle Extended Range at corps and division level with a programme to transfer them to the RVNAF, and forty-eight MQ-9A Reaper · 2026-11-30
+<!-- since 018 -->
+Memorandum 018 acts where the study's weapons acted, at the outpost, the relief and the minutes after contact, and adds the one thing the rifles never reached: the ground the enemy crossed to leave. At Ap My Loi on 9 March 1967 the 247th RF Company's trucks stopped 600 metres short of an ambush an orbit had found, and lost four men instead of thirty-one; the posts within reach of the guns and an orbit held more often and their reliefs came sooner, though their platoons left the wire less. At Ba Gia the 1st Battalion, 51st, fought from a ridge rather than in column and lost about 180 weapons rather than 384. In the rice war of Chuong Thien about 49 of 64 attacked posts held, about three of them for the IV Corps company's watch on the dusk approaches. The squad gun and the carbine still decided the fights at the wire; the aircraft decided which of them happened on watched ground.
+- value · FIX.capability · P2 · Δ4..5 · low · points more of located main-force units engaged before they break contact by 1967: ten orbits follow withdrawals across paddy, river and scrub; low confidence, it could plausibly be half or double
+- value · FIX.capability · P4 · Δ3.5..4.5 · low · the five Vietnamese companies keep the orbits through the drawdown, with III Corps' under the Joint General Staff from September 1970
+- value · RFPF.effectiveness.reaction · P2 · Δ-0.4..-0.3 · low · hours sooner for a relief to reach an attacked outpost on a watched road, because a relief that knows its road is clear moves at once and one that knows it is not stops short
+- value · RFPF.effectiveness.outpost_defence · P2 · Δ10..12.5 · low · per cent of attacked outposts that hold: the study's figure plus about a point from the watched approaches and reliefs, re-judged narrow around its midpoint (A12b)
+- value · RFPF.effectiveness · P2 · Δ10..12.5 · low · outpost defence binds; the same move
+- value · RFPF.effectiveness.outpost_defence · P6 · Δ7..10 · low · the rice war's posts of Chuong Thien, about 49 of 64 holding, re-judged narrow around its midpoint (A12b)
+
+*Chapter values Memo 018 moved on this study's variables: P1 ARVN.effectiveness -20% to -14% against history (low) → -21% to -15% against history (low); P1 US.casualties 1,250–1,335 (history 1,369; low) → 1,220–1,310 (history 1,369; low); P2 ENEMY.engagement_control 61–66 (history 66; low) → 60–65 (history 66; low); P2 US.casualties 8,437–9,063 (history 9,378; low) → 8,300–8,950 (history 9,378; low); P3 ENEMY.engagement_control 63–68 (history 68; low) → 62–67 (history 68; low); P3 US.casualties 14,450–14,560 (history 14,592; low) → 14,410–14,520 (history 14,592; low); P4 ARVN.effectiveness.fire_coordination -10 to 0 against history (low) → -10 to -7 against history (low); P4 ARVN.effectiveness.mobile_defence -3 to +3 against history (low) → +0.5 to +1.5 against history (low); P4 ARVN.self_sufficiency -2 to +5 against history (low) → +1.5 to +3 against history (low); P4 ARVN.self_sufficiency.fire_support -3 to +6 against history (low) → +1.5 to +3 against history (low); P5 ARVN.effectiveness -18% to -12% against history (low) → -19% to -13% against history (low); P5 ARVN.effectiveness.mobile_defence +1 to +2 against history (low) → +2 to +3 against history (low); P6 snapshot ARVN.effectiveness.fire_coordination -5 to -3 against history (low) → -6 to -4 against history (low).*
+<!-- /since -->
 
 ---
 

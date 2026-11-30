@@ -176,3 +176,10 @@ The phase ends with the sanctuary worth to the enemy what it was worth historica
 [S2] "Sihanouk Trail" — Wikipedia, https://en.wikipedia.org/wiki/Sihanouk_Trail — seaborne share of supply estimated as high as 70 percent before the Cambodian route; first shipments to Sihanoukville in October (1965 by context); Unit K-20 credited with 29,000 tons of cargo December 1966 – April 1969; Sihanouk suspended the North's arms shipments through his ports by the summer of 1969.
 
 ## Since this study
+
+### Memo 018 — Sixty-four MQ-1C Gray Eagle Extended Range at corps and division level with a programme to transfer them to the RVNAF, and forty-eight MQ-9A Reaper · 2026-11-30
+<!-- since 018 -->
+Memorandum 018 changes the maritime and Cambodian routes little, and the reason is where the aircraft could fly. The sea route had closed in 1964 under the Global Hawk (EV003-1); the Gray Eagle orbits over the Ca Mau and II Corps coasts added an eye on the junks close inshore and found nothing the coastal watch had not, because the trawlers had already turned back. The Cambodian route through Sihanoukville was beyond the Reapers while bombing in Cambodia was barred, and the one thing the aircraft did there was watch: on 18–20 November 1965 an orbit followed the 66th and 33rd Regiments across the Ia Drang valley and up the Chu Pong into Cambodia, the first time the sanctuary was watched in the act of receiving a beaten force (EV000-23). On the panhandle the Reapers took about two points off the tonnage arriving in 1965–67 (EV018-3), which the chapters' Phase II figure carries; the Cambodian sanctuary's value to the enemy is unchanged, and no value this study holds moves.
+
+*Chapter values Memo 018 moved on this study's variables: P2 TRAIL.tonnage_arriving -9% to -6% against history (low) → -11% to -8% against history (low).*
+<!-- /since -->
