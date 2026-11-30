@@ -1,0 +1,279 @@
+# Manifest for memorandum 018. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "018"
+title = "Sixty-four MQ-1C Gray Eagle Extended Range at corps and division level with a programme to transfer them to the RVNAF, and forty-eight MQ-9A Reaper"
+received = "2026-11-29"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["003", "012", "014", "015", "017"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P018a"
+designation = "General Atomics MQ-1C Gray Eagle Extended Range (GE-ER), US Army, 2026 configuration: heavy-fuel-engine medium-altitude long-endurance aircraft with electro-optical and infrared turret and laser designator, AN/ZPY-1 STARLite synthetic aperture radar with ground moving-target indication, communications relay, four AGM-114 Hellfire, Tactical Common Data Link and satellite control, automatic takeoff and landing system; organised in five Gray Eagle companies at corps and division level under MACV, with a theater float"
+category = "isr"
+quantity = "64 aircraft [U]"
+ceiling_spaces = "~1,050–1,200 [E: five deployed companies of about 165 on the 128-soldier, 9-aircraft company with its added platoon for 12 aircraft (S1, S2), a theater float and depot detachment, contractor field representatives and corps and division exploitation and liaison cells; no ceiling (CONFIG troop_ceiling = NONE)]"
+arrival = "1964-01-01"
+in_service = "MQ-1C first combat use June 2010, first full company deployed June 2012 [S2]; Extended Range first production flight 29 Oct 2016, in Army service from 2018 [S2]; the Army ended new Gray Eagle procurement in 2025 and keeps the newer aircraft [S4]"
+systems = ["FIND", "FIX", "STRIKE", "SECURE"]
+status = "active"
+
+[[provision]]
+id = "P018b"
+designation = "General Atomics MQ-9A Reaper Block 5, US Air Force, 2026 configuration: turboprop medium-altitude long-endurance hunter-killer with the AN/DAS-1 Multi-Spectral Targeting System B (infrared, colour and monochrome daylight television, image-intensified television, laser rangefinder, designator and illuminator), AN/APY-8 Lynx synthetic aperture radar with moving-target indication, AGM-114 Hellfire, GBU-12 Paveway II, GBU-38 JDAM and GBU-54 Laser JDAM, Ku-band satellite and C-band line-of-sight control; organised as an expeditionary attack group under the air component of MACV with in-theater launch and recovery and mission control"
+category = "air"
+quantity = "48 aircraft [U]"
+ceiling_spaces = "~2,000–2,300 [E: in-theater mission control crews of pilot, sensor operator and mission intelligence coordinator for 12–14 continuous lines, launch and recovery elements at two bases, about 600 maintainers and contractor field engineers, a processing, exploitation and dissemination cell of about 400 in shifts, and group support; there is no stateside remote split operation in 1964 (D6); no ceiling (CONFIG troop_ceiling = NONE)]"
+arrival = "1964-01-01"
+in_service = "MQ-9 initial operational capability October 2007 [S5]; Block 5 the current USAF standard; USAF production ended and about 135 remained in service in May 2026 after combat losses [S7]"
+systems = ["FIND", "FIX", "STRIKE", "INTERDICT"]
+status = "active"
+
+[[provision]]
+id = "P018c"
+designation = "RVNAF Gray Eagle transfer programme, begun on arrival: a combined programme under MACV and the Joint General Staff to train Vietnamese operators, maintainers, mission commanders and imagery analysts on the MQ-1C Gray Eagle Extended Range of P018a, by English-language preparation, the 2026 US Army unmanned aircraft operator and repairer courses taught in theater and at Fort Huachuca, partnered platoons inside the US companies and then Vietnamese companies under ARVN corps, with a transfer of the aircraft company by company and the release, maintenance, satellite and weapons arrangements a transfer requires"
+category = "institutional"
+quantity = "one programme [U: 'immediately begin work on transferability program to Vietnam for these']; ~800–900 Vietnamese trained for five companies and a depot by 1971 [E: five companies of about 140 at Vietnamese manning plus a depot and school cadre, with 20–25% training wastage]"
+ceiling_spaces = "~180–240 [E: US instructors, a programme office, an English-language detachment, contractor instructors and partnered-platoon cadres; no ceiling (CONFIG troop_ceiling = NONE)]"
+arrival = "1964-01-01"
+in_service = "no real-world programme; the 2026 Army 15W operator course (21 weeks, two phases) [S13] and the foreign-military-sales training of MQ-9 operators for allied air forces are the models [E]"
+systems = ["ADVISE", "SUSTAIN", "FIND"]
+status = "active"
+
+# ------------------------------------------------------------------ P018a pushes
+[[push]]
+provision = "P018a"
+var = "FIX.capability"
+dlow = 4
+dhigh = 5
+at = "P2"
+conf = "low"
+note = "4–5 points more of located main-force units engaged before they break contact by the end of 1967: ten continuous orbits with infrared watch a located battalion's withdrawal by night across paddy, river and open scrub, where history lost it at dusk; under canopy the track is lost as before (POS003-1); low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P018a"
+var = "FIND.main_force"
+dlow = 2.5
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "2.5–3 points more of main-force contacts begun on units already located by 1967: full-motion video confirms and holds the cues the radar, signals and patrols produce, at the canopy's edges, river crossings and the approaches to hamlets; it does not find units inside the canopy"
+
+[[push]]
+provision = "P018a"
+var = "STRIKE.responsiveness"
+plow = -25
+phigh = -20
+at = "P2"
+conf = "low"
+note = "20–25% faster median from location to fire for small groups, vehicles and boats in the open inside an orbit by 1967: the aircraft overhead fires its own Hellfire or holds the track and talks the guns and gunships on; targets outside the ten orbits are untouched"
+
+[[push]]
+provision = "P018a"
+var = "RFPF.effectiveness.reaction"
+dlow = -0.4
+dhigh = -0.3
+at = "P2"
+conf = "low"
+note = "relief reaches an attacked outpost 20–25 minutes sooner on average where an orbit covers the district by 1967: the aircraft watches the relief road for the ambush and fires on the assault; most of the country's posts lie outside an orbit on any night"
+
+[[push]]
+provision = "P018a"
+var = "US.casualties"
+dlow = -140
+dhigh = -110
+at = "P2"
+conf = "low"
+note = "110–140 fewer Americans killed by hostile action in 1967: route and landing-zone overwatch exposes ambushes laid in the open before the column or the helicopters arrive; ambushes under canopy and in rubber are not seen; low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P018a"
+var = "POP.civilian_harm"
+dlow = -0.4
+dhigh = -0.3
+at = "P2"
+conf = "low"
+note = "300–400 fewer civilian dead and wounded a year by 1967 where observed fire replaces unobserved artillery on map grids in the corps the companies support; partly offset by Hellfire shots at armed-looking men in the open who were not"
+
+[[push]]
+provision = "P018a"
+var = "US.personnel_demand"
+dlow = 1.05
+dhigh = 1.2
+at = "P1"
+conf = "medium"
+note = "1,050–1,200 more US personnel in Vietnam from January 1964: five Gray Eagle companies, the float and depot, contractors and exploitation cells"
+
+# ------------------------------------------------------------------ P018b pushes
+[[push]]
+provision = "P018b"
+var = "TRAIL.tonnage_arriving"
+plow = -4
+phigh = -3
+at = "P2"
+conf = "low"
+note = "3–4% less tonnage arriving by 1967: night infrared watch and Hellfire and laser-bomb strikes on trucks and ferries at the open fords, passes and road cuts of the panhandle; the Trail's redundancy, its canopy-covered bypasses and its spare capacity absorb most of what is killed (A7)"
+
+[[push]]
+provision = "P018b"
+var = "FIND.vci"
+dlow = 0.12
+dhigh = 0.16
+at = "P2"
+conf = "low"
+note = "120–160 more listed cadre at district level or above neutralised a year by 1967: persistent pattern-of-life watch on a house, a courier or a boat that a source or a signal has named lets the task force and Delta strike or arrest on a confirmed address; the aircraft cannot name a cadre itself; low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P018b"
+var = "VCI.strength"
+dlow = -0.5
+dhigh = -0.4
+at = "P2"
+conf = "low"
+note = "400–500 fewer VCI cadre in the South by the end of 1967, the senior layer taken faster than it is replaced on addresses the aircraft confirms"
+
+[[push]]
+provision = "P018b"
+var = "FIND.main_force"
+dlow = 1
+dhigh = 1.5
+at = "P2"
+conf = "low"
+note = "1–1.5 points more of main-force contacts begun on located units by 1967: radar and infrared watch on the base-area roads, the Cambodian border crossings and the headquarters the signals locate"
+
+[[push]]
+provision = "P018b"
+var = "STRIKE.responsiveness"
+plow = -15
+phigh = -12
+at = "P2"
+conf = "low"
+note = "12–15% faster median from location to fire for moving vehicles on the Trail at night by 1967: the aircraft that sees the truck carries the weapon, where history passed the sighting to a fighter or gunship"
+
+[[push]]
+provision = "P018b"
+var = "AIR.losses"
+dlow = -8
+dhigh = -6
+at = "P2"
+conf = "low"
+note = "6–8 fewer manned US aircraft lost over Laos and the North in 1965–67 as unmanned armed reconnaissance replaces part of the manned road-reconnaissance in the panhandle; the Reapers' own losses, about 10–14 airframes over the same years, are stated in the dossier and not counted here"
+
+[[push]]
+provision = "P018b"
+var = "US.personnel_demand"
+dlow = 2.0
+dhigh = 2.3
+at = "P1"
+conf = "medium"
+note = "2,000–2,300 more US personnel in Vietnam from January 1964: crews, launch and recovery, maintenance, exploitation and group support"
+
+# ------------------------------------------------------------------ P018c pushes
+[[push]]
+provision = "P018c"
+var = "ARVN.effectiveness.fire_coordination"
+dlow = -4
+dhigh = -3
+at = "P4"
+conf = "low"
+note = "ARVN calls for fire answered 3–4 minutes sooner by 1971 in the corps whose own Gray Eagle companies watch the target and adjust the guns, without passing the sighting through an American adviser"
+
+[[push]]
+provision = "P018c"
+var = "ARVN.self_sufficiency.fire_support"
+dlow = 0.5
+dhigh = 1
+at = "P4"
+conf = "low"
+note = "0.5–1 point more of the RVNAF's fire support delivered by its own means by 1971: Vietnamese-operated Gray Eagles firing their own Hellfire and designating for VNAF and ARVN guns"
+
+[[push]]
+provision = "P018c"
+var = "ARVN.effectiveness.mobile_defence"
+dlow = 2
+dhigh = 3
+at = "P5"
+conf = "low"
+note = "2–3 points more of ARVN withdrawals under pressure completed intact in 1972 where the corps' own aircraft watch the road behind the column for the blocking force; if the spares and satellite service stop, this falls to nothing within months"
+
+[[push]]
+provision = "P018c"
+var = "US.personnel_demand"
+dlow = 0.18
+dhigh = 0.24
+at = "P1"
+conf = "medium"
+note = "180–240 more US personnel from 1964: instructors, programme office, English-language detachment and partnered-platoon cadres"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P018a"
+var = "ENEMY.engagement_control"
+note = "the enemy chooses where and when to be seen; an orbit watches what comes into the open and nothing under canopy"
+
+[[depend]]
+provision = "P018a"
+var = "LOG.helicopter_hours"
+note = "a located and held unit is fixed only if lift and fires arrive inside the hours the orbit can hold it"
+
+[[depend]]
+provision = "P018a"
+var = "INTEL.penetration"
+note = "video and target data passed to ARVN corps and division headquarters reach the enemy in proportion to its agents inside them"
+
+[[depend]]
+provision = "P018a"
+var = "POP.night_control"
+note = "the airfields, ground stations and relief roads must be held; the companies' bases are sapper and mortar targets"
+
+[[depend]]
+provision = "P018b"
+var = "AIR.north_defences"
+note = "the SA-2, the MiG-21 and radar-laid 85mm and 100mm guns kill a slow unmanned aircraft with no threat warning; the North is closed to it except at a price"
+
+[[depend]]
+provision = "P018b"
+var = "SANCT.laos"
+note = "strikes in Laos remain with the ambassador in Vientiane under the laos rules; the aircraft is worth what clearance allows"
+
+[[depend]]
+provision = "P018b"
+var = "SANCT.cambodia"
+note = "the Cambodian base areas may be watched from the border but not struck while cambodia_air is MODELLED"
+
+[[depend]]
+provision = "P018b"
+var = "TRAIL.capacity"
+note = "the Trail's spare capacity and repair tempo decide how much of what the aircraft kills reaches the tonnage"
+
+[[depend]]
+provision = "P018b"
+var = "FIND.vci"
+note = "it confirms and follows; the names come from the task force, the Activity, the Special Branch and the Phung Hoang centres"
+
+[[depend]]
+provision = "P018c"
+var = "ADVISE.leverage"
+note = "the pace of transfer depends on Vietnamese commanders accepting American training standards, release rules and maintenance discipline"
+
+[[depend]]
+provision = "P018c"
+var = "INTEL.penetration"
+note = "a Vietnamese company holds satellite keys, weapons-release procedures and video that the enemy's agents inside the RVNAF will seek"
+
+[[depend]]
+provision = "P018c"
+var = "US.political_tolerance.congress"
+note = "transferred aircraft fly on American spares, contractor support, satellite service and Hellfire; the aid appropriation decides how long they fly"
+
+[[depend]]
+provision = "P018c"
+var = "ARVN.self_sufficiency.maintenance"
+note = "the depot and the repairer pipeline must hold the companies' availability without American mechanics"
