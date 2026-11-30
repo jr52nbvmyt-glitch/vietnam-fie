@@ -4,7 +4,7 @@
 memo = "018"
 title = "Sixty-four MQ-1C Gray Eagle Extended Range at corps and division level with a programme to transfer them to the RVNAF, and forty-eight MQ-9A Reaper"
 received = "2026-11-29"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["003", "012", "014", "015", "017"]
@@ -111,42 +111,60 @@ at = "P1"
 conf = "medium"
 note = "1,050–1,200 more US personnel in Vietnam from January 1964: five Gray Eagle companies, the float and depot, contractors and exploitation cells"
 
-# ------------------------------------------------------------------ P018b pushes
 [[push]]
-provision = "P018b"
-var = "TRAIL.tonnage_arriving"
-plow = -4
-phigh = -3
+provision = "P018a"
+var = "ENEMY.engagement_control"
+dlow = -1.5
+dhigh = -1
 at = "P2"
 conf = "low"
-note = "3–4% less tonnage arriving by 1967: night infrared watch and Hellfire and laser-bomb strikes on trucks and ferries at the open fords, passes and road cuts of the panhandle; the Trail's redundancy, its canopy-covered bypasses and its spare capacity absorb most of what is killed (A7)"
+note = "1–1.5 points fewer of the platoon-and-larger engagements the enemy initiates by 1967 (Part 2): ambushes laid in the open beside roads and landing zones inside an orbit are seen and pre-empted or abandoned; the enemy keeps the choice under canopy, in rubber and cane, in monsoon cloud and in the nine-tenths of the country outside an orbit on any night"
 
 [[push]]
-provision = "P018b"
-var = "FIND.vci"
-dlow = 0.12
-dhigh = 0.16
-at = "P2"
-conf = "low"
-note = "120–160 more listed cadre at district level or above neutralised a year by 1967: persistent pattern-of-life watch on a house, a courier or a boat that a source or a signal has named lets the task force and Delta strike or arrest on a confirmed address; the aircraft cannot name a cadre itself; low confidence, it could plausibly be half or double"
-
-[[push]]
-provision = "P018b"
-var = "VCI.strength"
-dlow = -0.5
-dhigh = -0.4
-at = "P2"
-conf = "low"
-note = "400–500 fewer VCI cadre in the South by the end of 1967, the senior layer taken faster than it is replaced on addresses the aircraft confirms"
-
-[[push]]
-provision = "P018b"
-var = "FIND.main_force"
+provision = "P018a"
+var = "RFPF.effectiveness.outpost_defence"
 dlow = 1
 dhigh = 1.5
 at = "P2"
 conf = "low"
-note = "1–1.5 points more of main-force contacts begun on located units by 1967: radar and infrared watch on the base-area roads, the Cambodian border crossings and the headquarters the signals locate"
+note = "1–1.5 points more of attacked RF and PF outposts hold by 1967 (Part 2): where an orbit is over the district the assault forming in the open and the ambush on the relief road are seen and fired on, on top of the gunship's night (POS015-1); bounded by the share of attacked posts an orbit reaches, about one in six to one in eight"
+
+# ------------------------------------------------------------------ P018b pushes
+[[push]]
+provision = "P018b"
+var = "TRAIL.tonnage_arriving"
+plow = -2.5
+phigh = -2
+at = "P2"
+conf = "low"
+note = "2–2.5% less tonnage arriving by 1967, revised down in Part 2 from Part 1's 3–4% against the air-war study and EVR05-5: the Reapers hunt the same open fords and road cuts the Global Hawk cues and the Ghostriders already work, so much of what they kill the gunships would have killed, and the Trail's redundancy (POS005-4), canopy bypasses and Soviet and Chinese truck deliveries absorb most of the rest (A7, POSTNA-4)"
+
+[[push]]
+provision = "P018b"
+var = "FIND.vci"
+dlow = 0.04
+dhigh = 0.06
+at = "P2"
+conf = "low"
+note = "40–60 more listed cadre at district level or above neutralised in 1967, revised down in Part 2 from Part 1's 120–160: the aircraft confirms addresses others name, so its gain is a share of the raids the Activity's packages and the task force's file already produce (EC017-3), and by 1967 the senior apparatus it would watch is at Memot (POS014-1, POS017-1); the 1965–66 gain was about twice this; low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P018b"
+var = "VCI.strength"
+dlow = -0.2
+dhigh = -0.15
+at = "P2"
+conf = "low"
+note = "150–200 fewer VCI cadre in the South by the end of 1967, revised down with FIND.vci: district committee members and couriers of the held belt taken on confirmed addresses in 1965–66 faster than the Front replaced them, less those the raid force and the Activity would have taken anyway"
+
+[[push]]
+provision = "P018b"
+var = "FIND.main_force"
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "low"
+note = "0.5–0.7 points more of main-force contacts begun on located units by 1967, revised down in Part 2 from 1–1.5: most Reaper lines go to the Trail and the infrastructure, and over the South it overlaps the Gray Eagle orbits; its share is the border crossings of War Zone C and the Fishhook at night and the headquarters Thanh's radio exposed in 1966–67 (POS017-2)"
 
 [[push]]
 provision = "P018b"
@@ -175,6 +193,15 @@ at = "P1"
 conf = "medium"
 note = "2,000–2,300 more US personnel in Vietnam from January 1964: crews, launch and recovery, maintenance, exploitation and group support"
 
+[[push]]
+provision = "P018b"
+var = "POP.civilian_harm"
+dlow = 0.04
+dhigh = 0.06
+at = "P2"
+conf = "low"
+note = "40–60 more civilian dead and wounded a year by 1967 (Part 2): Hellfire and 500-pound strikes on confirmed cadre addresses and boats in the hamlets of the Delta and the Saigon belt kill the families and neighbours beside the target, and some confirmations are wrong; most Reaper weapons fall on the Trail, where the record counts no South Vietnamese civilians"
+
 # ------------------------------------------------------------------ P018c pushes
 [[push]]
 provision = "P018c"
@@ -197,11 +224,11 @@ note = "0.5–1 point more of the RVNAF's fire support delivered by its own mean
 [[push]]
 provision = "P018c"
 var = "ARVN.effectiveness.mobile_defence"
-dlow = 2
-dhigh = 3
+dlow = 1
+dhigh = 1.5
 at = "P5"
 conf = "low"
-note = "2–3 points more of ARVN withdrawals under pressure completed intact in 1972 where the corps' own aircraft watch the road behind the column for the blocking force; if the spares and satellite service stop, this falls to nothing within months"
+note = "1–1.5 points more of ARVN withdrawals under pressure completed intact in 1972, revised down in Part 2 from 2–3 against the small-arms study and POSCP05-3: the year's worst withdrawal, Quang Tri, was lost by orders, which a watched road does not change, and over the PAVN's 1972 corps air defence the aircraft at 10,000–18,000 feet lives only on the edges of the battle; the gain is in the smaller withdrawals of II and III Corps where the corps' own aircraft watch the road behind the column for the blocking force"
 
 [[push]]
 provision = "P018c"
