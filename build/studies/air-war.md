@@ -17,21 +17,21 @@ The margin over history is therefore large inside the air war and small outside 
 |---|---|---|---|---|---|---|---|---|
 | AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +20 against history (low) | 0 against history (low) | — | 0 against history (low) | | study (CP05) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7.4 (history 7.1; low) | — | — | — | — | | study (CP05) |
-| AIR.losses | -30 to -24 against history (low) | -97 to -77 against history (low) | +30 to +40 against history (low) | -2 to +2 against history (low) | -32 to -24 against history (low) | 0 against history (medium) | | study (CP05, since 018) |
+| AIR.losses | -30 to -24 against history (low) | -107 to -91 against history (low) | +30 to +40 against history (low) | -8 to -5 against history (low) | -32 to -24 against history (low) | 0 against history (medium) | | study (CP05, since 018, since 019) |
 | VNAF.capability | 0 against history (medium) | +0.02 to +0.03 against history (low) | — | +0.4 to +0.5 against history (low) | +0.4 to +0.5 against history (low) | — | | study (CP05) |
-| VNAF.capability.close_support | — | +0.02 to +0.03 against history (low) | — | +0.5 to +0.6 against history (medium) | +0.4 to +0.5 against history (low) | — | | study (CP05) |
+| VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | | study (since 019) |
 | VNAF.capability.lift | — | — | — | — | — | — | | study, not yet judged |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -3 to -1 against history (low) | — | — | | study (CP05) |
-| VNAF.capability.survivability | — | — | — | — | — | — | | study, not yet judged |
-| STRIKE.responsiveness | -13 to -10 against history (low) | -17 to -13 against history (low) | -16 to -13 against history (low) | -13 to -10 against history (low) | -12 to -9 against history (low) | -10 to -8 against history (low) | | study (CP05, since 018) |
+| VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | | study (since 019) |
+| STRIKE.responsiveness | -13 to -10 against history (low) | -24 to -21 against history (low) | -21 to -18 against history (low) | -16 to -13 against history (low) | -11 to -8 against history (low) | -13 to -10 against history (low) | | study (CP05, since 019) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | | study (CP05) |
 | TRAIL.tonnage_arriving | -5% to +5% against history (low) | -11% to -8% against history (low) | -13% to -9% against history (low) | -10% to -2% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | -5% to 0% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +1 to +2 against history (low) | — | +1 to +2 against history (low) | — | — | | study (CP05) |
 | SANCT.cambodia | — | — | — | — | — | — | | study, not yet judged |
-| ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -10 to -7 against history (low) | -6 to -4 against history (low) | unjudged | -6 to -4 against history (low) | chapters |
-| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1.5 to +3 against history (low) | -5 to -3 against history (low) | +7 to +10 against history (low) | +5 to +10 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.3 to +0.44 against history (low) | +0.44 to +0.54 against history (low) | +0.3 to +0.4 against history (low) | -0.4 to -0.3 against history (low) | +1 to +1.2 against history (low) | | study (CP05, since 018) |
-| LOG.helicopter_hours | — | — | — | — | — | — | | study, not yet judged |
+| ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
+| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +8.5 to +11 against history (low) | +7.5 to +9.5 against history (low) | chapters |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.13 to -0.08 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | | study (CP05, since 019) |
+| LOG.helicopter_hours | — | -9 to -7 against history (low) | — | — | — | — | | study (since 019) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
 
@@ -417,6 +417,29 @@ Memorandum 018 reaches the air war in four places. Over the panhandle, PATIENT E
 *Chapter values Memo 018 moved on this study's variables: P2 TRAIL.tonnage_arriving -9% to -6% against history (low) → -11% to -8% against history (low); P4 ARVN.effectiveness.fire_coordination -10 to 0 against history (low) → -10 to -7 against history (low); P4 ARVN.self_sufficiency.fire_support -3 to +6 against history (low) → +1.5 to +3 against history (low); P6 snapshot ARVN.effectiveness.fire_coordination -5 to -3 against history (low) → -6 to -4 against history (low).*
 <!-- /since -->
 
+#### Memo 019 — Every A-1, A-37, O-1, O-2, OV-1 and OV-10 removed from the war, and three hundred and twenty A-29C Super Tucano and one hundred and twenty OA-1K Skyraider II given to the USAF and the VNAF in their place (E07) · 2026-12-01
+<!-- since 019 -->
+Memorandum 019 changed the air war in the South more than any memorandum since 005, and the study's account of the VNAF should give way to it, as Part 2 judged against the study. The light aircraft are gone from every service and from Laos: no Bird Dogs, Skymasters, Broncos or Mohawks, no Covey or Nail controllers over the Trail and no A-37s in the VNAF. In their place 320 A-29Cs and 120 OA-1Ks, with 96 Air Force and 144 VNAF A-1s kept and every loss replaced until the ration of 1974 (E07). The American close support of 1965–68 is faster and more precise where an eye is near, at Plei Me, X-Ray and Albany, and blinder where none is, on the Cu Mong pass; I Corps has had one air plan since 1965. The VNAF owns its own chain from finding to striking from September 1967, calls its air in Vietnamese in every corps by 1971, kills tanks from above the SA-7 at An Loc and Kontum in 1972 and at Phuoc Long, the My Chanh and Pleiku in 1974–75, and is grounded by the ration in proportion to its size, its kits allotted by the quarter. The study's picture of a VNAF of 1975 striking with unguided bombs from A-37s no longer holds; a checkpoint should re-judge its account of the VNAF at the end of 1975⁴²⁴².
+- value · STRIKE.responsiveness · P2 · Δ-24..-21 · low · per cent of history's time from call to strike in the South by 1967: the removal costs 22–28% where no eye is overhead, the A-29C alert pairs and the OA-1Ks give back 29–36% where they are, on top of the study's earlier gain
+- value · STRIKE.responsiveness · P3 · Δ-21..-18 · low · the same through 1968, less where Tet was fought in the towns and under the crachin
+- value · STRIKE.responsiveness · P4 · Δ-16..-13 · low · the corps' air called and lased in Vietnamese from November 1970, nineteen minutes from call to bomb on the Trem Trem canal
+- value · STRIKE.responsiveness · P5 · Δ-11..-8 · low · the VNAF's own strikes for its divisions in Vietnamese at An Loc and Kontum, against the loss of history's OV-10 controllers over the ARVN's battles
+- value · STRIKE.responsiveness · P6 · Δ-13..-10 · low · VNAF crews answering the divisions in Vietnamese with the corps' Gray Eagles lasing, for as long as the kits lasted
+- value · AIR.losses · P2 · Δ-107..-91 · low · the study's figure and 10–12 fewer: the Navy's carrier A-1s and the controllers' light aircraft not there to lose over the North and Laos, less 14–18 A-29Cs lost on rescue escort and at the fords
+- value · AIR.losses · P4 · Δ-8..-5 · low · no Covey or Nail O-2s and OV-10s lost over the panhandle in 1969–71, against the Thailand A-29Cs' losses and the fast controllers'
+- value · VNAF.capability.close_support · P2 · Δ2.4..2.9 · low · thousands of attack sorties a month in 1967 above history's 2.48: eight A-29C squadrons and the OA-1K flights beside the A-1s history had
+- value · VNAF.capability.close_support · P4 · Δ2.3..2.8 · low · thousands a month in 1971, net of the A-37s history had, the gunship wing included
+- value · VNAF.capability.close_support · P5 · Δ1.9..2.4 · low · thousands a month in 1972 above history's 4.05, net of the A-37s, the gunship wing included
+- value · VNAF.capability.survivability · P5 · Δ-20..-15 · low · per cent of history's VNAF losses per thousand sorties in 1972: A-29Cs above the SA-7 with missile warning and flares, none lost to it; the kept A-1s dilute the gain
+- value · POP.civilian_harm · P2 · Δ-0.13..-0.08 · low · thousands a year: the study's figure less 0.45–0.5 from guided weapons in place of napalm and strings of bombs, net of 0.1–0.15 more from unobserved artillery in the unwatched provinces
+- value · POP.civilian_harm · P3 · Δ0.22..0.30 · low · the same reduction through 1968 at about half its rate, because Tet's civilian harm came from fire in the towns
+- value · POP.civilian_harm · P4 · Δ0.02..0.08 · low · the VNAF's guided strikes in Vietnamese with the province chief's clearance through the drawdown
+- value · POP.civilian_harm · P5 · Δ-0.52..-0.42 · low · about 300 fewer dead on Highway 1 south of Quang Tri and the VNAF's strikes guided where history's A-37s bombed unguided from height
+- value · LOG.helicopter_hours · P2 · Δ-9..-7 · low · thousands of Army helicopter hours a month in 1967 taken from lift for the observation, relay, convoy cover and command flying the O-1s and Mohawks did
+
+*Chapter values Memo 019 moved on this study's variables: P2 ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -3 to -2 against history (low); P2 ARVN.self_sufficiency.fire_support -2 to -1 against history (low) → 0 to +1 against history (low); P4 ARVN.effectiveness.fire_coordination -10 to -7 against history (low) → -11 to -9 against history (low); P4 ARVN.self_sufficiency.fire_support +1.5 to +3 against history (low) → +4 to +5.5 against history (low); P5 ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -7 to -5 against history (low); P5 ARVN.self_sufficiency.fire_support -5 to -3 against history (low) → -2.5 to -1 against history (low); P6 ARVN.effectiveness.fire_coordination unjudged → -6 to -4 against history (low); P6 ARVN.self_sufficiency.fire_support +7 to +10 against history (low) → +8.5 to +11 against history (low); P6 snapshot ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -7 to -5 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +5 to +10 against history (low) → +7.5 to +9.5 against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -466,3 +489,4 @@ Memorandum 018 reaches the air war in four places. Over the panhandle, PATIENT E
 39. Source: "Operations Enhance and Enhance Plus" — Wikipedia, https://en.wikipedia.org/wiki/Operations_Enhance_and_Enhance_Plus — deliveries from October 1972; the VNAF fourth largest air force in the world at the end of 1972.
 40. The exercise's own judgment (CP05), not a measured figure.
 41. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
+42. From memorandum 019's record.

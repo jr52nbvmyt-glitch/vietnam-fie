@@ -174,6 +174,11 @@ Memorandum 018 changes the maritime and Cambodian routes little, and the reason 
 *Chapter values Memo 018 moved on this study's variables: P2 TRAIL.tonnage_arriving -9% to -6% against history (low) → -11% to -8% against history (low).*
 <!-- /since -->
 
+#### Memo 019 — Every A-1, A-37, O-1, O-2, OV-1 and OV-10 removed from the war, and three hundred and twenty A-29C Super Tucano and one hundred and twenty OA-1K Skyraider II given to the USAF and the VNAF in their place (E07) · 2026-12-01
+<!-- since 019 -->
+Memorandum 019 changed nothing at sea and almost nothing in the study's headline variable. The removal gave Group 559 back about 1.5–2% of history's tonnage in daytime road work on the panhandle in 1966–67, and the Thailand A-29Cs took back about 1.2–1.5% at the fords, a net within the chapters' range for Phase II, which this memorandum did not move. The Black Ponies' OV-10s over the Delta's rivers in 1969–72 do not exist, and the Seawolves' helicopters and the VNAF's A-29Cs from Binh Thuy did their work on the crossings. Nothing reached the sea route, Sihanoukville or the coastal surveillance. The study's re-run, advised by the status check, is not affected by this entry.
+<!-- /since -->
+
 ---
 
 ---

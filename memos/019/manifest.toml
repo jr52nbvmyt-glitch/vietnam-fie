@@ -2,11 +2,11 @@
 # status and phases_changed are set by fie.py; leave them alone.
 
 memo = "019"
-title = "Every A-1, A-37, O-1, O-2, OV-1 and OV-10 removed from the war, and one hundred and sixty A-29C Super Tucano and sixty OA-1K Skyraider II given to the USAF and the VNAF in their place"
+title = "Every A-1, A-37, O-1, O-2, OV-1 and OV-10 removed from the war, and three hundred and twenty A-29C Super Tucano and one hundred and twenty OA-1K Skyraider II given to the USAF and the VNAF in their place (E07)"
 received = "2026-12-01"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P2", "P4", "P5", "P6"]
 links = ["003", "005", "012", "013", "015", "018"]
 
 [deviation]
