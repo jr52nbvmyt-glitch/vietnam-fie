@@ -26,6 +26,7 @@
 - P016a (memo 016) depends — the constable's night work in the hamlet happens only where the GVN already holds it after dark
 - P017a (memo 017) depends — recruiting and meeting sources needs hamlets the government enters; outside the held belt the Activity has signals and nothing else
 - P018a (memo 018) depends — the airfields, ground stations and relief roads must be held; the companies' bases are sapper and mortar targets
+- P019c (memo 019) depends — the forward strips at province and district towns the aircraft use must be held at night
 
 ## POP.civilian_harm — Civilian harm from all sides' operations
 *Higher means more civilian deaths and injuries.*
@@ -48,6 +49,9 @@
 - P017a (memo 017) pushes -0.06 to -0.04 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 40–60 fewer South Vietnamese civilians killed or wounded a year by 1967 in raids on the wrong house or on a house whose target had left: a package confirmed by two sources or a source and a signal, and a close-target reconnaissance that sees the man in the house before the raid, replaces part of the thin-file raiding of the held belt's edge; low confidence, it could plausibly be half or double
 - P018a (memo 018) pushes -0.4 to -0.3 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 300–400 fewer civilian dead and wounded a year by 1967 where observed fire replaces unobserved artillery on map grids in the corps the companies support; partly offset by Hellfire shots at armed-looking men in the open who were not
 - P018b (memo 018) pushes +0.04 to +0.06 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 40–60 more civilian dead and wounded a year by 1967 (Part 2): Hellfire and 500-pound strikes on confirmed cadre addresses and boats in the hamlets of the Delta and the Saigon belt kill the families and neighbours beside the target, and some confirmations are wrong; most Reaper weapons fall on the Trail, where the record counts no South Vietnamese civilians
+- P019a (memo 019) pushes +0.1 to +0.15 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 100–150 more civilian dead and wounded a year by 1967 from artillery on map grids adjusted by ear where no controller is overhead, mostly in the coastal hamlets of I and II Corps (Part 2 F019-17)
+- P019b (memo 019) pushes -0.4 to -0.35 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 350–400 fewer civilian dead and wounded a year by 1967: a GBU-12 or a guided rocket on the house the fire comes from, seen on the turret, where history put napalm and strings of unguided bombs (Part 2 F019-17)
+- P019c (memo 019) pushes -0.25 to -0.2 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 200–250 fewer civilian dead and wounded a year by 1967: a crew that has watched a hamlet for an hour identifies who is firing before it strikes or clears others to strike (Part 2 F019-17)
 
 ## POP.gvn_legitimacy — Legitimacy of the Saigon government in the countryside
 *Higher means more rural acceptance of the GVN.*
@@ -219,6 +223,8 @@
 - P015a (memo 015) depends — the gunship pays off where the enemy attacks at night and stays in contact; where he breaks contact before dark it has nothing to shoot
 - P018a (memo 018) pushes -1.5 to -1 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 1–1.5 points fewer of the platoon-and-larger engagements the enemy initiates by 1967 (Part 2): ambushes laid in the open beside roads and landing zones inside an orbit are seen and pre-empted or abandoned; the enemy keeps the choice under canopy, in rubber and cane, in monsoon cloud and in the nine-tenths of the country outside an orbit on any night
 - P018a (memo 018) depends — the enemy chooses where and when to be seen; an orbit watches what comes into the open and nothing under canopy
+- P019a (memo 019) pushes +1 to +1.5 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — the enemy initiates 1–1.5 points more of the platoon-and-larger engagements by 1967 with the removal alone: about two in five of the provinces history watched have no controller overhead at a given hour, and Region 5 and the B-3 Front learn which (Part 2 F019-6)
+- P019c (memo 019) depends — the enemy chooses where and when to be seen; two turrets watch what comes into the open and nothing under canopy
 
 ## HANOI.will — Hanoi's commitment to armed reunification
 *Higher means more commitment.*
@@ -249,6 +255,8 @@
 - P015a (memo 015) pushes -10% to -3% of history's figure by the end of P4 (low) — 3–10% fewer tons a year arrive by the Trail by 1971: more gunships, on the Trail from 1965–66 rather than 1967–69, with standoff Griffin and SDB shots at night against trucks the radar of P003 cues; the Trail's slack and its repair absorb most of it, as they absorbed history's claims
 - P017a (memo 017) pushes -2% to -1% of history's figure by the end of P2 (low) — 1–2% less tonnage arriving by 1967 from collection against the binh tram and Group 559 nets in Laos from October 1965, cueing strikes on truck parks and storage; the Trail's own landlines and couriers carry most of its control traffic
 - P018b (memo 018) pushes -2.5% to -2% of history's figure by the end of P2 (low) — 2–2.5% less tonnage arriving by 1967, revised down in Part 2 from Part 1's 3–4% against the air-war study and EVR05-5: the Reapers hunt the same open fords and road cuts the Global Hawk cues and the Ghostriders already work, so much of what they kill the gunships would have killed, and the Trail's redundancy (POS005-4), canopy bypasses and Soviet and Chinese truck deliveries absorb most of the rest (A7, POSTNA-4)
+- P019a (memo 019) pushes +1.5% to +2% of history's figure by the end of P2 (low) — tonnage arriving in the South 1.5–2% of history's higher in 1966–67: with no slow controllers over the panhandle by day, Group 559's daytime road work and short moves resume on the open stretches (Part 2 F019-7)
+- P019b (memo 019) pushes -1.5% to -1.2% of history's figure by the end of P2 (low) — tonnage arriving 1.2–1.5% of history's lower in 1966–67: two A-29C squadrons from Thailand work the fords and the open stretches by day with their turrets (Part 2 F019-7)
 
 ## INFIL.sea — Seaborne and Sihanoukville infiltration
 *Higher means more supply arriving by sea or through Cambodian ports.*
@@ -276,6 +284,7 @@
 - P015a (memo 015) depends — Trail interdiction depends on the ambassador in Vientiane clearing the gunships' armed reconnaissance areas in Laos
 - P017a (memo 017) depends — collection and teams in Laos operate within the ambassador's limits and against Group 559's security
 - P018b (memo 018) depends — strikes in Laos remain with the ambassador in Vientiane under the laos rules; the aircraft is worth what clearance allows
+- P019b (memo 019) depends — strikes and rescue escort in Laos remain with the ambassador in Vientiane under the laos rules
 
 ## FIND.main_force — Finding the main force
 *Higher means better ability to locate PAVN and VC main-force units.*
@@ -296,6 +305,8 @@
 - P017a (memo 017) depends — its collection is tasked and fused with the U-2S and RQ-4B imagery and moving-target data [M003] and history's ARDF
 - P018a (memo 018) pushes +2.5 to +3 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 2.5–3 points more of main-force contacts begun on units already located by 1967: full-motion video confirms and holds the cues the radar, signals and patrols produce, at the canopy's edges, river crossings and the approaches to hamlets; it does not find units inside the canopy
 - P018b (memo 018) pushes +0.5 to +0.7 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 0.5–0.7 points more of main-force contacts begun on located units by 1967, revised down in Part 2 from 1–1.5: most Reaper lines go to the Trail and the infrastructure, and over the South it overlaps the Gray Eagle orbits; its share is the border crossings of War Zone C and the Fishhook at night and the headquarters Thanh's radio exposed in 1966–67 (POS017-2)
+- P019a (memo 019) pushes -1.5 to -1 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 1–1.5 points fewer of main-force contacts begun on units already located by 1967: the controllers' daily visual reconnaissance of the provinces, the Army observers' work and the Mohawk's radar and infrared found camps, trails and movement at the canopy's edges; none of it saw under the canopy (Part 2 F019-1)
+- P019c (memo 019) pushes +1.1 to +1.4 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 1.1–1.4 points more of main-force contacts begun on located units by 1967: two turrets watching for hours over the ground a unit is reported in, by night as by day; nothing under the canopy (Part 2 F019-1)
 
 ## FIND.vci — Identifying the VCI
 *Higher means better ability to identify VCI members inside the population.*
@@ -335,6 +346,7 @@
 - P017a (memo 017) depends — sources run through Vietnamese hands, and interpreters drawn from the RVNAF, are compromised in proportion to the enemy agents inside the GVN and RVNAF
 - P018a (memo 018) depends — video and target data passed to ARVN corps and division headquarters reach the enemy in proportion to its agents inside them
 - P018c (memo 018) depends — a Vietnamese company holds satellite keys, weapons-release procedures and video that the enemy's agents inside the RVNAF will seek
+- P019b (memo 019) depends — laser codes, datalink keys and strike plans held by VNAF squadrons reach the enemy in proportion to its agents inside them
 
 ## FIX.capability — Fixing an enemy who chooses whether to fight
 *Higher means better ability to hold an enemy in place once found.*
@@ -347,6 +359,8 @@
 - P006b (memo 006) pushes +1 [old band ≈ +2..+4] — A battalion whose men and leaders trained together holds the contact it gets, at night and in the ambush; it does not get more contacts
 - P012a (memo 012) pushes +2..+4 [v1.0.6 scale] (medium) — one plan across corps and national boundaries closes the seams the main force slipped through between ARVN, ROK and US sectors
 - P018a (memo 018) pushes +4 to +5 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 4–5 points more of located main-force units engaged before they break contact by the end of 1967: ten continuous orbits with infrared watch a located battalion's withdrawal by night across paddy, river and open scrub, where history lost it at dusk; under canopy the track is lost as before (POS003-1); low confidence, it could plausibly be half or double
+- P019a (memo 019) pushes -1 to -0.7 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 0.7–1 point fewer of located main-force units engaged before they break contact by 1967: history's controller often followed a withdrawal and kept it in fire (Part 2 against the small-arms study)
+- P019c (memo 019) pushes +1.5 to +1.8 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 1.5–1.8 points more of located main-force units engaged before they break contact by 1967: an armed aircraft over a battalion pulling out across open ground keeps it in sight and in fire until the guns and the gunships take over (Part 2 EC019-2)
 
 ## STRIKE.responsiveness — Speed from detection to effect
 *Higher means faster fires on located targets.*
@@ -367,6 +381,10 @@
 - P017a (memo 017) depends — a fix on a moving headquarters is worth what reaches it before the next move
 - P018a (memo 018) pushes -25% to -20% of history's figure by the end of P2 (low) — 20–25% faster median from location to fire for small groups, vehicles and boats in the open inside an orbit by 1967: the aircraft overhead fires its own Hellfire or holds the track and talks the guns and gunships on; targets outside the ten orbits are untouched
 - P018b (memo 018) pushes -15% to -12% of history's figure by the end of P2 (low) — 12–15% faster median from location to fire for moving vehicles on the Trail at night by 1967: the aircraft that sees the truck carries the weapon, where history passed the sighting to a fighter or gunship
+- P019a (memo 019) pushes +22% to +28% of history's figure by the end of P2 (low) — a call for close air support from a unit in contact in the South by day is answered 22–28% slower by 1967 with the removal alone: under the modelled rules of engagement every strike in the South waits for a controller who can see the target, and the Bird Dogs, Skymasters, Broncos and Mohawks that were most of those eyes are gone; the Air Force's A-1s are kept, so the weight of fire is not, and Part 1's 30–38% is revised down (Part 2 F019-1, F019-3)
+- P019b (memo 019) pushes -16% to -13% of history's figure by the end of P2 (low) — a call for close air support in the South answered 13–16% faster by 1967: two USAF A-29C squadrons at each corps base keep an alert pair over each corps by day and a night pair, the back-seater controlling the strike and the turret lasing it (Part 2 F019-3, EC019-1)
+- P019c (memo 019) pushes -20% to -16% of history's figure by the end of P2 (low) — a call for close air support in the South answered 16–20% faster by 1967: 16–20 Air Force OA-1Ks on station at a working hour find the target on their turrets, pass the video to the ground controller's tablet and strike with their own weapons while the alert pair comes (Part 2 F019-1, EC019-2)
+- P019a (memo 019) depends — the modelled rules of engagement require a controller who sees the target for every strike in the South; the removal's cost is set by how many controllers remain in the air
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -391,6 +409,7 @@
 - P014a (memo 014) depends — any raid into the North flies through the North's air defences
 - P015a (memo 015) depends — the gunship's survival on the Trail ends when 37mm, 57mm, radar-laid guns, the SA-7 and the SA-2 move south, as they did in 1971–72
 - P018b (memo 018) depends — the SA-2, the MiG-21 and radar-laid 85mm and 100mm guns kill a slow unmanned aircraft with no threat warning; the North is closed to it except at a price
+- P019b (memo 019) depends — the 37mm and 57mm guns over the Trail and the North, the SA-2 and from 1972 the SA-7 bound where a single-engine turboprop can go and how low
 
 ## AIR.losses — US aircraft losses
 *Higher means more aircraft lost.*
@@ -400,6 +419,8 @@
 - P013b (memo 013) pushes -3..+0 [v1.0.6 scale] (low) — The SAM sites can be struck while being built and the MiG airfields at Phuc Yen and Kep from 1965, two years before history; route packages flown on the theater's timing rather than Washington's
 - P015a (memo 015) pushes -8 to +4 [US aircraft lost over the North and Laos in the phase] by the end of P4 (low) — between eight fewer and four more aircraft lost over Laos in 1969–71: the J flies higher and shoots from further out than the AC-130A, but there are more of them on the Trail and each loss is a nine-man crew
 - P018b (memo 018) pushes -8 to -6 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — 6–8 fewer manned US aircraft lost over Laos and the North in 1965–67 as unmanned armed reconnaissance replaces part of the manned road-reconnaissance in the panhandle; the Reapers' own losses, about 10–14 airframes over the same years, are stated in the dossier and not counted here
+- P019a (memo 019) pushes -30 to -24 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — 24–30 fewer US aircraft lost over the North and Laos in 1965–67 with the removal alone: the Navy's carrier A-1s and the controllers' light aircraft are not there to lose; the Air Force's A-1s are kept and fly as history's did, so Part 1's 75–90 is revised down; the F-100F fast controllers' losses offset part (Part 2 F019-5, EC019-8)
+- P019b (memo 019) pushes +14 to +18 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — 14–18 USAF A-29Cs lost over Laos and the North in 1965–67 on rescue escort and at the fords from Thailand, against 37mm and 57mm guns; replaced by ruling (Part 2 F019-5)
 
 ## ARVN.effectiveness — ARVN combat effectiveness
 *Higher means more effective ARVN units in combat.*
@@ -421,6 +442,10 @@
 - P016a (memo 016) depends on ARVN.effectiveness.night_ops — a light on the pistol is worth what the unit's night routine makes of it; a unit that does not go out after dark gains nothing
 - P018c (memo 018) pushes -4 to -3 [minutes from an ARVN call for fire to rounds on target] by the end of P4 (low) on ARVN.effectiveness.fire_coordination — ARVN calls for fire answered 3–4 minutes sooner by 1971 in the corps whose own Gray Eagle companies watch the target and adjust the guns, without passing the sighting through an American adviser
 - P018c (memo 018) pushes +1 to +1.5 [% of ARVN withdrawals under pressure completed with the unit intact] by the end of P5 (low) on ARVN.effectiveness.mobile_defence — 1–1.5 points more of ARVN withdrawals under pressure completed intact in 1972, revised down in Part 2 from 2–3 against the small-arms study and POSCP05-3: the year's worst withdrawal, Quang Tri, was lost by orders, which a watched road does not change, and over the PAVN's 1972 corps air defence the aircraft at 10,000–18,000 feet lives only on the edges of the battle; the gain is in the smaller withdrawals of II and III Corps where the corps' own aircraft watch the road behind the column for the blocking force
+- P019a (memo 019) pushes +3 to +4 [minutes from an ARVN call for fire to rounds on target] by the end of P2 (low) on ARVN.effectiveness.fire_coordination — an ARVN call for fire is answered 3–4 minutes later by 1967: the VNAF's liaison squadrons and the American controllers who flew over ARVN operations are gone, and the scarce American eyes go to American operations first (Part 2 F019-16)
+- P019b (memo 019) pushes -2.5 to -2 [minutes from an ARVN call for fire to rounds on target] by the end of P4 (low) on ARVN.effectiveness.fire_coordination — an ARVN call for air answered 2–2.5 minutes sooner by 1971 where a VNAF A-29C crew takes the call from the battalion in Vietnamese and strikes without an American in the chain (Part 2 EC019-7)
+- P019b (memo 019) pushes +3 to +4 [% of PAVN armoured attacks stopped short of their objective without US air] by the end of P5 (low) on ARVN.effectiveness.anti_armor — 3–4 points more of the PAVN's armoured attacks stopped short of their objective without American air in 1972: VNAF A-29Cs drop GBU-12s on tanks and guns from above the light air defence, lased by themselves, a VNAF OA-1K or the ARVN's Gray Eagles (Part 2 F019-25)
+- P019c (memo 019) pushes -2.5 to -2 [minutes from an ARVN call for fire to rounds on target] by the end of P4 (low) on ARVN.effectiveness.fire_coordination — an ARVN call for fire answered 2–2.5 minutes sooner by 1971 in the corps where a VNAF OA-1K flight watches the operation and adjusts the guns and the aircraft in Vietnamese (Part 2 EC019-7)
 
 ## ARVN.leadership — RVNAF officer selection and quality
 *Higher means better officers, selected on merit.*
@@ -473,6 +498,9 @@
 - P016a (memo 016) depends on ARVN.self_sufficiency.maintenance — RVNAF and police armourers keep the pistols and lights; the lights are replaced, not repaired
 - P018c (memo 018) pushes +0.5 to +1 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) on ARVN.self_sufficiency.fire_support — 0.5–1 point more of the RVNAF's fire support delivered by its own means by 1971: Vietnamese-operated Gray Eagles firing their own Hellfire and designating for VNAF and ARVN guns
 - P018c (memo 018) depends on ARVN.self_sufficiency.maintenance — the depot and the repairer pipeline must hold the companies' availability without American mechanics
+- P019a (memo 019) pushes -1.5 to -1.2 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) on ARVN.self_sufficiency.fire_support — 1.2–1.5 points less of the RVNAF's fire support delivered by its own means by 1971: the A-37 squadrons and the liaison arm are gone; the A-1s stay (Part 2 F019-4)
+- P019b (memo 019) pushes +3 to +3.5 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) on ARVN.self_sufficiency.fire_support — 3–3.5 points more of the RVNAF's fire support delivered by its own means by 1971: eight VNAF A-29C squadrons flying guided strikes for ARVN units in Vietnamese (Part 2 F019-4, EC019-7)
+- P019c (memo 019) pushes +0.6 to +0.8 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) on ARVN.self_sufficiency.fire_support — 0.6–0.8 points more of the RVNAF's fire support delivered by its own means by 1971: VNAF OA-1K flights control VNAF strikes and adjust ARVN guns without American controllers (Part 2 EC019-7)
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -506,6 +534,12 @@
 - P015b (memo 015) pushes +0.3 to +0.8 [VNAF close-support sorties a month, thousands] by the end of P4 (medium) on VNAF.capability.close_support — 300–800 more VNAF close-support sorties a month by 1971: 48 aircraft at 45–65% operational flying about one sortie a day each, against history's VNAF AC-47 and AC-119 squadrons from 1969
 - P015b (memo 015) pushes -4 to 0 [% of VNAF aircraft operational] by the end of P4 (low) on VNAF.capability.maintenance — 0–4 points fewer of all VNAF aircraft operational: the AC-130U's sensor and fire-control system draws the VNAF's best electronic and avionics technicians away from the rest of the fleet
 - P015b (memo 015) depends on VNAF.capability.maintenance — the U's sensors, radar and fire control need avionics technicians the VNAF did not have in 1967
+- P019a (memo 019) pushes -2 to -1.6 [VNAF close-support sorties a month, thousands] by the end of P5 (medium) on VNAF.capability.close_support — 1,600–2,000 fewer VNAF attack sorties a month in 1972 with the removal alone: the A-37s that flew about half of history's 4,050 a month never exist; the VNAF keeps 144 A-1s by ruling, so Part 1's 2,700–3,100 is revised down (Part 2 F019-4)
+- P019b (memo 019) pushes +2.6 to +3.2 [VNAF close-support sorties a month, thousands] by the end of P5 (low) on VNAF.capability.close_support — 2,600–3,200 VNAF attack sorties a month in 1972 from eight A-29C squadrons, 128 aircraft held at strength by replacement at about 0.7–0.8 sorties a day (Part 2 F019-4)
+- P019b (memo 019) pushes -20% to -15% of history's figure by the end of P5 (low) on VNAF.capability.survivability — VNAF losses per thousand sorties 15–20% lower across its fleet in 1972: A-29Cs with missile warning and flares strike from 15,000 feet on the turret, above the SA-7 that drove history's A-1s and A-37s up; the kept A-1s dilute the gain (Part 2 F019-25)
+- P019c (memo 019) pushes +0.5 to +0.6 [VNAF close-support sorties a month, thousands] by the end of P5 (low) on VNAF.capability.close_support — 500–600 VNAF attack sorties a month in 1972 from 48 OA-1Ks striking with their own Hellfires, guided rockets and bombs as they watch (Part 2 F019-4)
+- P019a (memo 019) depends — the VNAF's strike arm from 1964 to 1975 was the A-1 and from 1968 the A-37; what replaces them decides what the Republic owns of its own air
+- P019b (memo 019) depends on VNAF.capability.maintenance — the VNAF's A-29Cs fly at the rate its mechanics, the contractors and the parts pipeline allow; the Afghan programme ran on contractors for three-fifths of its maintenance
 
 ## ADVISE.leverage — Advisory leverage
 *Higher means advisors can change more RVNAF decisions.*
@@ -533,6 +567,7 @@
 - P014b (memo 014) depends — deconfliction with the Joint General Staff and the GVN's services depends on what the Americans can persuade them to share
 - P015b (memo 015) depends — the training and advisory detachment that builds the VNAF squadrons from 1967
 - P018c (memo 018) depends — the pace of transfer depends on Vietnamese commanders accepting American training standards, release rules and maintenance discipline
+- P019c (memo 019) depends — VNAF OA-1K crews are effective only if ARVN commanders take their calls and let them control strikes for their units
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -559,6 +594,9 @@
 - P018a (memo 018) pushes +1.05 to +1.2 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 1,050–1,200 more US personnel in Vietnam from January 1964: five Gray Eagle companies, the float and depot, contractors and exploitation cells
 - P018b (memo 018) pushes +2 to +2.3 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 2,000–2,300 more US personnel in Vietnam from January 1964: crews, launch and recovery, maintenance, exploitation and group support
 - P018c (memo 018) pushes +0.18 to +0.24 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 180–240 more US personnel from 1964: instructors, programme office, English-language detachment and partnered-platoon cadres
+- P019a (memo 019) pushes -6.5 to -5.5 [US military personnel in Vietnam, thousands] by the end of P3 (medium) — 5,500–6,500 fewer US personnel in Vietnam at the 1968 peak: the A-37, observation, Mohawk and Bronco squadrons, companies and detachments; the Air Force's A-1 squadrons stay (Part 2 F019-13)
+- P019b (memo 019) pushes +4.6 to +5.4 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 4,600–5,400 more US personnel from January 1964: twelve A-29C squadrons, munitions and support, contractors and the VNAF programme's advisers (Part 2 F019-13)
+- P019c (memo 019) pushes +1.6 to +1.9 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 1,600–1,900 more US personnel from January 1964: six OA-1K squadrons, the video cell, the ground controllers' kit and the VNAF programme's advisers (Part 2 F019-13)
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -577,6 +615,9 @@
 - P016a (memo 016) pushes -15 to -10 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 10–15 fewer Americans killed by hostile action in 1967: tunnel and bunker clearers who now carry 13 rounds with a light on the gun and a free hand, and the few men in each close fight whose rifle is empty or jammed at arm's length; low confidence, it could plausibly be half or double
 - P017a (memo 017) pushes +2 to +3 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 2–3 more Americans killed by hostile action in 1967: the Activity's losses on low-level aircraft sorties, close-target reconnaissance and cross-border work
 - P018a (memo 018) pushes -140 to -110 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 110–140 fewer Americans killed by hostile action in 1967: route and landing-zone overwatch exposes ambushes laid in the open before the column or the helicopters arrive; ambushes under canopy and in rubber are not seen; low confidence, it could plausibly be half or double
+- P019a (memo 019) pushes +140 to +180 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 140–180 more Americans killed by hostile action in 1967 with the removal alone: slower airstrikes where no controller is overhead and more unobserved artillery; revised down from Part 1's 190–240 because the Air Force's A-1s stay and the Gray Eagle cells give back part of the controllers (Part 2 F019-22)
+- P019b (memo 019) pushes -160 to -130 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 130–160 fewer Americans killed by hostile action in 1967: guided bombs and rockets 50–150 metres from American troops, by night as by day, within an alert pair's reach (Part 2 F019-3, F019-22)
+- P019c (memo 019) pushes -110 to -90 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 90–110 fewer Americans killed by hostile action in 1967: overwatch of columns and landing zones and strikes on troops in contact from an aircraft that has watched the ground for hours (Part 2 F019-22)
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -637,6 +678,8 @@
 - P014a (memo 014) depends — beyond its own aviation squadron, insertion, extraction and recovery need theater lift; without the 160th SOAR it competes for Army and Air Force helicopters
 - P017a (memo 017) depends — close-target reconnaissance and source meetings off the road net need theater lift beyond its own fixed-wing aircraft
 - P018a (memo 018) depends — a located and held unit is fixed only if lift and fires arrive inside the hours the orbit can hold it
+- P019a (memo 019) pushes -9 to -7 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 7–9 thousand Army helicopter hours a month in 1967 taken from lift for artillery observation, radio relay, convoy cover and command flying that the O-1s and Mohawks did (Part 2 F019-11)
+- P019a (memo 019) depends — artillery observation, radio relay, convoy cover and visual reconnaissance fall to the Army's scout and utility helicopters, whose hours are already spoken for
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
@@ -678,6 +721,7 @@
 - P015b (memo 015) depends — the aid appropriation pays for its fuel, ammunition and spares after the Americans leave
 - P017a (memo 017) depends — clandestine American collection in Laos, Cambodia and the North is decided in Washington and is a standing exposure risk
 - P018c (memo 018) depends on US.political_tolerance.congress — transferred aircraft fly on American spares, contractor support, satellite service and Hellfire; the aid appropriation decides how long they fly
+- P019b (memo 019) depends on US.political_tolerance.congress — after 1973 the VNAF's guided bombs, rockets, spares and contractors are bought with the aid appropriation
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*

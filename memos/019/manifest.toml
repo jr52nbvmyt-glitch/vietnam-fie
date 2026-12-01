@@ -4,7 +4,7 @@
 memo = "019"
 title = "Every A-1, A-37, O-1, O-2, OV-1 and OV-10 removed from the war, and one hundred and sixty A-29C Super Tucano and sixty OA-1K Skyraider II given to the USAF and the VNAF in their place"
 received = "2026-12-01"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["003", "005", "012", "013", "015", "018"]
@@ -17,10 +17,10 @@ part3 = "none"
 # ------------------------------------------------------------------ provisions
 [[provision]]
 id = "P019a"
-designation = "Removal from the war of every Douglas A-1 Skyraider (A-1E, A-1G, A-1H, A-1J), Cessna A-37 Dragonfly (A-37A, A-37B), Cessna O-1 Bird Dog, Cessna O-2 Skymaster, Grumman OV-1 Mohawk and North American Rockwell OV-10 Bronco, from the US Air Force, Army, Navy and Marine Corps and from the VNAF, and of every O-1 flown by the Royal Lao Air Force and the clandestine controllers in Laos, for the whole of the campaign"
+designation = "Removal from the war of every Douglas A-1 Skyraider (A-1E, A-1G, A-1H, A-1J) beyond the 96 kept by the USAF (1st Air Commando Wing) and the 144 kept by the VNAF, the Navy's carrier A-1s included in the removal [U: rulings of 1 December 2026], and of every Cessna A-37 Dragonfly (A-37A, A-37B), Cessna O-1 Bird Dog, Cessna O-2 Skymaster, Grumman OV-1 Mohawk and North American Rockwell OV-10 Bronco, from the US Air Force, Army, Navy and Marine Corps and from the VNAF, and of every O-1 flown by the Royal Lao Air Force and the clandestine controllers in Laos, for the whole of the campaign"
 category = "other"
-quantity = "every airframe of the six types [U]: about 1,100–1,300 in the theatre at the 1968–69 peak and about 3,000–3,400 passing through it in the war [E: D1, from the type counts and losses in studies/air-war]"
-ceiling_spaces = "about −7,500 to −8,500 at the 1968–69 peak [E: the USAF's tactical air support and A-1 and A-37 squadrons, the Army's reconnaissance airplane and aerial surveillance companies, the Marine observation squadrons' fixed-wing sections and the Navy's VAL-4, with their crews, maintainers and support; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+quantity = "every A-37, O-1, O-2, OV-1 and OV-10 and every A-1 beyond 96 USAF and 144 VNAF [U: rulings of 1 December 2026]; the kept A-1s held at strength, losses replaced from stored airframes [U: user's ruling of 1 December 2026]; about 850–1,050 aircraft fewer in the theatre at the 1968–69 peak [E: D1 of Part 1 less the kept A-1s]"
+ceiling_spaces = "about −5,500 to −6,500 at the 1968–69 peak, the Air Force's A-1 squadrons kept [E: Part 2 F019-13; the USAF's tactical air support and A-37 squadrons, the Army's reconnaissance airplane and aerial surveillance companies, the Marine observation squadrons' fixed-wing sections and the Navy's VAL-4, with their crews, maintainers and support; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
 arrival = "1964-01-01"
 in_service = "historical types, every one in theatre before the campaign opened or during it (D1); removed from 1 January 1964 [U]"
 systems = ["STRIKE", "FIND", "FIX", "SECURE", "ADVISE", "SUSTAIN"]
@@ -28,10 +28,10 @@ status = "active"
 
 [[provision]]
 id = "P019b"
-designation = "Embraer / Sierra Nevada A-29C Super Tucano, US-built two-seat light attack and armed reconnaissance aircraft in its 2026 configuration: Pratt & Whitney Canada PT6A-68C of 1,600 shp, two internal 12.7mm FN M3P guns, five NATO stations carrying about 3,300–3,700 lb, EO/IR turret with laser rangefinder and designator, NVG-compatible glass cockpit with HUD and HOTAS, armoured cockpit and engine, self-sealing tanks, Martin-Baker Mk 10 LCX zero-zero seats, OBOGS, radar warning, missile approach warning and countermeasures dispensers, encrypted datalink, embedded GPS and inertial navigation; with every compatible weapon in US stocks; 96 to the USAF and 64 to the VNAF"
+designation = "Embraer / Sierra Nevada A-29C Super Tucano, US-built two-seat light attack and armed reconnaissance aircraft in its 2026 configuration: Pratt & Whitney Canada PT6A-68C of 1,600 shp, two internal 12.7mm FN M3P guns, five NATO stations carrying about 3,300–3,700 lb, EO/IR turret with laser rangefinder and designator, NVG-compatible glass cockpit with HUD and HOTAS, armoured cockpit and engine, self-sealing tanks, Martin-Baker Mk 10 LCX zero-zero seats, OBOGS, radar warning, missile approach warning and countermeasures dispensers, encrypted datalink, embedded GPS and inertial navigation; with every compatible weapon in US stocks; 192 to the USAF and 128 to the VNAF, losses replaced [U: rulings of 1 December 2026]"
 category = "air"
-quantity = "160 aircraft [U]: 96 to the USAF, 64 to the VNAF"
-ceiling_spaces = "~2,300–2,700 [E: six USAF squadrons of 16 at about 1.5 two-seat crews and 15 maintainers an aircraft, munitions and wing support, contractor field teams, and the advisers and contractor maintainers of the VNAF's four squadrons; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+quantity = "320 aircraft [U]: 192 to the USAF, 128 to the VNAF; losses replaced [U: user's ruling of 1 December 2026]; the USAF's go home with their squadrons in 1972–73 [E: Part 2 EC019-9]"
+ceiling_spaces = "~4,600–5,400 [E: Part 2 F019-13, D2 of Part 1 doubled; twelve USAF squadrons of 16 at about 1.5 two-seat crews and 15 maintainers an aircraft, munitions and wing support, contractor field teams, and the advisers and contractor maintainers of the VNAF's eight squadrons]; no ceiling (CONFIG troop_ceiling = NONE)"
 arrival = "1964-01-01"
 in_service = "EMB-314 first flight 2 June 1999 [S1]; Colombian combat from January 2007 [S1]; US-built A-29s for the Afghan Air Force in combat from 2016 [S1] [S9]; the three USAF A-29Cs delivered to AFSOC in 2021–22 for the combat aviation advisers [S3], transferred to the Test Pilot School in 2024 [S1]"
 systems = ["STRIKE", "FIND", "FIX", "SECURE", "ADVISE"]
@@ -39,42 +39,42 @@ status = "active"
 
 [[provision]]
 id = "P019c"
-designation = "L3Harris / Air Tractor OA-1K Skyraider II (AT-802U Sky Warden airframe), USAF armed overwatch aircraft in its 2026 configuration: Pratt & Whitney Canada PT6A-67F of 1,600 shp, pilot and combat systems officer, ten to eleven wing and fuselage stations carrying up to about 6,000 lb, two pylon-mounted WESCAM MX-15 and MX-20 EO/IR full-motion-video turrets with laser designators, Link 16, line-of-sight and beyond-line-of-sight radios and tablet video sharing with ground controllers, armoured cockpit and engine bay, self-sealing tanks, AN/AAR-47 missile warning and AN/ALE-47 dispensers; with every compatible weapon in US stocks; 36 to the USAF and 24 to the VNAF"
+designation = "L3Harris / Air Tractor OA-1K Skyraider II (AT-802U Sky Warden airframe), USAF armed overwatch aircraft in its 2026 configuration: Pratt & Whitney Canada PT6A-67F of 1,600 shp, pilot and combat systems officer, ten to eleven wing and fuselage stations carrying up to about 6,000 lb, two pylon-mounted WESCAM MX-15 and MX-20 EO/IR full-motion-video turrets with laser designators, Link 16, line-of-sight and beyond-line-of-sight radios and tablet video sharing with ground controllers, armoured cockpit and engine bay, self-sealing tanks, AN/AAR-47 missile warning and AN/ALE-47 dispensers; with every compatible weapon in US stocks; 72 to the USAF and 48 to the VNAF, losses replaced [U: rulings of 1 December 2026]"
 category = "air"
-quantity = "60 aircraft [U]: 36 to the USAF, 24 to the VNAF"
-ceiling_spaces = "~800–950 [E: three USAF tactical air support squadrons of 12 at about 1.5 crews of two and 12 maintainers an aircraft, a video and network cell, the ground controllers' tablets and their trainers, contractor support, and the advisers and contractor maintainers of the VNAF's four flights; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+quantity = "120 aircraft [U]: 72 to the USAF, 48 to the VNAF; losses replaced [U: user's ruling of 1 December 2026]; the USAF's go home with their squadrons in 1972–73 [E: Part 2 EC019-9]"
+ceiling_spaces = "~1,600–1,900 [E: Part 2 F019-13, D2 of Part 1 doubled; six USAF tactical air support squadrons of 12 at about 1.5 crews of two and 12 maintainers an aircraft, a video and network cell, the ground controllers' tablets and their trainers, contractor support, and the advisers and contractor maintainers of the VNAF's eight flights]; no ceiling (CONFIG troop_ceiling = NONE)"
 arrival = "1964-01-01"
 in_service = "SOCOM Armed Overwatch award August 2022 [S4]; first missionized OA-1K delivered April 2025 [S4]; 62 planned, 14 in inventory and initial operational capability planned in 2026 [S5]"
 systems = ["FIND", "FIX", "STRIKE", "SECURE"]
 status = "active"
 
-# ------------------------------------------------------------------ P019a pushes (the removal alone, other things equal)
+# ------------------------------------------------------------------ P019a pushes (the removal alone, other things equal; re-sized in Part 2 for the rulings of 1 December 2026)
 [[push]]
 provision = "P019a"
 var = "STRIKE.responsiveness"
-plow = 30
-phigh = 38
+plow = 22
+phigh = 28
 at = "P2"
 conf = "low"
-note = "a call for close air support from a unit in contact in the South by day is answered 30–38% slower by 1967 with the removal alone: under the modelled rules of engagement every strike in the South waits for a controller who can see the target, and the 668 USAF airborne controllers of 1968 lose their aircraft, as do the Army's and the VNAF's observers; ground controllers, jet controllers and helicopters take part of the work; low confidence, it could plausibly be half or half again"
+note = "a call for close air support from a unit in contact in the South by day is answered 22–28% slower by 1967 with the removal alone: under the modelled rules of engagement every strike in the South waits for a controller who can see the target, and the Bird Dogs, Skymasters, Broncos and Mohawks that were most of those eyes are gone; the Air Force's A-1s are kept, so the weight of fire is not, and Part 1's 30–38% is revised down (Part 2 F019-1, F019-3)"
 
 [[push]]
 provision = "P019a"
 var = "VNAF.capability.close_support"
-dlow = -3.1
-dhigh = -2.7
+dlow = -2.0
+dhigh = -1.6
 at = "P5"
 conf = "medium"
-note = "2,700–3,100 fewer VNAF attack sorties a month in 1972 with the removal alone: the A-1s and the A-37Bs that flew about three-quarters of history's 4,050 a month do not exist; the F-5s and the gunships stay, and the A-29C is counted under its own provision"
+note = "1,600–2,000 fewer VNAF attack sorties a month in 1972 with the removal alone: the A-37s that flew about half of history's 4,050 a month never exist; the VNAF keeps 144 A-1s by ruling, so Part 1's 2,700–3,100 is revised down (Part 2 F019-4)"
 
 [[push]]
 provision = "P019a"
 var = "ARVN.self_sufficiency.fire_support"
-dlow = -3
-dhigh = -2
+dlow = -1.5
+dhigh = -1.2
 at = "P4"
 conf = "low"
-note = "2–3 points less of the RVNAF's fire support delivered by its own means by 1971: the VNAF's A-1 and A-37 squadrons were most of its own air, and the ARVN's guns do not grow to replace them"
+note = "1.2–1.5 points less of the RVNAF's fire support delivered by its own means by 1971: the A-37 squadrons and the liaison arm are gone; the A-1s stay (Part 2 F019-4)"
 
 [[push]]
 provision = "P019a"
@@ -83,7 +83,7 @@ dlow = -1.5
 dhigh = -1
 at = "P2"
 conf = "low"
-note = "1–1.5 points fewer of main-force contacts begun on units already located by 1967: the sector controllers' daily visual reconnaissance of their provinces, the Army observers' work over the divisions' areas and the Mohawk's radar and infrared at night found camps, trails, river traffic and movement at the canopy's edges; none of it saw under the canopy"
+note = "1–1.5 points fewer of main-force contacts begun on units already located by 1967: the controllers' daily visual reconnaissance of the provinces, the Army observers' work and the Mohawk's radar and infrared found camps, trails and movement at the canopy's edges; none of it saw under the canopy (Part 2 F019-1)"
 
 [[push]]
 provision = "P019a"
@@ -92,171 +92,261 @@ dlow = 3
 dhigh = 4
 at = "P2"
 conf = "low"
-note = "an ARVN call for fire is answered 3–4 minutes later by 1967: the VNAF's liaison squadrons and the American controllers who flew over ARVN operations, adjusted the guns and talked the aircraft on are gone"
+note = "an ARVN call for fire is answered 3–4 minutes later by 1967: the VNAF's liaison squadrons and the American controllers who flew over ARVN operations are gone, and the scarce American eyes go to American operations first (Part 2 F019-16)"
 
 [[push]]
 provision = "P019a"
 var = "US.casualties"
-dlow = 190
-dhigh = 240
+dlow = 140
+dhigh = 180
 at = "P2"
 conf = "low"
-note = "190–240 more Americans killed by hostile action in 1967 with the removal alone: slower and fewer airstrikes for units in contact, no light aircraft over convoys and landing zones, artillery adjusted from the ground or from helicopters; low confidence, it could plausibly be half or double"
+note = "140–180 more Americans killed by hostile action in 1967 with the removal alone: slower airstrikes where no controller is overhead and more unobserved artillery; revised down from Part 1's 190–240 because the Air Force's A-1s stay and the Gray Eagle cells give back part of the controllers (Part 2 F019-22)"
 
 [[push]]
 provision = "P019a"
 var = "AIR.losses"
-dlow = -90
-dhigh = -75
+dlow = -30
+dhigh = -24
 at = "P2"
 conf = "low"
-note = "75–90 fewer US aircraft lost over the North and Laos in 1965–67 with the removal alone: the Air Force and Navy A-1s and the controllers' light aircraft history lost there are not there to lose; the missions they flew are flown by others or not at all, which Part 2 weighs"
+note = "24–30 fewer US aircraft lost over the North and Laos in 1965–67 with the removal alone: the Navy's carrier A-1s and the controllers' light aircraft are not there to lose; the Air Force's A-1s are kept and fly as history's did, so Part 1's 75–90 is revised down; the F-100F fast controllers' losses offset part (Part 2 F019-5, EC019-8)"
 
 [[push]]
 provision = "P019a"
 var = "US.personnel_demand"
-dlow = -8.5
-dhigh = -7.5
+dlow = -6.5
+dhigh = -5.5
 at = "P3"
 conf = "medium"
-note = "7,500–8,500 fewer US personnel in Vietnam at the 1968 peak: the squadrons, companies and detachments of the six types, their crews, maintainers and support"
+note = "5,500–6,500 fewer US personnel in Vietnam at the 1968 peak: the A-37, observation, Mohawk and Bronco squadrons, companies and detachments; the Air Force's A-1 squadrons stay (Part 2 F019-13)"
 
-# ------------------------------------------------------------------ P019b pushes
+[[push]]
+provision = "P019a"
+var = "FIX.capability"
+dlow = -1
+dhigh = -0.7
+at = "P2"
+conf = "low"
+note = "0.7–1 point fewer of located main-force units engaged before they break contact by 1967: history's controller often followed a withdrawal and kept it in fire (Part 2 against the small-arms study)"
+
+[[push]]
+provision = "P019a"
+var = "ENEMY.engagement_control"
+dlow = 1
+dhigh = 1.5
+at = "P2"
+conf = "low"
+note = "the enemy initiates 1–1.5 points more of the platoon-and-larger engagements by 1967 with the removal alone: about two in five of the provinces history watched have no controller overhead at a given hour, and Region 5 and the B-3 Front learn which (Part 2 F019-6)"
+
+[[push]]
+provision = "P019a"
+var = "LOG.helicopter_hours"
+dlow = -9
+dhigh = -7
+at = "P2"
+conf = "low"
+note = "7–9 thousand Army helicopter hours a month in 1967 taken from lift for artillery observation, radio relay, convoy cover and command flying that the O-1s and Mohawks did (Part 2 F019-11)"
+
+[[push]]
+provision = "P019a"
+var = "TRAIL.tonnage_arriving"
+plow = 1.5
+phigh = 2
+at = "P2"
+conf = "low"
+note = "tonnage arriving in the South 1.5–2% of history's higher in 1966–67: with no slow controllers over the panhandle by day, Group 559's daytime road work and short moves resume on the open stretches (Part 2 F019-7)"
+
+[[push]]
+provision = "P019a"
+var = "POP.civilian_harm"
+dlow = 0.1
+dhigh = 0.15
+at = "P2"
+conf = "low"
+note = "100–150 more civilian dead and wounded a year by 1967 from artillery on map grids adjusted by ear where no controller is overhead, mostly in the coastal hamlets of I and II Corps (Part 2 F019-17)"
+
+# ------------------------------------------------------------------ P019b pushes (re-sized in Part 2: 192 USAF and 128 VNAF, losses replaced)
 [[push]]
 provision = "P019b"
 var = "VNAF.capability.close_support"
-dlow = 1.0
-dhigh = 1.2
+dlow = 2.6
+dhigh = 3.2
 at = "P5"
 conf = "low"
-note = "1,000–1,200 VNAF attack sorties a month in 1972 from the A-29C: about 44–50 of the 64 still flying after eight years' losses with no replacements, at about one sortie an aircraft a day"
+note = "2,600–3,200 VNAF attack sorties a month in 1972 from eight A-29C squadrons, 128 aircraft held at strength by replacement at about 0.7–0.8 sorties a day (Part 2 F019-4)"
 
 [[push]]
 provision = "P019b"
 var = "STRIKE.responsiveness"
-plow = -10
-phigh = -8
+plow = -16
+phigh = -13
 at = "P2"
 conf = "low"
-note = "a call for close air support by day in the South answered 8–10% faster by 1967: USAF A-29Cs on airborne alert over each corps, the back-seater controlling the strike and the turret finding and lasing the target, so one aircraft does what history did with a Bird Dog and a pair of fighters"
+note = "a call for close air support in the South answered 13–16% faster by 1967: two USAF A-29C squadrons at each corps base keep an alert pair over each corps by day and a night pair, the back-seater controlling the strike and the turret lasing it (Part 2 F019-3, EC019-1)"
 
 [[push]]
 provision = "P019b"
+var = "US.casualties"
+dlow = -160
+dhigh = -130
+at = "P2"
+conf = "low"
+note = "130–160 fewer Americans killed by hostile action in 1967: guided bombs and rockets 50–150 metres from American troops, by night as by day, within an alert pair's reach (Part 2 F019-3, F019-22)"
+
+[[push]]
+provision = "P019b"
+var = "POP.civilian_harm"
+dlow = -0.4
+dhigh = -0.35
+at = "P2"
+conf = "low"
+note = "350–400 fewer civilian dead and wounded a year by 1967: a GBU-12 or a guided rocket on the house the fire comes from, seen on the turret, where history put napalm and strings of unguided bombs (Part 2 F019-17)"
+
+[[push]]
+provision = "P019b"
+var = "AIR.losses"
+dlow = 14
+dhigh = 18
+at = "P2"
+conf = "low"
+note = "14–18 USAF A-29Cs lost over Laos and the North in 1965–67 on rescue escort and at the fords from Thailand, against 37mm and 57mm guns; replaced by ruling (Part 2 F019-5)"
+
+[[push]]
+provision = "P019b"
+var = "ARVN.self_sufficiency.fire_support"
+dlow = 3
+dhigh = 3.5
+at = "P4"
+conf = "low"
+note = "3–3.5 points more of the RVNAF's fire support delivered by its own means by 1971: eight VNAF A-29C squadrons flying guided strikes for ARVN units in Vietnamese (Part 2 F019-4, EC019-7)"
+
+[[push]]
+provision = "P019b"
+var = "ARVN.effectiveness.fire_coordination"
+dlow = -2.5
+dhigh = -2
+at = "P4"
+conf = "low"
+note = "an ARVN call for air answered 2–2.5 minutes sooner by 1971 where a VNAF A-29C crew takes the call from the battalion in Vietnamese and strikes without an American in the chain (Part 2 EC019-7)"
+
+[[push]]
+provision = "P019b"
+var = "US.personnel_demand"
+dlow = 4.6
+dhigh = 5.4
+at = "P1"
+conf = "medium"
+note = "4,600–5,400 more US personnel from January 1964: twelve A-29C squadrons, munitions and support, contractors and the VNAF programme's advisers (Part 2 F019-13)"
+
+[[push]]
+provision = "P019b"
+var = "TRAIL.tonnage_arriving"
+plow = -1.5
+phigh = -1.2
+at = "P2"
+conf = "low"
+note = "tonnage arriving 1.2–1.5% of history's lower in 1966–67: two A-29C squadrons from Thailand work the fords and the open stretches by day with their turrets (Part 2 F019-7)"
+
+[[push]]
+provision = "P019b"
+var = "VNAF.capability.survivability"
+plow = -20
+phigh = -15
+at = "P5"
+conf = "low"
+note = "VNAF losses per thousand sorties 15–20% lower across its fleet in 1972: A-29Cs with missile warning and flares strike from 15,000 feet on the turret, above the SA-7 that drove history's A-1s and A-37s up; the kept A-1s dilute the gain (Part 2 F019-25)"
+
+[[push]]
+provision = "P019b"
+var = "ARVN.effectiveness.anti_armor"
+dlow = 3
+dhigh = 4
+at = "P5"
+conf = "low"
+note = "3–4 points more of the PAVN's armoured attacks stopped short of their objective without American air in 1972: VNAF A-29Cs drop GBU-12s on tanks and guns from above the light air defence, lased by themselves, a VNAF OA-1K or the ARVN's Gray Eagles (Part 2 F019-25)"
+
+# ------------------------------------------------------------------ P019c pushes (re-sized in Part 2: 72 USAF and 48 VNAF, losses replaced)
+[[push]]
+provision = "P019c"
+var = "STRIKE.responsiveness"
+plow = -20
+phigh = -16
+at = "P2"
+conf = "low"
+note = "a call for close air support in the South answered 16–20% faster by 1967: 16–20 Air Force OA-1Ks on station at a working hour find the target on their turrets, pass the video to the ground controller's tablet and strike with their own weapons while the alert pair comes (Part 2 F019-1, EC019-2)"
+
+[[push]]
+provision = "P019c"
+var = "FIND.main_force"
+dlow = 1.1
+dhigh = 1.4
+at = "P2"
+conf = "low"
+note = "1.1–1.4 points more of main-force contacts begun on located units by 1967: two turrets watching for hours over the ground a unit is reported in, by night as by day; nothing under the canopy (Part 2 F019-1)"
+
+[[push]]
+provision = "P019c"
+var = "FIX.capability"
+dlow = 1.5
+dhigh = 1.8
+at = "P2"
+conf = "low"
+note = "1.5–1.8 points more of located main-force units engaged before they break contact by 1967: an armed aircraft over a battalion pulling out across open ground keeps it in sight and in fire until the guns and the gunships take over (Part 2 EC019-2)"
+
+[[push]]
+provision = "P019c"
 var = "US.casualties"
 dlow = -110
 dhigh = -90
 at = "P2"
 conf = "low"
-note = "90–110 fewer Americans killed by hostile action in 1967: guided bombs and rockets put on an enemy 50–200 metres from American troops, by night as by day, where history's strikes held off or came late"
+note = "90–110 fewer Americans killed by hostile action in 1967: overwatch of columns and landing zones and strikes on troops in contact from an aircraft that has watched the ground for hours (Part 2 F019-22)"
 
 [[push]]
-provision = "P019b"
+provision = "P019c"
 var = "POP.civilian_harm"
-dlow = -0.3
-dhigh = -0.25
+dlow = -0.25
+dhigh = -0.2
 at = "P2"
 conf = "low"
-note = "250–300 fewer civilian dead and wounded a year by 1967: a 500-pound laser-guided bomb or a guided rocket on the house the fire comes from, seen on the turret, replaces history's napalm and strings of unguided bombs from A-1s on the hamlet line"
+note = "200–250 fewer civilian dead and wounded a year by 1967: a crew that has watched a hamlet for an hour identifies who is firing before it strikes or clears others to strike (Part 2 F019-17)"
 
 [[push]]
-provision = "P019b"
-var = "AIR.losses"
-dlow = 12
-dhigh = 16
-at = "P2"
-conf = "low"
-note = "12–16 USAF A-29Cs lost over Laos and the North in 1965–67 on rescue escort and on the Trail, against 37mm and 57mm guns at the fords and the crash sites; counted against the removal's fewer A-1s"
-
-[[push]]
-provision = "P019b"
-var = "ARVN.self_sufficiency.fire_support"
-dlow = 1.5
-dhigh = 2
-at = "P4"
-conf = "low"
-note = "1.5–2 points more of the RVNAF's fire support delivered by its own means by 1971: four VNAF A-29C squadrons flying guided strikes for ARVN units in Vietnamese"
-
-[[push]]
-provision = "P019b"
+provision = "P019c"
 var = "ARVN.effectiveness.fire_coordination"
-dlow = -1.5
-dhigh = -1
+dlow = -2.5
+dhigh = -2
 at = "P4"
 conf = "low"
-note = "an ARVN call for air answered 1–1.5 minutes sooner by 1971 where a VNAF A-29C crew takes the call from the ARVN battalion in Vietnamese, finds the target on the turret and strikes it without an American in the chain"
+note = "an ARVN call for fire answered 2–2.5 minutes sooner by 1971 in the corps where a VNAF OA-1K flight watches the operation and adjusts the guns and the aircraft in Vietnamese (Part 2 EC019-7)"
 
 [[push]]
-provision = "P019b"
+provision = "P019c"
 var = "US.personnel_demand"
-dlow = 2.3
-dhigh = 2.7
+dlow = 1.6
+dhigh = 1.9
 at = "P1"
 conf = "medium"
-note = "2,300–2,700 more US personnel from January 1964: six A-29C squadrons, munitions and support, contractors and the VNAF programme's advisers"
+note = "1,600–1,900 more US personnel from January 1964: six OA-1K squadrons, the video cell, the ground controllers' kit and the VNAF programme's advisers (Part 2 F019-13)"
 
-# ------------------------------------------------------------------ P019c pushes
 [[push]]
 provision = "P019c"
-var = "STRIKE.responsiveness"
-plow = -12
-phigh = -9
-at = "P2"
+var = "VNAF.capability.close_support"
+dlow = 0.5
+dhigh = 0.6
+at = "P5"
 conf = "low"
-note = "a call for close air support by day in the South answered 9–12% faster by 1967: an OA-1K on station over each corps for six to eight hours finds the target on its turrets, passes the video to the ground controller's tablet and strikes it with its own Hellfire, guided rockets or bombs while the fighters come"
+note = "500–600 VNAF attack sorties a month in 1972 from 48 OA-1Ks striking with their own Hellfires, guided rockets and bombs as they watch (Part 2 F019-4)"
 
 [[push]]
 provision = "P019c"
-var = "FIND.main_force"
+var = "ARVN.self_sufficiency.fire_support"
 dlow = 0.6
 dhigh = 0.8
-at = "P2"
-conf = "low"
-note = "0.6–0.8 points more of main-force contacts begun on located units by 1967: two turrets watching for hours over the ground a unit is reported in, at the canopy's edges, the river crossings and the paddy, by night as by day; nothing under the canopy"
-
-[[push]]
-provision = "P019c"
-var = "FIX.capability"
-dlow = 0.8
-dhigh = 1
-at = "P2"
-conf = "low"
-note = "0.8–1 point more of located main-force units engaged before they break contact by 1967: an armed aircraft over a battalion that is pulling out across open ground at dusk keeps it in sight and in fire until the guns and the gunships take over"
-
-[[push]]
-provision = "P019c"
-var = "US.casualties"
-dlow = -80
-dhigh = -60
-at = "P2"
-conf = "low"
-note = "60–80 fewer Americans killed by hostile action in 1967: overwatch of columns and landing zones and strikes on troops in contact from an aircraft that has watched the ground for hours"
-
-[[push]]
-provision = "P019c"
-var = "POP.civilian_harm"
-dlow = -0.15
-dhigh = -0.1
-at = "P2"
-conf = "low"
-note = "100–150 fewer civilian dead and wounded a year by 1967: a crew that has watched a hamlet for an hour identifies who is firing before it strikes or clears others to strike"
-
-[[push]]
-provision = "P019c"
-var = "ARVN.effectiveness.fire_coordination"
-dlow = -1.5
-dhigh = -1
 at = "P4"
 conf = "low"
-note = "an ARVN call for fire answered 1–1.5 minutes sooner by 1971 in the corps where a VNAF OA-1K flight watches the operation and adjusts the guns and the aircraft in Vietnamese"
-
-[[push]]
-provision = "P019c"
-var = "US.personnel_demand"
-dlow = 0.8
-dhigh = 0.95
-at = "P1"
-conf = "medium"
-note = "800–950 more US personnel from January 1964: three OA-1K squadrons, the video cell, the ground controllers' kit and the VNAF programme's advisers"
+note = "0.6–0.8 points more of the RVNAF's fire support delivered by its own means by 1971: VNAF OA-1K flights control VNAF strikes and adjust ARVN guns without American controllers (Part 2 EC019-7)"
 
 # ------------------------------------------------------------------ depends
 [[depend]]
