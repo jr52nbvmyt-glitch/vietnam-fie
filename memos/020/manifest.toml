@@ -4,7 +4,7 @@
 memo = "020"
 title = "160th Special Operations Aviation Regiment (Airborne), 2026 configuration: 72 MH-47G, 72 MH-60M (16 of them DAP), 24 MH-6M and 24 AH-6M"
 received = "2026-12-01"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["014", "015", "017", "018"]
@@ -29,56 +29,74 @@ status = "active"
 [[push]]
 provision = "P020a"
 var = "LOG.helicopter_hours"
-dlow = 5.0
-dhigh = 6.0
+dlow = 3.5
+dhigh = 4.2
 at = "P2"
 conf = "medium"
-note = "5,000–6,000 more helicopter flying hours a month in the South by 1967: 192 airframes at about 28–32 hours a month each, but almost all of them spent on special operations at night, not on the theater's lift requests"
+note = "3,500–4,200 more helicopter flying hours a month in the South by 1967, revised down from Part 1's 5,000–6,000 because the special operations demand fills about two-thirds of the regiment's capacity (F020-9); almost all of them at night on raids, team insertions, rescue alert and the coast's cloudy nights, none on the divisions' lift requests"
 
 [[push]]
 provision = "P020a"
 var = "FIND.vci"
-dlow = 0.10
-dhigh = 0.14
+dlow = 0.02
+dhigh = 0.03
 at = "P2"
 conf = "low"
-note = "100–140 more listed cadre at district level or above taken a year by 1967: night lift to the target in minutes turns raids by Delta and the task force that would have gone by road, or not at all, into raids that arrive before the warning does"
+note = "20–30 more listed cadre of district rank or above taken a year by 1967, revised down from Part 1's 100–140 against the record: the raid force already had lift and the binding constraint on the senior cadre had moved to the address and the border (F017-10, POS014-1); the regiment's gain is the contested belt beyond the roads and Delta's own light helicopters, and in 1965–66 about twice this; low confidence, it could plausibly be half or double"
 
 [[push]]
 provision = "P020a"
 var = "FIX.capability"
-dlow = 1
-dhigh = 2
+dlow = 0.3
+dhigh = 0.5
 at = "P2"
 conf = "low"
-note = "1–2 points more of located main-force units engaged before they break contact: DAP and AH-6M gunships and night insertion of blocking teams hold a located headquarters or battalion for the hour the airmobile reaction needs, in a few dozen cases a year"
+note = "0.3–0.5 points more of located main-force units engaged before they break contact by 1967, revised down from Part 1's 1–2: the regiment's guns are a raid's, not a battle's, and its share is the few located headquarters and rear units a raid or a blocking team holds for the hour the airmobile reaction needs (F020-2)"
 
 [[push]]
 provision = "P020a"
 var = "STRIKE.responsiveness"
-dlow = -6
-dhigh = -4
+plow = -30
+phigh = -25
 at = "P2"
 conf = "low"
-note = "4–6 minutes faster from a located target to fire on it for the targets the special operations force itself finds at night (the note's target type): the gunships are already overhead with the assault force"
+note = "25–30% faster from contact to fire for a special operations team or raid force in contact at night, the narrow target type this push measures: the DAPs and AH-6Ms are already overhead; it does not move the theater median or the study's figure for a post under attack, because the regiment flies over a few dozen contacts a month among thousands"
 
 [[push]]
 provision = "P020a"
 var = "TRAIL.tonnage_arriving"
-plow = -3
-phigh = -1
+plow = -1
+phigh = -0.5
 at = "P2"
 conf = "low"
-note = "1–3% less tonnage arriving by 1967 from road-watch and target-cueing teams inserted and extracted at night deeper than history's lift could reach, within history's depth limits in Laos; the teams find, the air strikes"
+note = "0.5–1% less tonnage arriving by 1967, revised down from Part 1's 1–3% against the air-war study: the regiment puts more road-watch teams on the ground and brings more of them back, inside the width Delta's cueing already holds (EVR05-5), and the Trail's redundancy absorbs the rest (POS005-4)"
+
+[[push]]
+provision = "P020a"
+var = "AIR.losses"
+dlow = 3
+dhigh = 5
+at = "P2"
+conf = "low"
+note = "3–5 more US aircraft lost over Laos and the North in 1965–67: the regiment's own helicopters lost on night insertions, extractions and rescues in the panhandle; the rescues save crews, not aircraft"
+
+[[push]]
+provision = "P020a"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 0.5
+dhigh = 0.8
+at = "P2"
+conf = "low"
+note = "0.5–0.8 points more of attacked outposts holding by 1967: four DAPs at Qui Nhon fly under the north-east monsoon's cloud over the posts of Binh Dinh and Phu Yen on the nights the Ghostriders cannot see, answering about a third of their calls until the VNAF's radar gunships take the coast from 1969 (EC020-4)"
 
 [[push]]
 provision = "P020a"
 var = "US.casualties"
-dlow = 20
-dhigh = 30
+dlow = 3
+dhigh = 6
 at = "P2"
 conf = "low"
-note = "20–30 more Americans killed by hostile action in 1967 from the regiment's own crew losses on night insertions, less the special-operations team members its extractions save; the net is a cost, and the saving is real but smaller"
+note = "3–6 more Americans killed by hostile action in 1967, net: about 18–24 of the regiment's crewmen and passengers lost on night insertions and rescues, less about 13–19 team members and aircrew brought out who would have died (F020-26); low confidence, the net could be nil"
 
 [[push]]
 provision = "P020a"
@@ -90,6 +108,7 @@ conf = "medium"
 note = "2,700–3,000 more US personnel in Vietnam: the regiment forward, its schoolhouse and replacement pipeline staying at Fort Campbell"
 
 # ------------------------------------------------------------------ depends
+
 [[depend]]
 provision = "P020a"
 var = "FIND.vci"
@@ -134,3 +153,18 @@ note = "cross-border and northern missions are decided in Washington; the regime
 provision = "P020a"
 var = "POP.night_control"
 note = "night landing zones near hamlets the Front holds after dark are watched; the regiment's raids into contested hamlets are only as quiet as the hamlet"
+
+[[depend]]
+provision = "P020a"
+var = "SANCT.cambodia"
+note = "insertions into the Cambodian base areas are on foot reconnaissance's terms from September 1967; the regiment flies there only where and when the teams may go"
+
+[[depend]]
+provision = "P020a"
+var = "VNAF.capability.lift"
+note = "the VNAF's 219th Squadron flew SOG's teams in history; what the regiment takes from it is what the VNAF does not learn"
+
+[[depend]]
+provision = "P020a"
+var = "AIR.losses"
+note = "the rescue mission's size is set by how many American aircraft come down over Laos and the North"
