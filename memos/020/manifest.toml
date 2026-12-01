@@ -1,0 +1,136 @@
+# Manifest for memorandum 020. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "020"
+title = "160th Special Operations Aviation Regiment (Airborne), 2026 configuration: 72 MH-47G, 72 MH-60M (16 of them DAP), 24 MH-6M and 24 AH-6M"
+received = "2026-12-01"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["014", "015", "017", "018"]
+
+[deviation]
+part1 = "One provision (P020a), as the user directed, for a unit that brings four aircraft types: each of the sixteen fields treats the regiment and then each type in turn (MH-47G, MH-60M and its DAP variant, MH-6M, AH-6M) under its own sub-heading, so that every helicopter has a full dossier inside the one provision"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P020a"
+designation = "160th Special Operations Aviation Regiment (Airborne), US Army ('Night Stalkers'), in its 2026 configuration: regimental headquarters, four battalions and the Special Operations Aviation Training Battalion's forward element, flying 72 Boeing MH-47G Chinook, 72 Sikorsky MH-60M Black Hawk (16 of them in the MH-60M Direct Action Penetrator configuration), 24 Boeing MH-6M Little Bird and 24 Boeing AH-6M Little Bird, with their 2026 mission equipment, crews, maintainers and support"
+category = "air"
+quantity = "the regiment with 192 helicopters [U]: 72 MH-47G, 72 MH-60M of which 16 DAP, 24 MH-6M, 24 AH-6M"
+ceiling_spaces = "~2,700–3,000 [E: S1's 2,700 for a regiment of about 190 helicopters, without its Gray Eagle company and with forward-base and liaison increments; no ceiling (CONFIG troop_ceiling = NONE)]"
+arrival = "1964-01-01"
+in_service = "160th established 16 October 1981 [S1]; first new-build MH-47G September 2014, Block II September 2020 [S3]; first MH-60M to the regiment early 2011 [S7]; MH-6M and AH-6M from the mid-2000s [E: the M-model Little Bird programme]"
+systems = ["FIND", "FIX", "STRIKE", "SUSTAIN", "INTERDICT"]
+status = "active"
+
+# ------------------------------------------------------------------ pushes
+[[push]]
+provision = "P020a"
+var = "LOG.helicopter_hours"
+dlow = 5.0
+dhigh = 6.0
+at = "P2"
+conf = "medium"
+note = "5,000–6,000 more helicopter flying hours a month in the South by 1967: 192 airframes at about 28–32 hours a month each, but almost all of them spent on special operations at night, not on the theater's lift requests"
+
+[[push]]
+provision = "P020a"
+var = "FIND.vci"
+dlow = 0.10
+dhigh = 0.14
+at = "P2"
+conf = "low"
+note = "100–140 more listed cadre at district level or above taken a year by 1967: night lift to the target in minutes turns raids by Delta and the task force that would have gone by road, or not at all, into raids that arrive before the warning does"
+
+[[push]]
+provision = "P020a"
+var = "FIX.capability"
+dlow = 1
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "1–2 points more of located main-force units engaged before they break contact: DAP and AH-6M gunships and night insertion of blocking teams hold a located headquarters or battalion for the hour the airmobile reaction needs, in a few dozen cases a year"
+
+[[push]]
+provision = "P020a"
+var = "STRIKE.responsiveness"
+dlow = -6
+dhigh = -4
+at = "P2"
+conf = "low"
+note = "4–6 minutes faster from a located target to fire on it for the targets the special operations force itself finds at night (the note's target type): the gunships are already overhead with the assault force"
+
+[[push]]
+provision = "P020a"
+var = "TRAIL.tonnage_arriving"
+plow = -3
+phigh = -1
+at = "P2"
+conf = "low"
+note = "1–3% less tonnage arriving by 1967 from road-watch and target-cueing teams inserted and extracted at night deeper than history's lift could reach, within history's depth limits in Laos; the teams find, the air strikes"
+
+[[push]]
+provision = "P020a"
+var = "US.casualties"
+dlow = 20
+dhigh = 30
+at = "P2"
+conf = "low"
+note = "20–30 more Americans killed by hostile action in 1967 from the regiment's own crew losses on night insertions, less the special-operations team members its extractions save; the net is a cost, and the saving is real but smaller"
+
+[[push]]
+provision = "P020a"
+var = "US.personnel_demand"
+dlow = 2.7
+dhigh = 3.0
+at = "P1"
+conf = "medium"
+note = "2,700–3,000 more US personnel in Vietnam: the regiment forward, its schoolhouse and replacement pipeline staying at Fort Campbell"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P020a"
+var = "FIND.vci"
+note = "the regiment flies to targets others find; its value is the speed of the finish, and the finish needs a name and a house from the task force"
+
+[[depend]]
+provision = "P020a"
+var = "FIND.main_force"
+note = "gunship and assault missions against main-force headquarters need the U-2S, RQ-4B and Gray Eagle tracks already in the record"
+
+[[depend]]
+provision = "P020a"
+var = "INTEL.penetration"
+note = "a raid flown on a target shared with Vietnamese services is compromised in proportion to the agents inside them"
+
+[[depend]]
+provision = "P020a"
+var = "AIR.north_defences"
+note = "any raid into the North flies through the North's guns, SA-2s and MiGs"
+
+[[depend]]
+provision = "P020a"
+var = "SANCT.laos"
+note = "Group 559's security and anti-aircraft forces set how deep a night insertion can go before it is found"
+
+[[depend]]
+provision = "P020a"
+var = "LOG.distribution"
+note = "JP-8, spares and munitions for 192 helicopters at four forward bases move on the interdicted road net and by coastal shipping"
+
+[[depend]]
+provision = "P020a"
+var = "LOG.ports"
+note = "the regiment's fuel and spares arrive through the five ports"
+
+[[depend]]
+provision = "P020a"
+var = "US.political_tolerance"
+note = "cross-border and northern missions are decided in Washington; the regiment flies within what Washington grants"
+
+[[depend]]
+provision = "P020a"
+var = "POP.night_control"
+note = "night landing zones near hamlets the Front holds after dark are watched; the regiment's raids into contested hamlets are only as quiet as the hamlet"
