@@ -1,0 +1,193 @@
+# Manifest for memorandum 022. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "022"
+title = "Every RF-101 and RF-4 removed from the war, and twenty-four unarmed F-35A with Terma multi-mission pods for ISR and long-range photography given to the USAF in their place"
+received = "2026-12-01"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["003", "013", "018", "019", "021"]
+
+[deviation]
+part1 = "P022a is a removal, not an injection. By the user's grant of 1 December 2026 every RF-101 Voodoo and every RF-4 Phantom II is erased from existence, which takes the USAF's RF-101C and RF-4C and the Marine Corps' RF-4B out of the war from 1 January 1964; the RA-5C stays by the user's later ruling. The procedures cover adding forces, not removing historical ones, so P022a's sixteen fields are read as what the war loses: D1 what is removed, from whom and in what numbers; D2 the spaces released; D3 the payload that leaves with it; D4 the eyes that leave; D9 what the RVNAF loses; D13 the margin by which the replacement covers it; D14 what the removal does not take away; D15 what the removal gives back to the enemy; D16 the honest verdict on the loss."
+part2 = "none"
+part3 = "none"
+
+# ------------------------------------------------------------------ provisions
+[[provision]]
+id = "P022a"
+designation = "Removal from the war of every McDonnell RF-101 Voodoo (the USAF's RF-101C and RF-101A) and every McDonnell Douglas RF-4 Phantom II (the USAF's RF-4C and the Marine Corps' RF-4B), erased from existence from 1 January 1964 [U]; the Navy's RA-5C Vigilante and RF-8 Crusader stay [U: the user's ruling of 1 December 2026, 'hold off on removing the RA-5']"
+category = "isr"
+quantity = "every RF-101 and RF-4 [U]: about 80–95 USAF and Marine reconnaissance jets of the two types in the theatre at the 1967–68 peak, 16 RF-101Cs at Tan Son Nhut in August 1964 [S6], and about 126 lost in the war by history's count, 83 USAF RF-4 and 39 RF-101 [S8] and 4 Marine RF-4 (studies/air-war) [H]"
+ceiling_spaces = "about −2,300 to −2,700 at the 1967–68 peak [E: about six USAF reconnaissance squadrons of 18–20 aircraft at about 300–350 aircrew, maintainers and squadron support each, and the Marines' RF-4B section of VMCJ-1; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "RF-101C in Southeast Asia from October 1961 (Pipe Stem) and November 1961 (Able Mable) [S6]; RF-4C first flight 18 May 1964 and in Southeast Asia from October 1965 [S7]; both removed from 1 January 1964 [U]"
+systems = ["FIND", "STRIKE", "INTERDICT"]
+status = "active"
+
+[[provision]]
+id = "P022b"
+designation = "Lockheed Martin F-35A Lightning II, USAF, 2026 production configuration, flown as an unarmed reconnaissance aircraft: Pratt & Whitney F135-PW-100 engine, Northrop Grumman AN/APG-81 AESA radar with synthetic-aperture mapping and moving-target modes, Lockheed Martin AN/AAQ-40 Electro-Optical Targeting System, Northrop Grumman AN/AAQ-37 Distributed Aperture System, BAE Systems AN/ASQ-239 electronic-warfare and electronic-support suite, Multifunction Advanced Data Link and Link 16; internal bays empty and the GAU-22/A cannon unloaded; two AIM-9X Block II Sidewinders on the outboard wing pylons as the only weapons [U]; one Terma F-35 Multi-Mission Pod on the centreline station, configured for intelligence, surveillance, reconnaissance and long-range oblique photography with a dual-band long-range camera of the DB-110 class, its recorder and a line-of-sight imagery datalink [U: the user's ruling of 1 December 2026; integration on the F-35A stipulated]"
+category = "isr"
+quantity = "24 aircraft [U: the user's ruling of 1 December 2026, reduced from 32]; about 28–32 Terma pods with the force [E: one per aircraft and a float of four to eight]; losses not replaced [E: reading of the grant as a fixed force, D1]"
+ceiling_spaces = "~480–560 [E: one reconnaissance squadron of 24 at about 1.25 pilots an aircraft, about 12–14 maintainers an aircraft including the low-observable and pod specialists, a contractor field team, and an imagery and signals exploitation cell of about 90–110 in shifts; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "F-35A initial operational capability with the USAF on 2 August 2016 [S2]; Terma F-35 Multi-Mission Pod unveiled at Farnborough in July 2022 and still in development in 2026, derived from the certified centreline gun pod of the F-35B and F-35C [S3] [S4]"
+systems = ["FIND", "STRIKE", "INTERDICT"]
+status = "active"
+
+# ------------------------------------------------------------------ P022a pushes (the removal alone, other things equal)
+[[push]]
+provision = "P022a"
+var = "AIR.losses"
+dlow = -48
+dhigh = -40
+at = "P2"
+conf = "low"
+note = "40–48 fewer US aircraft lost over the North and Laos in 1965–67 with the removal alone: history's RF-101Cs and RF-4Cs flew the most exposed profile in the air war, low and straight over defended targets before and after the strikes, and lost 65 of their 109 combat losses over the North; most of those fell in 1965–67; some of the photography they took is now not taken at all, so a part of the saving is a gap rather than a gain"
+
+[[push]]
+provision = "P022a"
+var = "AIR.north_effect"
+dlow = -0.5
+dhigh = -0.3
+at = "P3"
+conf = "low"
+note = "0.3–0.5 points less of the North's 1964 power and bulk-fuel capacity out of action by 1968 with the removal alone: the low-level post-strike photography under the cloud is gone, and a share of restrikes is flown against targets already destroyed or skipped against targets still standing; the U-2S's radar and camera passes cover most of it, and the North's measurable economy was wrecked in March 1965 (studies/air-war), so the loss is small"
+
+[[push]]
+provision = "P022a"
+var = "FIND.main_force"
+dlow = -0.8
+dhigh = -0.5
+at = "P2"
+conf = "low"
+note = "0.5–0.8 points fewer of main-force contacts begun on units already located by 1967: the Voodoos' and Phantoms' camera and infrared-line-scan passes over the South's base areas, landing zones and border trails found camps and fresh digging at the canopy's edges; none of it saw under the canopy, and the Global Hawks, Reapers and Gray Eagles carry most of the job"
+
+[[push]]
+provision = "P022a"
+var = "US.personnel_demand"
+dlow = -2.7
+dhigh = -2.3
+at = "P3"
+conf = "medium"
+note = "2,300–2,700 fewer US personnel in Vietnam and Thailand at the 1968 peak: the RF-101C and RF-4C squadrons at Tan Son Nhut and Udorn and the Marines' RF-4B section, with their crews, maintainers and squadron support; the film-processing technical squadrons stay for the remaining photography"
+
+[[push]]
+provision = "P022a"
+var = "STRIKE.responsiveness"
+plow = 4
+phigh = 6
+at = "P2"
+conf = "low"
+note = "fixed targets in the North and Laos are struck 4–6% later by 1967 with the removal alone: pre-strike target photography and the weather and damage passes that cleared a restrike wait for a U-2S line or a Navy photo aircraft"
+
+[[push]]
+provision = "P022a"
+var = "TRAIL.tonnage_arriving"
+plow = 0.3
+phigh = 0.5
+at = "P2"
+conf = "low"
+note = "tonnage arriving 0.3–0.5% of history's higher in 1966–67 with the removal alone: the day photography of the panhandle's fords, parks and new cut-offs that targeted the day strikes is thinner; the Global Hawk orbit and the Reapers carry the night, where most of the killing was"
+
+# ------------------------------------------------------------------ P022b pushes (24 F-35A, other things equal)
+[[push]]
+provision = "P022b"
+var = "AIR.losses"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "2–3 US aircraft lost over the North and Laos in 1965–67 on the F-35A's own account: a low-observable aircraft at 25,000–35,000 feet with its radar and long-range camera looking in from outside the guns is very hard for the SA-2 and the MiG-21 to reach, but the pod and the Sidewinders raise its signature and an engine failure or a lucky 85mm burst over the panhandle still costs an airframe; low confidence, it could be none or double"
+
+[[push]]
+provision = "P022b"
+var = "AIR.north_effect"
+dlow = 0.6
+dhigh = 0.8
+at = "P3"
+conf = "low"
+note = "0.6–0.8 points more of the North's 1964 power and bulk-fuel capacity out of action by 1968: same-day synthetic-aperture-radar and long-range photographic damage assessment of every major target, through the northeast monsoon's cloud, lets the restrike go to what still stands; each F-35A pass maps a target complex the RF-4C photographed one run at a time; small, because after March 1965 the North owned little that a restrike could still find (studies/air-war)"
+
+[[push]]
+provision = "P022b"
+var = "STRIKE.responsiveness"
+plow = -12
+phigh = -9
+at = "P2"
+conf = "low"
+note = "fixed and relocatable targets in the North and the panhandle are struck 9–12% sooner after they are found by 1967: the F-35A's electronic-support suite fixes SA-2 and gun-laying radars to a few hundred metres and its radar maps the site the same hour, and the coordinates go to the strike force by Link 16 instead of after film processing"
+
+[[push]]
+provision = "P022b"
+var = "FIND.main_force"
+dlow = 0.5
+dhigh = 0.8
+at = "P2"
+conf = "low"
+note = "0.5–0.8 points more of main-force contacts begun on units already located by 1967: the radar's moving-target and mapping modes and the long-range camera find vehicle parks, bridges, river crossings and fresh clearings on the border; nothing under the canopy is seen, and the VC infrastructure is not touched"
+
+[[push]]
+provision = "P022b"
+var = "TRAIL.tonnage_arriving"
+plow = -0.8
+phigh = -0.5
+at = "P2"
+conf = "low"
+note = "tonnage arriving 0.5–0.8% of history's lower in 1966–67: same-day radar maps and long-range photographs of new fords, bypasses and truck parks inside the Trail segments of memorandum 021 give the day strikes fresh aim points; Group 559's redundancy takes most of it back within a season"
+
+[[push]]
+provision = "P022b"
+var = "AIR.north_defences"
+dlow = -0.15
+dhigh = -0.1
+at = "P3"
+conf = "low"
+note = "100–150 fewer air-defence guns in the North at the end of 1968: the F-35A's electronic-support and radar picture of the gun-laying and SA-2 radars feeds strikes on the sites the North moves every few days, and a share of its guns are destroyed before they fire; SA-2 battalions named in Part 2"
+
+[[push]]
+provision = "P022b"
+var = "US.personnel_demand"
+dlow = 0.48
+dhigh = 0.56
+at = "P3"
+conf = "medium"
+note = "480–560 more US personnel in the theatre: one F-35A reconnaissance squadron with its maintainers, contractor team and exploitation cell (D2)"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P022a"
+var = "AIR.north_defences"
+note = "history's RF-101 and RF-4 losses were set by the North's guns and SA-2s; their absence is worth what those defences would have taken"
+
+[[depend]]
+provision = "P022b"
+var = "AIR.north_defences"
+note = "the F-35A's survival over the North depends on the SA-2, the MiG-21 and the guns it must look past"
+
+[[depend]]
+provision = "P022b"
+var = "TRAIL.capacity"
+note = "the panhandle's fords, parks and bridges are what the long-range camera and the radar map by day and night"
+
+[[depend]]
+provision = "P022b"
+var = "SANCT.laos"
+note = "imagery of the panhandle matters as far as the Trail segments of memorandum 021 let it be struck"
+
+[[depend]]
+provision = "P022b"
+var = "SANCT.cambodia"
+note = "imagery of the Cambodian base areas matters as far as the strike authority of memorandum 021 lets it be used"
+
+[[depend]]
+provision = "P022b"
+var = "LOG.ports"
+note = "F135 engines, low-observable materials and pod spares arrive by air and sea through the theatre's ports and Clark"
+
+[[depend]]
+provision = "P022b"
+var = "VNAF.capability"
+note = "nothing of the F-35A passes to the VNAF; its absence after 1973 is measured against the VNAF's own reconnaissance"
