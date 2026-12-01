@@ -486,3 +486,16 @@ Memorandum 019 changed the air war in the South more than any memorandum since 0
 
 *Chapter values Memo 019 moved on this study's variables: P2 ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -3 to -2 against history (low); P2 ARVN.self_sufficiency.fire_support -2 to -1 against history (low) → 0 to +1 against history (low); P4 ARVN.effectiveness.fire_coordination -10 to -7 against history (low) → -11 to -9 against history (low); P4 ARVN.self_sufficiency.fire_support +1.5 to +3 against history (low) → +4 to +5.5 against history (low); P5 ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -7 to -5 against history (low); P5 ARVN.self_sufficiency.fire_support -5 to -3 against history (low) → -2.5 to -1 against history (low); P6 ARVN.effectiveness.fire_coordination unjudged → -6 to -4 against history (low); P6 ARVN.self_sufficiency.fire_support +7 to +10 against history (low) → +8.5 to +11 against history (low); P6 snapshot ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -7 to -5 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +5 to +10 against history (low) → +7.5 to +9.5 against history (low).*
 <!-- /since -->
+
+### Memo 020 — 160th Special Operations Aviation Regiment (Airborne), 2026 configuration: 72 MH-47G, 72 MH-60M (16 of them DAP), 24 MH-6M and 24 AH-6M · 2026-12-01
+<!-- since 020 -->
+Memorandum 020 added the 160th Special Operations Aviation Regiment to the air war from January 1964 to December 1971. Its effects in the study's area:
+- **Rescue.** From 1966 American airmen down over Laos and the North below the Red River delta were recovered at night by Operation NIGHT HOIST. A Reaper held the survivor and the regiment's helicopters lifted him out in the dark, with the mixed Sandy at dawn only if the night failed. About 25–40 airmen were kept out of captivity over 1965–70 (EV020-3, EV020-4, EVR05-5).
+- **Losses.** The regiment lost four aircraft over Laos and the North in 1966–67 and one MH-60M over Route 9 on 20 March 1971 (EV000-71), and the enemy learned to wait at the clearing for the helicopter.
+- **Helicopter hours.** Its 3,500–4,200 hours a month in 1967 were special operations at night. They do not give back the divisions' lift that memorandum 019's removal took.
+- **Strike responsiveness.** Its push is for a team or raid in contact at night, a narrow target type, and does not move the study's median for the South.
+- **The Trail.** The panhandle watch's extra team-nights took half a point to a point off the tonnage arriving, inside the chapter's width (EVR05-5) [M020·S3] [M020·S4].
+- value · AIR.losses · P2 · Δ-104..-86 · low · the study's figure less 3–5: the regiment's helicopters lost over Laos and the North on night insertions and pickups in 1965–67 (EV020-3)
+- value · AIR.losses · P4 · Δ-5..-3 · low · the study's figure and two or three of the regiment's helicopters lost over Laos in 1969–71, one of them over Route 9 on 20 March 1971 (EV000-71)
+- value · LOG.helicopter_hours · P2 · Δ-5..-3.3 · low · thousands of helicopter hours a month in 1967: memorandum 019's loss of 7–9 thousand from the divisions' lift, less the regiment's 3,500–4,200 hours of special operations at night, which do not return to the divisions (F020-9)
+<!-- /since -->

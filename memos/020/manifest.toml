@@ -4,9 +4,9 @@
 memo = "020"
 title = "160th Special Operations Aviation Regiment (Airborne), 2026 configuration: 72 MH-47G, 72 MH-60M (16 of them DAP), 24 MH-6M and 24 AH-6M"
 received = "2026-12-01"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3", "P4"]
 links = ["014", "015", "017", "018"]
 
 [deviation]

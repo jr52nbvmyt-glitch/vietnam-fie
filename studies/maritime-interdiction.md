@@ -188,3 +188,8 @@ Memorandum 018 changes the maritime and Cambodian routes little, and the reason 
 <!-- since 019 -->
 Memorandum 019 changed nothing at sea and almost nothing in the study's headline variable. The removal gave Group 559 back about 1.5–2% of history's tonnage in daytime road work on the panhandle in 1966–67, and the Thailand A-29Cs took back about 1.2–1.5% at the fords, a net within the chapters' range for Phase II, which this memorandum did not move (F019-7). The Black Ponies' OV-10s over the Delta's rivers in 1969–72 do not exist, and the Seawolves' helicopters and the VNAF's A-29Cs from Binh Thuy did their work on the crossings (EV019-3). Nothing reached the sea route, Sihanoukville or the coastal surveillance. The study's re-run, advised by the status check, is not affected by this entry.
 <!-- /since -->
+
+### Memo 020 — 160th Special Operations Aviation Regiment (Airborne), 2026 configuration: 72 MH-47G, 72 MH-60M (16 of them DAP), 24 MH-6M and 24 AH-6M · 2026-12-01
+<!-- since 020 -->
+Memorandum 020 changed nothing at sea. The regiment's teams took half a point to a point off the tonnage arriving by the panhandle in 1966–67, inside the chapter's range (EVR05-5). It flew teams into the Cambodian base areas from September 1967 on foot reconnaissance's terms, which leaves the sanctuary's value where the study puts it, in the ground bar (POS003-2). Group 559 moved two security companies toward the southern base areas in 1966 to guard the road it was building to meet the Sihanoukville route (§4.P2). Nothing reached Sihanoukville, the trawler route or the coastal surveillance.
+<!-- /since -->

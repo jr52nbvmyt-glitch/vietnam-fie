@@ -12,10 +12,11 @@
 | EV009-1 | P1 | 1 Jan 1964 – 31 Jul 1965 | The ten-week cycle and the course number | The Quang Trung Training Center at Hoc Mon, Gia Dinh Province; the national and division training centres; the RF/PF training centres of the provinces; the Muster Service and the Commission, Saigon | CANCELLED | 009,R05 |
 | EV010-1 | P1 | 1 Jan 1964 – 31 Jul 1965 | The academy at Dong De and the gate | The National NCO Academy at Dong De, Nha Trang, Khanh Hoa Province; the division NCO schools; the RF/PF training centres; the Joint General Staff, Saigon | CANCELLED | 010,R05 |
 | EV012-1 | P1 | 1 Jan – 31 Mar 1964 | The combined command stands up, and Khanh's coup tests it | Saigon; the Joint General Staff compound and the MACV headquarters at Tan Son Nhut; the four corps headquarters at Da Nang, Pleiku, Bien Hoa and Can Tho | CANCELLED | 012,R05 |
+| EV020-1 | P1 | 1 Jan 1964 – 31 Jul 1965 | The Night Stalkers' first year | Tan Son Nhut, Bien Hoa, Nha Trang, Da Nang and Pleiku air bases; Qui Nhon airfield; Can Tho; Kontum and Khe Sanh; the Do Xa base area, Quang Ngai Province; Cao Lanh and the Plain of Reeds, Kien Phong Province | NEW | 020 |
 | EV003-1 | P1 | 6 Jan 1964 – 30 Jun 1965 | Operation TIDE TABLE | The II Corps coast from Qui Nhon to Cam Ranh Bay and the Ca Mau coast; Haiphong and the Gulf of Tonkin; Phnom Penh and Sihanoukville (Kompong Som), Cambodia | NEW | 003,CP01,R05 |
 | EV004-1 | P1 | 6 Jan – 30 Jun 1964 | Operation IRON GATE | Saigon port and Tan Son Nhut; the Quang Trung Training Center at Hoc Mon, Gia Dinh Province; the division training centres and the province RF/PF training camps of IV and III Corps, then countrywide | NEW | 016 |
 | EV018-1 | P1 | 6 Jan 1964 – 31 Jul 1965 | The first orbits | Da Nang, Pleiku, Nha Trang, Bien Hoa and Binh Thuy air bases; the MACV mission control at Tan Son Nhut; Can Duoc and the Rach Cat, Long An Province; the canals of Phong Dinh; the Laotian panhandle | NEW | 018 |
-| EV015-1 | P1 | 8 Jan – 16 Dec 1964 | The gunship wing's first year | Bien Hoa, Nha Trang, Da Nang and Qui Nhon air bases; the posts of Long An, Dinh Tuong, Kien Hoa and Vinh Long; Tam Quan and Hoai Nhon, Binh Dinh Province | NEW | 015,R05 |
+| EV015-1 | P1 | 8 Jan – 16 Dec 1964 | The gunship wing's first year | Bien Hoa, Nha Trang, Da Nang and Qui Nhon air bases; the posts of Long An, Dinh Tuong, Kien Hoa and Vinh Long; Tam Quan and Hoai Nhon, Binh Dinh Province | NEW | 015,R05,020 |
 | EV000-1 | P1 | 30 Jan 1964 | Khanh's coup | Saigon | HIST-ALT | 000,001,002,CP01,007,R05 |
 | EV002-2 | P1 | 1 Mar 1964 – 31 Jul 1965 | The first posts and the Front's answer | The Delta along the Bassac and the Mekong, the provinces around Saigon, and the coastal Centre from Quang Nam to Binh Dinh | NEW | 016,CP05 |
 | EV005-1 | P1 | 3 Mar 1964 – 30 Jun 1965 | The coordinate cell and the first folders | Tan Son Nhut air base, Saigon; Andersen Air Force Base, Guam; the Laotian panhandle and North Vietnam below the 20th parallel | CANCELLED | 005,R05 |
@@ -57,6 +58,7 @@
 | EV000-14 | P1 | 30 Mar 1965 | The bombing of the US embassy | Saigon | CANCELLED | 000,CP01 |
 | EV000-15 | P1 | 3 Apr – 27 Jul 1965 | The Thanh Hoa Bridge and the northern air defences | Thanh Hoa (Ham Rong), Thanh Hoa Province, and the Hanoi region | CANCELLED | 000,003,005,CP02 |
 | EV001-5 | P1 | 6 Apr – 11 May 1965 | The Vinh Long suspension | Vinh Long Province | CANCELLED | 001,CP01,R05 |
+| EV020-2 | P1 | 20–23 Apr 1965 | The An Lao hunt | The An Lao valley and the ridges west of Bong Son, Binh Dinh Province; Qui Nhon airfield | NEW | 020 |
 | EV000-16 | P1 | 10–12 May 1965 | The battle of Song Be | Song Be (Phuoc Long province capital) and Phuoc Binh, Phuoc Long Province | CANCELLED | 000,CP01 |
 | EV000-17 | P1 | 28–31 May 1965 | The battle of Ba Gia | Ba Gia, Son Tinh District, Quang Ngai Province | HIST-ALT | 018 |
 | EV000-18 | P1 | 9–13 Jun 1965 | The battle of Dong Xoai | Dong Xoai district town and CIDG camp, Phuoc Long Province | HIST-ALT | 018 |
@@ -80,12 +82,13 @@
 | EV002-4 | P2 | 15 Nov 1965 – 30 Apr 1966 | Operation NIGHT LANTERN | Can Giuoc and Can Duoc Districts, Long An Province | CANCELLED | 002,006,015,R05 |
 | EV012-5 | P2 | 15 Nov 1965 – 2 Apr 1966 | The II Corps list and its abandonment | Tuy An and Song Cau Districts, Phu Yen Province; Phu My and Phu Cat Districts, Binh Dinh Province; Qui Nhon | NEW | 012,R05,CP05 |
 | EV018-2 | P2 | 15 Nov 1965 – 20 Oct 1966 | The stare: the Reapers over the addresses of the held belt | Cu Chi and Trang Bang Districts, Hau Nghia Province; Hoc Mon, Gia Dinh Province; Can Giuoc, Long An Province; Tan Thong Hoi village, Cu Chi District; the mission control at Tan Son Nhut | NEW | 018 |
-| EVR05-5 | P2 | 6 Dec 1965 – 31 Dec 1967 | The panhandle watch: STEADY COUNT, NIGHT LEDGER and the road teams | The Laotian panhandle from the Mu Gia and Ban Karai passes to Tchepone and the Ban Laboy ford; Ubon, Thailand; the exploitation cell at Tan Son Nhut | NEW | R05,CP05 |
+| EVR05-5 | P2 | 6 Dec 1965 – 31 Dec 1967 | The panhandle watch: STEADY COUNT, NIGHT LEDGER and the road teams | The Laotian panhandle from the Mu Gia and Ban Karai passes to Tchepone and the Ban Laboy ford; Ubon, Thailand; the exploitation cell at Tan Son Nhut | NEW | R05,CP05,020 |
 | EV003-3 | P2 | 6 Dec 1965 – 30 Apr 1966 | Operation STEADY COUNT | Mu Gia and Ban Karai passes; Routes 23, 911 and 912 south to Tchepone; the Laotian panhandle | CANCELLED | 003,015,CP04,R05 |
 | EV015-3 | P2 | 6 Dec 1965 – 30 Apr 1967 | Operation NIGHT LEDGER: the gunships on the panhandle's tracks | The Laotian panhandle from the Mu Gia pass to Tchepone and the Ban Laboy ford; Ubon Royal Thai Air Force Base; the exploitation cell at Tan Son Nhut | CANCELLED | 015,R05 |
 | EV018-3 | P2 | 6 Dec 1965 – 30 Apr 1967 | Operation PATIENT EYE: the Reaper lines over the panhandle | The Laotian panhandle from the Mu Gia and Ban Karai passes to the Xe Bang Fai crossings, Tchepone and the Ban Laboy ford; Da Nang and Pleiku air bases; the mission control at Tan Son Nhut; the embassy at Vientiane | NEW | 018 |
 | EVCP02-4 | P2 | 24 Dec 1965 – Dec 1967 | The air war over the North, 1966–67: no pause, no fuel, the buffer's edge, Bolo and Muscle Shoals | Hanoi and Haiphong; the northeast railway and the frontier at Pingxiang; the DMZ and the Laotian panhandle; Nakhon Phanom, Thailand; Washington | HIST-ALT | CP02,013,R05,CP05 |
 | EV013-4 | P2 | 24 Dec 1965 – 31 Jan 1966 | Christmas without a pause | Hanoi and the panhandle of North Vietnam; Washington; Warsaw, Rangoon and Moscow | CANCELLED | 013,R05 |
+| EV020-3 | P2 | 1 Jan 1966 – 31 Dec 1967 | Operation NIGHT HOIST: the night pickups from Nakhon Phanom | Nakhon Phanom, Thailand; Da Nang air base; the Laotian panhandle from the Mu Gia pass to the Ban Laboy ford; Route Package 1, North Vietnam | NEW | 020 |
 | EV018-4 | P2 | 3 Jan 1966 – 31 Dec 1967 | The partnered platoons and the first Vietnamese company | Binh Thuy air base, Phong Dinh Province; the American companies at Da Nang, Pleiku, Nha Trang and Bien Hoa; the in-theater school at Bien Hoa; Fort Huachuca, Arizona | NEW | 018 |
 | EV016-2 | P2 | 8 Jan 1966 – 31 Dec 1967 | The tunnel teams of Cu Chi and the Ho Bo woods | Cu Chi District, Hau Nghia Province; the Ho Bo and Boi Loi woods, the Filhol rubber and the Iron Triangle, Binh Duong Province | CANCELLED | 016,CP05 |
 | EVCP05-2 | P2 | 8 Jan 1966 – 15 Aug 1967 | The light in the dark: the tunnels of Cu Chi and the night check at Tan Thoi Nhi | Cu Chi District, Hau Nghia Province; the Ho Bo and Boi Loi woods and the Iron Triangle, Binh Duong Province; Tan Thoi Nhi village and the Hoc Mon district station, Gia Dinh Province | NEW | CP05 |
@@ -113,7 +116,7 @@
 | EV006-3 | P2 | 8–31 Aug 1966 | The relief at Dien Ban | Dien Ban and Dai Loc Districts, Quang Nam Province, south of Da Nang between Route 1 and the Song Thu Bon | NEW | 006,R05,CP05 |
 | EV000-29 | P2 | 18 Aug 1966 | The battle of Long Tan | Long Tan rubber plantation near Nui Dat, Phuoc Tuy Province | CANCELLED | 000,CP01 |
 | EV000-30 | P2 | 14 Sep – 25 Nov 1966 | Operation Attleboro | War Zone C, northwest of Dau Tieng, Tay Ninh and Binh Duong Provinces | CANCELLED | 000,CP01 |
-| EV015-4 | P2 | 15 Oct 1966 – 31 Dec 1967 | The monsoon nights of Binh Dinh and the first Vietnamese gunships | Hoai Nhon, Phu My and Tam Quan Districts, Binh Dinh Province; Bien Hoa air base and the Air Training Centre at Nha Trang; Duc Hue District, Hau Nghia Province | NEW | 015,R05,CP05,019 |
+| EV015-4 | P2 | 15 Oct 1966 – 31 Dec 1967 | The monsoon nights of Binh Dinh and the first Vietnamese gunships | Hoai Nhon, Phu My and Tam Quan Districts, Binh Dinh Province; Bien Hoa air base and the Air Training Centre at Nha Trang; Duc Hue District, Hau Nghia Province | NEW | 015,R05,CP05,019,020 |
 | EV010-3 | P2 | 14–19 Nov 1966 | Operation STEADY HAND | Cai Be District, Dinh Tuong Province, between Route 4 and the Plain of Reeds; the hamlets of Hau My village | NEW | 010,R05 |
 | EV018-5 | P2 | 1 Dec 1966 – 28 Feb 1967 | The harvest collection of Military Region 2 | Cai Be, Cai Lay and Giao Duc Districts, Dinh Tuong Province; the canals into the Plain of Reeds; Mo Cay and Giong Trom Districts, Kien Hoa Province | NEW | 018 |
 | EV015-5 | P2 | 1 Jan – 31 Dec 1967 | The Spooky IIs and the 817th's first night | Bien Hoa air base and the Air Training Centre at Nha Trang; Hurlburt Field, Florida; Duc Hue District, Hau Nghia Province | CANCELLED | 015,R05 |
@@ -140,7 +143,7 @@
 | EV019-3 | P2 | 24 Sep – 31 Dec 1967 | Operation CLEAR WATER: the first Vietnamese chain on the Xa No canal | The Xa No canal between Phung Hiep and Vi Thanh, Phong Dinh and Chuong Thien Provinces; Binh Thuy air base | NEW | 019 |
 | EV000-40 | P2 | 3–23 Nov 1967 | The battle of Dak To | Dak To and Hills 1338, 724 and 875, Kontum Province | CANCELLED | 000,CP02 |
 | EV000-41 | P3 | 21 Jan – 15 Apr 1968 | The siege of Khe Sanh | Khe Sanh Combat Base, Lang Vei and the surrounding hills, Quang Tri Province; Route 9 in Laos to Ban Houei Sane | HIST-ALT | 018 |
-| EV014-6 | P3 | 29 Jan – 8 Mar 1968 | Delta at Tet: the command posts in Saigon and the files at Hue | Saigon (Districts 5, 6 and 8, the Phu Tho racetrack, Gia Dinh); Hue | NEW | 014 |
+| EV014-6 | P3 | 29 Jan – 8 Mar 1968 | Delta at Tet: the command posts in Saigon and the files at Hue | Saigon (Districts 5, 6 and 8, the Phu Tho racetrack, Gia Dinh); Hue | NEW | 014,020 |
 | EV000-42 | P3 | 30–31 Jan 1968 | The Tet Offensive: the first wave | Saigon, Hue and the provincial and district capitals of South Vietnam | HIST-ALT | 018 |
 | EV010-4 | P3 | 30 Jan – 2 Feb 1968 | The posts of Cai Lay at Tet | Cai Lay and Cai Be Districts, Dinh Tuong Province; the post at Ap My Loi, My Phuoc Tay; the posts along the canal and Route 4 east to My Tho | NEW | 018 |
 | EV012-8 | P3 | 30 Jan – 4 Feb 1968 | Tet without guides in Hoc Mon | Hoc Mon and Go Vap Districts, Gia Dinh Province; the approaches to Tan Son Nhut from Ba Queo and Vinh Loc | NEW | 012 |
@@ -157,13 +160,14 @@
 | EV000-49 | P3 | 5 May – 15 Jun 1968 | The May offensive in Saigon | Saigon and its outskirts, and towns throughout the South | CANCELLED | 000,CP03 |
 | EV000-50 | P3 | 10–12 May 1968 | The evacuation of Kham Duc | Kham Duc Special Forces camp and Ngok Tavak, Quang Tin Province | CANCELLED | 000,CP03 |
 | EV000-51 | P3 | 10 Jun – 11 Jul 1968 | Abrams takes command; mobilization in the South; Khe Sanh abandoned | Saigon and Quang Tri Province | HIST-ALT | 000,004,005,007,009,010,CP03 |
-| EV014-10 | P3 | 18 June 1968 | The ambush at Thanh Phu | Thanh Phu District, Kien Hoa Province | NEW | 014 |
+| EV014-10 | P3 | 18 June 1968 | The ambush at Thanh Phu | Thanh Phu District, Kien Hoa Province | NEW | 014,020 |
 | EV000-52 | P3 | 17 Aug – 23 Sep 1968 | The third offensive | Provincial towns and bases, especially in III Corps and the Central Highlands | HIST-ALT | 000,001,007 |
 | EV009-4 | P3 | 17 Aug – 31 Oct 1968 | The self-defence hamlets | Duc Hue and Trang Bang Districts, Hau Nghia Province; Can Duoc and Rach Kien, Long An Province; Cai Be and Cai Lay Districts, Dinh Tuong Province | NEW | 009,010 |
 | EV000-53 | P3 | 31 Oct – 13 Nov 1968 | The bombing halt, the talks and the American election | Washington, Paris and Saigon | HIST-ALT | 000,013 |
 | EV000-54 | P3 | 1 Nov 1968 – Jan 1969 | The Accelerated Pacification Campaign and Phoenix | The countryside of South Vietnam | HIST-ALT | 000,001,002,006 |
 | EV003-5 | P3 | 1 Nov – 31 Dec 1968 | The halt measured | The coastal road and railway from Thanh Hoa to Vinh and Dong Hoi, Route 15 to the Mu Gia pass, and the ferries at Quang Khe, North Vietnam | NEW | 003 |
 | EV000-55 | P3 | 15 Nov 1968 | Commando Hunt begins | The Laotian panhandle | HIST-ALT | 000,003,005,CP04 |
+| EV020-4 | P3 | 26–27 Nov 1968 | The pickup on Route 912 | Route 912 below the Ban Karai pass, the Laotian panhandle; Nakhon Phanom, Thailand | NEW | 020 |
 | EV010-5 | P4 | 1 Jan 1969 – 31 Dec 1971 | The sergeants of the drawdown | US Army and Marine Corps units in I, II and III Corps, especially the 23rd (Americal) Infantry Division at Chu Lai and LZ Baldy, Quang Tin and Quang Nam Provinces; the NCO academies in the United States | NEW | 010,011 |
 | EV014-7 | P4 | 1 Jan 1969 – 30 Jun 1970 | The Cambodian folders | Base Areas 350, 351, 352, 353, 609 and 740, the Fishhook and the Parrot's Beak; Memot and Snoul, Kampong Cham Province; Kratie | NEW | 014,017 |
 | EV018-7 | P4 | 1 Jan 1969 – 31 Dec 1971 | The companies change hands | Binh Thuy, Nha Trang, Pleiku, Bien Hoa and Da Nang air bases; the Joint General Staff compound at Tan Son Nhut; the Presidential Palace, Saigon | NEW | 018 |
@@ -188,10 +192,10 @@
 | EV019-4 | P4 | 1 Jul 1970 – 31 Dec 1971 | The partnered flights end at Binh Thuy | Binh Thuy air base, Phong Dinh Province; the Trem Trem canal and the U Minh forest's edge, An Xuyen and Chuong Thien Provinces; Bien Hoa, Pleiku and Da Nang air bases | NEW | 019 |
 | EV000-68 | P4 | 10 Oct 1970 – Dec 1971 | Commando Hunt and the growth of the Trail | The Laotian panhandle and northeastern Cambodia | HIST-ALT | 000,003,005,015,CP05 |
 | EV010-6 | P4 | 1 Nov 1970 – 30 Jun 1971 | The National Day decree and the gate | The Presidential Palace and the Joint General Staff, Saigon; the National NCO Academy at Dong De, Nha Trang; the corps and division headquarters | NEW | 010,CP04 |
-| EV000-69 | P4 | 21 Nov 1970 | The Son Tay raid | Son Tay prison camp, about 37 km west of Hanoi | CANCELLED | 014 |
+| EV000-69 | P4 | 21 Nov 1970 | The Son Tay raid | Son Tay prison camp, about 37 km west of Hanoi | CANCELLED | 014,020 |
 | EV000-70 | P4 | 29 Dec 1970 | The Cooper–Church amendment | Washington | HIST | 000 |
-| EV014-11 | P4 | 29 Dec 1970 – 31 Dec 1971 | Cooper–Church takes the teams out | The Laotian panhandle; the Cambodian base areas; Tan Son Nhut | NEW | 014 |
-| EV000-71 | P4 | 8 Feb – 25 Mar 1971 | Lam Son 719 | Route 9 from Khe Sanh to Tchepone, the Laotian panhandle (Base Areas 604 and 611) | HIST-ALT | 018,019 |
+| EV014-11 | P4 | 29 Dec 1970 – 31 Dec 1971 | Cooper–Church takes the teams out | The Laotian panhandle; the Cambodian base areas; Tan Son Nhut | NEW | 014,020 |
+| EV000-71 | P4 | 8 Feb – 25 Mar 1971 | Lam Son 719 | Route 9 from Khe Sanh to Tchepone, the Laotian panhandle (Base Areas 604 and 611) | HIST-ALT | 018,019,020 |
 | EV000-72 | P4 | 29 Mar – 30 Jun 1971 | The war on trial at home | Washington and New York | HIST-ALT | 000,002,006,011 |
 | EV001-8 | P4 | 14 May – 9 Jul 1971 | The Commission placed under the Inspectorate | Saigon | NEW | 001,CP04 |
 | EV000-73 | P4 | Oct 1971 | Thieu's unopposed re-election | Republic of Vietnam | HIST | 000,001,007 |
