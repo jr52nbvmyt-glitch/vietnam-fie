@@ -248,6 +248,7 @@
 - P015a (memo 015) depends — how many trucks a night move, and how much slack the Trail has, decides whether trucks killed become tons denied
 - P018b (memo 018) depends — the Trail's spare capacity and repair tempo decide how much of what the aircraft kills reaches the tonnage
 - P021c (memo 021) depends — the Trail's spare capacity decides how much of the killed traffic is simply replaced
+- P022b (memo 022) depends — the panhandle's fords, parks and bridges are what the long-range camera and the radar map by day and night
 
 ## TRAIL.tonnage_arriving — Tonnage arriving in the South
 *Higher means more tonnage reaching RVN and the border base areas.*
@@ -263,6 +264,8 @@
 - P020a (memo 020) pushes -1% to -0.5% of history's figure by the end of P2 (low) — 0.5–1% less tonnage arriving by 1967, revised down from Part 1's 1–3% against the air-war study: the regiment puts more road-watch teams on the ground and brings more of them back, inside the width Delta's cueing already holds (EVR05-5), and the Trail's redundancy absorbs the rest (POS005-4)
 - P021b (memo 021) pushes -4% to -2% of history's figure by the end of P2 (low) — 2–4% less tonnage arriving by the Trail by 1967: the Cambodian end of the Laos route (Route 110 and the northeast border depots) becomes target ground
 - P021c (memo 021) pushes -6% to -4% of history's figure by the end of P2 (low) — 4–6% less tonnage arriving by the Trail by 1967: faster strikes in the segments kill more of what is found, mostly in the passes and at the fords; the Trail's spare capacity absorbs most of it
+- P022a (memo 022) pushes +0.3% to +0.5% of history's figure by the end of P2 (low) — tonnage arriving 0.3–0.5% of history's higher in 1966–67 with the removal alone: the day photography of the panhandle's fords, parks and new cut-offs that targeted the day strikes is thinner; the Global Hawk orbit and the Reapers carry the night, where most of the killing was
+- P022b (memo 022) pushes -0.8% to -0.5% of history's figure by the end of P2 (low) — tonnage arriving 0.5–0.8% of history's lower in 1966–67: same-day radar maps and long-range photographs of new fords, bypasses and truck parks inside the Trail segments of memorandum 021 give the day strikes fresh aim points; Group 559's redundancy takes most of it back within a season
 
 ## INFIL.sea — Seaborne and Sihanoukville infiltration
 *Higher means more supply arriving by sea or through Cambodian ports.*
@@ -282,6 +285,7 @@
 - P018b (memo 018) depends — the Cambodian base areas may be watched from the border but not struck while cambodia_air is MODELLED
 - P020a (memo 020) depends — insertions into the Cambodian base areas are on foot reconnaissance's terms from September 1967; the regiment flies there only where and when the teams may go
 - P021b (memo 021) pushes -12% to -9% of history's figure by the end of P2 (low) — 9–12% fewer enemy main-force battalions based in Cambodia by 1967 than history's, revised down in Part 2 from 20–25% against the maritime study and MENU's record: fourteen months of B-52s in 1969–70 dispersed the base areas without emptying them [S1], and the ground bar on divisions stays until May 1970; the regiments that leave rest in the South's own base areas (F021-5); low confidence
+- P022b (memo 022) depends — imagery of the Cambodian base areas matters as far as the strike authority of memorandum 021 lets it be used
 
 ## SANCT.laos — Value of the Laotian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -296,6 +300,7 @@
 - P019b (memo 019) depends — strikes and rescue escort in Laos remain with the ambassador in Vientiane under the laos rules
 - P020a (memo 020) depends — Group 559's security and anti-aircraft forces set how deep a night insertion can go before it is found
 - P021c (memo 021) pushes +5% to +8% of history's figure by the end of P2 (low) — 5–8% more enemy logistic personnel in Laos by 1967: Hanoi answers the free-fire segments with more repair, anti-aircraft and bypass troops; the count rises because the toll rises, not because the sanctuary is worth more to him
+- P022b (memo 022) depends — imagery of the panhandle matters as far as the Trail segments of memorandum 021 let it be struck
 
 ## FIND.main_force — Finding the main force
 *Higher means better ability to locate PAVN and VC main-force units.*
@@ -321,6 +326,8 @@
 - P020a (memo 020) depends — gunship and assault missions against main-force headquarters need the U-2S, RQ-4B and Gray Eagle tracks already in the record
 - P021a (memo 021) depends — pursuit needs the enemy found in contact; it does not find him
 - P021b (memo 021) depends — the bombers strike what the sensors and the teams have found in the base areas
+- P022a (memo 022) pushes -0.8 to -0.5 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 0.5–0.8 points fewer of main-force contacts begun on units already located by 1967: the Voodoos' and Phantoms' camera and infrared-line-scan passes over the South's base areas, landing zones and border trails found camps and fresh digging at the canopy's edges; none of it saw under the canopy, and the Global Hawks, Reapers and Gray Eagles carry most of the job
+- P022b (memo 022) pushes +0.5 to +0.8 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 0.5–0.8 points more of main-force contacts begun on units already located by 1967: the radar's moving-target and mapping modes and the long-range camera find vehicle parks, bridges, river crossings and fresh clearings on the border; nothing under the canopy is seen, and the VC infrastructure is not touched
 
 ## FIND.vci — Identifying the VCI
 *Higher means better ability to identify VCI members inside the population.*
@@ -410,6 +417,8 @@
 - P020a (memo 020) pushes -30% to -25% of history's figure by the end of P2 (low) — 25–30% faster from contact to fire for a special operations team or raid force in contact at night, the narrow target type this push measures: the DAPs and AH-6Ms are already overhead; it does not move the theater median or the study's figure for a post under attack, because the regiment flies over a few dozen contacts a month among thousands
 - P021c (memo 021) pushes -20 to -15 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 15–20 minutes faster, at the median, beyond the record's present gain, from a located truck or column on a designated segment to ordnance on it by 1967: no embassy validation, no armed-reconnaissance limits, the forward air controller clears the strike himself
 - P021c (memo 021) depends — the authority's value is speed, and speed needs the sensors and the forward air controllers already over the Trail
+- P022a (memo 022) pushes +4% to +6% of history's figure by the end of P2 (low) — fixed targets in the North and Laos are struck 4–6% later by 1967 with the removal alone: pre-strike target photography and the weather and damage passes that cleared a restrike wait for a U-2S line or a Navy photo aircraft
+- P022b (memo 022) pushes -13% to -10% of history's figure by the end of P2 (low) — fixed and relocatable targets in the North and the panhandle, a target type the air-war study's median for the South does not measure, are struck 10–13% sooner (Part 1's 9–12% re-sized for a squadron held at 24) after they are found by 1967: the F-35A's electronic-support suite fixes SA-2 and gun-laying radars to a few hundred metres and its radar maps the site the same hour, and the coordinates go to the strike force by Link 16 instead of after film processing
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -421,6 +430,8 @@
 - P005d (memo 005) pushes +1 [old band ≈ +2..+4] — Inland waterways and coastal shipping south of the 20th parallel mined persistently
 - P013a (memo 013) pushes +3..+5 [v1.0.6 scale] (low) — Power, fuel bulk storage, the rail bridges and the airfields fall in the first days, before the North has dispersed anything; the effect on capacity is large and on will uncertain
 - P013b (memo 013) pushes +2..+4 [v1.0.6 scale] (low) — Restrike at the repair rate and choice of targets by the theater keep the bridges, power and rail down; the North still moves by night, by sea and by porter
+- P022a (memo 022) pushes -0.5 to -0.3 [% of the North's 1964 power-generating and bulk-fuel capacity out of action] by the end of P3 (low) — 0.3–0.5 points less of the North's 1964 power and bulk-fuel capacity out of action by 1968 with the removal alone: the low-level post-strike photography under the cloud is gone, and a share of restrikes is flown against targets already destroyed or skipped against targets still standing; the U-2S's radar and camera passes cover most of it, and the North's measurable economy was wrecked in March 1965 (studies/air-war), so the loss is small
+- P022b (memo 022) pushes +0.7 to +0.9 [% of the North's 1964 power-generating and bulk-fuel capacity out of action] by the end of P3 (low) — 0.7–0.9 points more (Part 1's 0.6–0.8 re-sized for a squadron held at 24 by replacement) of the North's 1964 power and bulk-fuel capacity out of action by 1968: same-day synthetic-aperture-radar and long-range photographic damage assessment of every major target, through the northeast monsoon's cloud, lets the restrike go to what still stands; each F-35A pass maps a target complex the RF-4C photographed one run at a time; small, because after March 1965 the North owned little that a restrike could still find (studies/air-war)
 
 ## AIR.north_defences — Air defence density over the North
 *Higher means denser and more lethal air defence.*
@@ -437,6 +448,9 @@
 - P019b (memo 019) depends — the 37mm and 57mm guns over the Trail and the North, the SA-2 and from 1972 the SA-7 bound where a single-engine turboprop can go and how low
 - P020a (memo 020) depends — any raid into the North flies through the North's guns, SA-2s and MiGs
 - P021c (memo 021) depends — the guns Hanoi moves into the segments come from the North's air-defence pool
+- P022b (memo 022) pushes -0.12 to -0.08 [air-defence guns in the North, thousands, with SA-2 battalions named in the note] by the end of P3 (low) — 80–120 fewer air-defence guns in the North at the end of 1968, revised down in Part 2 because Moscow and Beijing replace guns faster than strikes kill them (F013-15): the F-35A's electronic-support fixes on the Fire Can gun-laying radars cue strikes on the batteries that radiate; its larger effect is on the SA-2 battalions, which no source consulted names (history had 22–24 systems operational in late 1965 [S15]; this war had four battalions rotating among about twenty sites in July 1965, EVCP02-2): a battalion that radiates is found and struck within the day, so they radiate less and fire with less warning, which the gun count does not measure (F022-2, F022-17)
+- P022a (memo 022) depends — history's RF-101 and RF-4 losses were set by the North's guns and SA-2s; their absence is worth what those defences would have taken
+- P022b (memo 022) depends — the F-35A's survival over the North depends on the SA-2, the MiG-21 and the guns it must look past
 
 ## AIR.losses — US aircraft losses
 *Higher means more aircraft lost.*
@@ -451,6 +465,8 @@
 - P020a (memo 020) pushes +3 to +5 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — 3–5 more US aircraft lost over Laos and the North in 1965–67: the regiment's own helicopters lost on night insertions, extractions and rescues in the panhandle; the rescues save crews, not aircraft
 - P020a (memo 020) depends — the rescue mission's size is set by how many American aircraft come down over Laos and the North
 - P021c (memo 021) pushes +3% to +5% of history's figure by the end of P2 (low) — 3–5% more US aircraft lost over the North and Laos by 1967: more low passes over the segments as the guns move in
+- P022a (memo 022) pushes -44 to -36 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — 36–44 fewer (revised in Part 2 from Part 1's 40–48 against the air-war study: this war already lost about a tenth fewer aircraft over the North in 1965–67 than history, POS013-3, so the reconnaissance jets would have lost about a tenth fewer too) US aircraft lost over the North and Laos in 1965–67 with the removal alone: history's RF-101Cs and RF-4Cs flew the most exposed profile in the air war, low and straight over defended targets before and after the strikes, and lost 65 of their 109 combat losses over the North; most of those fell in 1965–67; some of the photography they took is now not taken at all, so a part of the saving is a gap rather than a gain
+- P022b (memo 022) pushes -1 to +1 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — between one fewer and one more US aircraft lost over the North and Laos in 1965–67 on the F-35A's account, re-judged in Part 2 under the ruling that losses are replaced: the squadron loses about 3–4 of its own, flown deeper and more often because a loss is now a gap of weeks rather than a permanent cut (F022-14), and its radar picture of the MiGs rising from the Chinese fields, passed by voice to the strike packages it leads, saves about as many (EC022-3, F022-3); the direction is in doubt. Part 1's 2–3, not replaced, is superseded
 
 ## ARVN.effectiveness — ARVN combat effectiveness
 *Higher means more effective ARVN units in combat.*
@@ -573,6 +589,7 @@
 - P019a (memo 019) depends — the VNAF's strike arm from 1964 to 1975 was the A-1 and from 1968 the A-37; what replaces them decides what the Republic owns of its own air
 - P019b (memo 019) depends on VNAF.capability.maintenance — the VNAF's A-29Cs fly at the rate its mechanics, the contractors and the parts pipeline allow; the Afghan programme ran on contractors for three-fifths of its maintenance
 - P020a (memo 020) depends on VNAF.capability.lift — the VNAF's 219th Squadron flew SOG's teams in history; what the regiment takes from it is what the VNAF does not learn
+- P022b (memo 022) depends — nothing of the F-35A passes to the VNAF; its absence after 1973 is measured against the VNAF's own reconnaissance
 
 ## ADVISE.leverage — Advisory leverage
 *Higher means advisors can change more RVNAF decisions.*
@@ -631,6 +648,8 @@
 - P019b (memo 019) pushes +4.6 to +5.4 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 4,600–5,400 more US personnel from January 1964: twelve A-29C squadrons, munitions and support, contractors and the VNAF programme's advisers (Part 2 F019-13)
 - P019c (memo 019) pushes +1.6 to +1.9 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 1,600–1,900 more US personnel from January 1964: six OA-1K squadrons, the video cell, the ground controllers' kit and the VNAF programme's advisers (Part 2 F019-13)
 - P020a (memo 020) pushes +2.7 to +3 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 2,700–3,000 more US personnel in Vietnam: the regiment forward, its schoolhouse and replacement pipeline staying at Fort Campbell
+- P022a (memo 022) pushes -2.7 to -2.3 [US military personnel in Vietnam, thousands] by the end of P3 (medium) — 2,300–2,700 fewer US personnel in Vietnam and Thailand at the 1968 peak: the RF-101C and RF-4C squadrons at Tan Son Nhut and Udorn and the Marines' RF-4B section, with their crews, maintainers and squadron support; the film-processing technical squadrons stay for the remaining photography
+- P022b (memo 022) pushes +0.48 to +0.56 [US military personnel in Vietnam, thousands] by the end of P3 (medium) — 480–560 more US personnel in the theatre: one F-35A reconnaissance squadron with its maintainers, contractor team and exploitation cell (D2)
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -654,6 +673,7 @@
 - P019c (memo 019) pushes -110 to -90 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 90–110 fewer Americans killed by hostile action in 1967: overwatch of columns and landing zones and strikes on troops in contact from an aircraft that has watched the ground for hours (Part 2 F019-22)
 - P020a (memo 020) pushes +3 to +6 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 3–6 more Americans killed by hostile action in 1967, net: about 18–24 of the regiment's crewmen and passengers lost on night insertions and rescues, less about 13–19 team members and aircrew brought out who would have died (F020-26); low confidence, the net could be nil
 - P021a (memo 021) pushes +1% to +3% of history's figure by the end of P2 (low) — 1–3% more US killed by hostile action in 1967: pursuit carries battalions into prepared ground and the enemy's anti-aircraft belts at the border; offset in part by fewer attacks from the sanctuary
+- P022a (memo 022) pushes -22 to -18 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 18–22 fewer Americans killed by hostile action in 1967: the RF-101C and RF-4C aircrew who would have died in that year's reconnaissance losses over the North, Laos and the South, at about a third of the men aboard a fast jet lost over defended ground killed, a third captured and a third recovered; low confidence, it could be half or half again (Part 2 F022-12)
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -686,6 +706,7 @@
 - P008b (memo 008) depends — Transistors, crystals, zinc, manganese dioxide and copper arrive by sea
 - P013b (memo 013) depends — The theater's own air bases and fuel in Thailand and the South set the sortie rate
 - P020a (memo 020) depends — the regiment's fuel and spares arrive through the five ports
+- P022b (memo 022) depends — F135 engines, low-observable materials and pod spares arrive by air and sea through the theatre's ports and Clark
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*

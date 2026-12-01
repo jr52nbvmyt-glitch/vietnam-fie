@@ -4,14 +4,14 @@
 memo = "022"
 title = "Every RF-101 and RF-4 removed from the war, and twenty-four unarmed F-35A with Terma multi-mission pods for ISR and long-range photography given to the USAF in their place"
 received = "2026-12-01"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["003", "013", "018", "019", "021"]
 
 [deviation]
 part1 = "P022a is a removal, not an injection. By the user's grant of 1 December 2026 every RF-101 Voodoo and every RF-4 Phantom II is erased from existence, which takes the USAF's RF-101C and RF-4C and the Marine Corps' RF-4B out of the war from 1 January 1964; the RA-5C stays by the user's later ruling. The procedures cover adding forces, not removing historical ones, so P022a's sixteen fields are read as what the war loses: D1 what is removed, from whom and in what numbers; D2 the spaces released; D3 the payload that leaves with it; D4 the eyes that leave; D9 what the RVNAF loses; D13 the margin by which the replacement covers it; D14 what the removal does not take away; D15 what the removal gives back to the enemy; D16 the honest verdict on the loss."
-part2 = "none"
+part2 = "Part 2 is written on the user's ruling of 1 December 2026 that lost F-35As are replaced, which supersedes Part 1's reading that losses are not replaced; P022b's quantity and pushes are re-sized for it, and card 022's key figures and negative specification on losses are read with this ruling until an erratum restates them"
 part3 = "none"
 
 # ------------------------------------------------------------------ provisions
@@ -30,7 +30,7 @@ status = "active"
 id = "P022b"
 designation = "Lockheed Martin F-35A Lightning II, USAF, 2026 production configuration, flown as an unarmed reconnaissance aircraft: Pratt & Whitney F135-PW-100 engine, Northrop Grumman AN/APG-81 AESA radar with synthetic-aperture mapping and moving-target modes, Lockheed Martin AN/AAQ-40 Electro-Optical Targeting System, Northrop Grumman AN/AAQ-37 Distributed Aperture System, BAE Systems AN/ASQ-239 electronic-warfare and electronic-support suite, Multifunction Advanced Data Link and Link 16; internal bays empty and the GAU-22/A cannon unloaded; two AIM-9X Block II Sidewinders on the outboard wing pylons as the only weapons [U]; one Terma F-35 Multi-Mission Pod on the centreline station, configured for intelligence, surveillance, reconnaissance and long-range oblique photography with a dual-band long-range camera of the DB-110 class, its recorder and a line-of-sight imagery datalink [U: the user's ruling of 1 December 2026; integration on the F-35A stipulated]"
 category = "isr"
-quantity = "24 aircraft [U: the user's ruling of 1 December 2026, reduced from 32]; about 28–32 Terma pods with the force [E: one per aircraft and a float of four to eight]; losses not replaced [E: reading of the grant as a fixed force, D1]"
+quantity = "24 aircraft [U: the user's ruling of 1 December 2026, reduced from 32]; held at strength, losses replaced [U: the user's ruling of 1 December 2026, superseding Part 1's reading that they are not]; a replacement airframe from production reaches its base about 3–6 weeks after the loss [E: a ferry across the Pacific by Hickam, Guam and Clark with tankers, after acceptance and pre-deployment checks]; about 28–32 Terma pods with the force, also replaced [E: one per aircraft and a float of four to eight]"
 ceiling_spaces = "~480–560 [E: one reconnaissance squadron of 24 at about 1.25 pilots an aircraft, about 12–14 maintainers an aircraft including the low-observable and pod specialists, a contractor field team, and an imagery and signals exploitation cell of about 90–110 in shifts; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
 arrival = "1964-01-01"
 in_service = "F-35A initial operational capability with the USAF on 2 August 2016 [S2]; Terma F-35 Multi-Mission Pod unveiled at Farnborough in July 2022 and still in development in 2026, derived from the certified centreline gun pod of the F-35B and F-35C [S3] [S4]"
@@ -41,11 +41,11 @@ status = "active"
 [[push]]
 provision = "P022a"
 var = "AIR.losses"
-dlow = -48
-dhigh = -40
+dlow = -44
+dhigh = -36
 at = "P2"
 conf = "low"
-note = "40–48 fewer US aircraft lost over the North and Laos in 1965–67 with the removal alone: history's RF-101Cs and RF-4Cs flew the most exposed profile in the air war, low and straight over defended targets before and after the strikes, and lost 65 of their 109 combat losses over the North; most of those fell in 1965–67; some of the photography they took is now not taken at all, so a part of the saving is a gap rather than a gain"
+note = "36–44 fewer (revised in Part 2 from Part 1's 40–48 against the air-war study: this war already lost about a tenth fewer aircraft over the North in 1965–67 than history, POS013-3, so the reconnaissance jets would have lost about a tenth fewer too) US aircraft lost over the North and Laos in 1965–67 with the removal alone: history's RF-101Cs and RF-4Cs flew the most exposed profile in the air war, low and straight over defended targets before and after the strikes, and lost 65 of their 109 combat losses over the North; most of those fell in 1965–67; some of the photography they took is now not taken at all, so a part of the saving is a gap rather than a gain"
 
 [[push]]
 provision = "P022a"
@@ -92,33 +92,42 @@ at = "P2"
 conf = "low"
 note = "tonnage arriving 0.3–0.5% of history's higher in 1966–67 with the removal alone: the day photography of the panhandle's fords, parks and new cut-offs that targeted the day strikes is thinner; the Global Hawk orbit and the Reapers carry the night, where most of the killing was"
 
+[[push]]
+provision = "P022a"
+var = "US.casualties"
+dlow = -22
+dhigh = -18
+at = "P2"
+conf = "low"
+note = "18–22 fewer Americans killed by hostile action in 1967: the RF-101C and RF-4C aircrew who would have died in that year's reconnaissance losses over the North, Laos and the South, at about a third of the men aboard a fast jet lost over defended ground killed, a third captured and a third recovered; low confidence, it could be half or half again (Part 2 F022-12)"
+
 # ------------------------------------------------------------------ P022b pushes (24 F-35A, other things equal)
 [[push]]
 provision = "P022b"
 var = "AIR.losses"
-dlow = 2
-dhigh = 3
+dlow = -1
+dhigh = 1
 at = "P2"
 conf = "low"
-note = "2–3 US aircraft lost over the North and Laos in 1965–67 on the F-35A's own account: a low-observable aircraft at 25,000–35,000 feet with its radar and long-range camera looking in from outside the guns is very hard for the SA-2 and the MiG-21 to reach, but the pod and the Sidewinders raise its signature and an engine failure or a lucky 85mm burst over the panhandle still costs an airframe; low confidence, it could be none or double"
+note = "between one fewer and one more US aircraft lost over the North and Laos in 1965–67 on the F-35A's account, re-judged in Part 2 under the ruling that losses are replaced: the squadron loses about 3–4 of its own, flown deeper and more often because a loss is now a gap of weeks rather than a permanent cut (F022-14), and its radar picture of the MiGs rising from the Chinese fields, passed by voice to the strike packages it leads, saves about as many (EC022-3, F022-3); the direction is in doubt. Part 1's 2–3, not replaced, is superseded"
 
 [[push]]
 provision = "P022b"
 var = "AIR.north_effect"
-dlow = 0.6
-dhigh = 0.8
+dlow = 0.7
+dhigh = 0.9
 at = "P3"
 conf = "low"
-note = "0.6–0.8 points more of the North's 1964 power and bulk-fuel capacity out of action by 1968: same-day synthetic-aperture-radar and long-range photographic damage assessment of every major target, through the northeast monsoon's cloud, lets the restrike go to what still stands; each F-35A pass maps a target complex the RF-4C photographed one run at a time; small, because after March 1965 the North owned little that a restrike could still find (studies/air-war)"
+note = "0.7–0.9 points more (Part 1's 0.6–0.8 re-sized for a squadron held at 24 by replacement) of the North's 1964 power and bulk-fuel capacity out of action by 1968: same-day synthetic-aperture-radar and long-range photographic damage assessment of every major target, through the northeast monsoon's cloud, lets the restrike go to what still stands; each F-35A pass maps a target complex the RF-4C photographed one run at a time; small, because after March 1965 the North owned little that a restrike could still find (studies/air-war)"
 
 [[push]]
 provision = "P022b"
 var = "STRIKE.responsiveness"
-plow = -12
-phigh = -9
+plow = -13
+phigh = -10
 at = "P2"
 conf = "low"
-note = "fixed and relocatable targets in the North and the panhandle are struck 9–12% sooner after they are found by 1967: the F-35A's electronic-support suite fixes SA-2 and gun-laying radars to a few hundred metres and its radar maps the site the same hour, and the coordinates go to the strike force by Link 16 instead of after film processing"
+note = "fixed and relocatable targets in the North and the panhandle, a target type the air-war study's median for the South does not measure, are struck 10–13% sooner (Part 1's 9–12% re-sized for a squadron held at 24) after they are found by 1967: the F-35A's electronic-support suite fixes SA-2 and gun-laying radars to a few hundred metres and its radar maps the site the same hour, and the coordinates go to the strike force by Link 16 instead of after film processing"
 
 [[push]]
 provision = "P022b"
@@ -141,11 +150,11 @@ note = "tonnage arriving 0.5–0.8% of history's lower in 1966–67: same-day ra
 [[push]]
 provision = "P022b"
 var = "AIR.north_defences"
-dlow = -0.15
-dhigh = -0.1
+dlow = -0.12
+dhigh = -0.08
 at = "P3"
 conf = "low"
-note = "100–150 fewer air-defence guns in the North at the end of 1968: the F-35A's electronic-support and radar picture of the gun-laying and SA-2 radars feeds strikes on the sites the North moves every few days, and a share of its guns are destroyed before they fire; SA-2 battalions named in Part 2"
+note = "80–120 fewer air-defence guns in the North at the end of 1968, revised down in Part 2 because Moscow and Beijing replace guns faster than strikes kill them (F013-15): the F-35A's electronic-support fixes on the Fire Can gun-laying radars cue strikes on the batteries that radiate; its larger effect is on the SA-2 battalions, which no source consulted names (history had 22–24 systems operational in late 1965 [S15]; this war had four battalions rotating among about twenty sites in July 1965, EVCP02-2): a battalion that radiates is found and struck within the day, so they radiate less and fire with less warning, which the gun count does not measure (F022-2, F022-17)"
 
 [[push]]
 provision = "P022b"
