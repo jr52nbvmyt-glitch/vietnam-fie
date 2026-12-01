@@ -28,6 +28,7 @@
 - P018a (memo 018) depends — the airfields, ground stations and relief roads must be held; the companies' bases are sapper and mortar targets
 - P019c (memo 019) depends — the forward strips at province and district towns the aircraft use must be held at night
 - P020a (memo 020) depends — night landing zones near hamlets the Front holds after dark are watched; the regiment's raids into contested hamlets are only as quiet as the hamlet
+- P023a (memo 023) depends — fertiliser and credit reach only the hamlets the GVN holds after dark; the rest pays the Front's tax on them
 
 ## POP.civilian_harm — Civilian harm from all sides' operations
 *Higher means more civilian deaths and injuries.*
@@ -75,6 +76,7 @@
 
 - P001a (memo 001) pushes +1 [old band ≈ +2..+4] — End of 34–50% rents raises the tiller's surplus and his incentive to invest; production response lags a season or two
 - P008a (memo 008) pushes +1 [old band ≈ +2..+4] — Pumps, small engines and hand tools made locally; works where the countryside is secure
+- P023a (memo 023) pushes +0.35 to +0.45 [paddy production, million tonnes a year] by the end of P3 (low) — 0.35–0.45 million tonnes more paddy a year by 1968: domestic urea and superphosphate at a stable price reach the Delta two to three years before the imported fertiliser of history's late 1960s, in the hamlets the GVN holds; low confidence, it could be half that if the roads and the night stay contested
 
 ## ECON.inflation — Inflation and the piaster
 *Higher means more inflation.*
@@ -87,6 +89,8 @@
 - P009b (memo 009) depends — Desertion follows pay and the family; a trained soldier whose pay no longer feeds his family deserts with his training (DIRMT01-9)
 - P009c (memo 009) depends — The territorial soldier's pay and his family's safety decide whether the trained man stays in his platoon
 - P010b (memo 010) depends — An educated sergeant whose pay no longer feeds his family deserts or moonlights with his education (DIRMT01-9)
+- P023a (memo 023) pushes -2 to -1.5 [rise in the Saigon retail price index, % a year] by the end of P4 (low) — 1.5–2 points less a year on the Saigon retail index by 1971: fuel, kerosene, fertiliser and soap made at home and paid in piastres take a share of the import bill and the money supply off the market
+- P023b (memo 023) pushes -4 to -3 [rise in the Saigon retail price index, % a year] by the end of P6 (low) — 3–4 points less a year on the Saigon retail index in 1974: the oil shock that history's Republic paid for becomes a revenue of a few hundred million dollars, and fuel is refined at home from its own crude
 
 ## ECON.rice_denial — Rice denial to the enemy
 *Higher means less rice reaching the VC and PAVN in the South.*
@@ -106,6 +110,7 @@
 - P008a (memo 008) depends — Contracting, quality acceptance and allocation run through ministries
 - P009c (memo 009) depends — District and province chiefs control RF/PF recruiting and release men to the centres
 - P010b (memo 010) depends — Province and district chiefs control RF/PF manning and must release territorial NCOs to the courses (E03)
+- P023b (memo 023) depends — the revenue does the war good only through ministries that can spend it on fuel, ammunition and pay rather than on patronage
 
 ## GVN.corruption — Corruption and diversion
 *Higher means more corruption.*
@@ -127,6 +132,8 @@
 - P009b (memo 009) depends — Training centres were dumping grounds and sources of graft; the course is only taught if the commandant is not selling the rations
 - P010b (memo 010) depends — Promotion by purchase and by across-the-board decree defeats a gate; the course is worth what the promotion board respects
 - P012b (memo 012) depends — detainees released for a bribe undo the arrest
+- P023a (memo 023) depends — explosives, fuel, fertiliser and antimalarials are all saleable, and every leak feeds the Front's mines, trucks and sick
+- P023b (memo 023) depends — an oil rent paid to the treasury in dollars is the largest prize in Saigon, and the war is served only by what reaches the budget
 
 ## GVN.political_stability — Political stability in Saigon
 *Higher means more stable government and junta cohesion.*
@@ -150,6 +157,7 @@
 - P012b (memo 012) pushes -2..+1 [v1.0.6 scale] (low) — a raid arm and a national file are the strongest instruments in the country for whoever holds the palace; they deter some plots and arm others
 - P012a (memo 012) depends — a junta that changes every few months can withdraw its consent to combined command
 - P012b (memo 012) depends — a national target file is a weapon against the palace's rivals
+- P023b (memo 023) depends — a production-sharing contract is only as good as the government that signs it; the coups of 1964–65 are the partner's first risk
 
 ## GVN.police — National Police in the countryside
 *Higher means more capable and present rural police.*
@@ -163,6 +171,7 @@
 - P014b (memo 014) depends — arrests inside the South go through the National Police and the 1964 police statute; the headquarters needs them for warrants and detention
 - P016a (memo 016) depends — the police half of the issue scales with National Police strength, about 16,000 in 1963 [S6]
 - P017a (memo 017) depends — arrests that follow its findings inside the South go through the National Police and the 1964 police statute [M002]
+- P023a (memo 023) depends — plant and magazine security against sappers inside the Saigon–Bien Hoa belt rests on the police and the territorial forces
 
 ## VCI.strength — The VC infrastructure
 *Higher means a stronger, better-functioning VCI.*
@@ -235,6 +244,7 @@
 - P011a (memo 011) depends — The enforcement threat works only if the Politburo believes it; Resolution 21 and the 1975 calendar are the test
 - P013a (memo 013) pushes +0..+1 [v1.0.6 scale] (low) — The Politburo mobilises the North against the blow as it did in 1965 historically; commitment to reunification is unchanged (G-14) and its urgency, if anything, rises
 - P013a (memo 013) depends — Whether a blow to capacity reaches the Politburo's will is the provision's whole wager
+- P023b (memo 023) depends — a richer Republic changes Hanoi's arithmetic of time in both directions: the prize grows, and so does the cost of waiting
 
 ## TRAIL.capacity — Trail system capacity
 *Higher means more throughput capacity on the Trail.*
@@ -548,6 +558,10 @@
 - P019a (memo 019) pushes -1.5 to -1.2 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) on ARVN.self_sufficiency.fire_support — 1.2–1.5 points less of the RVNAF's fire support delivered by its own means by 1971: the A-37 squadrons and the liaison arm are gone; the A-1s stay (Part 2 F019-4)
 - P019b (memo 019) pushes +3 to +3.5 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) on ARVN.self_sufficiency.fire_support — 3–3.5 points more of the RVNAF's fire support delivered by its own means by 1971: eight VNAF A-29C squadrons flying guided strikes for ARVN units in Vietnamese (Part 2 F019-4, EC019-7)
 - P019c (memo 019) pushes +0.6 to +0.8 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) on ARVN.self_sufficiency.fire_support — 0.6–0.8 points more of the RVNAF's fire support delivered by its own means by 1971: VNAF OA-1K flights control VNAF strikes and adjust ARVN guns without American controllers (Part 2 EC019-7)
+- P023a (memo 023) pushes +3 to +4 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P6 (low) on ARVN.self_sufficiency.fire_support — 3–4 points more of the RVNAF's fire support delivered by its own guns by the end of 1974: the Bien Hoa shell bodies are filled with Vietnamese TNT and propelled by Vietnamese powder, so the 1974 ration no longer buys the filling abroad and the guns fire about a fifth more rounds than the appropriation alone allows; low confidence, because it rests on the arsenal running at rate and the RVNAF buying from it
+- P023a (memo 023) pushes +2 to +3 [days of supply held at division level] by the end of P6 (low) on ARVN.self_sufficiency.logistics — 2–3 more days of supply held at division level by the end of 1974: ammunition and fuel made 20–30 kilometres from the depots, not landed from ships, refill the divisions' stocks between battles
+- P023b (memo 023) pushes +1 to +2 [days of supply held at division level] by the end of P6 (low) on ARVN.self_sufficiency.logistics — 1–2 more days of supply at division level by the end of 1974: diesel and gasoline no longer ration the trucks that refill the divisions, and the oil revenue buys spares the appropriation does not
+- P023b (memo 023) pushes +2 to +3 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P6 (low) on ARVN.self_sufficiency.fire_support — 2–3 points more of the RVNAF's fire support delivered by itself by the end of 1974: the government's oil revenue, about $270–320 million a year after the price rise, buys artillery ammunition and aviation fuel outside the American appropriation
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -590,6 +604,7 @@
 - P019b (memo 019) depends on VNAF.capability.maintenance — the VNAF's A-29Cs fly at the rate its mechanics, the contractors and the parts pipeline allow; the Afghan programme ran on contractors for three-fifths of its maintenance
 - P020a (memo 020) depends on VNAF.capability.lift — the VNAF's 219th Squadron flew SOG's teams in history; what the regiment takes from it is what the VNAF does not learn
 - P022b (memo 022) depends — nothing of the F-35A passes to the VNAF; its absence after 1973 is measured against the VNAF's own reconnaissance
+- P023b (memo 023) pushes +15% to +20% of history's figure by the end of P6 (low) on VNAF.capability.lift — 15–20% more VNAF helicopter flying hours a month in 1974: history's 1974 fuel price and appropriation grounded much of the lift; here JP-4 refined from Bach Ho crude is paid in piastres, not out of the aid dollar
 
 ## ADVISE.leverage — Advisory leverage
 *Higher means advisors can change more RVNAF decisions.*
@@ -618,6 +633,7 @@
 - P015b (memo 015) depends — the training and advisory detachment that builds the VNAF squadrons from 1967
 - P018c (memo 018) depends — the pace of transfer depends on Vietnamese commanders accepting American training standards, release rules and maintenance discipline
 - P019c (memo 019) depends — VNAF OA-1K crews are effective only if ARVN commanders take their calls and let them control strikes for their units
+- P023a (memo 023) depends — the RVNAF buys Vietnamese powder only if the Aid Compliance Board's domestic share makes it, as it made it buy from the arsenal (memorandum 008)
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -696,6 +712,7 @@
 
 - P009a (memo 009) pushes +1 [old band ≈ +2..+4] — Every American taught tactical combat casualty care in basic training: the tourniquet on the extremity bleed, the leading preventable cause of death in Vietnam
 - P009b (memo 009) pushes +1 [old band ≈ +2..+4] — Tactical combat casualty care for every RVNAF soldier, in an army whose evacuation was slower than the American
+- P023a (memo 023) pushes +0.3 to +0.5 [% of wounded reaching medical care who survive] by the end of P3 (low) — 0.3–0.5 points more of the wounded reaching care survive by 1968, RVNAF mostly: intravenous fluids and antibiotics made in Saigon are stocked at every province hospital and battalion aid station, not rationed from American stocks
 
 ## LOG.ports — Port throughput
 *Higher means more port capacity and clearance.*
@@ -707,6 +724,8 @@
 - P013b (memo 013) depends — The theater's own air bases and fuel in Thailand and the South set the sortie rate
 - P020a (memo 020) depends — the regiment's fuel and spares arrive through the five ports
 - P022b (memo 022) depends — F135 engines, low-observable materials and pod spares arrive by air and sea through the theatre's ports and Clark
+- P023a (memo 023) depends — crude oil (until Bach Ho supplies it), sulfur, phosphate rock, cotton linters and wood pulp, catalysts and lead compounds land at Saigon and Nha Be
+- P023b (memo 023) depends — Vung Tau's supply base and the tankers to Nha Be
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*
@@ -721,6 +740,7 @@
 - P015a (memo 015) depends — 30mm and 105mm ammunition, Griffin and SDB, and JP-8 at Phan Rang, Nha Trang and Ubon
 - P016a (memo 016) depends — 123A lithium cells, Glock magazines and spare parts move inland with the rest of the small-arms resupply
 - P020a (memo 020) depends — JP-8, spares and munitions for 192 helicopters at four forward bases move on the interdicted road net and by coastal shipping
+- P023a (memo 023) depends — fertiliser to the Delta, ammunition to the corps depots and fuel inland ride the roads and waterways the enemy cuts
 
 ## LOG.helicopter_hours — Helicopter hours available
 *Higher means more lift hours available.*
@@ -787,6 +807,9 @@
 - P020a (memo 020) depends — cross-border and northern missions are decided in Washington; the regiment flies within what Washington grants
 - P021b (memo 021) pushes -2 to -1 [% telling Gallup that sending troops to Vietnam was not a mistake] by the end of P3 (low) on US.political_tolerance.public — 1–2 points less public support by 1968: strikes into a neutral country from 1964 cannot be kept secret for four years, and the first Cambodian dead on American television arrive years before history's May 1970
 - P021b (memo 021) depends — an authority Washington can withdraw after the first scandal
+- P023b (memo 023) pushes -120 to -80 [US military aid appropriated for the RVNAF in the fiscal year, $ million] by the end of P6 (low) on US.political_tolerance.congress — $80–120 million less military aid appropriated for fiscal 1975: an oil-producing Republic is told in the House debate to pay for its own war, as the Bien Hoa arsenal was cited in this war's debate; the revenue more than covers the cut, but the cut is real and the signal to Hanoi is worse
+- P023a (memo 023) depends — licences, catalysts, imported feedstock and the aid dollar for them come from Washington
+- P023b (memo 023) depends — the partner, the rigs and the Seventh Fleet's sea lanes are American; Washington's view of the war sets the partner's
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
@@ -818,6 +841,7 @@
 - P005d (memo 005) depends — Mining near the Chinese coast and of Soviet-flag shipping is politically bounded
 - P013a (memo 013) pushes +1..+3 [v1.0.6 scale] (low) — Strikes at Hanoi in the first week and a 15-mile buffer bring US aircraft to the edge of Chinese airspace in the year Beijing is deciding how far to commit
 - P013b (memo 013) pushes +1..+2 [v1.0.6 scale] (medium) — A 15-mile buffer instead of history's 25–30 nautical miles puts the northeast rail line's strikes inside Beijing's warning radius
+- P023b (memo 023) depends — Beijing's interest in the South China Sea rises with a producing basin on the Republic's shelf
 
 ## INTL.allied_forces — Third-country forces
 *Higher means more and better ROK, Australian, Thai and other contributions.*
