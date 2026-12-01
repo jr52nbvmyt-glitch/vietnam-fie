@@ -1,0 +1,210 @@
+# Manifest for memorandum 021. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "021"
+title = "Cross-border rules of engagement from 5 August 1964: hot pursuit to 5 miles and 48 hours across every border, air strikes and MACV-JSOC raids on the enemy's Cambodian base areas, leaders, logistics, formations and stockpiles, and free-fire authority in designated Trail segments in Laos"
+received = "2026-12-01"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["003", "013", "014", "017", "020"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P021a"
+designation = "Hot pursuit authority across every border of the Republic of Vietnam, from 5 August 1964: US and RVNAF ground forces in contact with an enemy force that withdraws across the Cambodian border, the Laotian border or the Provisional Military Demarcation Line may pursue it up to 5 miles (8 km) beyond the border and for up to 48 hours from the contact, with their supporting artillery, tactical air, gunships and helicopters, under rules issued by COMUSMACV"
+category = "institutional"
+quantity = "one standing authority [U]: depth 5 miles (8 km) [U], duration 48 hours from contact [U], all borders including the DMZ [U: ruling of 1 December 2026, default 1]; US and RVNAF ground forces in contact with their air and artillery support [U: ruling of 1 December 2026, default 4]"
+ceiling_spaces = "~20–40 in a MACV border operations cell and corps liaison [E: a MACV J-3 cell sized on the 1970 Cambodian incursion's coordination staff]"
+arrival = "1964-08-05"
+in_service = "historical: air hot pursuit into North Vietnam, Laos and Cambodia in the 1964 annexes when actually engaged [S4]; ground pursuit requested by the JCS in January and April 1966 and never granted [S2]"
+systems = ["FIX", "STRIKE", "INTERDICT"]
+status = "active"
+
+[[provision]]
+id = "P021b"
+designation = "Authority to strike the enemy in Cambodia from 5 August 1964: air strikes and MACV-JSOC ground incursions against the enemy's base areas, high-value targets (COSVN and its sections, region and main-force headquarters, senior cadre), logistics nodes (depots, transfer points, the Sihanoukville route's convoys and the Route 4 and Kompong Speu way-stations), troop formations and stockpiles anywhere in Cambodia, excluding the port facilities of Sihanoukville themselves and the Cambodian armed forces and state"
+category = "institutional"
+quantity = "one standing authority [U]: from 5 August 1964 [U: ruling of 1 December 2026]; enemy depots, convoys and stockpiles anywhere in Cambodia including Route 4, not the port's quays or the Cambodian army [U: ruling of 1 December 2026, default 2]; air by every in-theater strike force, ground by MACV-JSOC's units (P014a, P017a, P020a) [M014] [M017] [M020]"
+ceiling_spaces = "~60–100 in a Cambodia targeting cell and a JSOC cross-border operations cell [E: the MACV and Seventh Air Force targeting staffs of 1969–70 for MENU and FREEDOM DEAL]"
+arrival = "1964-08-05"
+in_service = "historical precedents: MENU, 18 March 1969 – 26 May 1970 [S1]; Daniel Boone reconnaissance from September 1967 [S3]; the Cambodian incursion, 1 May – 30 June 1970 [S5]"
+systems = ["FIND", "STRIKE", "INTERDICT"]
+status = "active"
+
+[[provision]]
+id = "P021c"
+designation = "Free-fire authority in designated segments of the Trail in Laos, from 5 August 1964: in segments of the road and trail system of the Laotian panhandle designated by COMUSMACV with CINCPAC, any vehicle, watercraft, moving group, storage area, truck park, ford, bridge, anti-aircraft position or way-station may be struck without validation by the US Embassy in Vientiane or the Royal Lao Government and without the case-by-case limits of armed reconnaissance; outside the segments Laos targets stay with the ambassador"
+category = "institutional"
+quantity = "one standing authority [U]; segments designated by MACV with CINCPAC, no ambassadorial clearance inside them [U: ruling of 1 December 2026, default 4]; the three passes and about 600–900 km of motorable route in the first designation of August 1964, growing with the road net [E: D1]"
+ceiling_spaces = "~15–30 in a segment designation and validation cell at MACV and Seventh Air Force [E: the Tiger Hound and Commando Hunt targeting staffs]"
+arrival = "1964-08-05"
+in_service = "historical precedents: Steel Tiger from 3 April 1965 under embassy validation [S6]; Tiger Hound from 6 December 1965 in the record (EVR05-5); the armed reconnaissance and validation rules of 1964–65 [S4]"
+systems = ["STRIKE", "INTERDICT"]
+status = "active"
+
+# ------------------------------------------------------------------ P021a pushes
+[[push]]
+provision = "P021a"
+var = "FIX.capability"
+dlow = 3
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "3–4 points more of located main-force units engaged before they break contact by 1967: the regiment that broke contact at the border in history now has 5 miles and two days of pursuit behind it, which matters most in the Highlands and War Zone C where the border was the escape; low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P021a"
+var = "ENEMY.engagement_control"
+dlow = -2
+dhigh = -1
+at = "P2"
+conf = "low"
+note = "1–2 points fewer of the larger engagements begun by the enemy by 1967: a regiment that cannot count on the border behind it fights nearer the line less often, and the border battles of 1965–67 (Ia Drang, Dak To) cost it the safe exit"
+
+[[push]]
+provision = "P021a"
+var = "US.casualties"
+plow = 1
+phigh = 3
+at = "P2"
+conf = "low"
+note = "1–3% more US killed by hostile action in 1967: pursuit carries battalions into prepared ground and the enemy's anti-aircraft belts at the border; offset in part by fewer attacks from the sanctuary"
+
+# ------------------------------------------------------------------ P021b pushes
+[[push]]
+provision = "P021b"
+var = "SANCT.cambodia"
+plow = -25
+phigh = -20
+at = "P2"
+conf = "low"
+note = "20–25% fewer enemy main-force battalions based in Cambodia by 1967 than history's: with the base areas open to the bombers from August 1964, regiments rest and refit in the South's own base areas or deeper in Cambodia, where the supply lines are longer; the sanctuary shrinks, it does not close; low confidence"
+
+[[push]]
+provision = "P021b"
+var = "INFIL.sea"
+plow = -30
+phigh = -22
+at = "P2"
+conf = "low"
+note = "22–30% less tonnage reaching the enemy through Cambodia by 1967: the Route 4 convoys and the Kompong Speu and border transfer points are struck at night; the port itself is not, so the cargo still lands and moves in smaller, Cambodian-escorted lots; low confidence, it could plausibly be half this"
+
+[[push]]
+provision = "P021b"
+var = "TRAIL.tonnage_arriving"
+plow = -4
+phigh = -2
+at = "P2"
+conf = "low"
+note = "2–4% less tonnage arriving by the Trail by 1967: the Cambodian end of the Laos route (Route 110 and the northeast border depots) becomes target ground"
+
+[[push]]
+provision = "P021b"
+var = "FIND.vci"
+dlow = 0.02
+dhigh = 0.04
+at = "P2"
+conf = "low"
+note = "20–40 more listed senior cadre taken or killed a year by 1967: COSVN's sections, the region committees and the couriers who crossed into Cambodia are now within reach of the raid force and the gunships"
+
+[[push]]
+provision = "P021b"
+var = "US.political_tolerance.public"
+dlow = -2
+dhigh = -1
+at = "P3"
+conf = "low"
+note = "1–2 points less public support by 1968: strikes into a neutral country from 1964 cannot be kept secret for four years, and the first Cambodian dead on American television arrive years before history's May 1970"
+
+# ------------------------------------------------------------------ P021c pushes
+[[push]]
+provision = "P021c"
+var = "STRIKE.responsiveness"
+dlow = -20
+dhigh = -15
+at = "P2"
+conf = "low"
+note = "15–20 minutes faster, at the median, beyond the record's present gain, from a located truck or column on a designated segment to ordnance on it by 1967: no embassy validation, no armed-reconnaissance limits, the forward air controller clears the strike himself"
+
+[[push]]
+provision = "P021c"
+var = "TRAIL.tonnage_arriving"
+plow = -6
+phigh = -4
+at = "P2"
+conf = "low"
+note = "4–6% less tonnage arriving by the Trail by 1967: faster strikes in the segments kill more of what is found, mostly in the passes and at the fords; the Trail's spare capacity absorbs most of it"
+
+[[push]]
+provision = "P021c"
+var = "SANCT.laos"
+plow = 5
+phigh = 8
+at = "P2"
+conf = "low"
+note = "5–8% more enemy logistic personnel in Laos by 1967: Hanoi answers the free-fire segments with more repair, anti-aircraft and bypass troops; the count rises because the toll rises, not because the sanctuary is worth more to him"
+
+[[push]]
+provision = "P021c"
+var = "AIR.losses"
+plow = 3
+phigh = 5
+at = "P2"
+conf = "low"
+note = "3–5% more US aircraft lost over the North and Laos by 1967: more low passes over the segments as the guns move in"
+
+# ------------------------------------------------------------------ dependencies
+[[depend]]
+provision = "P021a"
+var = "FIND.main_force"
+note = "pursuit needs the enemy found in contact; it does not find him"
+
+[[depend]]
+provision = "P021a"
+var = "LOG.helicopter_hours"
+note = "pursuit beyond the border is airmobile or it is too slow for 48 hours"
+
+[[depend]]
+provision = "P021a"
+var = "ARVN.effectiveness"
+note = "RVNAF pursuit is only as good as the battalion doing it"
+
+[[depend]]
+provision = "P021b"
+var = "FIND.main_force"
+note = "the bombers strike what the sensors and the teams have found in the base areas"
+
+[[depend]]
+provision = "P021b"
+var = "INTL.communist_aid"
+note = "Sihanouk's and Beijing's answer to the strikes decides how much moves through the port"
+
+[[depend]]
+provision = "P021b"
+var = "US.political_tolerance"
+note = "an authority Washington can withdraw after the first scandal"
+
+[[depend]]
+provision = "P021b"
+var = "LOG.helicopter_hours"
+note = "the raids into Cambodia fly on the 160th's aircraft"
+
+[[depend]]
+provision = "P021c"
+var = "TRAIL.capacity"
+note = "the Trail's spare capacity decides how much of the killed traffic is simply replaced"
+
+[[depend]]
+provision = "P021c"
+var = "AIR.north_defences"
+note = "the guns Hanoi moves into the segments come from the North's air-defence pool"
+
+[[depend]]
+provision = "P021c"
+var = "STRIKE.responsiveness"
+note = "the authority's value is speed, and speed needs the sensors and the forward air controllers already over the Trail"
