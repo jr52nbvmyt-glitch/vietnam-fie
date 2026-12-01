@@ -15,9 +15,9 @@ The margin over history is therefore large inside the air war and small outside 
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|
-| AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +20 against history (low) | 0 against history (low) | — | 0 against history (low) | | study (CP05) |
-| AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7.4 (history 7.1; low) | — | — | — | — | | study (CP05) |
-| AIR.losses | -30 to -24 against history (low) | -94 to -74 against history (low) | +30 to +40 against history (low) | -5 to -3 against history (low) | -32 to -24 against history (low) | 0 against history (medium) | | study (CP05, since 018, since 020, since 021) |
+| AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | | study (CP05, since 022) |
+| AIR.north_defences | 2.5–3 (history 3.2; low) | -0.4 to +0.2 against history (low) | — | — | — | — | | study (CP05, since 022) |
+| AIR.losses | -34 to -28 against history (low) | -136 to -112 against history (low) | +25 to +33 against history (low) | -14 to -11 against history (low) | -38 to -30 against history (low) | 0 against history (medium) | | study (CP05, since 022) |
 | VNAF.capability | 0 against history (medium) | +0.02 to +0.03 against history (low) | — | +0.4 to +0.5 against history (low) | +0.4 to +0.5 against history (low) | — | | study (CP05) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | | study (since 019) |
 | VNAF.capability.lift | — | — | — | — | — | — | | study, not yet judged |
@@ -462,6 +462,18 @@ Memorandum 021 (cross-border rules of engagement, 5 August 1964) changes the air
 *Chapter values Memo 021 moved on this study's variables: P2 TRAIL.tonnage_arriving -11% to -8% against history (low) → -19% to -14% against history (low); P4 TRAIL.tonnage_arriving -10% to -2% against history (low) → -12% to -4% against history (low).*
 <!-- /since -->
 
+#### Memo 022 — Every RF-101 and RF-4 removed from the war, and twenty-four unarmed F-35A with Terma multi-mission pods for ISR and long-range photography given to the USAF in their place · 2026-12-01
+<!-- since 022 -->
+Memorandum 022 (1 December 2026) removes every RF-101 and RF-4 from the air war and gives the USAF twenty-four unarmed F-35As with Terma pods in their place, replaced when lost. Yankee Team over Laos is flown from 19 May 1964 by the Navy's RF-8As low and the F-35As high. HAMMER FALL's damage picture is a radar map by 0700 on 3 March 1965. The Ham Rong pontoons are photographed half an hour after each strike, and the first Fan Song is located on 18 April 1965. From the autumn of 1965 about half the SA-2 battalions that radiate inside the patrols are struck within the day, as at Phu Ly on 9 November 1966, and the packages over the northeast railway are warned of MiG-21s climbing out of Ningming. The restrike watch has the crossings down on about 300–310 of 517 days. The squadron loses an F-35A at Ham Rong on 23 June 1966, whose wreck goes to Moscow by sea. It loses two more in 1967 and one near Yen Vien on 17 August 1968, in a summer when the battalions, knowing the aircraft unarmed, lost guidance vans faster than Moscow replaced them. Rolling Thunder's losses over and near the North fall to about 760–830. The low pass under the monsoon cloud is flown by nothing, and the North repairs beneath it. The VNAF's RF-5As and RC-47s are untouched⁴⁵.
+- value · AIR.losses · P1 · Δ-34..-28 · low · aircraft: the study's figure and about 3–5 RF-101Cs not lost over the North and Laos in Blue Tree and Yankee Team, March 1964–July 1965; no F-35A lost
+- value · AIR.losses · P2 · Δ-136..-112 · low · aircraft: the study's figure and 36–44 fewer from the removal of the reconnaissance jets, net of three F-35As lost over the North and of 3–4 aircraft saved by the MiG warnings
+- value · AIR.losses · P3 · Δ25..33 · low · aircraft: the study's 30–40 more over Hanoi in the summer of 1968, less about 5–7 reconnaissance Phantoms not flown, plus one F-35A lost near Yen Vien
+- value · AIR.losses · P4 · Δ-14..-11 · low · aircraft: the study's figure and about 7–9 reconnaissance Phantoms not lost over Laos in 1969–71, from history's 44 combat losses of the two types outside the North spread over 1965–72⁴⁵; at most one F-35A lost
+- value · AIR.losses · P5 · Δ-38..-30 · low · aircraft: the study's figure and about 5–7 reconnaissance Phantoms not lost over the North and Laos in 1972, less about one F-35A lost in Linebacker's damage assessment
+- value · AIR.north_effect · P3 · Δ15..21 · low · % of the North's 1964 power and bulk-fuel capacity out of action by 1968: the study's figure and 0.3–0.5 more, the F-35A's same-day damage maps sending restrikes to what still stood, net of the Voodoos' low frames under the cloud
+- value · AIR.north_defences · P2 · Δ-0.4..0.2 · low · thousand guns at the end of 1967 against history's 7.1, this war's 6.7–7.3: about 60–90 fewer than the study's 6.8–7.4, the batteries whose Fire Can radars the F-35A located and the strikes destroyed, which Moscow and Beijing replaced in part; the larger effect is on the SA-2 battalions, which radiate less and fire with less warning
+<!-- /since -->
+
 ---
 
 ---
@@ -514,3 +526,4 @@ Memorandum 021 (cross-border rules of engagement, 5 August 1964) changes the air
 42. From memorandum 019's record.
 43. From memorandum 020's record.
 44. From memorandum 021's record.
+45. From memorandum 022's record.

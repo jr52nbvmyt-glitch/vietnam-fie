@@ -490,3 +490,10 @@ Memorandum 021 adds the pursuit across the border to the infantry's war. At the 
 
 *Chapter values Memo 021 moved on this study's variables: P2 ENEMY.engagement_control 60.5–65.5 (history 66; low) → 59–64.5 (history 66; low); P2 US.casualties 8,210–8,860 (history 9,378; low) → 8,290–9,100 (history 9,378; low).*
 <!-- /since -->
+
+### Memo 022 — Every RF-101 and RF-4 removed from the war, and twenty-four unarmed F-35A with Terma multi-mission pods for ISR and long-range photography given to the USAF in their place · 2026-12-01
+<!-- since 022 -->
+Memorandum 022 (1 December 2026) changes nothing in the soldier's weapons or their use. The American dead it saves are reconnaissance aircrew, about 2–4 in 1965, 17–21 in 1967 and 5–7 in 1968, and the chapters' US.casualties ranges move by those figures only (EVCP02-2, EVCP02-4, EV013-6; F022-12). No ambush, assault or defence in the South is fought differently because a reconnaissance jet flies higher. The thinner photography of the coastal lowlands in 1966 changes what a brigade knew of its valley before it landed, not what its riflemen carried or how they fought once there (F022-20).
+
+*Chapter values Memo 022 moved on this study's variables: P1 US.casualties 1,220–1,310 (history 1,369; low) → 1,217–1,307 (history 1,369; low); P2 US.casualties 8,290–9,100 (history 9,378; low) → 8,270–9,080 (history 9,378; low); P3 US.casualties 14,410–14,520 (history 14,592; low) → 14,404–14,514 (history 14,592; low).*
+<!-- /since -->

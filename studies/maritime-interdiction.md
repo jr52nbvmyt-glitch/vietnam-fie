@@ -203,3 +203,8 @@ Memorandum 021 changes the Cambodian port's war, the sea's tail. The convoys fro
 
 *Chapter values Memo 021 moved on this study's variables: P2 TRAIL.tonnage_arriving -11% to -8% against history (low) → -19% to -14% against history (low); P4 TRAIL.tonnage_arriving -10% to -2% against history (low) → -12% to -4% against history (low).*
 <!-- /since -->
+
+### Memo 022 — Every RF-101 and RF-4 removed from the war, and twenty-four unarmed F-35A with Terma multi-mission pods for ISR and long-range photography given to the USAF in their place · 2026-12-01
+<!-- since 022 -->
+Memorandum 022 (1 December 2026) changes little in this area. The F-35A's long-range camera, looking 25–40 km obliquely from South Vietnamese airspace and over the Trail segments, adds a daylight photograph to the Global Hawk's night count of the Route 4 convoys and to the U-2S's twice-monthly oblique frames of Sihanoukville. It sees the excluded FARK depots at Kompong Speu and Snoul and cannot make them targets (EV003-4, EV021-4). The RF-101Cs and RF-4Cs it replaces had never been the instruments of the sea watch or the Cambodian count in this record, so their removal takes nothing from it. Tonnage arriving moves by a fraction of a point in 1966–67, the F-35A's morning maps of the segments against the Phantoms' lost low frames (EV021-6). That is inside the chapter's range, and no study value moves.
+<!-- /since -->

@@ -7,8 +7,8 @@
 | Phase | Enemy | Allied | Both | Neither | Untagged |
 |---|---|---|---|---|---|
 | P1 | 5 | 11 | 10 | 3 | 36 |
-| P2 | 13 | 18 | 12 | 1 | 37 |
-| P3 | 13 | 7 | 1 | 0 | 5 |
+| P2 | 13 | 19 | 12 | 1 | 37 |
+| P3 | 14 | 7 | 1 | 0 | 4 |
 | P4 | 1 | 15 | 1 | 8 | 6 |
 | P5 | 7 | 3 | 0 | 0 | 3 |
 | P6 | 9 | 3 | 1 | 4 | 5 |
@@ -274,6 +274,11 @@ The third offensive went for what the course did not reach, and in the provinces
 *31 Oct – 13 Nov 1968 · Washington, Paris and Saigon · P3 · changed from history · EV000-53*
 
 In October Hanoi signalled that it would accept the Saigon government at the table if the bombing stopped. On 31 October Johnson announced the end of all bombing of North Vietnam from 1 November, ending Rolling Thunder³²³³.
+
+### The halt measured
+*1 Nov – 31 Dec 1968 · The coastal road and railway from Thanh Hoa to Vinh and Dong Hoi, Route 15 to the Mu Gia pass, and the ferries at Quang Khe, North Vietnam · P3 · new · EV003-5*
+
+The bombing of the North stopped on 1 November 1968. The Gulf watch did not.
 
 ### The pickup on Route 912
 *26–27 Nov 1968 · Route 912 below the Ban Karai pass, the Laotian panhandle; Nakhon Phanom, Thailand · P3 · new · EV020-4*

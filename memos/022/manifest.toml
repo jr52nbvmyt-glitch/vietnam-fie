@@ -4,9 +4,9 @@
 memo = "022"
 title = "Every RF-101 and RF-4 removed from the war, and twenty-four unarmed F-35A with Terma multi-mission pods for ISR and long-range photography given to the USAF in their place"
 received = "2026-12-01"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3"]
 links = ["003", "013", "018", "019", "021"]
 
 [deviation]

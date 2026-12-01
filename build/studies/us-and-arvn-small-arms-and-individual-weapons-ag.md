@@ -36,7 +36,7 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.replacement | unjudged | unjudged | unjudged | 0 to +3 against history (low) | unjudged | unjudged | unjudged | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -5 to +2 against history (low) | 0 to +3 against history (low) | chapters |
 | FIX.capability | — | +8.1 to +10.1 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | | study (since 018, since 021) |
-| US.casualties | 1,220–1,310 (history 1,369; low) | 8,290–9,100 (history 9,378; low) | 14,410–14,520 (history 14,592; low) | 1,340–1,385 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | chapters |
+| US.casualties | 1,217–1,307 (history 1,369; low) | 8,270–9,080 (history 9,378; low) | 14,404–14,514 (history 14,592; low) | 1,340–1,385 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | | study, not yet judged |
@@ -479,6 +479,13 @@ Memorandum 021 adds the pursuit across the border to the infantry's war. At the 
 - value · FIX.capability · P2 · Δ8.1..10.1 · low · points of located main-force units engaged before they break contact by 1967: the study's figure and 3–4 from pursuits that catch mauled units at the border
 
 *Chapter values Memo 021 moved on this study's variables: P2 ENEMY.engagement_control 60.5–65.5 (history 66; low) → 59–64.5 (history 66; low); P2 US.casualties 8,210–8,860 (history 9,378; low) → 8,290–9,100 (history 9,378; low).*
+<!-- /since -->
+
+#### Memo 022 — Every RF-101 and RF-4 removed from the war, and twenty-four unarmed F-35A with Terma multi-mission pods for ISR and long-range photography given to the USAF in their place · 2026-12-01
+<!-- since 022 -->
+Memorandum 022 (1 December 2026) changes nothing in the soldier's weapons or their use. The American dead it saves are reconnaissance aircrew, about 2–4 in 1965, 17–21 in 1967 and 5–7 in 1968, and the chapters' US.casualties ranges move by those figures only. No ambush, assault or defence in the South is fought differently because a reconnaissance jet flies higher. The thinner photography of the coastal lowlands in 1966 changes what a brigade knew of its valley before it landed, not what its riflemen carried or how they fought once there.
+
+*Chapter values Memo 022 moved on this study's variables: P1 US.casualties 1,220–1,310 (history 1,369; low) → 1,217–1,307 (history 1,369; low); P2 US.casualties 8,290–9,100 (history 9,378; low) → 8,270–9,080 (history 9,378; low); P3 US.casualties 14,410–14,520 (history 14,592; low) → 14,404–14,514 (history 14,592; low).*
 <!-- /since -->
 
 ---
