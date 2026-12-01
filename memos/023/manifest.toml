@@ -1,0 +1,201 @@
+# Manifest for memorandum 023. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "023"
+title = "A South Vietnamese chemical industry one generation above 1964, and the field of my choice: petroleum geoscience and engineering, both standing from 1 January 1964"
+received = "2026-12-01"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["008", "011", "015", "019"]
+
+[deviation]
+part1 = "P023b's field was chosen by COMUSMACV on the user's grant ('1 generation advancement in field of your choice in Vietnam'); the choice, the reasons and the fields ruled out are stated in the opening readings, before §1.1, and not inside a dossier field. Both provisions are institutional-and-industrial and read the sixteen fields as PART1.md's institutional reading states, declared in each D1. The user asked that two provisions in one memorandum receive equal depth; the part is written so, and the balance is stated at the end of the opening readings."
+part2 = "none"
+part3 = "none"
+
+# ------------------------------------------------------------------ provisions
+[[provision]]
+id = "P023a"
+designation = "Republic of Vietnam chemical and chemical-engineering industry, one generation above the RVN's actual 1964 state, standing on 1 January 1964: a 35,000–40,000 barrel-a-day hydroskimming refinery with a catalytic reformer and aromatics recovery at Nha Be; a nitrogen complex (ammonia, urea, nitric acid, ammonium nitrate) beside it; a sulfuric-acid, superphosphate and chlor-alkali works at Bien Hoa; a National Powder and Explosives Works (nitrocellulose, single-base and ball propellant, TNT, Composition B, a small RDX line, primers, detonators and detonating cord) with load-assemble-pack lines beside the Bien Hoa arsenal of memorandum 008; a pharmaceutical-chemistry works for intravenous fluids, antibiotics formulation and antimalarials including artemisinin from cultivated Artemisia annua; and plastics, rubber-goods and pesticide plants; with their workforce, chemists, chemical engineers and capital"
+category = "infrastructure"
+quantity = "One national chemical industry [U: one generation advancement in chemistry and chemical engineering in Vietnam] [E: read as South Vietnam only and standing on 1 January 1964, on the precedent of memorandum 008; one generation as about 20–25 years of real progress, set at the scale South Korea's chemical industry reached about 1970–76, scaled to a country of about 16 million]: refinery 35,000–40,000 b/d, ammonia 330–400 t/d, urea 160,000–200,000 t/yr, single-base and ball propellant 4,500–6,000 t/yr, TNT and Composition B 7,000–9,000 t/yr; about 32,000–45,000 workers and 1,800–2,600 chemists and chemical engineers [E: D1–D2]"
+ceiling_spaces = "~0 US military spaces [E: ordnance and chemical advisers already in the advisory structure]; about 250–400 American, Japanese and European contract engineers and licensor technicians, civilian and outside the ceiling [E: licensor teams for a refinery, a fertiliser complex and an explosives works of the period]; no troop ceiling is set (CONFIG)"
+arrival = "1964-01-01"
+in_service = "No single in-service date: the processes are those in industrial use worldwide by about 1985–89 (hydroskimming with catalytic reforming; steam-reforming ammonia; continuous nitrocellulose and TNT; ball propellant; artemisinin extraction, in Vietnamese use from the early 1990s) [E: one generation, D1]; South Korea's first refinery at Ulsan came on line in 1964 [E: the Korean benchmark of D13]"
+systems = ["SUSTAIN", "SECURE", "STRIKE", "ADVISE"]
+status = "active"
+
+[[provision]]
+id = "P023b"
+designation = "Republic of Vietnam petroleum geoscience and petroleum engineering, one generation above the RVN's actual 1964 state, standing on 1 January 1964: a national petroleum corporation with a Vietnamese corps of petroleum geologists, geophysicists, drilling, reservoir and production engineers; the Cuu Long and Nam Con Son basins mapped by seismic and the fractured-granite-basement play understood; the Bach Ho (White Tiger) field discovered, appraised and in early production from steel-jacket platforms with floating storage, operated by the corporation with a Western partner under a production-sharing contract; a supply base and helicopter field at Vung Tau; and an associated-gas line to shore at Ba Ria; with their workforce, engineers and capital"
+category = "infrastructure"
+quantity = "One national petroleum sector [U: one generation advancement in a field of COMUSMACV's choice in Vietnam; the field chosen here] [E: read as South Vietnam only and standing on 1 January 1964, on the precedent of memorandum 008; one generation as the state Vietnamese petroleum stood at about 1988–89, when Bach Ho produced from its basement]: Bach Ho producing 25,000–35,000 b/d on 1 January 1964, rising to about 110,000–130,000 b/d by 1970 [E: the real field's ramp, D5]; about 6,000–9,000 Vietnamese workers with 700–1,000 geoscientists and engineers [E: D1–D2]"
+ceiling_spaces = "~0 US military spaces for the sector itself [E: it is civilian]; about 400–700 foreign partner and contractor staff, civilian and outside the ceiling [E: an offshore operation of this size]; platform and sea-lane protection falls on the VNN and the Seventh Fleet's existing patrols (D7); no troop ceiling is set (CONFIG)"
+arrival = "1964-01-01"
+in_service = "Bach Ho discovered by Mobil in February 1975 [S2]; first oil 26 June 1986 and first commercial oil from the fractured basement 6 September 1988 [S3]; the sector stands on 1 January 1964 at about its 1988–89 state [E: one generation, D1]"
+systems = ["SUSTAIN", "STRIKE", "ADVISE"]
+status = "active"
+
+# ------------------------------------------------------------------ P023a pushes
+[[push]]
+provision = "P023a"
+var = "ARVN.self_sufficiency.fire_support"
+dlow = 3
+dhigh = 4
+at = "P6"
+conf = "low"
+note = "3–4 points more of the RVNAF's fire support delivered by its own guns by the end of 1974: the Bien Hoa shell bodies are filled with Vietnamese TNT and propelled by Vietnamese powder, so the 1974 ration no longer buys the filling abroad and the guns fire about a fifth more rounds than the appropriation alone allows; low confidence, because it rests on the arsenal running at rate and the RVNAF buying from it"
+
+[[push]]
+provision = "P023a"
+var = "ARVN.self_sufficiency.logistics"
+dlow = 2
+dhigh = 3
+at = "P6"
+conf = "low"
+note = "2–3 more days of supply held at division level by the end of 1974: ammunition and fuel made 20–30 kilometres from the depots, not landed from ships, refill the divisions' stocks between battles"
+
+[[push]]
+provision = "P023a"
+var = "POP.rural_economy"
+dlow = 0.35
+dhigh = 0.45
+at = "P3"
+conf = "low"
+note = "0.35–0.45 million tonnes more paddy a year by 1968: domestic urea and superphosphate at a stable price reach the Delta two to three years before the imported fertiliser of history's late 1960s, in the hamlets the GVN holds; low confidence, it could be half that if the roads and the night stay contested"
+
+[[push]]
+provision = "P023a"
+var = "ECON.inflation"
+dlow = -2
+dhigh = -1.5
+at = "P4"
+conf = "low"
+note = "1.5–2 points less a year on the Saigon retail index by 1971: fuel, kerosene, fertiliser and soap made at home and paid in piastres take a share of the import bill and the money supply off the market"
+
+[[push]]
+provision = "P023a"
+var = "MED.survival"
+dlow = 0.3
+dhigh = 0.5
+at = "P3"
+conf = "low"
+note = "0.3–0.5 points more of the wounded reaching care survive by 1968, RVNAF mostly: intravenous fluids and antibiotics made in Saigon are stocked at every province hospital and battalion aid station, not rationed from American stocks"
+
+# ------------------------------------------------------------------ P023b pushes
+[[push]]
+provision = "P023b"
+var = "ECON.inflation"
+dlow = -4
+dhigh = -3
+at = "P6"
+conf = "low"
+note = "3–4 points less a year on the Saigon retail index in 1974: the oil shock that history's Republic paid for becomes a revenue of a few hundred million dollars, and fuel is refined at home from its own crude"
+
+[[push]]
+provision = "P023b"
+var = "VNAF.capability.lift"
+plow = 15
+phigh = 20
+at = "P6"
+conf = "low"
+note = "15–20% more VNAF helicopter flying hours a month in 1974: history's 1974 fuel price and appropriation grounded much of the lift; here JP-4 refined from Bach Ho crude is paid in piastres, not out of the aid dollar"
+
+[[push]]
+provision = "P023b"
+var = "ARVN.self_sufficiency.logistics"
+dlow = 1
+dhigh = 2
+at = "P6"
+conf = "low"
+note = "1–2 more days of supply at division level by the end of 1974: diesel and gasoline no longer ration the trucks that refill the divisions, and the oil revenue buys spares the appropriation does not"
+
+[[push]]
+provision = "P023b"
+var = "ARVN.self_sufficiency.fire_support"
+dlow = 2
+dhigh = 3
+at = "P6"
+conf = "low"
+note = "2–3 points more of the RVNAF's fire support delivered by itself by the end of 1974: the government's oil revenue, about $270–320 million a year after the price rise, buys artillery ammunition and aviation fuel outside the American appropriation"
+
+[[push]]
+provision = "P023b"
+var = "US.political_tolerance.congress"
+dlow = -120
+dhigh = -80
+at = "P6"
+conf = "low"
+note = "$80–120 million less military aid appropriated for fiscal 1975: an oil-producing Republic is told in the House debate to pay for its own war, as the Bien Hoa arsenal was cited in this war's debate; the revenue more than covers the cut, but the cut is real and the signal to Hanoi is worse"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P023a"
+var = "LOG.ports"
+note = "crude oil (until Bach Ho supplies it), sulfur, phosphate rock, cotton linters and wood pulp, catalysts and lead compounds land at Saigon and Nha Be"
+
+[[depend]]
+provision = "P023a"
+var = "LOG.distribution"
+note = "fertiliser to the Delta, ammunition to the corps depots and fuel inland ride the roads and waterways the enemy cuts"
+
+[[depend]]
+provision = "P023a"
+var = "POP.night_control"
+note = "fertiliser and credit reach only the hamlets the GVN holds after dark; the rest pays the Front's tax on them"
+
+[[depend]]
+provision = "P023a"
+var = "GVN.corruption"
+note = "explosives, fuel, fertiliser and antimalarials are all saleable, and every leak feeds the Front's mines, trucks and sick"
+
+[[depend]]
+provision = "P023a"
+var = "ADVISE.leverage"
+note = "the RVNAF buys Vietnamese powder only if the Aid Compliance Board's domestic share makes it, as it made it buy from the arsenal (memorandum 008)"
+
+[[depend]]
+provision = "P023a"
+var = "US.political_tolerance"
+note = "licences, catalysts, imported feedstock and the aid dollar for them come from Washington"
+
+[[depend]]
+provision = "P023a"
+var = "GVN.police"
+note = "plant and magazine security against sappers inside the Saigon–Bien Hoa belt rests on the police and the territorial forces"
+
+[[depend]]
+provision = "P023b"
+var = "GVN.political_stability"
+note = "a production-sharing contract is only as good as the government that signs it; the coups of 1964–65 are the partner's first risk"
+
+[[depend]]
+provision = "P023b"
+var = "GVN.corruption"
+note = "an oil rent paid to the treasury in dollars is the largest prize in Saigon, and the war is served only by what reaches the budget"
+
+[[depend]]
+provision = "P023b"
+var = "US.political_tolerance"
+note = "the partner, the rigs and the Seventh Fleet's sea lanes are American; Washington's view of the war sets the partner's"
+
+[[depend]]
+provision = "P023b"
+var = "INTL.chinese_intervention_risk"
+note = "Beijing's interest in the South China Sea rises with a producing basin on the Republic's shelf"
+
+[[depend]]
+provision = "P023b"
+var = "LOG.ports"
+note = "Vung Tau's supply base and the tankers to Nha Be"
+
+[[depend]]
+provision = "P023b"
+var = "GVN.admin_capacity"
+note = "the revenue does the war good only through ministries that can spend it on fuel, ammunition and pay rather than on patronage"
+
+[[depend]]
+provision = "P023b"
+var = "HANOI.will"
+note = "a richer Republic changes Hanoi's arithmetic of time in both directions: the prize grows, and so does the cost of waiting"
