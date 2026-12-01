@@ -4,7 +4,7 @@
 memo = "021"
 title = "Cross-border rules of engagement from 5 August 1964: hot pursuit to 5 miles and 48 hours across every border, air strikes and MACV-JSOC raids on the enemy's Cambodian base areas, leaders, logistics, formations and stockpiles, and free-fire authority in designated Trail segments in Laos"
 received = "2026-12-01"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["003", "013", "014", "017", "020"]
@@ -79,20 +79,20 @@ note = "1–3% more US killed by hostile action in 1967: pursuit carries battali
 [[push]]
 provision = "P021b"
 var = "SANCT.cambodia"
-plow = -25
-phigh = -20
+plow = -12
+phigh = -9
 at = "P2"
 conf = "low"
-note = "20–25% fewer enemy main-force battalions based in Cambodia by 1967 than history's: with the base areas open to the bombers from August 1964, regiments rest and refit in the South's own base areas or deeper in Cambodia, where the supply lines are longer; the sanctuary shrinks, it does not close; low confidence"
+note = "9–12% fewer enemy main-force battalions based in Cambodia by 1967 than history's, revised down in Part 2 from 20–25% against the maritime study and MENU's record: fourteen months of B-52s in 1969–70 dispersed the base areas without emptying them [S1], and the ground bar on divisions stays until May 1970; the regiments that leave rest in the South's own base areas (F021-5); low confidence"
 
 [[push]]
 provision = "P021b"
 var = "INFIL.sea"
-plow = -30
-phigh = -22
+plow = -20
+phigh = -15
 at = "P2"
 conf = "low"
-note = "22–30% less tonnage reaching the enemy through Cambodia by 1967: the Route 4 convoys and the Kompong Speu and border transfer points are struck at night; the port itself is not, so the cargo still lands and moves in smaller, Cambodian-escorted lots; low confidence, it could plausibly be half this"
+note = "15–20% less tonnage reaching the enemy through Cambodia by 1967, revised down in Part 2 from 22–30%: the convoys on Route 4 are struck at night from the route's opening in June 1965, and Hanoi answers by moving the cargo in the Cambodian army's own trucks and depots, which the authority may not strike (F021-17); low confidence, it could plausibly be half this"
 
 [[push]]
 provision = "P021b"
@@ -120,6 +120,15 @@ dhigh = -1
 at = "P3"
 conf = "low"
 note = "1–2 points less public support by 1968: strikes into a neutral country from 1964 cannot be kept secret for four years, and the first Cambodian dead on American television arrive years before history's May 1970"
+
+[[push]]
+provision = "P021b"
+var = "US.credibility_gap"
+dlow = -2
+dhigh = -1
+at = "P4"
+conf = "low"
+note = "1–2 points fewer Americans by 1971 who believe the administration is not telling the truth about the war: the strikes in Cambodia are an acknowledged authority from 1964, so there is no falsified dual reporting of MENU, no leak of May 1969 and no wiretaps, and the incursion of 1970 is not the first the public hears of Cambodia (F021-9)"
 
 # ------------------------------------------------------------------ P021c pushes
 [[push]]
@@ -193,6 +202,16 @@ note = "an authority Washington can withdraw after the first scandal"
 provision = "P021b"
 var = "LOG.helicopter_hours"
 note = "the raids into Cambodia fly on the 160th's aircraft"
+
+[[depend]]
+provision = "P021b"
+var = "FIND.vci"
+note = "the cross-border raids need the Activity's and the task force's addresses for committees that have moved to Memot and Kratie"
+
+[[depend]]
+provision = "P021b"
+var = "INTEL.penetration"
+note = "a target list the Joint General Staff sees is a list the enemy's agents may see"
 
 [[depend]]
 provision = "P021c"
