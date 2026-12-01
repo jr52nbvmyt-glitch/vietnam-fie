@@ -21,9 +21,9 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|
-| INFIL.sea | — | — | — | — | — | — | | study, not yet judged |
-| SANCT.cambodia | — | 0 to +1 against history (low) | — | -2 to 0 against history (low) | — | — | | study (CP05) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -11% to -8% against history (low) | -13% to -9% against history (low) | -10% to -2% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | -5% to 0% against history (low) | chapters |
+| INFIL.sea | — | -1,400 to -900 against history (low) | — | — | — | — | | study (since 021) |
+| SANCT.cambodia | — | -5 to -3 against history (low) | — | -4 to -2 against history (low) | — | — | | study (since 021) |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -19% to -14% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | -5% to 0% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | | study (CP05) |
 | INTL.communist_aid | — | — | — | — | — | — | | study, not yet judged |
 
@@ -182,6 +182,16 @@ Memorandum 019 changed nothing at sea and almost nothing in the study's headline
 #### Memo 020 — 160th Special Operations Aviation Regiment (Airborne), 2026 configuration: 72 MH-47G, 72 MH-60M (16 of them DAP), 24 MH-6M and 24 AH-6M · 2026-12-01
 <!-- since 020 -->
 Memorandum 020 changed nothing at sea. The regiment's teams took half a point to a point off the tonnage arriving by the panhandle in 1966–67, inside the chapter's range. It flew teams into the Cambodian base areas from September 1967 on foot reconnaissance's terms, which leaves the sanctuary's value where the study puts it, in the ground bar. Group 559 moved two security companies toward the southern base areas in 1966 to guard the road it was building to meet the Sihanoukville route (§4.P2). Nothing reached Sihanoukville, the trawler route or the coastal surveillance.
+<!-- /since -->
+
+#### Memo 021 — Cross-border rules of engagement from 5 August 1964: hot pursuit to 5 miles and 48 hours across every border, air strikes and MACV-JSOC raids on the enemy's Cambodian base areas, leaders, logistics, formations and stockpiles, and free-fire authority in designated Trail segments in Laos · 2026-12-01
+<!-- since 021 -->
+Memorandum 021 changes the Cambodian port's war, the sea's tail. The convoys from Sihanoukville were struck from the first, on 24–25 June 1965. From the spring of 1966 the B-2 Front moved about half the cargo in FARK trucks to FARK depots at Kompong Speu and Snoul, which the ruling excludes from strike. Beijing's trucks and 37mm guns, sent to Sihanouk because of the strikes, passed in part to the convoys. The count of 9 March 1967 is restated as 7,500–11,000 tons reaching the border against 9,000–13,000 leaving the port. The quarantine of the port was again refused. Lon Nol's closure of the port in March 1970 also closed the FARK officers' business, and the Snoul depot was sold east to the Front. The battalions resting in Cambodia fell by about 9–12% as the regiments rested deeper or inside the Republic.
+- value · INFIL.sea · P2 · Δ-1400..-900 · low · tons a year reaching the enemy through the Cambodian port: 15–20% of the 5,000–7,000 a year the count of 1967 implies, struck on Route 4 and the roads to Snoul and Memot, half the first season's rate after the FARK's trucks
+- value · SANCT.cambodia · P2 · Δ-5..-3 · low · battalions based in Cambodia: the study's 0..+1 less about 9–12% of the battalions the border base areas held, as regiments rest 20–30 km deeper or in the Republic's own forests under the pursuit authority
+- value · SANCT.cambodia · P4 · Δ-4..-2 · low · the study's −2..0 and about 2 fewer: base areas struck openly since 1965 and raided until June 1970, holding smaller stocks when the incursion came
+
+*Chapter values Memo 021 moved on this study's variables: P2 TRAIL.tonnage_arriving -11% to -8% against history (low) → -19% to -14% against history (low); P4 TRAIL.tonnage_arriving -10% to -2% against history (low) → -12% to -4% against history (low).*
 <!-- /since -->
 
 ---

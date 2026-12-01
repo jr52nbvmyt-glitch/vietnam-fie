@@ -17,7 +17,7 @@ The margin over history is therefore large inside the air war and small outside 
 |---|---|---|---|---|---|---|---|---|
 | AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +20 against history (low) | 0 against history (low) | — | 0 against history (low) | | study (CP05) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7.4 (history 7.1; low) | — | — | — | — | | study (CP05) |
-| AIR.losses | -30 to -24 against history (low) | -104 to -86 against history (low) | +30 to +40 against history (low) | -5 to -3 against history (low) | -32 to -24 against history (low) | 0 against history (medium) | | study (CP05, since 018, since 020) |
+| AIR.losses | -30 to -24 against history (low) | -94 to -74 against history (low) | +30 to +40 against history (low) | -5 to -3 against history (low) | -32 to -24 against history (low) | 0 against history (medium) | | study (CP05, since 018, since 020, since 021) |
 | VNAF.capability | 0 against history (medium) | +0.02 to +0.03 against history (low) | — | +0.4 to +0.5 against history (low) | +0.4 to +0.5 against history (low) | — | | study (CP05) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | | study (since 019) |
 | VNAF.capability.lift | — | — | — | — | — | — | | study, not yet judged |
@@ -25,8 +25,8 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | | study (since 019) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -24 to -21 against history (low) | -21 to -18 against history (low) | -16 to -13 against history (low) | -11 to -8 against history (low) | -13 to -10 against history (low) | | study (CP05, since 019) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | | study (CP05) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -11% to -8% against history (low) | -13% to -9% against history (low) | -10% to -2% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | -5% to 0% against history (low) | chapters |
-| SANCT.laos | 0 against history (medium) | +1 to +2 against history (low) | — | +1 to +2 against history (low) | — | — | | study (CP05) |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -19% to -14% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | -5% to 0% against history (low) | chapters |
+| SANCT.laos | 0 against history (medium) | +3 to +5 against history (low) | — | +1 to +2 against history (low) | — | — | | study (CP05, since 021) |
 | SANCT.cambodia | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +8.5 to +11 against history (low) | +7.5 to +9.5 against history (low) | chapters |
@@ -453,6 +453,15 @@ Memorandum 020 added the 160th Special Operations Aviation Regiment to the air w
 - value · LOG.helicopter_hours · P2 · Δ-5..-3.3 · low · thousands of helicopter hours a month in 1967: memorandum 019's loss of 7–9 thousand from the divisions' lift, less the regiment's 3,500–4,200 hours of special operations at night, which do not return to the divisions
 <!-- /since -->
 
+#### Memo 021 — Cross-border rules of engagement from 5 August 1964: hot pursuit to 5 miles and 48 hours across every border, air strikes and MACV-JSOC raids on the enemy's Cambodian base areas, leaders, logistics, formations and stockpiles, and free-fire authority in designated Trail segments in Laos · 2026-12-01
+<!-- since 021 -->
+Memorandum 021 (cross-border rules of engagement, 5 August 1964) changes the air war at the borders. Over Cambodia the Ghostriders and A-1Es struck 300–400 targets by June 1965, nearly all within 10 km of the line. From June 1965 the Reapers and Ghostriders worked the Sihanoukville convoys by night, killing about 60–80 trucks in the first July and 15–25 a month by 1966–67, after the FARK's trucks took half the cargo out of reach. The B-52Js struck the base areas openly from mid-1965, and Operation Menu is cancelled. The day strike that killed a bus's passengers near Kompong Speu on 19 October 1965 ended daylight strikes on Route 4. Over Laos the free-fire segments opened on 12 August 1964 and struck moving targets about 15–20 minutes sooner than targets outside them. They took about 4–6% of the Trail's tonnage, a third of it gone to bypasses by 1967, at the cost of 2–4 battalions of guns moved to the passes and two Ghostriders and four A-29Cs lost⁴⁴⁴⁴. STRIKE.responsiveness is unchanged for the study's target type; the segments' gain is on moving targets in Laos, which the variable does not measure.
+- value · AIR.losses · P2 · Δ-94..-74 · low · aircraft: the study's figure and 10–12 more lost to the guns at the passes and the Tchepone junction, two Ghostriders, four A-29Cs and the fast jets struck there in 1965–67
+- value · SANCT.laos · P2 · Δ3..5 · low · thousands of Group 559's people in Laos: the study's figure and about 1,500–2,000 more porters from Quang Binh and Ha Tinh and the gunners of 2–4 anti-aircraft battalions at the passes
+
+*Chapter values Memo 021 moved on this study's variables: P2 TRAIL.tonnage_arriving -11% to -8% against history (low) → -19% to -14% against history (low); P4 TRAIL.tonnage_arriving -10% to -2% against history (low) → -12% to -4% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -504,3 +513,4 @@ Memorandum 020 added the 160th Special Operations Aviation Regiment to the air w
 41. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
 42. From memorandum 019's record.
 43. From memorandum 020's record.
+44. From memorandum 021's record.

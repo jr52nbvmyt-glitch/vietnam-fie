@@ -482,3 +482,11 @@ Memorandum 020 changed the fights in two places: the posts on the monsoon coast,
 - value · RFPF.effectiveness.outpost_defence · P2 · Δ10.6..13 · low · per cent of attacked outposts that hold: the study's figure and about half a point to a point from the cloud net over the posts of Binh Dinh and Phu Yen (EV015-4)
 - value · RFPF.effectiveness · P2 · Δ10.6..13 · low · outpost defence binds; the same move (EV015-4)
 <!-- /since -->
+
+### Memo 021 — Cross-border rules of engagement from 5 August 1964: hot pursuit to 5 miles and 48 hours across every border, air strikes and MACV-JSOC raids on the enemy's Cambodian base areas, leaders, logistics, formations and stockpiles, and free-fire authority in designated Trail segments in Laos · 2026-12-01
+<!-- since 021 -->
+Memorandum 021 adds the pursuit across the border to the infantry's war. At the Ia Drang the 2nd Battalion, 5th Cavalry was landed 6 km inside Cambodia on 19 November 1965 and caught the 33rd Regiment's rear at the foot of the Chu Pong, at a cost of 17 American dead (EV000-23). In 1966 there were 45 pursuits in III and II Corps, about half of them fights, among them the 1st Infantry Division's at the Ba Thu crossing on 16 November (EV021-5). The Marines' two crossings of the Ben Hai in the summer of 1966 cost 25 dead and were not repeated (EC021-8). The rifle squads' weapons are unchanged; the change is where they may follow. American dead in 1967 rise by about 1–3% on the chapter's figure (P2 end vector).
+- value · FIX.capability · P2 · Δ8.1..10.1 · low · points of located main-force units engaged before they break contact by 1967: the study's figure and 3–4 from pursuits that catch mauled units at the border (F021-3, EV000-23, EV021-5)
+
+*Chapter values Memo 021 moved on this study's variables: P2 ENEMY.engagement_control 60.5–65.5 (history 66; low) → 59–64.5 (history 66; low); P2 US.casualties 8,210–8,860 (history 9,378; low) → 8,290–9,100 (history 9,378; low).*
+<!-- /since -->

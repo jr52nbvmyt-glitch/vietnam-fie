@@ -34,9 +34,9 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +3 to +8 against history (low) | +3 to +8 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +8.5 to +11 against history (low) | +7.5 to +9.5 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | unjudged | unjudged | unjudged | 0 to +3 against history (low) | unjudged | unjudged | unjudged | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 60.5–65.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -5 to +2 against history (low) | 0 to +3 against history (low) | chapters |
-| FIX.capability | — | +5.1 to +6.1 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | | study (since 018, since 020) |
-| US.casualties | 1,220–1,310 (history 1,369; low) | 8,210–8,860 (history 9,378; low) | 14,410–14,520 (history 14,592; low) | 1,340–1,385 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -5 to +2 against history (low) | 0 to +3 against history (low) | chapters |
+| FIX.capability | — | +8.1 to +10.1 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | | study (since 018, since 021) |
+| US.casualties | 1,220–1,310 (history 1,369; low) | 8,290–9,100 (history 9,378; low) | 14,410–14,520 (history 14,592; low) | 1,340–1,385 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | | study, not yet judged |
@@ -471,6 +471,14 @@ Memorandum 020 changed the fights in two places: the posts on the monsoon coast,
 - value · FIX.capability · P2 · Δ5.1..6.1 · low · points of located main-force units engaged before they break contact by 1967: the study's figure and 0.3–0.5 from the regiment's blocking teams across the withdrawal of located headquarters and depots
 - value · RFPF.effectiveness.outpost_defence · P2 · Δ10.6..13 · low · per cent of attacked outposts that hold: the study's figure and about half a point to a point from the cloud net over the posts of Binh Dinh and Phu Yen
 - value · RFPF.effectiveness · P2 · Δ10.6..13 · low · outpost defence binds; the same move
+<!-- /since -->
+
+#### Memo 021 — Cross-border rules of engagement from 5 August 1964: hot pursuit to 5 miles and 48 hours across every border, air strikes and MACV-JSOC raids on the enemy's Cambodian base areas, leaders, logistics, formations and stockpiles, and free-fire authority in designated Trail segments in Laos · 2026-12-01
+<!-- since 021 -->
+Memorandum 021 adds the pursuit across the border to the infantry's war. At the Ia Drang the 2nd Battalion, 5th Cavalry was landed 6 km inside Cambodia on 19 November 1965 and caught the 33rd Regiment's rear at the foot of the Chu Pong, at a cost of 17 American dead. In 1966 there were 45 pursuits in III and II Corps, about half of them fights, among them the 1st Infantry Division's at the Ba Thu crossing on 16 November. The Marines' two crossings of the Ben Hai in the summer of 1966 cost 25 dead and were not repeated. The rifle squads' weapons are unchanged; the change is where they may follow. American dead in 1967 rise by about 1–3% on the chapter's figure (P2 end vector).
+- value · FIX.capability · P2 · Δ8.1..10.1 · low · points of located main-force units engaged before they break contact by 1967: the study's figure and 3–4 from pursuits that catch mauled units at the border
+
+*Chapter values Memo 021 moved on this study's variables: P2 ENEMY.engagement_control 60.5–65.5 (history 66; low) → 59–64.5 (history 66; low); P2 US.casualties 8,210–8,860 (history 9,378; low) → 8,290–9,100 (history 9,378; low).*
 <!-- /since -->
 
 ---

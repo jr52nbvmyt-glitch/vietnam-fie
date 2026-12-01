@@ -4,9 +4,9 @@
 memo = "021"
 title = "Cross-border rules of engagement from 5 August 1964: hot pursuit to 5 miles and 48 hours across every border, air strikes and MACV-JSOC raids on the enemy's Cambodian base areas, leaders, logistics, formations and stockpiles, and free-fire authority in designated Trail segments in Laos"
 received = "2026-12-01"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P4"]
 links = ["003", "013", "014", "017", "020"]
 
 [deviation]
