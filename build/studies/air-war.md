@@ -32,7 +32,7 @@ The margin over history is therefore large inside the air war and small outside 
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.19 to +0.45 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 026) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.21 to +0.48 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 027) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | — | | study (CP06) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -445,6 +445,12 @@ Memorandum 025 (2 December 2026) adds nothing to the air war. Its one call on ai
 <!-- since 026 -->
 Memorandum 026 (2 December 2026) touches the air war only at its edges. The aircrews in flight keep their own armour; the door gunners and crew chiefs of the UH-1s may wear the JPC 3.0 carrier as well, and the infantry riding in the cabins wear it. The base defenders and ground crews of Bien Hoa, Da Nang and Tan Son Nhut wear it against the rocket and mortar attacks on the flight lines. One value the study holds moves: the Front, answering the armoured posts with mines on the paths and longer mortar preparations, killed and wounded more civilians in 1965–67, at Cai Be among other places⁴³.
 - value · POP.civilian_harm · P2 · Δ0.19..0.45 · low · thousand civilian dead and wounded a year against history's in 1967, memorandum 026's 0.3–0.5 added to the record's -0.11..-0.05: mines on the dike paths and longer mortar preparations on the posts beside the hamlets, the Front's answer to the armoured post; low confidence, it could plausibly be half or double
+<!-- /since -->
+
+#### Memo 027 — M240L machine gun in place of the M60, a.300 Winchester Magnum sniper system (Mk 13 Mod 7) for every sniper, the M320A1 grenade launcher in place of the M79, and the Benelli M1014 as the only shotgun, for US forces and every Vietnamese force · 2026-12-02
+<!-- since 027 -->
+Memorandum 027 (2 December 2026) touches the air war at the helicopter's door. From January 1964 the door guns of every assault helicopter company were M240Ls. They did not stop at the landing zone, and their titanium receivers cooked barrels in long bursts until the barrel-change rule of July 1964. The gunship Hueys' remotely fired M60Cs were not replaced, and the 160th's aircraft kept their own guns. The study's other link is through the sniper. The B-5 Front's observers, driven behind the ridge at Con Thien, came forward by night at Khe Sanh into the Global Hawk's hourly images and the cells' strikes. One value the study holds moves: the long shots at the wrong man in the specified-strike zones.
+- value · POP.civilian_harm · P2 · Δ0.21..0.48 · low · thousand civilian dead and wounded a year against history's in 1967, memorandum 027's 0.02–0.03 added to the record's 0.19..0.45: sniper pairs firing at 1,000–1,200 metres on men in the open, among them the woodcutters of Cam Lo on 14 September 1967; low confidence
 <!-- /since -->
 
 ---

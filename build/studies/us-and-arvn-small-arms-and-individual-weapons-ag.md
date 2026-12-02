@@ -19,16 +19,16 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
-| ARVN.effectiveness | -21% to -15% against history (low) | -30% to -22% against history (low) | -27% to -21% against history (low) | -23% to -17% against history (low) | -19% to -13% against history (low) | -28% to -22% against history (low) | -30% to -25% against history (low) | -20% to -15% against history (low) | chapters |
-| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +2.5 to +7.8 against history (low) | +3 to +8 against history (low) | +1 to +5 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.effectiveness | -21% to -15% against history (low) | -30% to -22% against history (low) | -28% to -22% against history (low) | -23% to -17% against history (low) | -19% to -13% against history (low) | -28% to -22% against history (low) | -30% to -25% against history (low) | -20% to -15% against history (low) | chapters |
+| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +2.5 to +7.8 against history (low) | +5 to +6.5 against history (low) | +3.5 to +4.5 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.combined_arms | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.anti_armor | unjudged | unjudged | unjudged | unjudged | +3 to +4 against history (low) | +2 to +3 against history (low) | +2.5 to +3.5 against history (low) | +1.5 to +2.5 against history (low) | chapters |
 | ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | +2.5 to +3.5 against history (low) | +8 to +11 against history (low) | +4 to +6 against history (low) | unjudged | chapters |
 | ARVN.effectiveness.night_ops | +1.4 to +1.8 against history (low) | +1.8 to +2.4 against history (low) | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
-| RFPF.effectiveness | +4 to +10 against history (low) | +11.9 to +14.9 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06, since 026) |
-| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +11.9 to +14.9 against history (low) | +7 to +15 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06, since 026) |
+| RFPF.effectiveness | +4 to +10 against history (low) | +11.9 to +14.9 against history (low) | +6 to +14 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06, since 026, since 027) |
+| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +11.9 to +14.9 against history (low) | +7 to +15 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06, since 026, since 027) |
 | RFPF.effectiveness.night_patrol | — | +0.9 to +1.2 against history (low) | — | — | — | — | — | | study (since 026) |
 | RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | — | | study (CP06) |
 | ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | +0.4 to +0.6 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +11 to +15 against history (low) | +9 to +12 against history (low) | +10 to +13 against history (low) | chapters |
@@ -37,8 +37,8 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +1.7 to +2.2 against history (low) | +2.2 to +3 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
-| FIX.capability | — | +8.5 to +10.7 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 025) |
-| US.casualties | 1,305–1,320 (history 1,369; low) | 7,530–8,500 (history 9,378; low) | 13,120–13,580 (history 14,592; low) | 1,255–1,305 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| FIX.capability | — | +9.6 to +11.8 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 027) |
+| US.casualties | 1,300–1,314 (history 1,369; low) | 7,420–8,410 (history 9,378; low) | 12,990–13,460 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -490,6 +490,16 @@ Memorandum 026 (2 December 2026) changes what every American and Vietnamese sold
 *Chapter values Memo 026 moved on this study's variables: P1 ARVN.self_sufficiency.replacement +1.4 to +1.8 against history (low) → +1.7 to +2.2 against history (low); P1 US.casualties 1,335–1,350 (history 1,369; low) → 1,305–1,320 (history 1,369; low); P2 ARVN.effectiveness.small_unit +2 to +7 against history (low) → +2.5 to +7.8 against history (low); P2 ARVN.self_sufficiency.replacement +1.7 to +2.3 against history (low) → +2.2 to +3 against history (low); P2 US.casualties 8,279–9,092 (history 9,378; low) → 7,530–8,500 (history 9,378; low); P3 US.casualties 14,412–14,525 (history 14,592; low) → 13,120–13,580 (history 14,592; low); P4 US.casualties 1,341–1,388 (history 1,380; low) → 1,255–1,305 (history 1,380; low).*
 <!-- /since -->
 
+#### Memo 027 — M240L machine gun in place of the M60, a.300 Winchester Magnum sniper system (Mk 13 Mod 7) for every sniper, the M320A1 grenade launcher in place of the M79, and the Benelli M1014 as the only shotgun, for US forces and every Vietnamese force · 2026-12-02
+<!-- since 027 -->
+Memorandum 027 (2 December 2026) replaces four weapons. The M240L takes the M60's place, the Mk 13 Mod 7 in.300 Winchester Magnum with a Nightforce ATACR 5-25x56 and Mk 248 Mod 1 match ammunition takes every sniper's rifle, the M320A1 under the M4A1 takes the M79 and the M203, and the Benelli M1014 is the only shotgun⁴⁷⁴⁷⁴⁷⁴⁷. American forces have them from January 1964. The Vietnamese have them on history's dates for the M60 and M79: the ARVN in 1967–68 and the RF, PF and CIDG in 1969. The ARVN's platoon gun of 1964–67 stays the tripod M1919, and EV025-2 is corrected to it. The study's table rows change. The platoon machine gun is now "M240L (US from 1964); M1919 then M240L (ARVN, 1968; RF/PF 1969)". The grenade launcher is now "M320A1 under the M4A1 (US from 1964; ARVN 1968; RF/PF 1969); no M203". The sub-machine gun and shotgun row now reads "M3; Benelli M1014 from 1964 (police from 1964)". Q-7 is closed: the grenadier of 1969 carries the M320A1 under the M4A1, and the M203 is never adopted. The cases are Phu Long's gate, the dike west of Cai Lay, Con Thien's sniper pairs and Buon Ea Tieu's final protective line. The limit is Vinh Thuan, where the sappers were inside before the new guns fired.
+- value · RFPF.effectiveness.outpost_defence · P4 · Δ5.5..8 · low · points of attacked outposts that hold by the end of 1971 against history's, narrowed under R07 with memorandum 027's 0.6–0.8 added: the territorials' M240L on its final protective line and the grenadier's carbine, shown at Buon Ea Tieu and beaten at Vinh Thuan
+- value · RFPF.effectiveness · P4 · Δ5.5..8 · low · measured by outpost defence, which binds; the same move
+- value · FIX.capability · P2 · Δ9.6..11.8 · low · against history's by 1967, memorandum 027's 1.0–1.4 added: the platoon gun that does not stop holds the enemy in the first minute, and the grenadier's sighted launcher and the sniper pairs fix him at range on the DMZ
+
+*Chapter values Memo 027 moved on this study's variables: P1 US.casualties 1,305–1,320 (history 1,369; low) → 1,300–1,314 (history 1,369; low); P2 US.casualties 7,530–8,500 (history 9,378; low) → 7,420–8,410 (history 9,378; low); P3 ARVN.effectiveness -27% to -21% against history (low) → -28% to -22% against history (low); P3 ARVN.effectiveness.small_unit +3 to +8 against history (low) → +5 to +6.5 against history (low); P3 US.casualties 13,120–13,580 (history 14,592; low) → 12,990–13,460 (history 14,592; low); P4 ARVN.effectiveness.small_unit +1 to +5 against history (low) → +3.5 to +4.5 against history (low); P4 US.casualties 1,255–1,305 (history 1,380; low) → 1,245–1,297 (history 1,380; low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -544,3 +554,4 @@ Memorandum 026 (2 December 2026) changes what every American and Vietnamese sold
 44. Source: "Battle of Xuan Loc" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Xu%C3%A2n_L%E1%BB%99c — 18th Division, PAVN 4th Corps, BLU-82, withdrawal, casualties by source
 45. From memorandum 025's record.
 46. From memorandum 026's record.
+47. From memorandum 027's record.
