@@ -30,7 +30,7 @@ The margin over history is therefore large inside the air war and small outside 
 | SANCT.cambodia | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.13 to -0.08 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | | study (CP05, since 019) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.11 to -0.05 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | | study (CP05, since 019, since 024) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | | study (since 020) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -480,6 +480,12 @@ Memorandum 023 (1 December 2026) gives the Republic a refinery at Nha Be and an 
 - value · VNAF.capability.lift · P6 · Δ2..4 · low · thousand helicopter flying hours a month more than history's at the end of 1975: the UH-1H and CH-47A squadrons flying 15–20% more hours on Nha Be's JP-4⁴⁹, less the helicopters lost with I and II Corps
 
 *Chapter values Memo 023 moved on this study's variables: P6 ARVN.self_sufficiency.fire_support +8.5 to +11 against history (low) → +13 to +17 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +7.5 to +9.5 against history (low) → +12 to +15 against history (low).*
+<!-- /since -->
+
+#### Memo 024 — Naval Special Warfare Development Group (DEVGRU) at full commitment, attached to MACV-JSOC from September 1964 · 2026-12-02
+<!-- since 024 -->
+Memorandum 024 (2 December 2026) adds no aircraft to the war. Its raids beyond a boat's reach flew on the 160th's MH-60Ms from Can Tho, about 400–700 of the regiment's unused hours a month, so the regiment's other customers lost nothing, and its DAPs and the VNAF's gunships covered the troop at Thanh Phu. Two Little Birds put the alert troop on the embassy's roof at Tet. The Black Squadron gave the B-52Js about a dozen coordinates a year of fixed camps on the U Minh's edge, of which four were struck in 1966–67. The raids' civilian dead and wounded in the lower Delta, about 20–30 a year by 1967, enter this study's value for civilian harm; the refusal at Thanh Phong in 1969 is not on the variable, because it saved people from a ground raid in a phase the value does not carry.
+- value · POP.civilian_harm · P2 · Δ-0.11..-0.05 · low · thousand civilian dead and wounded a year against history's in 1967, the Navy raid force's 20–30 added to the record's -0.13..-0.08
 <!-- /since -->
 
 ---

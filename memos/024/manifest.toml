@@ -4,9 +4,9 @@
 memo = "024"
 title = "Naval Special Warfare Development Group (DEVGRU) at full commitment, attached to MACV-JSOC from September 1964"
 received = "2026-12-01"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3", "P4"]
 links = ["014", "017", "020", "021"]
 
 [deviation]

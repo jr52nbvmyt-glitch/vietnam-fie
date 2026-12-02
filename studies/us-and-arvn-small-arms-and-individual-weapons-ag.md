@@ -504,3 +504,10 @@ Memorandum 023 (1 December 2026) fills the Bien Hoa arsenal's small-arms cartrid
 
 *Chapter values Memo 023 moved on this study's variables: P6 ARVN.self_sufficiency +7.5 to +10.5 against history (low) → +11 to +15 against history (low); P6 ARVN.self_sufficiency.fire_support +8.5 to +11 against history (low) → +13 to +17 against history (low); P6 ARVN.self_sufficiency.logistics +3 to +8 against history (low) → +6 to +12 against history (low); P6 snapshot ARVN.self_sufficiency +6.5 to +8.5 against history (low) → +10 to +13 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +7.5 to +9.5 against history (low) → +12 to +15 against history (low); P6 snapshot ARVN.self_sufficiency.logistics +3 to +8 against history (low) → +6 to +12 against history (low).*
 <!-- /since -->
+
+### Memo 024 — Naval Special Warfare Development Group (DEVGRU) at full commitment, attached to MACV-JSOC from September 1964 · 2026-12-02
+<!-- since 024 -->
+Memorandum 024 (2 December 2026) changes nothing in the American or Vietnamese infantryman's hands. The Navy raid force carried its own 2026 weapons (the HK416, the MP7A1, the Glock 19, the Mk 46 and Mk 48 and the Mk 13 Mod 5), which the user's replacements and removals did not touch, and kept them supplied for the war under the ruling of 2 December 2026 [M024·S3]. None passed to the RVNAF or the LDNN (F024-14). The unit's own dead, about 55–60 operators over 1964–71, are entered in the chapters' American casualties for Phases I–IV, about 40–50 net of the men its craft recovered (POS024-3).
+
+*Chapter values Memo 024 moved on this study's variables: P1 US.casualties 1,217–1,307 (history 1,369; low) → 1,220–1,311 (history 1,369; low); P2 US.casualties 8,270–9,080 (history 9,378; low) → 8,279–9,092 (history 9,378; low); P3 US.casualties 14,404–14,514 (history 14,592; low) → 14,412–14,525 (history 14,592; low); P4 US.casualties 1,340–1,385 (history 1,380; low) → 1,341–1,388 (history 1,380; low).*
+<!-- /since -->

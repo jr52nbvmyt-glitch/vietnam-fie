@@ -6,10 +6,10 @@
 
 | Phase | Enemy | Allied | Both | Neither | Untagged |
 |---|---|---|---|---|---|
-| P1 | 6 | 11 | 10 | 3 | 36 |
-| P2 | 13 | 19 | 12 | 1 | 37 |
-| P3 | 14 | 7 | 1 | 0 | 4 |
-| P4 | 1 | 15 | 1 | 8 | 6 |
+| P1 | 6 | 13 | 10 | 3 | 36 |
+| P2 | 14 | 21 | 12 | 1 | 37 |
+| P3 | 15 | 8 | 1 | 0 | 3 |
+| P4 | 1 | 16 | 2 | 8 | 6 |
 | P5 | 7 | 3 | 0 | 0 | 3 |
 | P6 | 13 | 4 | 2 | 4 | 4 |
 
@@ -220,10 +220,15 @@ By 1967 every PF post in Dinh Tuong's held belt had a PRC-25 on the district net
 
 In the spring of 1967 COSVN under General Nguyen Chi Thanh proposed a decisive general offensive; Thanh died in Hanoi on 6 July, and the plan was carried forward by the militants around Le Duan and Le Duc Tho, with Giap modifying it reluctantly. From 27 July the "Revisionist Anti-Party Affair" arrested hundreds of moderates, officers and intellectuals, removing the opposition and much of Giap's staff²⁹.
 
+### The election week on the Long Tau
+*25 Aug – 4 Sep 1967 · The Rung Sat Special Zone; the Long Tau channel from Nha Be to Can Gio; the creeks of the Dong Tranh and the Soai Rap; Nha Be, Gia Dinh Province · P2 · new · EV024-5*
+
+The attack on the Long Tau in the last week of August 1967 was the enemy's own, set by his politics and his calendar and not by anything the Red Squadron did. COSVN had ordered its regions to break the presidential election of 3 September by showing that the government could not protect its own capital, and the Saigon–Gia Dinh Military Region's command chose the river: a ship sunk in the Long Tau in election week would close the port and the refinery at Nha Be together³⁰.
+
 ### The siege of Khe Sanh
 *21 Jan – 15 Apr 1968 · Khe Sanh Combat Base, Lang Vei and the surrounding hills, Quang Tri Province; Route 9 in Laos to Ban Houei Sane · P3 · changed from history · EV000-41*
 
-In January 1968 the PAVN massed around the Marine base at Khe Sanh, in the northwest corner of Quang Tri Province astride Route 9 to Laos. The 304th and 325C Divisions were close in, with the 320th and 324th Divisions in the region³⁰.
+In January 1968 the PAVN massed around the Marine base at Khe Sanh, in the northwest corner of Quang Tri Province astride Route 9 to Laos. The 304th and 325C Divisions were close in, with the 320th and 324th Divisions in the region³¹.
 
 ### Delta at Tet: the command posts in Saigon and the files at Hue
 *29 Jan – 8 Mar 1968 · Saigon (Districts 5, 6 and 8, the Phu Tho racetrack, Gia Dinh); Hue · P3 · new · EV014-6*
@@ -245,10 +250,15 @@ The Front's battalions came through Cai Lay to attack My Tho, and most of the po
 
 The battalions that attacked Saigon from the northwest at Tet came down the corridor the Hoc Mon committee had governed until 1965. They passed through Hoc Mon and Go Vap to the Ba Queo crossroads and the west side of Tan Son Nhut.
 
+### The battle for Saigon and the attack on the US embassy
+*31 Jan – 7 Mar 1968 · Saigon, Cholon and Tan Son Nhut · P3 · changed from history · EV000-43*
+
+At 02:45 on 31 January a 19-man team of the VC C-10 Sapper Battalion blew a hole in the wall of the new US embassy compound in Saigon and fought inside the grounds without entering the chancery; five Americans were killed, all of them in the first minutes²⁹. In this war the compound was secured about three and a half hours earlier than history's 09:20, because MACV-JSOC kept a troop of the Red Squadron on a thirty-minute alert at Tan Son Nhut for exactly this kind of night, a hostage or a seizure in the capital³⁰.
+
 ### The battle of Hue
 *31 Jan – 27 Feb 1968 · Hue, Thua Thien Province · P3 · changed from history · EV000-44*
 
-In the early hours of 31 January the PAVN 4th, 5th and 6th Regiments and three sapper battalions took almost all of Hue except the 1st Division's headquarters in the Citadel, held by Brigadier General Ngo Quang Truong's staff and the Hac Bao company, and the MACV compound south of the river³¹. Historically it was three battles under no common commander below Saigon.
+In the early hours of 31 January the PAVN 4th, 5th and 6th Regiments and three sapper battalions took almost all of Hue except the 1st Division's headquarters in the Citadel, held by Brigadier General Ngo Quang Truong's staff and the Hac Bao company, and the MACV compound south of the river³². Historically it was three battles under no common commander below Saigon.
 
 ### The attack on the combined headquarters
 *31 Jan – 3 Feb 1968 · The Combined Operations Command compound and the Joint General Staff compound, Tan Son Nhut, Saigon · P3 · new · EV012-7*
@@ -263,7 +273,7 @@ These three battles are told together because they showed one thing three ways. 
 ### The ambush at Thanh Phu
 *18 June 1968 · Thanh Phu District, Kien Hoa Province · P3 · new · EV014-10*
 
-The unit's worst single hour in the Delta was the consequence the dossier had named and the record had been waiting for. In June 1968, with the Front's Kien Hoa committee reconstituting after its Tet losses, the Can Tho squadron raided on a file that had come to the task force through a Vietnamese province intelligence section rather than through the Special Branch.
+The raid forces' worst single hour in the Delta in 1968 was the consequence the dossiers had named, and in this war it fell on the water force, because Thanh Phu's committee lived between the Co Chien and the Ham Luong and its target was reached by water (P024a, the division by medium)³³. In June 1968, with the Front's Kien Hoa committee reconstituting after its Tet losses, MACV-JSOC accepted a file that had come to the task force through a Vietnamese province intelligence section rather than through the Special Branch.
 
 ### The third offensive
 *17 Aug – 23 Sep 1968 · Provincial towns and bases, especially in III Corps and the Central Highlands · P3 · changed from history · EV000-52*
@@ -278,7 +288,7 @@ The third offensive went for what the course did not reach, and in the provinces
 ### The bombing halt, the talks and the American election
 *31 Oct – 13 Nov 1968 · Washington, Paris and Saigon · P3 · changed from history · EV000-53*
 
-In October Hanoi signalled that it would accept the Saigon government at the table if the bombing stopped. On 31 October Johnson announced the end of all bombing of North Vietnam from 1 November, ending Rolling Thunder³²³³.
+In October Hanoi signalled that it would accept the Saigon government at the table if the bombing stopped. On 31 October Johnson announced the end of all bombing of North Vietnam from 1 November, ending Rolling Thunder³⁴³⁵.
 
 ### The halt measured
 *1 Nov – 31 Dec 1968 · The coastal road and railway from Thanh Hoa to Vinh and Dong Hoi, Route 15 to the Mu Gia pass, and the ferries at Quang Khe, North Vietnam · P3 · new · EV003-5*
@@ -290,6 +300,11 @@ The bombing of the North stopped on 1 November 1968. The Gulf watch did not.
 
 Commando Hunt opened on 15 November, and the strike sorties over the panhandle roughly doubled within the month; so did the alert's launches. At 1720 on 26 November an F-4D from Ubon was hit by 37mm over Route 912 eight kilometres below the Ban Karai pass, and both crewmen ejected, coming down about three kilometres apart on either side of the road²².
 
+### The last seasons on the river line and the Kep coast
+*1 Jan 1969 – 31 Dec 1971 · The Mekong and the Bassac at Tan Chau and Chau Doc; the Kampot and Kep coast to Ha Tien, Cambodia; An Thoi, Phu Quoc; Binh Thuy; Nha Be · P4 · new · EV024-8*
+
+The Blue Squadron's raids on the Cambodian coast between Kep and Kampot, pooled with Delta's Cambodian work under the authority of 1964³⁶, had taken lay-ups and transfer points there since 1965, about 8–12 raids a month, and taxed the coastal leg of the IV Corps cargo about as much as the river line watch taxed the Mekong³⁰. The one exposure the record had feared came on the night of 9 November 1969, when an operator was swept off a beach near Kep by the surf on an extraction and drowned; the squadron recovered his body at dawn under fire from a Cambodian militia post, and P
+
 ### COSVN Resolution 9 and the death of Ho Chi Minh
 *Jul – 2 Sep 1969 · COSVN headquarters and Hanoi · P4 · changed from history · EV000-61*
 
@@ -298,12 +313,12 @@ In July 1969 COSVN issued Resolution 9, which accepted that the 1968 offensives 
 ### Commando Hunt and the growth of the Trail
 *10 Oct 1970 – Dec 1971 · The Laotian panhandle and northeastern Cambodia · P4 · changed from history · EV000-68*
 
-The dry-season phases of Commando Hunt were the main US effort against the North's logistics after 1968. Phase V, from 10 October 1970 to 30 April 1971, claimed 16,266 trucks destroyed, a figure Seventh Air Force itself lowered to 11,000; in history's Phase VII the AC-130E gunships, which this war never had, were credited with 7,335 of 10,689 trucks claimed³⁴; in this war the Ghostriders' own count for that season is the one EV000-68 gives below.
+The dry-season phases of Commando Hunt were the main US effort against the North's logistics after 1968. Phase V, from 10 October 1970 to 30 April 1971, claimed 16,266 trucks destroyed, a figure Seventh Air Force itself lowered to 11,000; in history's Phase VII the AC-130E gunships, which this war never had, were credited with 7,335 of 10,689 trucks claimed³⁷; in this war the Ghostriders' own count for that season is the one EV000-68 gives below.
 
 ### The Easter Offensive opens: the DMZ front
 *30 Mar – 2 Apr 1972 · Quang Tri Province, from the DMZ to the Cua Viet and Camp Carroll · P5 · changed from history · EV000-74*
 
-The armour was seen before it crossed. From 12 March the Gulf watch, standing off the Quang Tri coast outside the SA-2s that the North had moved into and just north of the DMZ, tracked tracked-vehicle columns moving south at night on Route 1A and Route 101 from Vinh Linh toward the Ben Hai, and the panhandle watch tracked others moving east along Route 9 in Laos toward Khe Sanh³⁵.
+The armour was seen before it crossed. From 12 March the Gulf watch, standing off the Quang Tri coast outside the SA-2s that the North had moved into and just north of the DMZ, tracked tracked-vehicle columns moving south at night on Route 1A and Route 101 from Vinh Linh toward the Ben Hai, and the panhandle watch tracked others moving east along Route 9 in Laos toward Khe Sanh³⁸.
 
 ### The Vietnamese companies in the Easter Offensive
 *30 Mar – 16 Sep 1972 · Da Nang and the DMZ front, Quang Tri Province; Kontum, Tan Canh and Rocket Ridge, Kontum Province; Loc Ninh and An Loc, Binh Long Province; Bien Hoa and the Joint General Staff compound at Tan Son Nhut · P5 · new · EV018-8*
@@ -323,17 +338,17 @@ When the 21st Division left the Delta in April 1972 to fight its way up Route 13
 ### Loc Ninh and the siege of An Loc
 *7 Apr – 18 Jun 1972 · Loc Ninh and An Loc, Binh Long Province, on Route 13 · P5 · changed from history · EV000-76*
 
-On 5 April the 5th Division of the PAVN B-2 Front attacked Loc Ninh, on Route 13 near the Cambodian border, and overran it on the afternoon of 7 April; the 9th Division took the Quan Loi base camp that evening, and the 7th Division cut Route 13 south of An Loc at the Tau O bridge with its 141st, 165th and 209th Regiments. An Loc, the provincial capital 100 km north of Saigon, was cut off by 8 April³⁶.
+On 5 April the 5th Division of the PAVN B-2 Front attacked Loc Ninh, on Route 13 near the Cambodian border, and overran it on the afternoon of 7 April; the 9th Division took the Quan Loi base camp that evening, and the 7th Division cut Route 13 south of An Loc at the Tau O bridge with its 141st, 165th and 209th Regiments. An Loc, the provincial capital 100 km north of Saigon, was cut off by 8 April³⁹.
 
 ### Tan Canh, Dak To and the battle of Kontum
 *24 Apr – 9 Jun 1972 · Tan Canh, Dak To, Ben Het and Kontum city, Kontum Province · P5 · changed from history · EV000-77*
 
-In the Central Highlands the PAVN 320th Division began pressing the firebases on Rocket Ridge in early April, and on 24 April the 2nd Division's 1st and 66th Regiments, with the D10 Sapper Battalion and tanks, overran the ARVN bases at Tan Canh and Dak To II, held by the 42nd and 47th Regiments of the 22nd Division; the division "ceased to exist as a fighting unit", and its commander, Colonel Le Duc Dat, disappeared³⁷. Tan Canh fell in a day, to tanks and infantry already inside the wire before dawn, and nothing in the J reached a fight of that kind³⁸.
+In the Central Highlands the PAVN 320th Division began pressing the firebases on Rocket Ridge in early April, and on 24 April the 2nd Division's 1st and 66th Regiments, with the D10 Sapper Battalion and tanks, overran the ARVN bases at Tan Canh and Dak To II, held by the 42nd and 47th Regiments of the 22nd Division; the division "ceased to exist as a fighting unit", and its commander, Colonel Le Duc Dat, disappeared⁴⁰. Tan Canh fell in a day, to tanks and infantry already inside the wire before dawn, and nothing in the J reached a fight of that kind⁴¹.
 
 ### The fall of Quang Tri
 *27 Apr – 2 May 1972 · Quang Tri City and Highway 1 south to the My Chanh River · P5 · changed from history · EV000-78*
 
-On 27 April the PAVN renewed its attack on the 3rd Division's defence of Quang Tri City. Contradictory orders from the I Corps commander, Lieutenant General Hoang Xuan Lam, and from Giai left units moving in opposite directions, and on 1 May Giai ordered the city abandoned³⁹.
+On 27 April the PAVN renewed its attack on the 3rd Division's defence of Quang Tri City. Contradictory orders from the I Corps commander, Lieutenant General Hoang Xuan Lam, and from Giai left units moving in opposite directions, and on 1 May Giai ordered the city abandoned⁴².
 
 ### Resolution 21 and the North's rebuilding
 *Oct 1973 – 1974 · Hanoi; the Laotian panhandle and the western Highlands · P6 · changed from history · EV000-87*
@@ -343,7 +358,7 @@ In October 1973 the 21st Plenum of the Party Central Committee in Hanoi resolved
 ### The burning of the Nha Be tank farm
 *3 Dec 1973 · Nha Be, Gia Dinh Province; the Long Tau channel and the Rung Sat · P6 · new · EV023-1*
 
-Historically, in early December 1973, sappers from the Rung Sat destroyed about half the civilian fuel stores at the Nha Be depot, the tank farm of the oil companies on the Long Tau channel south of Saigon, in the weeks in which the Defense Fuel Supply Center was moving about 400,000 barrels from departing American stocks to the RVNAF and answering a Saudi warning to the Singapore refiners who made its fuel⁴⁰. In this war Nha Be was the Republic's refinery: a crude unit of 35,000–40,000 barrels a day, a catalytic reformer, a nitrogen complex beside it and a products tank farm of ab
+Historically, in early December 1973, sappers from the Rung Sat destroyed about half the civilian fuel stores at the Nha Be depot, the tank farm of the oil companies on the Long Tau channel south of Saigon, in the weeks in which the Defense Fuel Supply Center was moving about 400,000 barrels from departing American stocks to the RVNAF and answering a Saudi warning to the Singapore refiners who made its fuel⁴³. In this war Nha Be was the Republic's refinery: a crude unit of 35,000–40,000 barrels a day, a catalytic reformer, a nitrogen complex beside it and a products tank farm of ab
 
 ### The oil argument in Moscow
 *Mar – Jun 1974 · Hanoi and Moscow · P6 · new · EV023-3*
@@ -358,27 +373,27 @@ The campaign was the Front's own and it had an author. In February 1974 the Mili
 ### The war of attrition of 1974
 *16 May – 10 Dec 1974 · The Iron Triangle; Thuong Duc, Duc Duc and Phu Loc in I Corps · P6 · changed from history · EV000-91*
 
-From May 1974 the PAVN took the initiative with a series of "strategic raids" designed to grind down the ARVN and test its reserves. In III Corps the PAVN 9th Division attacked Rach Bap in the Iron Triangle from 16 May; the ARVN retook it only in November⁴¹.
+From May 1974 the PAVN took the initiative with a series of "strategic raids" designed to grind down the ARVN and test its reserves. In III Corps the PAVN 9th Division attacked Rach Bap in the Iron Triangle from 16 May; the ARVN retook it only in November⁴⁴.
 
 ### The fall of Phuoc Long
 *12 Dec 1974 – 6 Jan 1975 · Phuoc Long Province (Phuoc Binh and Song Be), III Corps · P6 · changed from history · EV000-92*
 
-On 12 December 1974 the PAVN 4th Corps under Hoang Cam, with the 7th Division, the new 3rd Division and independent regiments including the 141st, 165th, 201st and 271st, and two armoured companies with 14 T-54s, attacked Phuoc Long Province on the Cambodian border. It was defended mainly by Regional Force battalions, reinforced by the 1st and 2nd Battalions, 7th Regiment and the 1st Battalion, 9th Regiment of the 5th Division and the 81st Airborne Ranger Battalion⁴².
+On 12 December 1974 the PAVN 4th Corps under Hoang Cam, with the 7th Division, the new 3rd Division and independent regiments including the 141st, 165th, 201st and 271st, and two armoured companies with 14 T-54s, attacked Phuoc Long Province on the Cambodian border. It was defended mainly by Regional Force battalions, reinforced by the 1st and 2nd Battalions, 7th Regiment and the 1st Battalion, 9th Regiment of the 5th Division and the 81st Airborne Ranger Battalion⁴⁵.
 
 ### The fall of Ban Me Thuot
 *10–12 Mar 1975 · Ban Me Thuot, Darlac Province · P6 · changed from history · EV000-93*
 
-For Campaign 275 the PAVN Central Highlands Front under Lieutenant General Hoang Minh Thao, directed by the chief of the general staff, General Van Tien Dung, massed the 10th, 316th and 320A Divisions with the 3rd and 968th Divisions, tanks, artillery and anti-aircraft units. Diversionary attacks on Pleiku and Kontum, false radio traffic and local rumours drew the attention of the II Corps commander, Major General Pham Van Phu, who discounted repeated warnings and kept his forces in the north⁴³.
+For Campaign 275 the PAVN Central Highlands Front under Lieutenant General Hoang Minh Thao, directed by the chief of the general staff, General Van Tien Dung, massed the 10th, 316th and 320A Divisions with the 3rd and 968th Divisions, tanks, artillery and anti-aircraft units. Diversionary attacks on Pleiku and Kontum, false radio traffic and local rumours drew the attention of the II Corps commander, Major General Pham Van Phu, who discounted repeated warnings and kept his forces in the north⁴⁶.
 
 ### The defence of I Corps
 *13 Mar – 18 Apr 1975 · Quang Tri, Hue, Quang Ngai, Quang Tin and Da Nang · P6 · changed from history · EV000-94*
 
-Historically, on 13 March Thieu ordered Truong to give up most of I Corps and withdrew the Airborne Division towards Saigon as a reserve; on 20 March he ordered him to hold only Da Nang; on 29 March he ordered him to turn back and retake it, which Truong refused⁴⁴. The contradictory orders, given as the PAVN 2nd Corps with the 304th, 324th and 325th Divisions attacked from the north and west and the 2nd Division and 52nd Brigade struck in Quang Ngai and Quang Tin, broke I Corps; Hue was abandoned on 25 March, about 6,000 soldiers of the 2nd Division deserted on 28 March, and the PAVN enter
+Historically, on 13 March Thieu ordered Truong to give up most of I Corps and withdrew the Airborne Division towards Saigon as a reserve; on 20 March he ordered him to hold only Da Nang; on 29 March he ordered him to turn back and retake it, which Truong refused⁴⁷. The contradictory orders, given as the PAVN 2nd Corps with the 304th, 324th and 325th Divisions attacked from the north and west and the 2nd Division and 52nd Brigade struck in Quang Ngai and Quang Tin, broke I Corps; Hue was abandoned on 25 March, about 6,000 soldiers of the 2nd Division deserted on 28 March, and the PAVN enter
 
 ### The battle for the Highlands
 *14 Mar – 19 Apr 1975 · Pleiku and Kontum; Phuoc An on Route 21; Route 19 through the Mang Yang pass to An Khe · P6 · changed from history · EV000-95*
 
-Historically, on 14 March at Cam Ranh, Thieu ordered Phu to abandon Pleiku and Kontum and pull II Corps back to the coast; the chief of the Joint General Staff, General Cao Van Vien, warned against Route 19 because of the French disaster at the Mang Yang Pass in 1954, and Thieu chose Route 7, a disused road in poor condition⁴³. The retreat was ordered verbally and kept secret; some 400,000 civilians joined the columns, the PAVN ambushed them near Cheo Reo, and only the 6th Ranger Battalion and the 19th Armoured Cavalry Squadron arrived in good order; an estimated 155,000 civilians were kil
+Historically, on 14 March at Cam Ranh, Thieu ordered Phu to abandon Pleiku and Kontum and pull II Corps back to the coast; the chief of the Joint General Staff, General Cao Van Vien, warned against Route 19 because of the French disaster at the Mang Yang Pass in 1954, and Thieu chose Route 7, a disused road in poor condition⁴⁶. The retreat was ordered verbally and kept secret; some 400,000 civilians joined the columns, the PAVN ambushed them near Cheo Reo, and only the 6th Ranger Battalion and the 19th Armoured Cavalry Squadron arrived in good order; an estimated 155,000 civilians were kil
 
 ### The Politburo's calendar: Saigon after the rains
 *25 Mar – 14 Apr 1975 · Hanoi and the roads south · P6 · changed from history · EVMT01-4*
@@ -388,17 +403,17 @@ Historically the date of the fall of Saigon was set in Hanoi between 25 March an
 ### The southern plateau and the coast of Ninh Thuan
 *20 Apr – 31 Dec 1975 · Dalat, Tuyen Duc Province; Bao Loc and Di Linh, Lam Dong Province; Gia Nghia, Quang Duc Province; Phan Rang and Ninh Thuan Province; Phan Thiet and Binh Thuan Province; Route 20, Route 11 and Route 1 · P6 · new · EVMT02-2*
 
-The Republic's line through the rains of 1975 did not stop at the coast; it crossed the southern plateau, and the record had never drawn it⁴⁵. Quang Duc went first.
+The Republic's line through the rains of 1975 did not stop at the coast; it crossed the southern plateau, and the record had never drawn it⁴⁸. Quang Duc went first.
 
 ### Operation SOUTHERN WALL and the rains
 *1 May – 31 Dec 1975 · Da Nang, Qui Nhon and the central coast; Saigon; Hanoi and the strategic road · P6 · new · EV011-3*
 
-The Republic that entered the rains of 1975 had lost the Highlands, Quang Tri, Thua Thien, Quang Ngai, Quang Tin and Phuoc Long, about a third of its army's infantry and most of the heavy equipment of II Corps and the 1st and 2nd Divisions; it held III and IV Corps whole, Da Nang and the Quang Nam lowlands, and the coast from Qui Nhon south⁴⁶. Its general reserve, the Airborne and Marine Divisions, was at Da Nang, five hundred kilometres from the capital the next offensive would aim at.
+The Republic that entered the rains of 1975 had lost the Highlands, Quang Tri, Thua Thien, Quang Ngai, Quang Tin and Phuoc Long, about a third of its army's infantry and most of the heavy equipment of II Corps and the 1st and 2nd Divisions; it held III and IV Corps whole, Da Nang and the Quang Nam lowlands, and the coast from Qui Nhon south⁴⁹. Its general reserve, the Airborne and Marine Divisions, was at Da Nang, five hundred kilometres from the capital the next offensive would aim at.
 
 ### The General Department of Petroleum and Gas
 *3 Sep – 30 Nov 1975 · Hanoi; Loc Ninh and the base areas north of Saigon · P6 · new · EV023-4*
 
- On 3 September 1975 the government in Hanoi formed the General Department of Petroleum and Gas, on the date on which history's North formed it four months after the fall of Saigon⁴⁰. History's department was formed to take over a shelf the North had already won.
+ On 3 September 1975 the government in Hanoi formed the General Department of Petroleum and Gas, on the date on which history's North formed it four months after the fall of Saigon⁴³. History's department was formed to take over a shelf the North had already won.
 
 ## Settled positions about the enemy
 
@@ -443,6 +458,7 @@ The Republic that entered the rains of 1975 had lost the Highlands, Quang Tri, T
 - **POSMT02-5** · vars: FIND.main_force, ARVN.leadership, ENEMY.engagement_control · Ban Me Thuot fell on history's dates in this war because the Central Highlands Front's deception was aimed at the II Corps commander's judgment, not at his sensors: the corps' Gray Eagle found the tanks on 9 March and Phu read them as the diversion, as he had read history's warnings; the A-29Cs killed about four tanks and the town fell on the 11th; a sensor that shows a commander a division does not make him believe it is the main effort (EV000-93; MT02 Part 2 §1)
 - **POS023-2** · vars: HANOI.will, ENEMY.engagement_control · The Republic's oil raised Hanoi's urgency and not its doubt: it bought about a tenth more Soviet deliveries in 1974, did not move the decision of 31 March 1975 to wait for the dry season, and moved the 1976 offensive to the first dry ground; the North formed its General Department of Petroleum and Gas on history's date, 3 September 1975, and the General Staff drew no-fire lines around Nha Be, the Works, Bien Hoa and Vung Tau (023 F023-18, F023-20; EV023-3, EVMT01-4, EV023-4)
 - **REV023-2** · reverses POSMT01-3 · vars: HANOI.will, PAVN.strength_south, ARVN.effectiveness · This supersedes the window of REV011-1, which reversed POSMT01-3's date. The method of POSMT01-3 and REV011-1 stands, and so does the date of 1975: Saigon is not attacked before the rains, and the offensive falls in the dry season of 1976. What is reversed is the window: the fall is expected between March and May 1976, not February to May, because the capital's belt makes its own filled rounds and fuel and Hanoi's oil makes a season's further wait more costly; the Republic survives into the rains of 1976 at about one chance in six, low confidence (023 §4.N)
+- **POS024-5** · vars: ARVN.self_sufficiency, ENEMY.engagement_control · In this war the Red Squadron guarded the Long Tau and the Nha Be refinery from 1964 to 20 December 1971: the Rung Sat's mining cells were broken in 1965, the channel was not mined in 1966 and held through election week 1967, and the method passed to no Vietnamese; Group 10's fire of December 1973 met an untaught Rung Sat command (024 F024-6, F024-14; EV024-2, EV024-5, EV024-8, EV023-1)
 
 ## Notes
 
@@ -475,20 +491,23 @@ The Republic that entered the rains of 1975 had lost the Highlands, Quang Tri, T
 27. The exercise's own judgment (memo 010), not a measured figure.
 28. The exercise's own judgment (memo 006), not a measured figure.
 29. Source: "Tet Offensive" (planning background) — Wikipedia, https://en.wikipedia.org/wiki/Tet_Offensive — Nguyen Chi Thanh, COSVN proposal, Revisionist Anti-Party Affair, October 1967 decision, Westmoreland's 21 Nov 1967 speech, MACV–CIA order-of-battle dispute
-30. Source: "Battle of Khe Sanh" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Khe_Sanh — siege dates, 26th Marines, PAVN divisions, Operation Niagara, air resupply, Lang Vei, Operation Pegasus, casualties by source, evacuation, the diversion debate
-31. Source: "Battle of Hue" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Hu%E1%BA%BF — dates, PAVN/VC, ARVN and US units, casualties by source, civilian dead and executions
-32. Source: "Operation Rolling Thunder" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Rolling_Thunder — first strike, restricted zones and route packages, 1965 sortie and loss figures, first SA-2 loss, VPAF growth, Operation Bolo, cumulative tonnage
-33. Source: "Paris Peace Accords" — Wikipedia, https://en.wikipedia.org/wiki/Paris_Peace_Accords — opening of the Paris talks, 31 Oct 1968 halt, table dispute, Chennault affair, PRG, secret Kissinger talks from 4 Aug 1969
-34. Source: "Operation Commando Hunt" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Commando_Hunt — phases and dates, Igloo White, truck claims and CIA doubts, AC-130, losses, Trail growth, outcome
-35. The exercise's own judgment (memo 003), not a measured figure.
-36. Source: "Battle of An Loc" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_An_L%E1%BB%99c — Loc Ninh, PAVN 5th, 7th and 9th Divisions, ARVN 5th and 21st Divisions, air support, anti-tank weapons, casualties by source, end of the siege
-37. Source: "Battle of Kontum" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Kontum — Tan Canh and Dak To, PAVN 2nd and 320th Divisions, 23rd Division, Vann, TOW, B-52s, casualties by source
-38. The exercise's own judgment (memo 005), not a measured figure.
-39. Source: "First Battle of Quang Tri" — Wikipedia, https://en.wikipedia.org/wiki/First_Battle_of_Quang_Tri — PAVN 304th, 308th and 324B Divisions, 3rd Division, Camp Carroll, Dong Ha bridge, fall of Quang Tri, shelling of Highway 1
-40. From memorandum 023's record.
-41. Source: "1974 in the Vietnam War" — Wikipedia, https://en.wikipedia.org/wiki/1974_in_the_Vietnam_War — Paracels, ammunition and fuel cuts, Svay Rieng, Iron Triangle, aid levels, Murray's warnings, I Corps battles, Nixon's resignation, Hanoi's strategy conference, 1974 casualties
-42. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
-43. Source: "Battle of Ban Me Thuot" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Ban_Me_Thuot — Campaign 275, PAVN divisions, deception, ARVN defenders, losses, Thieu's decision at Cam Ranh, the Route 7 retreat
-44. Source: "Hue–Da Nang Campaign" — Wikipedia, https://en.wikipedia.org/wiki/Hue%E2%80%93Da_Nang_Campaign — Thieu's orders to Truong, fall of Quang Tri, Hue and Da Nang, PAVN 2nd Corps, ARVN losses
-45. The exercise's own judgment (MT02), not a measured figure.
-46. The exercise's own judgment (memo 011), not a measured figure.
+30. The exercise's own judgment (memo 024), not a measured figure.
+31. Source: "Battle of Khe Sanh" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Khe_Sanh — siege dates, 26th Marines, PAVN divisions, Operation Niagara, air resupply, Lang Vei, Operation Pegasus, casualties by source, evacuation, the diversion debate
+32. Source: "Battle of Hue" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Hu%E1%BA%BF — dates, PAVN/VC, ARVN and US units, casualties by source, civilian dead and executions
+33. From memorandum 024's record.
+34. Source: "Operation Rolling Thunder" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Rolling_Thunder — first strike, restricted zones and route packages, 1965 sortie and loss figures, first SA-2 loss, VPAF growth, Operation Bolo, cumulative tonnage
+35. Source: "Paris Peace Accords" — Wikipedia, https://en.wikipedia.org/wiki/Paris_Peace_Accords — opening of the Paris talks, 31 Oct 1968 halt, table dispute, Chennault affair, PRG, secret Kissinger talks from 4 Aug 1969
+36. From memorandum 021's record.
+37. Source: "Operation Commando Hunt" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Commando_Hunt — phases and dates, Igloo White, truck claims and CIA doubts, AC-130, losses, Trail growth, outcome
+38. The exercise's own judgment (memo 003), not a measured figure.
+39. Source: "Battle of An Loc" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_An_L%E1%BB%99c — Loc Ninh, PAVN 5th, 7th and 9th Divisions, ARVN 5th and 21st Divisions, air support, anti-tank weapons, casualties by source, end of the siege
+40. Source: "Battle of Kontum" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Kontum — Tan Canh and Dak To, PAVN 2nd and 320th Divisions, 23rd Division, Vann, TOW, B-52s, casualties by source
+41. The exercise's own judgment (memo 005), not a measured figure.
+42. Source: "First Battle of Quang Tri" — Wikipedia, https://en.wikipedia.org/wiki/First_Battle_of_Quang_Tri — PAVN 304th, 308th and 324B Divisions, 3rd Division, Camp Carroll, Dong Ha bridge, fall of Quang Tri, shelling of Highway 1
+43. From memorandum 023's record.
+44. Source: "1974 in the Vietnam War" — Wikipedia, https://en.wikipedia.org/wiki/1974_in_the_Vietnam_War — Paracels, ammunition and fuel cuts, Svay Rieng, Iron Triangle, aid levels, Murray's warnings, I Corps battles, Nixon's resignation, Hanoi's strategy conference, 1974 casualties
+45. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
+46. Source: "Battle of Ban Me Thuot" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Ban_Me_Thuot — Campaign 275, PAVN divisions, deception, ARVN defenders, losses, Thieu's decision at Cam Ranh, the Route 7 retreat
+47. Source: "Hue–Da Nang Campaign" — Wikipedia, https://en.wikipedia.org/wiki/Hue%E2%80%93Da_Nang_Campaign — Thieu's orders to Truong, fall of Quang Tri, Hue and Da Nang, PAVN 2nd Corps, ARVN losses
+48. The exercise's own judgment (MT02), not a measured figure.
+49. The exercise's own judgment (memo 011), not a measured figure.

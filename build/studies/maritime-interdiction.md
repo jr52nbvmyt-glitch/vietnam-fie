@@ -21,8 +21,8 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|
-| INFIL.sea | — | -1,400 to -900 against history (low) | — | — | — | — | | study (since 021) |
-| SANCT.cambodia | — | -5 to -3 against history (low) | — | -4 to -2 against history (low) | — | — | | study (since 021) |
+| INFIL.sea | — | -1,650 to -1,150 against history (low) | — | — | — | — | | study (since 024) |
+| SANCT.cambodia | — | -5.8 to -3.8 against history (low) | — | -4 to -2 against history (low) | — | — | | study (since 021, since 024) |
 | TRAIL.tonnage_arriving | -5% to +5% against history (low) | -19% to -14% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | -5% to 0% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | | study (CP05) |
 | INTL.communist_aid | — | — | — | — | — | — | | study, not yet judged |
@@ -199,6 +199,13 @@ Memorandum 021 changes the Cambodian port's war, the sea's tail. The convoys fro
 Memorandum 022 (1 December 2026) changes little in this area. The F-35A's long-range camera, looking 25–40 km obliquely from South Vietnamese airspace and over the Trail segments, adds a daylight photograph to the Global Hawk's night count of the Route 4 convoys and to the U-2S's twice-monthly oblique frames of Sihanoukville. It sees the excluded FARK depots at Kompong Speu and Snoul and cannot make them targets. The RF-101Cs and RF-4Cs it replaces had never been the instruments of the sea watch or the Cambodian count in this record, so their removal takes nothing from it. Tonnage arriving moves by a fraction of a point in 1966–67, the F-35A's morning maps of the segments against the Phantoms' lost low frames. That is inside the chapter's range, and no study value moves.
 <!-- /since -->
 
+#### Memo 024 — Naval Special Warfare Development Group (DEVGRU) at full commitment, attached to MACV-JSOC from September 1964 · 2026-12-02
+<!-- since 024 -->
+Memorandum 024 (2 December 2026) puts the Naval Special Warfare Development Group on the IV Corps leg of the Cambodian line from late 1964 to 1971: the river line watch on the Mekong and the Bassac at Tan Chau and Chau Doc, and the Blue Squadron's raids on the Kep and Kampot coast toward Ha Tien. It taxes the fifth to quarter of the Sihanoukville route's cargo bound for IV Corps by water at about 15–20%, about 150–350 tons a year, until the port closes in March 1970²⁰. Two changes bound it: the sect's veto after Tan Chau in April 1966 cut the river line's yield in An Giang and Chau Doc by a third, and the cargo moved to the porters' paths over the Seven Mountains and across the Plain of Reeds. The sea itself stays as the study has it, closed since 1964; the unit boarded no trawler (EC024-6 abandoned). On Q-4: the study asked whether INFIL.sea covers river traffic from Cambodia into IV Corps. This memorandum enters its river and coastal effect on INFIL.sea as Part 2 pushed it, and I judge that it should not stay there: the river line is a land route's last leg carried on water, and its losses belong with the Sihanoukville line's tonnage, not with the sea route the variable was defined for. I recommend that the next checkpoint either narrow INFIL.sea to sea-borne infiltration and move this entry's tonnage to the Cambodian line, or commission the study of the Delta's rivers Q-4 proposed; this entry now gives that study its first chapter events²¹.
+- value · INFIL.sea · P2 · Δ-1650..-1150 · low · tons a year less reaching the enemy by 1967 than history's, the river line and Kep coast's 150–350 added to the record's -900..-1,400; low confidence, and the entry may belong on the Cambodian line rather than this variable (Q-4)
+- value · SANCT.cambodia · P2 · Δ-5.8..-3.8 · low · main-force battalions based in Cambodia by 1967 against history's: the river line's 0.7–1 opposite Chau Doc and Kien Phong added to the pursuit's 3–5
+<!-- /since -->
+
 ---
 
 ---
@@ -226,3 +233,5 @@ Memorandum 022 (1 December 2026) changes little in this area. The F-35A's long-r
 17. Source: "1974 in the Vietnam War" — Wikipedia, https://en.wikipedia.org/wiki/1974_in_the_Vietnam_War — Paracels, ammunition and fuel cuts, Svay Rieng, Iron Triangle, aid levels, Murray's warnings, I Corps battles, Nixon's resignation, Hanoi's strategy conference, 1974 casualties
 18. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
 19. The exercise's own judgment (memo 011), not a measured figure.
+20. The exercise's own judgment (memo 024), not a measured figure.
+21. From memorandum 024's record.

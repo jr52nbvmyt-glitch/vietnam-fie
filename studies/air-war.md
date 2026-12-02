@@ -528,3 +528,9 @@ Memorandum 023 (1 December 2026) gives the Republic a refinery at Nha Be and an 
 
 *Chapter values Memo 023 moved on this study's variables: P6 ARVN.self_sufficiency.fire_support +8.5 to +11 against history (low) → +13 to +17 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +7.5 to +9.5 against history (low) → +12 to +15 against history (low).*
 <!-- /since -->
+
+### Memo 024 — Naval Special Warfare Development Group (DEVGRU) at full commitment, attached to MACV-JSOC from September 1964 · 2026-12-02
+<!-- since 024 -->
+Memorandum 024 (2 December 2026) adds no aircraft to the war. Its raids beyond a boat's reach flew on the 160th's MH-60Ms from Can Tho, about 400–700 of the regiment's unused hours a month, so the regiment's other customers lost nothing, and its DAPs and the VNAF's gunships covered the troop at Thanh Phu (F024-10, EV014-10). Two Little Birds put the alert troop on the embassy's roof at Tet (EV000-43). The Black Squadron gave the B-52Js about a dozen coordinates a year of fixed camps on the U Minh's edge, of which four were struck in 1966–67 (EV024-3). The raids' civilian dead and wounded in the lower Delta, about 20–30 a year by 1967, enter this study's value for civilian harm; the refusal at Thanh Phong in 1969 is not on the variable, because it saved people from a ground raid in a phase the value does not carry (EV024-7).
+- value · POP.civilian_harm · P2 · Δ-0.11..-0.05 · low · thousand civilian dead and wounded a year against history's in 1967, the Navy raid force's 20–30 added to the record's -0.13..-0.08 (F024-13, EV024-3)
+<!-- /since -->
