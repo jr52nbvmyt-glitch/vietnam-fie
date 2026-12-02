@@ -4,7 +4,7 @@
 memo = "025"
 title = "Modern permethrin-treated uniforms and camouflage, and modern boots and socks, for US forces and the ARVN, RF, PF and CIDG"
 received = "2026-12-02"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["009", "023"]
@@ -138,3 +138,18 @@ note = "boots are among the most saleable things the RVNAF owns; the depots' con
 provision = "P025b"
 var = "US.political_tolerance"
 note = "after 29 March 1973 the RVNAF's replacement boots and socks are aid deliveries voted with the appropriation of the year (CONFIG provisions_sustained)"
+
+[[depend]]
+provision = "P025a"
+var = "ARVN.leadership"
+note = "the permethrin protects only a man who wears the uniform sleeves down at dusk and sleeps in it or under a net; that is a rule the platoon leader and the sergeant enforce every evening, and it lapses first where they do not (Part 2 F025-4)"
+
+[[depend]]
+provision = "P025b"
+var = "ENEMY.engagement_control"
+note = "the cordon that lasts a day longer counts only where the enemy chooses to wait inside it; the Front answers by breaking out on the first night or not entering ground where a cordon can be laid (Part 2 F025-7)"
+
+[[depend]]
+provision = "P025b"
+var = "LOG.helicopter_hours"
+note = "a dry pair of socks a man a day reaches a battalion in the paddy on the ration helicopter or the supply sampan; where neither comes, the boot drains onto a wet sock (Part 2 EC025-4)"

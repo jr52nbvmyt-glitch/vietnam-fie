@@ -136,6 +136,8 @@
 - P012b (memo 012) depends — detainees released for a bribe undo the arrest
 - P023a (memo 023) depends — explosives, fuel, fertiliser and antimalarials are all saleable, and every leak feeds the Front's mines, trucks and sick
 - P023b (memo 023) depends — an oil rent paid to the treasury in dollars is the largest prize in Saigon, and the war is served only by what reaches the budget
+- P025a (memo 025) depends — uniforms are saleable; diversion at the depots decides how many reach the platoons and how many reach the market and the Front
+- P025b (memo 025) depends — boots are among the most saleable things the RVNAF owns; the depots' controls decide the leak
 
 ## GVN.political_stability — Political stability in Saigon
 *Higher means more stable government and junta cohesion.*
@@ -238,6 +240,7 @@
 - P019a (memo 019) pushes +1 to +1.5 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — the enemy initiates 1–1.5 points more of the platoon-and-larger engagements by 1967 with the removal alone: about two in five of the provinces history watched have no controller overhead at a given hour, and Region 5 and the B-3 Front learn which (Part 2 F019-6)
 - P019c (memo 019) depends — the enemy chooses where and when to be seen; two turrets watch what comes into the open and nothing under canopy
 - P021a (memo 021) pushes -2 to -1 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 1–2 points fewer of the larger engagements begun by the enemy by 1967: a regiment that cannot count on the border behind it fights nearer the line less often, and the border battles of 1965–67 (Ia Drang, Dak To) cost it the safe exit
+- P025b (memo 025) depends — the cordon that lasts a day longer counts only where the enemy chooses to wait inside it; the Front answers by breaking out on the first night or not entering ground where a cordon can be laid (Part 2 F025-7)
 
 ## HANOI.will — Hanoi's commitment to armed reunification
 *Higher means more commitment.*
@@ -409,6 +412,7 @@
 - P019c (memo 019) pushes +1.5 to +1.8 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 1.5–1.8 points more of located main-force units engaged before they break contact by 1967: an armed aircraft over a battalion pulling out across open ground keeps it in sight and in fire until the guns and the gunships take over (Part 2 EC019-2)
 - P020a (memo 020) pushes +0.3 to +0.5 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 0.3–0.5 points more of located main-force units engaged before they break contact by 1967, revised down from Part 1's 1–2: the regiment's guns are a raid's, not a battle's, and its share is the few located headquarters and rear units a raid or a blocking team holds for the hour the airmobile reaction needs (F020-2)
 - P021a (memo 021) pushes +3 to +4 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 3–4 points more of located main-force units engaged before they break contact by 1967: the regiment that broke contact at the border in history now has 5 miles and two days of pursuit behind it, which matters most in the Highlands and War Zone C where the border was the escape; low confidence, it could plausibly be half or double
+- P025b (memo 025) pushes +0.5 to +0.7 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 0.5–0.7 points more of located main-force units engaged before they break contact by 1967: US and ARVN infantry in the paddy can hold a cordon about a day longer before foot disease forces it out; the drying regime still binds, the boot only moves it
 
 ## STRIKE.responsiveness — Speed from detection to effect
 *Higher means faster fires on located targets.*
@@ -512,6 +516,8 @@
 - P019b (memo 019) pushes +3 to +4 [% of PAVN armoured attacks stopped short of their objective without US air] by the end of P5 (low) on ARVN.effectiveness.anti_armor — 3–4 points more of the PAVN's armoured attacks stopped short of their objective without American air in 1972: VNAF A-29Cs drop GBU-12s on tanks and guns from above the light air defence, lased by themselves, a VNAF OA-1K or the ARVN's Gray Eagles (Part 2 F019-25)
 - P019c (memo 019) pushes -2.5 to -2 [minutes from an ARVN call for fire to rounds on target] by the end of P4 (low) on ARVN.effectiveness.fire_coordination — an ARVN call for fire answered 2–2.5 minutes sooner by 1971 in the corps where a VNAF OA-1K flight watches the operation and adjusts the guns and the aircraft in Vietnamese (Part 2 EC019-7)
 - P021a (memo 021) depends — RVNAF pursuit is only as good as the battalion doing it
+- P025a (memo 025) pushes +0.8 to +1.1 [% of ARVN ambushes and patrols conducted at night] by the end of P2 (low) on ARVN.effectiveness.night_ops — 0.8–1.1 points more of ARVN ambushes and patrols conducted at night by 1967: a man lying in an ambush in treated cloth is bitten a fraction as often, and the camouflage serves the stationary ambush best; the night is still decided by leadership and by who holds the hamlet
+- P025b (memo 025) pushes +1 to +1.3 [% of ARVN ambushes and patrols conducted at night] by the end of P2 (low) on ARVN.effectiveness.night_ops — 1.0–1.3 points more of ARVN ambushes and patrols at night by 1967: a boot that drains and dries and a sock that does not hold water let a company go back into the paddy the next night instead of the one after
 
 ## ARVN.leadership — RVNAF officer selection and quality
 *Higher means better officers, selected on merit.*
@@ -532,6 +538,7 @@
 - P010b (memo 010) depends — The 2026 NCO model presumes officers who delegate; P007b and P007c decide whether the lieutenant lets the sergeant lead
 - P012a (memo 012) pushes +0..+2 [v1.0.6 scale] (low) — a corps commander who must answer for a written order is measured, and the combined commander's relief requests feed the selection board's files
 - P012a (memo 012) depends — operational control is worth what the ARVN commanders who execute it are worth
+- P025a (memo 025) depends — the permethrin protects only a man who wears the uniform sleeves down at dusk and sleeps in it or under a net; that is a rule the platoon leader and the sergeant enforce every evening, and it lapses first where they do not (Part 2 F025-4)
 
 ## ARVN.desertion — RVNAF desertion
 *Higher means more desertion.*
@@ -571,6 +578,8 @@
 - P023a (memo 023) pushes +2 to +3 [days of supply held at division level] by the end of P6 (low) on ARVN.self_sufficiency.logistics — 2–3 more days of supply held at division level by the end of 1974: ammunition and fuel made 20–30 kilometres from the depots, not landed from ships, refill the divisions' stocks between battles
 - P023b (memo 023) pushes +1 to +2 [days of supply held at division level] by the end of P6 (low) on ARVN.self_sufficiency.logistics — 1–2 more days of supply at division level by the end of 1974: diesel and gasoline no longer ration the trucks that refill the divisions, and the oil revenue buys spares the appropriation does not
 - P023b (memo 023) pushes +2 to +3 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P6 (low) on ARVN.self_sufficiency.fire_support — 2–3 points more of the RVNAF's fire support delivered by itself by the end of 1974: the government's oil revenue, about $270–320 million a year after the price rise, buys artillery ammunition and aviation fuel outside the American appropriation
+- P025a (memo 025) pushes +0.9 to +1.2 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P2 (low) on ARVN.self_sufficiency.replacement — 0.9–1.2 points more of the manoeuvre battalions' authorised strength present for duty by the end of 1967: fewer men in hospital with falciparum malaria and scrub typhus, the two fevers a treated uniform cuts most, chiefly in the Highlands, the I Corps hills and the CIDG and Ranger units on the border; low confidence, the RVNAF's disease rates are poorly recorded
+- P025b (memo 025) pushes +0.8 to +1.1 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P2 (low) on ARVN.self_sufficiency.replacement — 0.8–1.1 points more of the manoeuvre battalions' authorised strength present for duty by 1967: fewer men off their feet with immersion foot, fungal foot disease and blisters, chiefly in the Delta divisions and the Regional Force companies of IV Corps; low confidence, the RVNAF did not count foot disease
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -597,6 +606,8 @@
 - P018a (memo 018) pushes -0.4 to -0.3 [hours for relief to reach an attacked outpost] by the end of P2 (low) on RFPF.effectiveness.reaction — relief reaches an attacked outpost 20–25 minutes sooner on average where an orbit covers the district by 1967: the aircraft watches the relief road for the ambush and fires on the assault; most of the country's posts lie outside an orbit on any night
 - P018a (memo 018) pushes +1 to +1.5 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — 1–1.5 points more of attacked RF and PF outposts hold by 1967 (Part 2): where an orbit is over the district the assault forming in the open and the ambush on the relief road are seen and fired on, on top of the gunship's night (POS015-1); bounded by the share of attacked posts an orbit reaches, about one in six to one in eight
 - P020a (memo 020) pushes +0.5 to +0.8 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — 0.5–0.8 points more of attacked outposts holding by 1967: four DAPs at Qui Nhon fly under the north-east monsoon's cloud over the posts of Binh Dinh and Phu Yen on the nights the Ghostriders cannot see, answering about a third of their calls until the VNAF's radar gunships take the coast from 1969 (EC020-4)
+- P025a (memo 025) pushes +0.3 to +0.4 [night ambushes and patrols a month per PF platoon] by the end of P2 (low) on RFPF.effectiveness.night_patrol — 0.3–0.4 more night ambushes and patrols a month per PF platoon by 1967: the same mechanism in the platoon that sleeps beside the paddy, where the mosquito is the commonest reason a squad stays inside the wire
+- P025b (memo 025) pushes +0.4 to +0.5 [night ambushes and patrols a month per PF platoon] by the end of P2 (low) on RFPF.effectiveness.night_patrol — 0.4–0.5 more night ambushes and patrols a month per PF platoon by 1967, most of it in the Delta, where the platoon that had patrolled in canvas boots or barefoot now has a boot to patrol in
 
 ## VNAF.capability — South Vietnamese Air Force
 *Higher means more capable VNAF.*
@@ -643,6 +654,7 @@
 - P018c (memo 018) depends — the pace of transfer depends on Vietnamese commanders accepting American training standards, release rules and maintenance discipline
 - P019c (memo 019) depends — VNAF OA-1K crews are effective only if ARVN commanders take their calls and let them control strikes for their units
 - P023a (memo 023) depends — the RVNAF buys Vietnamese powder only if the Aid Compliance Board's domestic share makes it, as it made it buy from the arsenal (memorandum 008)
+- P025a (memo 025) depends — the uniform's permethrin protects only if it is worn sleeves down and not laundered with harsh soap or boiled; enforcing that is an advisory and NCO matter (P010b)
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -737,6 +749,8 @@
 - P022b (memo 022) depends — F135 engines, low-observable materials and pod spares arrive by air and sea through the theatre's ports and Clark
 - P023a (memo 023) depends — crude oil (until Bach Ho supplies it), sulfur, phosphate rock, cotton linters and wood pulp, catalysts and lead compounds land at Saigon and Nha Be
 - P023b (memo 023) depends — Vung Tau's supply base and the tankers to Nha Be
+- P025a (memo 025) depends — every set comes from CONUS through the five ports; clothing competes with ammunition for berth and lighterage in the build-up
+- P025b (memo 025) depends — boots and socks come from CONUS through the five ports, about 4–8 weeks from demand to unit
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*
@@ -752,6 +766,8 @@
 - P016a (memo 016) depends — 123A lithium cells, Glock magazines and spare parts move inland with the rest of the small-arms resupply
 - P020a (memo 020) depends — JP-8, spares and munitions for 192 helicopters at four forward bases move on the interdicted road net and by coastal shipping
 - P023a (memo 023) depends — fertiliser to the Delta, ammunition to the corps depots and fuel inland ride the roads and waterways the enemy cuts
+- P025a (memo 025) depends — a set reaches a PF platoon only if the province supply point and the district truck reach it; the outpost at the end of the road is served last
+- P025b (memo 025) depends — replacement pairs reach the platoon on the same trucks and helicopters as its rations; a battalion in the Delta that is not resupplied runs out of dry socks first
 
 ## LOG.helicopter_hours — Helicopter hours available
 *Higher means more lift hours available.*
@@ -774,6 +790,7 @@
 - P021a (memo 021) depends — pursuit beyond the border is airmobile or it is too slow for 48 hours
 - P021b (memo 021) depends — the raids into Cambodia fly on the 160th's aircraft
 - P024a (memo 024) depends — no organic aviation: every raid beyond a boat's reach flies on the 160th SOAR (P020a) or borrowed theater lift
+- P025b (memo 025) depends — a dry pair of socks a man a day reaches a battalion in the paddy on the ration helicopter or the supply sampan; where neither comes, the boot drains onto a wet sock (Part 2 EC025-4)
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
@@ -823,6 +840,7 @@
 - P023a (memo 023) depends — licences, catalysts, imported feedstock and the aid dollar for them come from Washington
 - P023b (memo 023) depends — the partner, the rigs and the Seventh Fleet's sea lanes are American; Washington's view of the war sets the partner's
 - P024a (memo 024) depends — unacknowledged deaths and captures in Cambodia are a political risk that can close the authority overnight
+- P025b (memo 025) depends — after 29 March 1973 the RVNAF's replacement boots and socks are aid deliveries voted with the appropriation of the year (CONFIG provisions_sustained)
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
