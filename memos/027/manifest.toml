@@ -4,7 +4,7 @@
 memo = "027"
 title = "M240L machine gun in place of the M60, a .300 Winchester Magnum sniper system (Mk 13 Mod 7) for every sniper, the M320A1 grenade launcher in place of the M79, and the Benelli M1014 as the only shotgun, for US forces and every Vietnamese force"
 received = "2026-12-02"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["004", "016", "026", "008"]
@@ -204,3 +204,22 @@ note = "the National Police's shotguns are a large share of the shotguns in the 
 provision = "P027d"
 var = "LOG.distribution"
 note = "plastic-hulled buckshot keeps in the tropics where paper hulls swelled; the gun cycles reliably only on full-power loads"
+
+[[push]]
+provision = "P027b"
+var = "POP.civilian_harm"
+dlow = 0.02
+dhigh = 0.03
+at = "P2"
+conf = "low"
+note = "about 20-30 more civilian dead and wounded a year in 1966-67: a man in black seen at 900-1,200 m across a specified-strike paddy is shot on a judgment of his walk and his load, which history's 600-yard snipers could not make at that range (F027-19)"
+
+[[depend]]
+provision = "P027a"
+var = "LOG.helicopter_hours"
+note = "the door gun flies where the helicopter flies; its barrels and belts are carried on the same sorties"
+
+[[depend]]
+provision = "P027c"
+var = "ARVN.self_sufficiency.maintenance"
+note = "the grenadier sight's cells and mounts are the first part of the launcher to fail; after 1973 its cells are aid"
