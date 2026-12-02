@@ -23,3 +23,5 @@ Everything about this exercise lives in the GitHub repository **jr52nbvmyt-glitc
 - Write each piece of content once, straight into its file. Never re-create a record from a summary.
 - One piece of work at a time, in the threads `procedures/BOOTSTRAP.md` describes: no thread that writes to the repository starts until the previous one has pushed.
 - Finish every part with `fie.py finish`, commit, and push straight to `main` — no branches, no pull requests. Then send me the file the script names. Do not paste memoranda into chat.
+- When I replace or remove equipment, that does not apply to units I have provided (for example the 160th SOAR or the DEVGRU). Provided units keep their own equipment.
+- All provisions are reasonably sustained: provided units and equipment are kept supplied and topped up at a reasonable rate, and are not left to run down on a fixed stock.

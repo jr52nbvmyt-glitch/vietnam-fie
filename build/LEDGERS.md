@@ -29,6 +29,7 @@
 - P019c (memo 019) depends — the forward strips at province and district towns the aircraft use must be held at night
 - P020a (memo 020) depends — night landing zones near hamlets the Front holds after dark are watched; the regiment's raids into contested hamlets are only as quiet as the hamlet
 - P023a (memo 023) depends — fertiliser and credit reach only the hamlets the GVN holds after dark; the rest pays the Front's tax on them
+- P024a (memo 024) depends — raids into hamlets the PF hold at night are police actions with a warrant; raids into hamlets the Front holds are not, and the political cost sits there
 
 ## POP.civilian_harm — Civilian harm from all sides' operations
 *Higher means more civilian deaths and injuries.*
@@ -54,6 +55,7 @@
 - P019a (memo 019) pushes +0.1 to +0.15 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 100–150 more civilian dead and wounded a year by 1967 from artillery on map grids adjusted by ear where no controller is overhead, mostly in the coastal hamlets of I and II Corps (Part 2 F019-17)
 - P019b (memo 019) pushes -0.4 to -0.35 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 350–400 fewer civilian dead and wounded a year by 1967: a GBU-12 or a guided rocket on the house the fire comes from, seen on the turret, where history put napalm and strings of unguided bombs (Part 2 F019-17)
 - P019c (memo 019) pushes -0.25 to -0.2 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 200–250 fewer civilian dead and wounded a year by 1967: a crew that has watched a hamlet for an hour identifies who is firing before it strikes or clears others to strike (Part 2 F019-17)
+- P024a (memo 024) pushes +0.02 to +0.03 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 20–30 more civilian dead and wounded a year in the South by 1967: night raids by boat and helicopter into canal hamlets of the lower Delta that the Front holds after dark, where the file is thin, the house holds a family and the fight is in the dark (F024-7, F024-13); low confidence, it could plausibly be half or double
 
 ## POP.gvn_legitimacy — Legitimacy of the Saigon government in the countryside
 *Higher means more rural acceptance of the GVN.*
@@ -283,6 +285,8 @@
 - P003b (memo 003) pushes -1 [old band ≈ -4..-2] — Wide-area maritime radar picks steel-hulled trawlers out of the coastal traffic day and night; it reduces sea infiltration only where a patrol vessel can be sent to the track
 - P003b (memo 003) depends — Maritime detection is worth what the patrol forces can intercept
 - P021b (memo 021) pushes -20% to -15% of history's figure by the end of P2 (low) — 15–20% less tonnage reaching the enemy through Cambodia by 1967, revised down in Part 2 from 22–30%: the convoys on Route 4 are struck at night from the route's opening in June 1965, and Hanoi answers by moving the cargo in the Cambodian army's own trucks and depots, which the authority may not strike (F021-17); low confidence, it could plausibly be half this
+- P024a (memo 024) pushes -4% to -3% of history's figure by the end of P2 (low) — 3–4% less of the Cambodian port route's tonnage reaching the enemy by 1967, revised down in Part 2 from 4–6%: only the fifth to quarter of the cargo bound for IV Corps by the Mekong, the Bassac and the Kampot coast passes where the unit can reach it, and the raids take about 15–20% of that leg once the troops know the water (F024-1, F024-9); the half carried in FARK trucks to Kompong Speu is touched only after it leaves the FARK depots; low confidence, and the maritime study's Q-4 leaves open whether river traffic belongs on this variable
+- P024a (memo 024) depends — its maritime value depends on there being traffic to interdict; the sea route closed in 1964 (EV003-1), leaving the river and the Cambodian coast
 
 ## SANCT.cambodia — Value of the Cambodian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -296,6 +300,8 @@
 - P020a (memo 020) depends — insertions into the Cambodian base areas are on foot reconnaissance's terms from September 1967; the regiment flies there only where and when the teams may go
 - P021b (memo 021) pushes -12% to -9% of history's figure by the end of P2 (low) — 9–12% fewer enemy main-force battalions based in Cambodia by 1967 than history's, revised down in Part 2 from 20–25% against the maritime study and MENU's record: fourteen months of B-52s in 1969–70 dispersed the base areas without emptying them [S1], and the ground bar on divisions stays until May 1970; the regiments that leave rest in the South's own base areas (F021-5); low confidence
 - P022b (memo 022) depends — imagery of the Cambodian base areas matters as far as the strike authority of memorandum 021 lets it be used
+- P024a (memo 024) pushes -1 to -0.7 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — 0.7–1 fewer main-force battalions based in Cambodia by 1967, revised down in Part 2 from 1.5–2 against the maritime study: the base areas that held the battalions face III Corps, where Delta, the pursuit and the air already press, and the Delta's own main force rests in the U Minh and the Plain of Reeds, not across the line; the unit's share is the few battalions on the river line opposite Chau Doc and Kien Phong
+- P024a (memo 024) depends — its Cambodian raids run on P021b's authority; a change in Washington's appetite after an exposure ends them
 
 ## SANCT.laos — Value of the Laotian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -359,6 +365,8 @@
 - P020a (memo 020) depends — the regiment flies to targets others find; its value is the speed of the finish, and the finish needs a name and a house from the task force
 - P021b (memo 021) pushes +0.02 to +0.04 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 20–40 more listed senior cadre taken or killed a year by 1967: COSVN's sections, the region committees and the couriers who crossed into Cambodia are now within reach of the raid force and the gunships
 - P021b (memo 021) depends — the cross-border raids need the Activity's and the task force's addresses for committees that have moved to Memot and Kratie
+- P024a (memo 024) pushes +0.035 to +0.045 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 35–45 more listed cadre of district rank or above taken a year by 1967 that neither the task force nor Delta would have reached, almost all in the lower Delta's canal country and on the river line, net of the file bottleneck (F014-4, F024-2); raised from Part 1's 30–40 because under the user's sustainment ruling the unit's night equipment does not thin in 1966–67; gross raid yield 55–135 a year; low confidence, it could plausibly be half or double
+- P024a (memo 024) depends — its targets come from the combined task force's files (P012b) and the Activity (P017a); it finishes targets others find
 
 ## INTEL.penetration — Enemy penetration of the GVN and RVNAF
 *Higher means more enemy agents inside the GVN and RVNAF.*
@@ -384,6 +392,7 @@
 - P019b (memo 019) depends — laser codes, datalink keys and strike plans held by VNAF squadrons reach the enemy in proportion to its agents inside them
 - P020a (memo 020) depends — a raid flown on a target shared with Vietnamese services is compromised in proportion to the agents inside them
 - P021b (memo 021) depends — a target list the Joint General Staff sees is a list the enemy's agents may see
+- P024a (memo 024) depends — targets passed through Vietnamese channels (PRU, LDNN, ARVN nets in clear) are compromised in proportion to the enemy agents inside them
 
 ## FIX.capability — Fixing an enemy who chooses whether to fight
 *Higher means better ability to hold an enemy in place once found.*
@@ -666,6 +675,7 @@
 - P020a (memo 020) pushes +2.7 to +3 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 2,700–3,000 more US personnel in Vietnam: the regiment forward, its schoolhouse and replacement pipeline staying at Fort Campbell
 - P022a (memo 022) pushes -2.7 to -2.3 [US military personnel in Vietnam, thousands] by the end of P3 (medium) — 2,300–2,700 fewer US personnel in Vietnam and Thailand at the 1968 peak: the RF-101C and RF-4C squadrons at Tan Son Nhut and Udorn and the Marines' RF-4B section, with their crews, maintainers and squadron support; the film-processing technical squadrons stay for the remaining photography
 - P022b (memo 022) pushes +0.48 to +0.56 [US military personnel in Vietnam, thousands] by the end of P3 (medium) — 480–560 more US personnel in the theatre: one F-35A reconnaissance squadron with its maintainers, contractor team and exploitation cell (D2)
+- P024a (memo 024) pushes +1.35 to +1.45 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 1,350–1,450 more US military personnel in Vietnam from September 1964, the whole unit less the rear at Dam Neck
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -690,6 +700,7 @@
 - P020a (memo 020) pushes +3 to +6 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 3–6 more Americans killed by hostile action in 1967, net: about 18–24 of the regiment's crewmen and passengers lost on night insertions and rescues, less about 13–19 team members and aircrew brought out who would have died (F020-26); low confidence, the net could be nil
 - P021a (memo 021) pushes +1% to +3% of history's figure by the end of P2 (low) — 1–3% more US killed by hostile action in 1967: pursuit carries battalions into prepared ground and the enemy's anti-aircraft belts at the border; offset in part by fewer attacks from the sanctuary
 - P022a (memo 022) pushes -22 to -18 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 18–22 fewer Americans killed by hostile action in 1967: the RF-101C and RF-4C aircrew who would have died in that year's reconnaissance losses over the North, Laos and the South, at about a third of the men aboard a fast jet lost over defended ground killed, a third captured and a third recovered; low confidence, it could be half or half again (Part 2 F022-12)
+- P024a (memo 024) pushes +10 to +14 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 10–14 more Americans killed by hostile action in 1967: the unit's own losses on raids, river transits and Cambodian incursions, against history's 46 SEALs killed in 1965–72 scaled to six times the strength and a higher-risk target set
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -762,6 +773,7 @@
 - P020a (memo 020) pushes +3.5 to +4.2 [helicopter flying hours a month in the South, thousands] by the end of P2 (medium) — 3,500–4,200 more helicopter flying hours a month in the South by 1967, revised down from Part 1's 5,000–6,000 because the special operations demand fills about two-thirds of the regiment's capacity (F020-9); almost all of them at night on raids, team insertions, rescue alert and the coast's cloudy nights, none on the divisions' lift requests
 - P021a (memo 021) depends — pursuit beyond the border is airmobile or it is too slow for 48 hours
 - P021b (memo 021) depends — the raids into Cambodia fly on the 160th's aircraft
+- P024a (memo 024) depends — no organic aviation: every raid beyond a boat's reach flies on the 160th SOAR (P020a) or borrowed theater lift
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
@@ -810,6 +822,7 @@
 - P023b (memo 023) pushes -120 to -80 [US military aid appropriated for the RVNAF in the fiscal year, $ million] by the end of P6 (low) on US.political_tolerance.congress — $80–120 million less military aid appropriated for fiscal 1975: an oil-producing Republic is told in the House debate to pay for its own war, as the Bien Hoa arsenal was cited in this war's debate; the revenue more than covers the cut, but the cut is real and the signal to Hanoi is worse
 - P023a (memo 023) depends — licences, catalysts, imported feedstock and the aid dollar for them come from Washington
 - P023b (memo 023) depends — the partner, the rigs and the Seventh Fleet's sea lanes are American; Washington's view of the war sets the partner's
+- P024a (memo 024) depends — unacknowledged deaths and captures in Cambodia are a political risk that can close the authority overnight
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*

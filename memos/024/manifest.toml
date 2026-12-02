@@ -4,7 +4,7 @@
 memo = "024"
 title = "Naval Special Warfare Development Group (DEVGRU) at full commitment, attached to MACV-JSOC from September 1964"
 received = "2026-12-01"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["014", "017", "020", "021"]
@@ -18,7 +18,7 @@ part3 = "none"
 id = "P024a"
 designation = "Naval Special Warfare Development Group (NSWDG, DEVGRU, 'SEAL Team Six'), US Navy, in its 2026 configuration and at full commitment: the whole unit committed to Vietnam for the war, with its four assault squadrons (Red, Blue, Gold, Silver), its Black reconnaissance and surveillance squadron, its Gray mobility squadron with its combat craft, and its intelligence, communications, EOD, medical, working-dog and attached special tactics elements, the Green Team remaining at Dam Neck as the replacement pipeline; attached to the MACV Joint Special Operations Command of memorandum 014 (P014b) beside SFOD-D, the Activity and the 160th SOAR; with its own 2026 equipment, which the user's replacements and removals of equipment do not touch; no organic aviation; borders on the record's present rules (P021a, P021b)"
 category = "naval"
-quantity = "the whole unit, full commitment [U]; ~1,550–1,700 in theater of whom ~300–360 operators [E: 1,787 authorised positions in FY2014 per S1, D1–D2]"
+quantity = "the whole unit, full commitment [U]; ~1,550–1,700 in theater of whom ~300–360 operators [E: 1,787 authorised positions in FY2014 per S1, D1–D2]; kept supplied and topped up at a reasonable rate for the war, its 2026 equipment and consumables replaced as they are used and its losses in men replaced through the Green Team [U: the user's ruling of 2 Dec 2026, all provisions reasonably sustained, which supersedes Part 1's stock of two to three years with no resupply (D8, D12)]"
 ceiling_spaces = "~1,350–1,450 military spaces, plus ~150–250 civilians [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
 arrival = "1964-09-01"
 in_service = "SEAL Team Six commissioned November 1980; DEVGRU from 1987 [S1]; the 2026 unit is the reference configuration [U]"
@@ -28,29 +28,29 @@ status = "active"
 [[push]]
 provision = "P024a"
 var = "FIND.vci"
-dlow = 0.03
-dhigh = 0.04
+dlow = 0.035
+dhigh = 0.045
 at = "P2"
 conf = "low"
-note = "30–40 more listed cadre at district level or above taken a year by 1967 that neither the task force nor Delta would have reached: the Delta's canal hamlets and the river committees, net of the file bottleneck (F014-4); gross raid yield 55–135 a year"
+note = "35–45 more listed cadre of district rank or above taken a year by 1967 that neither the task force nor Delta would have reached, almost all in the lower Delta's canal country and on the river line, net of the file bottleneck (F014-4, F024-2); raised from Part 1's 30–40 because under the user's sustainment ruling the unit's night equipment does not thin in 1966–67; gross raid yield 55–135 a year; low confidence, it could plausibly be half or double"
 
 [[push]]
 provision = "P024a"
 var = "INFIL.sea"
-plow = -6
-phigh = -4
+plow = -4
+phigh = -3
 at = "P2"
 conf = "low"
-note = "4–6% less of the 5,000–7,000 tons a year of the Cambodian port route reaching the enemy by 1967, from raids on the river and coastal transfer points and the Route 3 and Route 4 way-stations; low confidence, it could be half or double, and Q-4 leaves open whether river traffic counts here"
+note = "3–4% less of the Cambodian port route's tonnage reaching the enemy by 1967, revised down in Part 2 from 4–6%: only the fifth to quarter of the cargo bound for IV Corps by the Mekong, the Bassac and the Kampot coast passes where the unit can reach it, and the raids take about 15–20% of that leg once the troops know the water (F024-1, F024-9); the half carried in FARK trucks to Kompong Speu is touched only after it leaves the FARK depots; low confidence, and the maritime study's Q-4 leaves open whether river traffic belongs on this variable"
 
 [[push]]
 provision = "P024a"
 var = "SANCT.cambodia"
-dlow = -2
-dhigh = -1.5
+dlow = -1
+dhigh = -0.7
 at = "P2"
 conf = "low"
-note = "1.5–2 fewer main-force battalions resting in Cambodia by 1967: river and coastal raids on the B-2 Front's rear opposite IV Corps push rest areas deeper, added to Delta's and the air's pressure"
+note = "0.7–1 fewer main-force battalions based in Cambodia by 1967, revised down in Part 2 from 1.5–2 against the maritime study: the base areas that held the battalions face III Corps, where Delta, the pursuit and the air already press, and the Delta's own main force rests in the U Minh and the Plain of Reeds, not across the line; the unit's share is the few battalions on the river line opposite Chau Doc and Kien Phong"
 
 [[push]]
 provision = "P024a"
@@ -69,6 +69,15 @@ dhigh = 1.45
 at = "P1"
 conf = "medium"
 note = "1,350–1,450 more US military personnel in Vietnam from September 1964, the whole unit less the rear at Dam Neck"
+
+[[push]]
+provision = "P024a"
+var = "POP.civilian_harm"
+dlow = 0.02
+dhigh = 0.03
+at = "P2"
+conf = "low"
+note = "20–30 more civilian dead and wounded a year in the South by 1967: night raids by boat and helicopter into canal hamlets of the lower Delta that the Front holds after dark, where the file is thin, the house holds a family and the fight is in the dark (F024-7, F024-13); low confidence, it could plausibly be half or double"
 
 [[depend]]
 provision = "P024a"
