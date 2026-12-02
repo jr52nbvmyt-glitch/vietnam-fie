@@ -20,7 +20,7 @@ The margin over history is therefore large inside the air war and small outside 
 | AIR.losses | -34 to -28 against history (low) | -136 to -112 against history (low) | +25 to +33 against history (low) | -14 to -11 against history (low) | -38 to -30 against history (low) | 0 against history (medium) | | study (CP05, since 022) |
 | VNAF.capability | 0 against history (medium) | +0.02 to +0.03 against history (low) | — | +0.4 to +0.5 against history (low) | +0.4 to +0.5 against history (low) | — | | study (CP05) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | | study (since 019) |
-| VNAF.capability.lift | — | — | — | — | — | — | | study, not yet judged |
+| VNAF.capability.lift | — | — | — | — | — | +2 to +4 against history (low) | | study (since 023) |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -3 to -1 against history (low) | — | — | | study (CP05) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | | study (since 019) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -24 to -21 against history (low) | -21 to -18 against history (low) | -16 to -13 against history (low) | -11 to -8 against history (low) | -13 to -10 against history (low) | | study (CP05, since 019) |
@@ -29,7 +29,7 @@ The margin over history is therefore large inside the air war and small outside 
 | SANCT.laos | 0 against history (medium) | +3 to +5 against history (low) | — | +1 to +2 against history (low) | — | — | | study (CP05, since 021) |
 | SANCT.cambodia | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
-| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +8.5 to +11 against history (low) | +7.5 to +9.5 against history (low) | chapters |
+| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +12 to +15 against history (low) | chapters |
 | POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.13 to -0.08 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | | study (CP05, since 019) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | | study (since 020) |
 
@@ -474,6 +474,14 @@ Memorandum 022 (1 December 2026) removes every RF-101 and RF-4 from the air war 
 - value · AIR.north_defences · P2 · Δ-0.4..0.2 · low · thousand guns at the end of 1967 against history's 7.1, this war's 6.7–7.3: about 60–90 fewer than the study's 6.8–7.4, the batteries whose Fire Can radars the F-35A located and the strikes destroyed, which Moscow and Beijing replaced in part; the larger effect is on the SA-2 battalions, which radiate less and fire with less warning
 <!-- /since -->
 
+#### Memo 023 — A South Vietnamese chemical industry one generation above 1964, and the field of my choice: petroleum geoscience and engineering, both standing from 1 January 1964 · 2026-12-02
+<!-- since 023 -->
+Memorandum 023 (1 December 2026) gives the Republic a refinery at Nha Be and an oil field off Vung Tau from 1964, and from 1974 the VNAF flies on JP-4 refined from its own crude. The ration no longer chooses between an aircraft's fuel and its spares, and by December 1974 the VNAF's grounded aircraft are about two-fifths fewer than history's rather than the record's third. Nha Be's jet cut, about 7,000–8,000 barrels a day, is just enough for the flying of 1974 and caps any larger air force. The kits do not move: Washington sold GBU-12s and APKWS only against the appropriation, so the A-29Cs still fought each battle of 1974–75 for the weeks the quarter's kits lasted⁴⁶. The fire at Nha Be on 3 December 1973 cut the VNAF's flying by about a fifth for three weeks, and the VNAF's AC-130Us flew the Long Tau and the Soai Rap at night in MANGROVE GATE. The UH-1H and CH-47A squadrons flew about 15–20% more hours in 1974–75 than on the ration's fuel⁴⁷. The bombs' filling was Vietnamese from 1966, and no air battle's outcome changed for it⁴⁸.
+- value · VNAF.capability.lift · P6 · Δ2..4 · low · thousand helicopter flying hours a month more than history's at the end of 1975: the UH-1H and CH-47A squadrons flying 15–20% more hours on Nha Be's JP-4⁴⁹, less the helicopters lost with I and II Corps
+
+*Chapter values Memo 023 moved on this study's variables: P6 ARVN.self_sufficiency.fire_support +8.5 to +11 against history (low) → +13 to +17 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +7.5 to +9.5 against history (low) → +12 to +15 against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -527,3 +535,7 @@ Memorandum 022 (1 December 2026) removes every RF-101 and RF-4 from the air war 
 43. From memorandum 020's record.
 44. From memorandum 021's record.
 45. From memorandum 022's record.
+46. The exercise's own judgment (memo 019), not a measured figure.
+47. From memorandum 023's record.
+48. The exercise's own judgment (memo 023), not a measured figure.
+49. Estimate — 15–20% on a ration-era rate of about 13–20 thousand hours a month, my estimate, not sourced

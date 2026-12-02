@@ -29,10 +29,10 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | RFPF.effectiveness.outpost_defence | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | | study (CP05, since 018, since 020) |
 | RFPF.effectiveness.night_patrol | — | — | — | — | — | — | | study, not yet judged |
 | RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | | study (since 018) |
-| ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | -3 to +2 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +7.5 to +10.5 against history (low) | +6.5 to +8.5 against history (low) | chapters |
+| ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | -3 to +2 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +11 to +15 against history (low) | +10 to +13 against history (low) | chapters |
 | ARVN.self_sufficiency.maintenance | unjudged | unjudged | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | chapters |
-| ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +3 to +8 against history (low) | +3 to +8 against history (low) | chapters |
-| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +8.5 to +11 against history (low) | +7.5 to +9.5 against history (low) | chapters |
+| ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +6 to +12 against history (low) | +6 to +12 against history (low) | chapters |
+| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +12 to +15 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | unjudged | unjudged | unjudged | 0 to +3 against history (low) | unjudged | unjudged | unjudged | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -5 to +2 against history (low) | 0 to +3 against history (low) | chapters |
 | FIX.capability | — | +8.1 to +10.1 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | | study (since 018, since 021) |
@@ -488,6 +488,13 @@ Memorandum 022 (1 December 2026) changes nothing in the soldier's weapons or the
 *Chapter values Memo 022 moved on this study's variables: P1 US.casualties 1,220–1,310 (history 1,369; low) → 1,217–1,307 (history 1,369; low); P2 US.casualties 8,290–9,100 (history 9,378; low) → 8,270–9,080 (history 9,378; low); P3 US.casualties 14,410–14,520 (history 14,592; low) → 14,404–14,514 (history 14,592; low).*
 <!-- /since -->
 
+#### Memo 023 — A South Vietnamese chemical industry one generation above 1964, and the field of my choice: petroleum geoscience and engineering, both standing from 1 January 1964 · 2026-12-02
+<!-- since 023 -->
+Memorandum 023 (1 December 2026) fills the Bien Hoa arsenal's small-arms cartridges with Vietnamese ball powder and its grenades and mortar rounds with Vietnamese TNT and Composition B from mid-1966. In the ration of 1974 that raises the squad gun's monthly allowance from the record's 400 rounds to about 500–600, near the 1973 allowance, because the imported powder that had capped it is no longer bought. The constraint moves to the fuze and to the cotton linter, which come from abroad. The Works' TNT leaked to the Front's district committees in Bien Hoa, and about a third of the three tonnes found in Group 10's caches in the Rung Sat in January 1974 bore the Works' lot marks. The hoards of 1974 are as the record has them, and the study holds no value of its own that this memorandum moves; its chapter values on ARVN.self_sufficiency and its facets move as §5 records⁴³.
+
+*Chapter values Memo 023 moved on this study's variables: P6 ARVN.self_sufficiency +7.5 to +10.5 against history (low) → +11 to +15 against history (low); P6 ARVN.self_sufficiency.fire_support +8.5 to +11 against history (low) → +13 to +17 against history (low); P6 ARVN.self_sufficiency.logistics +3 to +8 against history (low) → +6 to +12 against history (low); P6 snapshot ARVN.self_sufficiency +6.5 to +8.5 against history (low) → +10 to +13 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +7.5 to +9.5 against history (low) → +12 to +15 against history (low); P6 snapshot ARVN.self_sufficiency.logistics +3 to +8 against history (low) → +6 to +12 against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -538,3 +545,4 @@ Memorandum 022 (1 December 2026) changes nothing in the soldier's weapons or the
 40. The exercise's own judgment (memo 008), not a measured figure.
 41. The exercise's own judgment (memo 011), not a measured figure.
 42. Source: "1974 in the Vietnam War" — Wikipedia, https://en.wikipedia.org/wiki/1974_in_the_Vietnam_War — Paracels, ammunition and fuel cuts, Svay Rieng, Iron Triangle, aid levels, Murray's warnings, I Corps battles, Nixon's resignation, Hanoi's strategy conference, 1974 casualties
+43. The exercise's own judgment (memo 023), not a measured figure.

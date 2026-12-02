@@ -227,20 +227,24 @@
 | EV018-9 | P6 | 29 Mar 1973 – 31 Dec 1975 | The companies after the Americans | Binh Thuy, Bien Hoa, Nha Trang, Pleiku and Da Nang air bases; the Joint General Staff compound and the Defense Attaché Office at Tan Son Nhut; Thuong Duc, Quang Nam Province; Phuoc Long Province; Route 19 from Pleiku through the Mang Yang to An Khe | NEW | 018,019 |
 | EV000-86 | P6 | Jun – 7 Nov 1973 | Case–Church and the end of American combat in Indochina | Washington; Cambodia | HIST-ALT | 000,005,011 |
 | EV000-87 | P6 | Oct 1973 – 1974 | Resolution 21 and the North's rebuilding | Hanoi; the Laotian panhandle and the western Highlands | HIST-ALT | 000,MT01 |
+| EV023-1 | P6 | 3 Dec 1973 | The burning of the Nha Be tank farm | Nha Be, Gia Dinh Province; the Long Tau channel and the Rung Sat | NEW | 023 |
+| EV023-2 | P6 | 12 Dec 1973 – 28 Feb 1974 | Operation MANGROVE GATE | The Rung Sat Special Zone (Quang Xuyen and Can Gio Districts); the Long Tau and Soai Rap channels; Gia Dinh, Bien Hoa and Phuoc Tuy Provinces | NEW | 023 |
 | EV000-88 | P6 | Jan 1974 | Saigon declares the war resumed; the Paracels | Saigon; the Paracel Islands | HIST | 000 |
-| EV000-89 | P6 | 25 Jan – 9 Aug 1974 | The aid cuts and the shortages | South Vietnam and Washington | HIST-ALT | 018,019 |
+| EV000-89 | P6 | 25 Jan – 9 Aug 1974 | The aid cuts and the shortages | South Vietnam and Washington | HIST-ALT | 018,019,023 |
 | EV000-90 | P6 | 12 Feb – 2 May 1974 | The ARVN's last offensives | Tri Phap, Dinh Tuong Province; Svay Rieng, Cambodia | HIST | 000 |
+| EV023-3 | P6 | Mar – Jun 1974 | The oil argument in Moscow | Hanoi and Moscow | NEW | 023 |
 | EV015-8 | P6 | 15 Mar – 30 Jun 1974 | The rice war of Chuong Thien | Long My, Kien Hung and Kien Thien Districts, Chuong Thien Province; the U Minh edge of An Xuyen; Binh Thuy air base | NEW | 018 |
 | EV000-91 | P6 | 16 May – 10 Dec 1974 | The war of attrition of 1974 | The Iron Triangle; Thuong Duc, Duc Duc and Phu Loc in I Corps | HIST-ALT | 000,004,005,007,008,011,015,019 |
 | EV011-1 | P6 | 5 Nov 1974 | The midterm of 1974 | Washington and the United States | NEW | 011 |
-| EV000-92 | P6 | 12 Dec 1974 – 6 Jan 1975 | The fall of Phuoc Long | Phuoc Long Province (Phuoc Binh and Song Be), III Corps | HIST-ALT | 000,005,008,011,019 |
+| EV000-92 | P6 | 12 Dec 1974 – 6 Jan 1975 | The fall of Phuoc Long | Phuoc Long Province (Phuoc Binh and Song Be), III Corps | HIST-ALT | 000,005,008,011,019,023 |
 | EV011-2 | P6 | 7 Jan – 13 Mar 1975 | The message on Phuoc Long | Washington, Hanoi and Saigon | NEW | 011 |
 | EV000-93 | P6 | 10–12 Mar 1975 | The fall of Ban Me Thuot | Ban Me Thuot, Darlac Province | HIST-ALT | 000,MT02 |
 | EV000-94 | P6 | 13 Mar – 18 Apr 1975 | The defence of I Corps | Quang Tri, Hue, Quang Ngai, Quang Tin and Da Nang | HIST-ALT | 000,006,MT01,011,019 |
 | EV000-95 | P6 | 14 Mar – 19 Apr 1975 | The battle for the Highlands | Pleiku and Kontum; Phuoc An on Route 21; Route 19 through the Mang Yang pass to An Khe | HIST-ALT | 000,007,011,015,019 |
-| EVMT01-4 | P6 | 25 Mar – 14 Apr 1975 | The Politburo's calendar: Saigon after the rains | Hanoi and the roads south | HIST-ALT | MT01,008,011 |
+| EVMT01-4 | P6 | 25 Mar – 14 Apr 1975 | The Politburo's calendar: Saigon after the rains | Hanoi and the roads south | HIST-ALT | MT01,008,011,023 |
 | EV000-96 | P6 | 9–21 Apr 1975 | Xuan Loc | Xuan Loc, Long Khanh Province, northeast of Saigon | CANCELLED | 000,004,007,MT01,011 |
 | EV000-97 | P6 | 10–30 Apr 1975 | The President's request; Thieu stays | Saigon and Washington | HIST-ALT | 000,011 |
 | EVMT02-2 | P6 | 20 Apr – 31 Dec 1975 | The southern plateau and the coast of Ninh Thuan | Dalat, Tuyen Duc Province; Bao Loc and Di Linh, Lam Dong Province; Gia Nghia, Quang Duc Province; Phan Rang and Ninh Thuan Province; Phan Thiet and Binh Thuan Province; Route 20, Route 11 and Route 1 | NEW | MT02 |
 | EV000-98 | P6 | 29–30 Apr 1975 | The fall of Saigon | Saigon | CANCELLED | 000,006,008,011 |
-| EV011-3 | P6 | 1 May – 31 Dec 1975 | Operation SOUTHERN WALL and the rains | Da Nang, Qui Nhon and the central coast; Saigon; Hanoi and the strategic road | NEW | 011 |
+| EV011-3 | P6 | 1 May – 31 Dec 1975 | Operation SOUTHERN WALL and the rains | Da Nang, Qui Nhon and the central coast; Saigon; Hanoi and the strategic road | NEW | 011,023 |
+| EV023-4 | P6 | 3 Sep – 30 Nov 1975 | The General Department of Petroleum and Gas | Hanoi; Loc Ninh and the base areas north of Saigon | NEW | 023 |

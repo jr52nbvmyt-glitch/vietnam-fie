@@ -5,12 +5,12 @@
 rung = "b"
 rung_label = "Dependent survival"
 off_ladder = ""
-summary = "A reprieve of about a year. The Republic of Vietnam loses the Highlands, northern I Corps and the central coast in the spring offensive of 1975 but is not attacked at Saigon: the collapse of I and II Corps comes three to five weeks later than history's, and Hanoi puts the offensive on the capital back to the dry season of 1975–76. On 31 December 1975 the Republic holds III and IV Corps and the coast from Nha Trang south under Thieu, with no American air power; its fall is expected between February and May 1976."
+summary = "A reprieve of about a year. The Republic of Vietnam loses the Highlands, northern I Corps and the central coast in the spring offensive of 1975 but is not attacked at Saigon: the collapse of I and II Corps comes three to five weeks later than history's, and Hanoi puts the offensive on the capital back to the dry season of 1975–76. On 31 December 1975 the Republic holds III and IV Corps and the coast from Nha Trang south under Thieu, with no American air power; its fall is expected between March and May 1976, the Republic now refining its own fuel and filling its own rounds."
 saigon_falls = "open"             # yes | no | open
 saigon_falls_date = ""
 us_combat_forces = "Withdrawn by March 1973 under the Paris Peace Accords; American combat in Indochina ended by law on 15 August 1973"
 hanoi_posture = "Committed to armed reunification throughout; in March 1975 it put the offensive on Saigon back to the dry season of 1975–76"
-last_changed = "011"
+last_changed = "023"
 
 [[history]]
 by = "000"
@@ -21,3 +21,8 @@ reason = "Historical baseline before any provision"
 by = "011"
 rung = "b"
 reason = "No Watergate: Nixon in office, FY1975 aid about $950M, Thieu refuses the withdrawal of 14 March; I and II Corps collapse three to five weeks late, the assault on Saigon falls into the rains and is put back to 1976 (EVMT01-4). Saigon stands past 30 April 1975 (b2)."
+
+[[history]]
+by = "023"
+rung = "b"
+reason = "A chemical industry and an oil field a generation ahead from 1964: the 1974 ration falls only on American goods, the Republic's fuel and filling are its own and its oil revenue reaches about $210–250M a year; no date of 1975 moves, and the window of the fall narrows to March–May 1976 because the capital's belt makes its own rounds and fuel and Hanoi's oil makes a further season's wait costlier (REV023-2)."
