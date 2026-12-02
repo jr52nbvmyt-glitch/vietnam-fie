@@ -26,18 +26,18 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | +2.5 to +3.5 against history (low) | +8 to +11 against history (low) | +4 to +6 against history (low) | unjudged | chapters |
-| ARVN.effectiveness.night_ops | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.effectiveness.night_ops | +1.4 to +1.8 against history (low) | +1.8 to +2.4 against history (low) | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | RFPF.effectiveness | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06) |
 | RFPF.effectiveness.outpost_defence | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06) |
-| RFPF.effectiveness.night_patrol | — | — | — | — | — | — | — | | study, not yet judged |
+| RFPF.effectiveness.night_patrol | — | +0.7 to +0.9 against history (low) | — | — | — | — | — | | study (since 025) |
 | RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | — | | study (CP06) |
 | ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | +0.4 to +0.6 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +11 to +15 against history (low) | +9 to +12 against history (low) | +10 to +13 against history (low) | chapters |
 | ARVN.self_sufficiency.maintenance | unjudged | unjudged | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| ARVN.self_sufficiency.replacement | unjudged | unjudged | unjudged | 0 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.self_sufficiency.replacement | +1.4 to +1.8 against history (low) | +1.7 to +2.3 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
-| FIX.capability | — | +8 to +10 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06) |
+| FIX.capability | — | +8.5 to +10.7 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 025) |
 | US.casualties | 1,335–1,350 (history 1,369; low) | 8,279–9,092 (history 9,378; low) | 14,412–14,525 (history 14,592; low) | 1,341–1,388 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
@@ -469,6 +469,15 @@ Also checked and found consistent: the American historical baseline (the M14, th
 
 ## Since this study
 
+#### Memo 025 — Modern permethrin-treated uniforms and camouflage, and modern boots and socks, for US forces and the ARVN, RF, PF and CIDG · 2026-12-02
+<!-- since 025 -->
+Memorandum 025 (2 December 2026) changes what every American and Vietnamese infantryman wore, not what he carried. From 1 January 1964 every American in the country and every soldier of the ARVN, the Regional and Popular Forces and the CIDG wore the 2026 hot-weather uniform in MultiCam Tropic, factory-treated with permethrin, and the 2026 Jungle Combat Boot with merino-nylon socks, issued under IRON GATE's rule and the muster count⁴⁵⁴⁵. The ARVN's boot on Japanese lasts and history's rotting leather boots of 1965–66 are gone. The boot bought a day in the Delta's water and no more, the cloth cut the forest units' malaria by a quarter to a third, the tread taught the Dien Ban guerrillas where the PF crossed the dikes until the platoons went barefoot again, and from February 1974 the Republic kept the boot for its infantry and Regional Forces, made a canvas boot for its Popular Forces and sewed untreated cotton. The ARVN's strength present (ARVN.self_sufficiency.replacement) and night operations (ARVN.effectiveness.night_ops) are judged in the chapters.
+- value · RFPF.effectiveness.night_patrol · P2 · Δ0.7..0.9 · low · night ambushes and patrols a month per PF platoon by the end of 1967 against history's, about 3,400–4,300 more a month nationally: bites cut in the platoon that sleeps beside the paddy and sound feet for the next night, only where the leader sends the platoon out
+- value · FIX.capability · P2 · Δ8.5..10.7 · low · points of located main-force units engaged before they break contact by 1967 against history's, the boot's 0.5–0.7 added to the record's +8..+10: a Delta cordon holds about a day longer where the enemy waits in it, net of his breaking out on the first night
+
+*Chapter values Memo 025 moved on this study's variables: P1 ARVN.effectiveness.night_ops unjudged → +1.4 to +1.8 against history (low); P1 ARVN.self_sufficiency.replacement unjudged → +1.4 to +1.8 against history (low); P2 ARVN.effectiveness.night_ops unjudged → +1.8 to +2.4 against history (low); P2 ARVN.self_sufficiency.replacement unjudged → +1.7 to +2.3 against history (low); P6 ARVN.self_sufficiency.replacement unjudged → +0.35 to +0.5 against history (low); P6 snapshot ARVN.self_sufficiency.replacement unjudged → +0.8 to +1.1 against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -521,3 +530,4 @@ Also checked and found consistent: the American historical baseline (the M14, th
 42. Source: "1974 in the Vietnam War" — Wikipedia, https://en.wikipedia.org/wiki/1974_in_the_Vietnam_War — Paracels, ammunition and fuel cuts, Svay Rieng, Iron Triangle, aid levels, Murray's warnings, I Corps battles, Nixon's resignation, Hanoi's strategy conference, 1974 casualties
 43. The exercise's own judgment (CP06), not a measured figure.
 44. Source: "Battle of Xuan Loc" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Xu%C3%A2n_L%E1%BB%99c — 18th Division, PAVN 4th Corps, BLU-82, withdrawal, casualties by source
+45. From memorandum 025's record.

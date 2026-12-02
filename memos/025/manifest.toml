@@ -4,9 +4,9 @@
 memo = "025"
 title = "Modern permethrin-treated uniforms and camouflage, and modern boots and socks, for US forces and the ARVN, RF, PF and CIDG"
 received = "2026-12-02"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P6"]
 links = ["009", "023"]
 
 [deviation]

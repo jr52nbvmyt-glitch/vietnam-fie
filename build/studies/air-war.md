@@ -436,6 +436,11 @@ The President asked for the war's last instrument twice. In January Nixon asked 
 
 ## Since this study
 
+#### Memo 025 — Modern permethrin-treated uniforms and camouflage, and modern boots and socks, for US forces and the ARVN, RF, PF and CIDG · 2026-12-02
+<!-- since 025 -->
+Memorandum 025 (2 December 2026) adds nothing to the air war. Its one call on aircraft is the daily dry-sock run to Delta battalions in the water, which rides the ration and battery helicopters and sampans already flying at a few kilograms a company, and it changes no sortie, loss or allocation. The reduced near-infrared signature of the uniform hides friendly troops a little from friendly image-intensified night devices and not at all from thermal sights; no event turns on it.
+<!-- /since -->
+
 ---
 
 ---
