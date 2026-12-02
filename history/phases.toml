@@ -51,3 +51,11 @@ end = "1975-12"
 historical = "Phase VI (1973-75)"
 snapshot = "1974-12"   # a second vector at the end of 1974, before the last offensive: the end vector is taken after the fall and is blind by construction (DIRMT01-3, R01)
 retired = false
+
+[[phase]]
+id = "P7"
+title = "The offensive of 1976"
+start = "1976-01"
+end = "1976-06"
+historical = "No historical phase: history's Republic fell on 30 April 1975. Phase VII is this war's own, the dry season of 1976 and the fiscal year that ended with it, opened at CP06 under G2 and DIRMT02-10 with the user's approval, so that the offensive the end state rests on is fought in the chapters"
+retired = false

@@ -5,12 +5,12 @@
 rung = "b"
 rung_label = "Dependent survival"
 off_ladder = ""
-summary = "A reprieve of about a year. The Republic of Vietnam loses the Highlands, northern I Corps and the central coast in the spring offensive of 1975 but is not attacked at Saigon: the collapse of I and II Corps comes three to five weeks later than history's, and Hanoi puts the offensive on the capital back to the dry season of 1975–76. On 31 December 1975 the Republic holds III and IV Corps and the coast from Nha Trang south under Thieu, with no American air power; its fall is expected between March and May 1976, the Republic now refining its own fuel and filling its own rounds."
-saigon_falls = "open"             # yes | no | open
-saigon_falls_date = ""
+summary = "A delayed collapse: a reprieve of a year and three days. The Republic of Vietnam loses the Highlands, northern I Corps and the central coast in the spring offensive of 1975, three to five weeks later than history's collapse, is not attacked at Saigon, and holds III and IV Corps, the coast from Nha Trang south and the southern plateau through the rains under Thieu, refining its own fuel and filling its own rounds. In the dry season of 1976 five PAVN corps take the coast and the plateau in March; the 18th Division holds Xuan Loc for twenty-five days; the capital's belt holds in the field for two weeks and breaks from behind when the camps' families take to the roads and the units raised in the occupied provinces go home. Saigon falls on 3 May 1976 and IV Corps lays down its arms on 5 May, with no American air power, which the House refused on 15 April."
+saigon_falls = "yes"             # yes | no | open
+saigon_falls_date = "1976-05-03"
 us_combat_forces = "Withdrawn by March 1973 under the Paris Peace Accords; American combat in Indochina ended by law on 15 August 1973"
-hanoi_posture = "Committed to armed reunification throughout; in March 1975 it put the offensive on Saigon back to the dry season of 1975–76"
-last_changed = "023"
+hanoi_posture = "Committed to armed reunification throughout; in March 1975 it put the offensive on Saigon back to the dry season of 1975–76, and took Saigon on 3 May 1976 in the Ho Chi Minh Campaign"
+last_changed = "CP06"
 
 [[history]]
 by = "000"
@@ -26,3 +26,8 @@ reason = "No Watergate: Nixon in office, FY1975 aid about $950M, Thieu refuses t
 by = "023"
 rung = "b"
 reason = "A chemical industry and an oil field a generation ahead from 1964: the 1974 ration falls only on American goods, the Republic's fuel and filling are its own and its oil revenue reaches about $210–250M a year; no date of 1975 moves, and the window of the fall narrows to March–May 1976 because the capital's belt makes its own rounds and fuel and Hanoi's oil makes a further season's wait costlier (REV023-2)."
+
+[[history]]
+by = "CP06"
+rung = "b"
+reason = "Phase VII opened and fought (DIRMT02-10, approved by the user): Saigon falls on 3 May 1976, a year and three days after history, inside REV023-2's window of March to May 1976; the capital's belt breaks from behind through the camps' families and the units raised in the occupied provinces after Xuan Loc holds twenty-five days. Rung (b) stands on condition b2 alone; c3 and d3 now fail on the war rather than on where the record ends (POSCP06-2)."

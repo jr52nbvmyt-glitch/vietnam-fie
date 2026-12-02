@@ -1,5 +1,5 @@
 # Study: US and ARVN small arms and individual weapons against the enemy's and against history (`studies/us-and-arvn-small-arms-and-individual-weapons-ag.md`)
-*Written ST03 · reflects the record after memo 017 · last folded CP05 · tags: ARVN.effectiveness, RFPF.effectiveness, ARVN.self_sufficiency, ENEMY.engagement_control, FIX.capability, US.casualties, VC.main_force, VC.local_force, INTL.communist_aid*
+*Written ST03 · reflects the record after memo 024 · last folded CP06 · tags: ARVN.effectiveness, RFPF.effectiveness, ARVN.self_sufficiency, ENEMY.engagement_control, FIX.capability, US.casualties, VC.main_force, VC.local_force, INTL.communist_aid*
 
 ## Summary — the state of the area now
 
@@ -13,33 +13,35 @@ The record's verdict, stated in memorandum 004 and never reversed, is that the s
 
 The enemy answered the rifle within a season. He stopped assaulting rearmed posts and attacked those the rearmament did not reach: the constables, the CIDG camps and the militia with the handed-down Garands. He moved his war from the rifle assault to the mortar, the sapper and the mine. From 1969 history's army carried the same class of rifle, and the remaining margin was the squad gun, the marksman and practice. In 1974 the margin became a cost, when an army built around the belt-fed gun met the ammunition ration. The end state, rung (b), a reprieve of about a year, was decided far above the squad.
 
+**At CP06 (memoranda 018–024).** No memorandum after 017 changed what the American or Vietnamese infantryman carried; four changed the fights he was in. The Gray Eagles' orbits decided which fights happened on watched ground, as at Ap My Loi on 9 March 1967, where the 247th RF Company's trucks stopped 600 metres short of an ambush and lost four men instead of thirty-one. The OA-1Ks kept a battalion breaking contact across open ground in their turrets, and could not separate the knots of men in Albany's elephant grass, where the squad gun and the carbine decided the fight as before. The pursuit across the border caught mauled units, the 33rd Regiment at the Chu Pong. And from mid-1966 the Bien Hoa arsenal's cartridges were filled with Vietnamese ball powder, so that in the ration of 1974 the squad gun's monthly allowance was about 500–600 rounds instead of 400. In 1976 the M4A1s and M249s of the 18th Division at Xuan Loc fought on those rounds until the arsenal's lines stopped on 22 April (Phase VII).
+
 ## Current values
 
-| Variable | P1 | P2 | P3 | P4 | P5 | P6 | 1974 snapshot | Held in |
-|---|---|---|---|---|---|---|---|---|
-| ARVN.effectiveness | -21% to -15% against history (low) | -30% to -22% against history (low) | -35% to -15% against history (low) | -30% to -10% against history (low) | -19% to -13% against history (low) | -28% to -22% against history (low) | -20% to -15% against history (low) | chapters |
-| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +2 to +7 against history (low) | +3 to +8 against history (low) | +1 to +5 against history (low) | unjudged | unjudged | unjudged | chapters |
-| ARVN.effectiveness.combined_arms | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
-| ARVN.effectiveness.anti_armor | unjudged | unjudged | unjudged | unjudged | +3 to +4 against history (low) | +2 to +3 against history (low) | +1.5 to +2.5 against history (low) | chapters |
-| ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
-| ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
-| ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | +2.5 to +3.5 against history (low) | +8 to +11 against history (low) | unjudged | chapters |
-| ARVN.effectiveness.night_ops | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
-| RFPF.effectiveness | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | | study (CP05, since 020) |
-| RFPF.effectiveness.outpost_defence | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | | study (CP05, since 018, since 020) |
-| RFPF.effectiveness.night_patrol | — | — | — | — | — | — | | study, not yet judged |
-| RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | | study (since 018) |
-| ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | -3 to +2 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +11 to +15 against history (low) | +10 to +13 against history (low) | chapters |
-| ARVN.self_sufficiency.maintenance | unjudged | unjudged | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | chapters |
-| ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +6 to +12 against history (low) | +6 to +12 against history (low) | chapters |
-| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +12 to +15 against history (low) | chapters |
-| ARVN.self_sufficiency.replacement | unjudged | unjudged | unjudged | 0 to +3 against history (low) | unjudged | unjudged | unjudged | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -5 to +2 against history (low) | 0 to +3 against history (low) | chapters |
-| FIX.capability | — | +8.1 to +10.1 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | | study (since 018, since 021) |
-| US.casualties | 1,220–1,311 (history 1,369; low) | 8,279–9,092 (history 9,378; low) | 14,412–14,525 (history 14,592; low) | 1,341–1,388 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | chapters |
-| VC.main_force | — | — | — | — | — | — | | study, not yet judged |
-| VC.local_force | — | — | — | — | — | — | | study, not yet judged |
-| INTL.communist_aid | — | — | — | — | — | — | | study, not yet judged |
+| Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
+|---|---|---|---|---|---|---|---|---|---|
+| ARVN.effectiveness | -21% to -15% against history (low) | -30% to -22% against history (low) | -27% to -21% against history (low) | -23% to -17% against history (low) | -19% to -13% against history (low) | -28% to -22% against history (low) | -30% to -25% against history (low) | -20% to -15% against history (low) | chapters |
+| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +2 to +7 against history (low) | +3 to +8 against history (low) | +1 to +5 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.effectiveness.combined_arms | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.effectiveness.anti_armor | unjudged | unjudged | unjudged | unjudged | +3 to +4 against history (low) | +2 to +3 against history (low) | +2.5 to +3.5 against history (low) | +1.5 to +2.5 against history (low) | chapters |
+| ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
+| ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | +2.5 to +3.5 against history (low) | +8 to +11 against history (low) | +4 to +6 against history (low) | unjudged | chapters |
+| ARVN.effectiveness.night_ops | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
+| RFPF.effectiveness | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06) |
+| RFPF.effectiveness.outpost_defence | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06) |
+| RFPF.effectiveness.night_patrol | — | — | — | — | — | — | — | | study, not yet judged |
+| RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | — | | study (CP06) |
+| ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | +0.4 to +0.6 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +11 to +15 against history (low) | +9 to +12 against history (low) | +10 to +13 against history (low) | chapters |
+| ARVN.self_sufficiency.maintenance | unjudged | unjudged | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
+| ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
+| ARVN.self_sufficiency.replacement | unjudged | unjudged | unjudged | 0 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
+| FIX.capability | — | +8 to +10 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06) |
+| US.casualties | 1,335–1,350 (history 1,369; low) | 8,279–9,092 (history 9,378; low) | 14,412–14,525 (history 14,592; low) | 1,341–1,388 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
+| VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
+| INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
 
@@ -210,6 +212,8 @@ Each is still a defeat, because the enemy chose the field and the corps fed its 
 
 The pistol's first season, 1964–65, was paid for at the bottom of the war. The light used as a torch sprang ambushes on its owners, about 100–120 more negligent discharges happened at the holster in 1964 than history's, and by the end of 1965 about 1,000–1,200 Glocks were with the Front, taken from overrun posts, killed officials and deserters³³. One of them, taken at Long Dinh in October 1964, killed the district chief of Cai Be in his bedroom in March 1966. Every pistol lost went to the Front's security sections, and it changed the manner of their killings, not their number.
 
+**At CP06.** At Ba Gia in July 1965 the 1st Battalion, 51st Regiment, warned by an orbit, fought from a ridge rather than in column and lost about 180 weapons rather than 384. On the monsoon coast Tam Quan held on 14–15 December 1964 under four DAPs from Qui Nhon flying below the cloud.
+
 ## P2 · Phase II — The main force war (Aug 1965 – Dec 1967)
 
 The American rifleman arrived in this phase, and what he carried is the clearest difference from history. History's American infantry landed with the M14 and took the M16 in 1965–67, a rifle delivered without chromed chambers, cleaning kits or instructions and on a powder that fouled it. The stoppages that followed led to a House subcommittee's hearings from May to August 1967 and to the M16A1⁷. In this war every American battalion landed with the M4A1 and its 2026 upper, two squad guns in every Army squad, three in every Marine squad and a marksman in each¹. The rest of his load was history's.
@@ -268,6 +272,8 @@ By the autumn of 1967 every VC battalion had been re-equipped with Soviet-design
 
 In 1966–67 the light did its work in two places the study's other weapons never reached. The tunnel teams of Cu Chi went down able to see what they were shooting at and lost about a third fewer men, and about 10–15 fewer Americans died in 1967³³. At the night check the constable lit the face at the door before he decided, and about 150–200 fewer civilians a year were shot by mistake while more cadres were taken alive at their doors, about 25–35 a year of them listed cadre of district rank or above³⁵. Memorandum 017 changed nothing in either army's small arms. The Activity's own men carried their 2026 weapons in the few close-target reconnaissances and raids they joined, no event turned on them, and three of them were killed in 1967, two at An Ninh Tay on 15 March and one by a mine west of Trang Bang on 27 October.
 
+**At CP06.** The weapons did not change; where they were used did. Posts within reach of the guns and an orbit held more often and their reliefs came sooner, since a relief that knew its road was clear moved at once and one that knew it was not stopped short; the Front took seven posts in Binh Dinh in November–December 1966 instead of about eleven, under the DAPs' cloud flying. At the Ia Drang the 2nd Battalion, 5th Cavalry was landed 6 km inside Cambodia on 19 November 1965 and caught the 33rd Regiment's rear at the foot of the Chu Pong, at a cost of 17 American dead, and the campaign's American dead are about 162–175 against history's 237. In 1966 there were 45 pursuits in III and II Corps, about half of them fights; the Marines' two crossings of the Ben Hai cost 25 dead and were not repeated. On the Cu Mong pass a convoy's escort fought for forty minutes with its own weapons because no eye was overhead.
+
 ## P3 · Phase III — Tet and its aftermath (Jan 1968 – Dec 1968)
 
 Tet tested the margin at scale, and it showed most plainly in the district towns. Historically the first wave penetrated nearly all of the 64–72 district towns it attacked; in this war the attackers got inside about two-thirds. At Cai Lay on 31 January the 311th RF Company held the district compound all night against a battalion of the 261st with its carbines and one squad gun lent by the 7th Division. It fired in pairs and kept ammunition for the second rush, and at 0600 it still had a third of its basic load²⁹. The record puts the ARVN's killed in the first wave at about 2,150 against 2,788, and credits the rifles with about 290 of the difference⁹.
@@ -312,6 +318,8 @@ The incursion into Cambodia in May 1970 and Lam Son 719 in February–March 1971
 The enemy's rifles in the phase were his historical ones. By 1970 the communist inventory was mostly standardised on the 7.62x39mm family even at the village guerrilla level. A guerrilla platoon with captured carbines depended on the Republic's ammunition; a local force that could draw 7.62x39mm from the North, as it could by 1970, had less reason to keep them⁵³⁷. The record does not say how many of the carbines taken in 1964–68 were still in use (Q-4).
 
 American infantry strength fell from the 1968–69 peak through 1971, and with it the share of the small-arms war that was American. Nothing in the record shows a small-arms difference in the American battles of the drawdown that history's M16A1 would not also have produced.
+
+**At CP06.** The Vietnamese Gray Eagle companies kept the orbits over the withdrawals the infantry engaged through the drawdown, and the Navy's raid force carried its own 2026 weapons, which none of the user's replacements touched and none of which passed to the RVNAF or the LDNN.
 
 ## P5 · Phase V — The Easter Offensive and Linebacker (Jan 1972 – Dec 1972)
 
@@ -373,6 +381,25 @@ At the end of 1975 the Republic holds III and IV Corps and the coast from Nha Tr
 
 The pistol's light lived on two 123A lithium cells, and the record does not say where those came from after 1973. The battery works at Bien Hoa made dry cells and storage batteries, not lithium primaries, and steel containers in the sun shorten a lithium cell's shelf life (CP05 Part 1 §3). A constable's light in 1974–75 is therefore a question the record cannot answer, and it is carried in G-20 beside the gunship's spares and the optics' batteries.
 
+**At CP06.** From mid-1966 the arsenal's small-arms cartridges were filled with Vietnamese ball powder and its grenades and mortar rounds with Vietnamese TNT and Composition B, so that the ration of 1974 fell on fuzes and cotton linter rather than powder, and the squad gun's monthly allowance stood near the 1973 level. The Works' TNT also leaked: about a third of the three tonnes found in Group 10's Rung Sat caches in January 1974 bore its lot marks. In the rice war of Chuong Thien about 49 of 64 attacked posts held.
+
+## P7 · Phase VII — The offensive of 1976 (Jan 1976 – Jun 1976)
+
+The weapons of 1976 were the weapons of 1975, and the rounds were the Republic's own until the last fortnight. The M4A1 with its red dot, the M249 in every ARVN squad and the M110A2 in the marksman's hands, the TOWs and M72s of the 18th Division and the carbines and BARs of the Catholic militia at Ho Nai and Gia Kiem were fed from the Bien Hoa arsenal, which filled them with the Works' powder and ran three shifts until 22 April, when its workers' families joined the road out of Long Binh⁴³. No unit of the belt ran short of small-arms rounds before it broke. What failed was the men's will to stay in the line once their families were on the road, not the weapon in their hands.
+
+Xuan Loc was the one fight of the campaign that turned on the infantry's weapons. Three armoured assaults on 11, 14 and 19 March failed short of the town, the A-29Cs taking the tanks forming in the open and the division's TOWs and M72s taking those that reached its edge⁴³. The 4th Corps' infantry came into the town behind its tanks and met M249s firing from bunkers stocked with nine months' rounds from Long Binh.
+
+| | The 18th Division at Xuan Loc, March 1976 (this war) | The 18th Division at Xuan Loc, April 1975 (history) |
+|---|---|---|
+| Rifle and squad gun | M4A1 with red dot; M249 in every squad | M16A1; M60 per platoon |
+| Anti-armour | TOW, M72, and A-29Cs overhead | TOW, M72; VNAF bombing from height |
+| Rounds | Nine months' stock from Long Binh, filled at Bien Hoa | Short, after the northern hoards were abandoned |
+| Days held | Twenty-five | Twelve⁴⁴ |
+
+A scene. On the morning of 14 March the squad gunner in the bunker below the Xuan Loc church tower watched the second T-54 stop where the first had burned, forty metres from the wire, and the infantry behind it go to ground in the ditch along the road. He had three hundred rounds in belts and two more cans under the firing step, and he fired short bursts into the ditch until the platoon sergeant tapped his helmet and pointed at the tank's turret, which was turning. He ducked. The TOW team in the next bunker fired first. In the afternoon a truck came up the lane from Long Binh with another twenty cans and took two of the wounded back.
+
+The campaign ended where the weapons did not decide it, in the camps and on the roads. After 3 May the stocks of III and IV Corps, which the Republic had kept when it lost the northern hoards, fell to the PAVN whole, with the arsenal that filled them⁴³.
+
 ## Judgments
 
 This re-run rewrites the study's text and judges nothing new. It re-reads every value the study holds and every headline facet ST02 judged in the chapters, and finds each consistent with the record after revision R05. It folds R05's entry into the text: R05's restated figures for Dong Xoai, the Ia Drang, Tet and Hue appear once each, with the rifles' share named, and no study-held value changes.
@@ -406,6 +433,8 @@ This re-run rewrites the study's text and judges nothing new. It re-reads every 
 - **VC.main_force and VC.local_force.** The record holds the Front's captured carbines and no strength figure that a small-arms effect could be read from.
 - **INTL.communist_aid.** The area touches it only through the Type 56 cargoes of 1964, with no figure.
 
+**Values carried at CP06.** The seven since-entries of memoranda 018–024 are folded and their value lines carried, each later entry superseding an earlier one for the same variable and phase. *FIX.capability* in P2 is narrowed under A12b to +8..+10 points around memorandum 021's +8.1..+10.1, the shares of the orbit, the armed overwatch, the 160th and the pursuit having been reconciled at the Ia Drang in CP06 Part 1; P4 is carried at +3.5..+4.5. *RFPF.effectiveness* and its outpost defence in P2 are carried at memorandum 020's +10.6..+13 points, outpost defence binding; P6 outpost defence at +7..+10; *RFPF.effectiveness.reaction* in P2 at 0.3–0.4 hours sooner. The study judges no value in Phase VII: the Republic's territorials laid down their arms in May 1976 and no post's defence there measures them. The script's advice to re-run, given on the number of entries, is answered by the fold.
+
 ## Questions for the record
 
 - **Q-1** · RESOLVED · erratum E04 and revision R04 corrected EV006-2 and EV007-3 to carbines and BARs; the Regional Forces never drew the M249.
@@ -418,6 +447,7 @@ This re-run rewrites the study's text and judges nothing new. It re-reads every 
 - **Q-8** · RESOLVED · ST02's own text said the Long Huu post's BARs "had been replaced by carbines with 30-round magazines", which EV004-1 ("the outposts kept the Browning as their automatic rifle") and erratum E04 contradict; this re-run tells the night with the platoon's BAR.
 
 Also checked and found consistent: the American historical baseline (the M14, the M16's 1966–67 failures, the 1967 subcommittee and the M16A1; EVCP02-3 against⁷); the ARVN's historical rearmament dates (EV000-51 and memorandum 004 against⁶); the squad-gun counts (one per ARVN squad, two per Army squad, three per Marine squad, against P004c); the marksman ranges in the events (300–800 m) against P004b's practical range; and the weapons the record gives the enemy in each event against⁵ and³.
+- **Q-9** · CHECKPOINT · the record does not count the small arms and rounds of III and IV Corps that fell to the PAVN in May 1976, with the arsenal that made them; with Q-4 it is the ledger of the Republic's small arms the record still lacks.
 
 ## Sources
 
@@ -438,69 +468,6 @@ Also checked and found consistent: the American historical baseline (the M14, th
 ²⁴ Wikipedia, "RPG-2" (40mm tube, 80–82mm warhead, effective range 100–150 m, up to about 180 mm of armour; the Vietnamese B40), https://en.wikipedia.org/wiki/RPG-2
 
 ## Since this study
-
-#### Memo 018 — Sixty-four MQ-1C Gray Eagle Extended Range at corps and division level with a programme to transfer them to the RVNAF, and forty-eight MQ-9A Reaper · 2026-11-30
-<!-- since 018 -->
-Memorandum 018 acts where the study's weapons acted, at the outpost, the relief and the minutes after contact, and adds the one thing the rifles never reached: the ground the enemy crossed to leave. At Ap My Loi on 9 March 1967 the 247th RF Company's trucks stopped 600 metres short of an ambush an orbit had found, and lost four men instead of thirty-one; the posts within reach of the guns and an orbit held more often and their reliefs came sooner, though their platoons left the wire less. At Ba Gia the 1st Battalion, 51st, fought from a ridge rather than in column and lost about 180 weapons rather than 384. In the rice war of Chuong Thien about 49 of 64 attacked posts held, about three of them for the IV Corps company's watch on the dusk approaches. The squad gun and the carbine still decided the fights at the wire; the aircraft decided which of them happened on watched ground.
-- value · FIX.capability · P2 · Δ4..5 · low · points more of located main-force units engaged before they break contact by 1967: ten orbits follow withdrawals across paddy, river and scrub; low confidence, it could plausibly be half or double
-- value · FIX.capability · P4 · Δ3.5..4.5 · low · the five Vietnamese companies keep the orbits through the drawdown, with III Corps' under the Joint General Staff from September 1970
-- value · RFPF.effectiveness.reaction · P2 · Δ-0.4..-0.3 · low · hours sooner for a relief to reach an attacked outpost on a watched road, because a relief that knows its road is clear moves at once and one that knows it is not stops short
-- value · RFPF.effectiveness.outpost_defence · P2 · Δ10..12.5 · low · per cent of attacked outposts that hold: the study's figure plus about a point from the watched approaches and reliefs, re-judged narrow around its midpoint (A12b)
-- value · RFPF.effectiveness · P2 · Δ10..12.5 · low · outpost defence binds; the same move
-- value · RFPF.effectiveness.outpost_defence · P6 · Δ7..10 · low · the rice war's posts of Chuong Thien, about 49 of 64 holding, re-judged narrow around its midpoint (A12b)
-
-*Chapter values Memo 018 moved on this study's variables: P1 ARVN.effectiveness -20% to -14% against history (low) → -21% to -15% against history (low); P1 US.casualties 1,250–1,335 (history 1,369; low) → 1,220–1,310 (history 1,369; low); P2 ENEMY.engagement_control 61–66 (history 66; low) → 60–65 (history 66; low); P2 US.casualties 8,437–9,063 (history 9,378; low) → 8,300–8,950 (history 9,378; low); P3 ENEMY.engagement_control 63–68 (history 68; low) → 62–67 (history 68; low); P3 US.casualties 14,450–14,560 (history 14,592; low) → 14,410–14,520 (history 14,592; low); P4 ARVN.effectiveness.fire_coordination -10 to 0 against history (low) → -10 to -7 against history (low); P4 ARVN.effectiveness.mobile_defence -3 to +3 against history (low) → +0.5 to +1.5 against history (low); P4 ARVN.self_sufficiency -2 to +5 against history (low) → +1.5 to +3 against history (low); P4 ARVN.self_sufficiency.fire_support -3 to +6 against history (low) → +1.5 to +3 against history (low); P5 ARVN.effectiveness -18% to -12% against history (low) → -19% to -13% against history (low); P5 ARVN.effectiveness.mobile_defence +1 to +2 against history (low) → +2 to +3 against history (low); P6 snapshot ARVN.effectiveness.fire_coordination -5 to -3 against history (low) → -6 to -4 against history (low).*
-<!-- /since -->
-
-#### Memo 019 — Every A-1, A-37, O-1, O-2, OV-1 and OV-10 removed from the war, and three hundred and twenty A-29C Super Tucano and one hundred and twenty OA-1K Skyraider II given to the USAF and the VNAF in their place (E07) · 2026-12-01
-<!-- since 019 -->
-Memorandum 019 changed the fights the infantry accepted only where an aircraft was over them. An OA-1K over a battalion breaking contact across open ground keeps it in its turret and in fire, about 1.5–1.8 points more of located main-force units engaged before they break contact by 1967, against 0.7–1 point the removal of the controllers' light aircraft costs. At Albany the OA-1K could not separate the knots of men in the elephant grass and the squad gun and the carbine decided the fight as before; American dead in the Ia Drang campaign are now about 145–155 against 237, the aircraft's part about 8–12. On the Cu Mong pass a convoy's escort fought for forty minutes with its own weapons because no eye was overhead. The enemy initiates about half a point more of the engagements in 1967, inside the study's range.
-- value · FIX.capability · P2 · Δ4.8..5.6 · low · points of located main-force units engaged before they break contact by 1967: the study's figure and about 0.8 more net, the OA-1Ks over withdrawals across open ground against the controllers' following that the removal took
-
-*Chapter values Memo 019 moved on this study's variables: P2 ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -3 to -2 against history (low); P2 ARVN.self_sufficiency -2 to -1 against history (low) → -0.5 to +0.5 against history (low); P2 ARVN.self_sufficiency.fire_support -2 to -1 against history (low) → 0 to +1 against history (low); P2 ENEMY.engagement_control 60–65 (history 66; low) → 60.5–65.5 (history 66; low); P2 US.casualties 8,300–8,950 (history 9,378; low) → 8,210–8,860 (history 9,378; low); P4 ARVN.effectiveness.fire_coordination -10 to -7 against history (low) → -11 to -9 against history (low); P4 ARVN.effectiveness.mobile_defence +0.5 to +1.5 against history (low) → +1 to +2 against history (low); P4 ARVN.self_sufficiency +1.5 to +3 against history (low) → +4 to +5.5 against history (low); P4 ARVN.self_sufficiency.fire_support +1.5 to +3 against history (low) → +4 to +5.5 against history (low); P5 ARVN.effectiveness.anti_armor unjudged → +3 to +4 against history (low); P5 ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -7 to -5 against history (low); P5 ARVN.effectiveness.mobile_defence +2 to +3 against history (low) → +2.5 to +3.5 against history (low); P5 ARVN.self_sufficiency -4 to -3 against history (low) → -2.5 to -1 against history (low); P5 ARVN.self_sufficiency.fire_support -5 to -3 against history (low) → -2.5 to -1 against history (low); P6 ARVN.effectiveness.anti_armor unjudged → +2 to +3 against history (low); P6 ARVN.effectiveness.fire_coordination unjudged → -6 to -4 against history (low); P6 ARVN.self_sufficiency +6 to +12 against history (low) → +7.5 to +10.5 against history (low); P6 ARVN.self_sufficiency.fire_support +7 to +10 against history (low) → +8.5 to +11 against history (low); P6 snapshot ARVN.effectiveness -19% to -14% against history (low) → -20% to -15% against history (low); P6 snapshot ARVN.effectiveness.anti_armor unjudged → +1.5 to +2.5 against history (low); P6 snapshot ARVN.effectiveness.fire_coordination -6 to -4 against history (low) → -7 to -5 against history (low); P6 snapshot ARVN.self_sufficiency +4 to +10 against history (low) → +6.5 to +8.5 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +5 to +10 against history (low) → +7.5 to +9.5 against history (low).*
-<!-- /since -->
-
-#### Memo 020 — 160th Special Operations Aviation Regiment (Airborne), 2026 configuration: 72 MH-47G, 72 MH-60M (16 of them DAP), 24 MH-6M and 24 AH-6M · 2026-12-01
-<!-- since 020 -->
-Memorandum 020 changed the fights in two places: the posts on the monsoon coast, and the teams in contact across the border.
-- **The coast.** Four DAPs at Qui Nhon flew under the cloud. Tam Quan held on 14–15 December 1964, and the Front took seven posts in Binh Dinh in November–December 1966 instead of about eleven.
-- **Teams in contact.** A team found across the border had the regiment's guns overhead within the hour at night, and the enemy answered by striking at dawn under cloud, as at Ban Laboy on 14 July 1967.
-- **Located units.** The regiment's blocking teams held a few located headquarters and depots for the airmobile reaction.
-- **Tet.** In Saigon Delta's troops went in from the roofs and lost seven men instead of nine.
-- **American dead.** Within the chapters' ranges.
-- value · FIX.capability · P2 · Δ5.1..6.1 · low · points of located main-force units engaged before they break contact by 1967: the study's figure and 0.3–0.5 from the regiment's blocking teams across the withdrawal of located headquarters and depots
-- value · RFPF.effectiveness.outpost_defence · P2 · Δ10.6..13 · low · per cent of attacked outposts that hold: the study's figure and about half a point to a point from the cloud net over the posts of Binh Dinh and Phu Yen
-- value · RFPF.effectiveness · P2 · Δ10.6..13 · low · outpost defence binds; the same move
-<!-- /since -->
-
-#### Memo 021 — Cross-border rules of engagement from 5 August 1964: hot pursuit to 5 miles and 48 hours across every border, air strikes and MACV-JSOC raids on the enemy's Cambodian base areas, leaders, logistics, formations and stockpiles, and free-fire authority in designated Trail segments in Laos · 2026-12-01
-<!-- since 021 -->
-Memorandum 021 adds the pursuit across the border to the infantry's war. At the Ia Drang the 2nd Battalion, 5th Cavalry was landed 6 km inside Cambodia on 19 November 1965 and caught the 33rd Regiment's rear at the foot of the Chu Pong, at a cost of 17 American dead. In 1966 there were 45 pursuits in III and II Corps, about half of them fights, among them the 1st Infantry Division's at the Ba Thu crossing on 16 November. The Marines' two crossings of the Ben Hai in the summer of 1966 cost 25 dead and were not repeated. The rifle squads' weapons are unchanged; the change is where they may follow. American dead in 1967 rise by about 1–3% on the chapter's figure (P2 end vector).
-- value · FIX.capability · P2 · Δ8.1..10.1 · low · points of located main-force units engaged before they break contact by 1967: the study's figure and 3–4 from pursuits that catch mauled units at the border
-
-*Chapter values Memo 021 moved on this study's variables: P2 ENEMY.engagement_control 60.5–65.5 (history 66; low) → 59–64.5 (history 66; low); P2 US.casualties 8,210–8,860 (history 9,378; low) → 8,290–9,100 (history 9,378; low).*
-<!-- /since -->
-
-#### Memo 022 — Every RF-101 and RF-4 removed from the war, and twenty-four unarmed F-35A with Terma multi-mission pods for ISR and long-range photography given to the USAF in their place · 2026-12-01
-<!-- since 022 -->
-Memorandum 022 (1 December 2026) changes nothing in the soldier's weapons or their use. The American dead it saves are reconnaissance aircrew, about 2–4 in 1965, 17–21 in 1967 and 5–7 in 1968, and the chapters' US.casualties ranges move by those figures only. No ambush, assault or defence in the South is fought differently because a reconnaissance jet flies higher. The thinner photography of the coastal lowlands in 1966 changes what a brigade knew of its valley before it landed, not what its riflemen carried or how they fought once there.
-
-*Chapter values Memo 022 moved on this study's variables: P1 US.casualties 1,220–1,310 (history 1,369; low) → 1,217–1,307 (history 1,369; low); P2 US.casualties 8,290–9,100 (history 9,378; low) → 8,270–9,080 (history 9,378; low); P3 US.casualties 14,410–14,520 (history 14,592; low) → 14,404–14,514 (history 14,592; low).*
-<!-- /since -->
-
-#### Memo 023 — A South Vietnamese chemical industry one generation above 1964, and the field of my choice: petroleum geoscience and engineering, both standing from 1 January 1964 · 2026-12-02
-<!-- since 023 -->
-Memorandum 023 (1 December 2026) fills the Bien Hoa arsenal's small-arms cartridges with Vietnamese ball powder and its grenades and mortar rounds with Vietnamese TNT and Composition B from mid-1966. In the ration of 1974 that raises the squad gun's monthly allowance from the record's 400 rounds to about 500–600, near the 1973 allowance, because the imported powder that had capped it is no longer bought. The constraint moves to the fuze and to the cotton linter, which come from abroad. The Works' TNT leaked to the Front's district committees in Bien Hoa, and about a third of the three tonnes found in Group 10's caches in the Rung Sat in January 1974 bore the Works' lot marks. The hoards of 1974 are as the record has them, and the study holds no value of its own that this memorandum moves; its chapter values on ARVN.self_sufficiency and its facets move as §5 records⁴³.
-
-*Chapter values Memo 023 moved on this study's variables: P6 ARVN.self_sufficiency +7.5 to +10.5 against history (low) → +11 to +15 against history (low); P6 ARVN.self_sufficiency.fire_support +8.5 to +11 against history (low) → +13 to +17 against history (low); P6 ARVN.self_sufficiency.logistics +3 to +8 against history (low) → +6 to +12 against history (low); P6 snapshot ARVN.self_sufficiency +6.5 to +8.5 against history (low) → +10 to +13 against history (low); P6 snapshot ARVN.self_sufficiency.fire_support +7.5 to +9.5 against history (low) → +12 to +15 against history (low); P6 snapshot ARVN.self_sufficiency.logistics +3 to +8 against history (low) → +6 to +12 against history (low).*
-<!-- /since -->
-
-#### Memo 024 — Naval Special Warfare Development Group (DEVGRU) at full commitment, attached to MACV-JSOC from September 1964 · 2026-12-02
-<!-- since 024 -->
-Memorandum 024 (2 December 2026) changes nothing in the American or Vietnamese infantryman's hands. The Navy raid force carried its own 2026 weapons (the HK416, the MP7A1, the Glock 19, the Mk 46 and Mk 48 and the Mk 13 Mod 5), which the user's replacements and removals did not touch, and kept them supplied for the war under the ruling of 2 December 2026⁴⁴. None passed to the RVNAF or the LDNN. The unit's own dead, about 55–60 operators over 1964–71, are entered in the chapters' American casualties for Phases I–IV, about 40–50 net of the men its craft recovered.
-
-*Chapter values Memo 024 moved on this study's variables: P1 US.casualties 1,217–1,307 (history 1,369; low) → 1,220–1,311 (history 1,369; low); P2 US.casualties 8,270–9,080 (history 9,378; low) → 8,279–9,092 (history 9,378; low); P3 US.casualties 14,404–14,514 (history 14,592; low) → 14,412–14,525 (history 14,592; low); P4 US.casualties 1,340–1,385 (history 1,380; low) → 1,341–1,388 (history 1,380; low).*
-<!-- /since -->
 
 ---
 
@@ -552,5 +519,5 @@ Memorandum 024 (2 December 2026) changes nothing in the American or Vietnamese i
 40. The exercise's own judgment (memo 008), not a measured figure.
 41. The exercise's own judgment (memo 011), not a measured figure.
 42. Source: "1974 in the Vietnam War" — Wikipedia, https://en.wikipedia.org/wiki/1974_in_the_Vietnam_War — Paracels, ammunition and fuel cuts, Svay Rieng, Iron Triangle, aid levels, Murray's warnings, I Corps battles, Nixon's resignation, Hanoi's strategy conference, 1974 casualties
-43. The exercise's own judgment (memo 023), not a measured figure.
-44. From memorandum 024's record.
+43. The exercise's own judgment (CP06), not a measured figure.
+44. Source: "Battle of Xuan Loc" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Xu%C3%A2n_L%E1%BB%99c — 18th Division, PAVN 4th Corps, BLU-82, withdrawal, casualties by source
