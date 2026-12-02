@@ -4,7 +4,7 @@
 memo = "026"
 title = "JPC 3.0 plate carriers with a Level III+ front plate, optional soft side and back armour, and MOLLE load carriage, for US forces, the RVNAF, the CIDG and the National Police"
 received = "2026-12-02"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["025", "002", "004", "016"]
@@ -169,3 +169,12 @@ note = "nylon pouches are saleable; the depots' controls decide the leak"
 provision = "P026c"
 var = "ARVN.self_sufficiency.logistics"
 note = "a man who carries more magazines empties more of them; the load set raises the rifle company's ammunition demand in contact"
+
+[[push]]
+provision = "P026a"
+var = "POP.civilian_harm"
+dlow = 0.3
+dhigh = 0.5
+at = "P2"
+conf = "low"
+note = "0.3–0.5 thousand more civilian dead and wounded a year in 1965–67: the Front moves part of its killing from the aimed rifle to the mine on the dike path and the longer mortar preparation on the post beside the hamlet (Part 2 F026-19); low confidence, it could plausibly be half or double"
