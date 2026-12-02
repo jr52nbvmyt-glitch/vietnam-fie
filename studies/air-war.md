@@ -490,3 +490,9 @@ The President asked for the war's last instrument twice. In January Nixon asked 
 <!-- since 025 -->
 Memorandum 025 (2 December 2026) adds nothing to the air war. Its one call on aircraft is the daily dry-sock run to Delta battalions in the water, which rides the ration and battery helicopters and sampans already flying (EC025-4, EC008-8) at a few kilograms a company, and it changes no sortie, loss or allocation. The reduced near-infrared signature of the uniform hides friendly troops a little from friendly image-intensified night devices and not at all from thermal sights (F025-23); no event turns on it.
 <!-- /since -->
+
+### Memo 026 — JPC 3.0 plate carriers with a Level III+ front plate, optional soft side and back armour, and MOLLE load carriage, for US forces, the RVNAF, the CIDG and the National Police · 2026-12-02
+<!-- since 026 -->
+Memorandum 026 (2 December 2026) touches the air war only at its edges. The aircrews in flight keep their own armour; the door gunners and crew chiefs of the UH-1s may wear the JPC 3.0 carrier as well, and the infantry riding in the cabins wear it. The base defenders and ground crews of Bien Hoa, Da Nang and Tan Son Nhut wear it against the rocket and mortar attacks on the flight lines. One value the study holds moves: the Front, answering the armoured posts with mines on the paths and longer mortar preparations, killed and wounded more civilians in 1965–67, at Cai Be among other places (EV026-6, F026-19) [X-026].
+- value · POP.civilian_harm · P2 · Δ0.19..0.45 · low · thousand civilian dead and wounded a year against history's in 1967, memorandum 026's 0.3–0.5 added to the record's -0.11..-0.05: mines on the dike paths and longer mortar preparations on the posts beside the hamlets, the Front's answer to the armoured post (EV026-6, F026-19); low confidence, it could plausibly be half or double
+<!-- /since -->

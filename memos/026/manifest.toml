@@ -4,9 +4,9 @@
 memo = "026"
 title = "JPC 3.0 plate carriers with a Level III+ front plate, optional soft side and back armour, and MOLLE load carriage, for US forces, the RVNAF, the CIDG and the National Police"
 received = "2026-12-02"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3", "P4"]
 links = ["025", "002", "004", "016"]
 
 [deviation]

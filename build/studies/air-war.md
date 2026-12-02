@@ -32,7 +32,7 @@ The margin over history is therefore large inside the air war and small outside 
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.11 to -0.05 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.19 to +0.45 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 026) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | — | | study (CP06) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -441,6 +441,12 @@ The President asked for the war's last instrument twice. In January Nixon asked 
 Memorandum 025 (2 December 2026) adds nothing to the air war. Its one call on aircraft is the daily dry-sock run to Delta battalions in the water, which rides the ration and battery helicopters and sampans already flying at a few kilograms a company, and it changes no sortie, loss or allocation. The reduced near-infrared signature of the uniform hides friendly troops a little from friendly image-intensified night devices and not at all from thermal sights; no event turns on it.
 <!-- /since -->
 
+#### Memo 026 — JPC 3.0 plate carriers with a Level III+ front plate, optional soft side and back armour, and MOLLE load carriage, for US forces, the RVNAF, the CIDG and the National Police · 2026-12-02
+<!-- since 026 -->
+Memorandum 026 (2 December 2026) touches the air war only at its edges. The aircrews in flight keep their own armour; the door gunners and crew chiefs of the UH-1s may wear the JPC 3.0 carrier as well, and the infantry riding in the cabins wear it. The base defenders and ground crews of Bien Hoa, Da Nang and Tan Son Nhut wear it against the rocket and mortar attacks on the flight lines. One value the study holds moves: the Front, answering the armoured posts with mines on the paths and longer mortar preparations, killed and wounded more civilians in 1965–67, at Cai Be among other places⁴³.
+- value · POP.civilian_harm · P2 · Δ0.19..0.45 · low · thousand civilian dead and wounded a year against history's in 1967, memorandum 026's 0.3–0.5 added to the record's -0.11..-0.05: mines on the dike paths and longer mortar preparations on the posts beside the hamlets, the Front's answer to the armoured post; low confidence, it could plausibly be half or double
+<!-- /since -->
+
 ---
 
 ---
@@ -491,3 +497,4 @@ Memorandum 025 (2 December 2026) adds nothing to the air war. Its one call on ai
 40. The exercise's own judgment (CP05), not a measured figure.
 41. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
 42. The exercise's own judgment (CP06), not a measured figure.
+43. The exercise's own judgment (memo 026), not a measured figure.

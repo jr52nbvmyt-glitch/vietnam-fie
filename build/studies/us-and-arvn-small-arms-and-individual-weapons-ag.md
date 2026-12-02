@@ -20,25 +20,25 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
 | ARVN.effectiveness | -21% to -15% against history (low) | -30% to -22% against history (low) | -27% to -21% against history (low) | -23% to -17% against history (low) | -19% to -13% against history (low) | -28% to -22% against history (low) | -30% to -25% against history (low) | -20% to -15% against history (low) | chapters |
-| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +2 to +7 against history (low) | +3 to +8 against history (low) | +1 to +5 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +2.5 to +7.8 against history (low) | +3 to +8 against history (low) | +1 to +5 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.combined_arms | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.anti_armor | unjudged | unjudged | unjudged | unjudged | +3 to +4 against history (low) | +2 to +3 against history (low) | +2.5 to +3.5 against history (low) | +1.5 to +2.5 against history (low) | chapters |
 | ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | +2.5 to +3.5 against history (low) | +8 to +11 against history (low) | +4 to +6 against history (low) | unjudged | chapters |
 | ARVN.effectiveness.night_ops | +1.4 to +1.8 against history (low) | +1.8 to +2.4 against history (low) | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
-| RFPF.effectiveness | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06) |
-| RFPF.effectiveness.outpost_defence | +4 to +10 against history (low) | +10.6 to +13 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06) |
-| RFPF.effectiveness.night_patrol | — | +0.7 to +0.9 against history (low) | — | — | — | — | — | | study (since 025) |
+| RFPF.effectiveness | +4 to +10 against history (low) | +11.9 to +14.9 against history (low) | +6 to +14 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06, since 026) |
+| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +11.9 to +14.9 against history (low) | +7 to +15 against history (low) | +3 to +9 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06, since 026) |
+| RFPF.effectiveness.night_patrol | — | +0.9 to +1.2 against history (low) | — | — | — | — | — | | study (since 026) |
 | RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | — | | study (CP06) |
 | ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | +0.4 to +0.6 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +11 to +15 against history (low) | +9 to +12 against history (low) | +10 to +13 against history (low) | chapters |
 | ARVN.self_sufficiency.maintenance | unjudged | unjudged | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| ARVN.self_sufficiency.replacement | +1.4 to +1.8 against history (low) | +1.7 to +2.3 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
+| ARVN.self_sufficiency.replacement | +1.7 to +2.2 against history (low) | +2.2 to +3 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +8.5 to +10.7 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 025) |
-| US.casualties | 1,335–1,350 (history 1,369; low) | 8,279–9,092 (history 9,378; low) | 14,412–14,525 (history 14,592; low) | 1,341–1,388 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| US.casualties | 1,305–1,320 (history 1,369; low) | 7,530–8,500 (history 9,378; low) | 13,120–13,580 (history 14,592; low) | 1,255–1,305 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -478,6 +478,18 @@ Memorandum 025 (2 December 2026) changes what every American and Vietnamese infa
 *Chapter values Memo 025 moved on this study's variables: P1 ARVN.effectiveness.night_ops unjudged → +1.4 to +1.8 against history (low); P1 ARVN.self_sufficiency.replacement unjudged → +1.4 to +1.8 against history (low); P2 ARVN.effectiveness.night_ops unjudged → +1.8 to +2.4 against history (low); P2 ARVN.self_sufficiency.replacement unjudged → +1.7 to +2.3 against history (low); P6 ARVN.self_sufficiency.replacement unjudged → +0.35 to +0.5 against history (low); P6 snapshot ARVN.self_sufficiency.replacement unjudged → +0.8 to +1.1 against history (low).*
 <!-- /since -->
 
+#### Memo 026 — JPC 3.0 plate carriers with a Level III+ front plate, optional soft side and back armour, and MOLLE load carriage, for US forces, the RVNAF, the CIDG and the National Police · 2026-12-02
+<!-- since 026 -->
+Memorandum 026 (2 December 2026) changes what every American and Vietnamese soldier wore over his chest and carried his ammunition in, not what he fired. From January 1964 every American, every soldier of the ARVN and the Regional and Popular Forces, every CIDG striker and every constable of the National Police drew a JPC 3.0 carrier with a Level III+ front plate, which stops the AK-47's and RPD's 7.62x39mm, the M193 and M855, and the 7.62x54R LPS, with optional Level IIIA side and back panels and a MOLLE set holding seven M4A1 magazines⁴⁶⁴⁶. The police and the CIDG keep their historical weapons (E05) and now wear plates. The plate saved the defenders of posts and compounds in the first minutes of the rifle rush, and the enemy answered as he had answered the rifle: COSVN's directive of 22 March 1964 to fire low, put the B40 into the slit and send the sapper first, mines on the paths at Cai Be, and the sapper arm of 1967. In Dien Ban the mine's share of the Marines' dead rose. The load set put about 60% more rifle ammunition on the man, which the ration of 1974 cut.
+- value · RFPF.effectiveness.outpost_defence · P1 · Δ4.5..10.6 · low · points of attacked outposts that hold by July 1965 against history's, the plate's half a point added: the armoured platoon at Ap Binh Thanh held the rifle rush with one man dead
+- value · RFPF.effectiveness.outpost_defence · P2 · Δ11.9..14.9 · low · points of attacked outposts that hold by 1967 against history's, the plate and back panel's 1.3–1.9 added: the Mekong road's platoons at Cai Be lost about 30 men in posts' fights in sixteen months against 55
+- value · RFPF.effectiveness · P2 · Δ11.9..14.9 · low · measured by outpost defence, which binds; the same move
+- value · RFPF.effectiveness.outpost_defence · P3 · Δ7..15 · low · points against history's: the RF companies and police on the compound walls of the district towns at Tet in plates, about 200 fewer ARVN dead in the first wave
+- value · RFPF.effectiveness.night_patrol · P2 · Δ0.9..1.2 · low · night ambushes and patrols a month per PF platoon against history's by 1967, the load set's 0.2–0.3 added: a fighting load that does not soak or rot and enough ammunition for a contact without a resupply run
+
+*Chapter values Memo 026 moved on this study's variables: P1 ARVN.self_sufficiency.replacement +1.4 to +1.8 against history (low) → +1.7 to +2.2 against history (low); P1 US.casualties 1,335–1,350 (history 1,369; low) → 1,305–1,320 (history 1,369; low); P2 ARVN.effectiveness.small_unit +2 to +7 against history (low) → +2.5 to +7.8 against history (low); P2 ARVN.self_sufficiency.replacement +1.7 to +2.3 against history (low) → +2.2 to +3 against history (low); P2 US.casualties 8,279–9,092 (history 9,378; low) → 7,530–8,500 (history 9,378; low); P3 US.casualties 14,412–14,525 (history 14,592; low) → 13,120–13,580 (history 14,592; low); P4 US.casualties 1,341–1,388 (history 1,380; low) → 1,255–1,305 (history 1,380; low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -531,3 +543,4 @@ Memorandum 025 (2 December 2026) changes what every American and Vietnamese infa
 43. The exercise's own judgment (CP06), not a measured figure.
 44. Source: "Battle of Xuan Loc" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Xu%C3%A2n_L%E1%BB%99c — 18th Division, PAVN 4th Corps, BLU-82, withdrawal, casualties by source
 45. From memorandum 025's record.
+46. From memorandum 026's record.
