@@ -1,0 +1,106 @@
+# Manifest for memorandum 024. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "024"
+title = "Naval Special Warfare Development Group (DEVGRU) at full commitment, attached to MACV-JSOC from September 1964"
+received = "2026-12-01"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["014", "017", "020", "021"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P024a"
+designation = "Naval Special Warfare Development Group (NSWDG, DEVGRU, 'SEAL Team Six'), US Navy, in its 2026 configuration and at full commitment: the whole unit committed to Vietnam for the war, with its four assault squadrons (Red, Blue, Gold, Silver), its Black reconnaissance and surveillance squadron, its Gray mobility squadron with its combat craft, and its intelligence, communications, EOD, medical, working-dog and attached special tactics elements, the Green Team remaining at Dam Neck as the replacement pipeline; attached to the MACV Joint Special Operations Command of memorandum 014 (P014b) beside SFOD-D, the Activity and the 160th SOAR; with its own 2026 equipment, which the user's replacements and removals of equipment do not touch; no organic aviation; borders on the record's present rules (P021a, P021b)"
+category = "naval"
+quantity = "the whole unit, full commitment [U]; ~1,550–1,700 in theater of whom ~300–360 operators [E: 1,787 authorised positions in FY2014 per S1, D1–D2]"
+ceiling_spaces = "~1,350–1,450 military spaces, plus ~150–250 civilians [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-09-01"
+in_service = "SEAL Team Six commissioned November 1980; DEVGRU from 1987 [S1]; the 2026 unit is the reference configuration [U]"
+systems = ["FIND", "FIX", "STRIKE", "INTERDICT", "SUBVERT"]
+status = "active"
+
+[[push]]
+provision = "P024a"
+var = "FIND.vci"
+dlow = 0.03
+dhigh = 0.04
+at = "P2"
+conf = "low"
+note = "30–40 more listed cadre at district level or above taken a year by 1967 that neither the task force nor Delta would have reached: the Delta's canal hamlets and the river committees, net of the file bottleneck (F014-4); gross raid yield 55–135 a year"
+
+[[push]]
+provision = "P024a"
+var = "INFIL.sea"
+plow = -6
+phigh = -4
+at = "P2"
+conf = "low"
+note = "4–6% less of the 5,000–7,000 tons a year of the Cambodian port route reaching the enemy by 1967, from raids on the river and coastal transfer points and the Route 3 and Route 4 way-stations; low confidence, it could be half or double, and Q-4 leaves open whether river traffic counts here"
+
+[[push]]
+provision = "P024a"
+var = "SANCT.cambodia"
+dlow = -2
+dhigh = -1.5
+at = "P2"
+conf = "low"
+note = "1.5–2 fewer main-force battalions resting in Cambodia by 1967: river and coastal raids on the B-2 Front's rear opposite IV Corps push rest areas deeper, added to Delta's and the air's pressure"
+
+[[push]]
+provision = "P024a"
+var = "US.casualties"
+dlow = 10
+dhigh = 14
+at = "P2"
+conf = "low"
+note = "10–14 more Americans killed by hostile action in 1967: the unit's own losses on raids, river transits and Cambodian incursions, against history's 46 SEALs killed in 1965–72 scaled to six times the strength and a higher-risk target set"
+
+[[push]]
+provision = "P024a"
+var = "US.personnel_demand"
+dlow = 1.35
+dhigh = 1.45
+at = "P1"
+conf = "medium"
+note = "1,350–1,450 more US military personnel in Vietnam from September 1964, the whole unit less the rear at Dam Neck"
+
+[[depend]]
+provision = "P024a"
+var = "LOG.helicopter_hours"
+note = "no organic aviation: every raid beyond a boat's reach flies on the 160th SOAR (P020a) or borrowed theater lift"
+
+[[depend]]
+provision = "P024a"
+var = "INTEL.penetration"
+note = "targets passed through Vietnamese channels (PRU, LDNN, ARVN nets in clear) are compromised in proportion to the enemy agents inside them"
+
+[[depend]]
+provision = "P024a"
+var = "POP.night_control"
+note = "raids into hamlets the PF hold at night are police actions with a warrant; raids into hamlets the Front holds are not, and the political cost sits there"
+
+[[depend]]
+provision = "P024a"
+var = "FIND.vci"
+note = "its targets come from the combined task force's files (P012b) and the Activity (P017a); it finishes targets others find"
+
+[[depend]]
+provision = "P024a"
+var = "SANCT.cambodia"
+note = "its Cambodian raids run on P021b's authority; a change in Washington's appetite after an exposure ends them"
+
+[[depend]]
+provision = "P024a"
+var = "INFIL.sea"
+note = "its maritime value depends on there being traffic to interdict; the sea route closed in 1964 (EV003-1), leaving the river and the Cambodian coast"
+
+[[depend]]
+provision = "P024a"
+var = "US.political_tolerance"
+note = "unacknowledged deaths and captures in Cambodia are a political risk that can close the authority overnight"
