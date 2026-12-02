@@ -1,0 +1,140 @@
+# Manifest for memorandum 025. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "025"
+title = "Modern permethrin-treated uniforms and camouflage, and modern boots and socks, for US forces and the ARVN, RF, PF and CIDG"
+received = "2026-12-02"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["009", "023"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P025a"
+designation = "Hot-weather combat uniform to the US Army's 2026 Improved Hot Weather Combat Uniform (IHWCU) construction (57% nylon / 43% cotton ripstop, reduced pockets and layers), printed in MultiCam Tropic with reduced near-infrared signature, and factory-treated with permethrin to the 2026 DoD standard, for every US serviceman in the Republic of Vietnam and every soldier of the ARVN, the Regional Forces, the Popular Forces and the CIDG strike forces"
+category = "other"
+quantity = "four uniform sets (coat and trousers) for every man in the covered forces on issue and a field replacement rate of about six to ten sets a man-year for infantry and two to three for the rest [E: D1, D8]; on the 1964 strengths about 2.0–2.2 million sets on first issue (US about 23,000 men [H, S19]; ARVN army about 220,000, RF about 96,000, PF about 168,000 [H, S18]; CIDG about 18,000–22,000 [E: D1]); kept supplied at a reasonable rate from CONUS [U: provisions reasonably sustained, CONFIG]"
+ceiling_spaces = "~0 [E: issued through the existing quartermaster and RVNAF supply chains; no unit added]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "IHWCU fielded to the US Army from 2019 [S1, S2]; MultiCam Tropic released 2013 [S3]; DoD factory-treated permethrin clothing approved 1990 [S7]"
+systems = ["SUSTAIN", "SECURE", "FIX"]
+status = "active"
+
+[[provision]]
+id = "P025b"
+designation = "Hot-weather jungle combat boot to the US Army's 2026 Jungle Combat Boot specification (direct-attach polyurethane midsole and Panama-pattern outsole, quick-drain vents and channelled insole, flexible textile puncture-resistant layer in place of the steel plate, fast-drying ventilated lining, sizes 3 to 16 in four widths), with 2026 merino-wool and nylon cushion-sole boot socks, for every US serviceman in the Republic of Vietnam and every soldier of the ARVN, the Regional Forces, the Popular Forces and the CIDG strike forces"
+category = "other"
+quantity = "two pairs of boots and seven to eight pairs of socks for every man in the covered forces on issue, replaced at about two to three pairs of boots and twelve to twenty pairs of socks a man-year for infantry [E: D1, D8]; on the 1964 strengths about 1.0–1.1 million pairs of boots and 3.6–4.2 million pairs of socks on first issue; kept supplied at a reasonable rate from CONUS [U: provisions reasonably sustained, CONFIG]"
+ceiling_spaces = "~0 [E: issued through the existing supply chains]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Army Jungle Combat Boot fielded to the 25th Infantry Division from March 2017, commercial models from 2019 [S11, S12]; merino-nylon boot socks in DLA supply by 2020 [S17]"
+systems = ["SUSTAIN", "SECURE", "FIX"]
+status = "active"
+
+[[push]]
+provision = "P025a"
+var = "ARVN.self_sufficiency.replacement"
+dlow = 0.9
+dhigh = 1.2
+at = "P2"
+conf = "low"
+note = "0.9–1.2 points more of the manoeuvre battalions' authorised strength present for duty by the end of 1967: fewer men in hospital with falciparum malaria and scrub typhus, the two fevers a treated uniform cuts most, chiefly in the Highlands, the I Corps hills and the CIDG and Ranger units on the border; low confidence, the RVNAF's disease rates are poorly recorded"
+
+[[push]]
+provision = "P025a"
+var = "ARVN.effectiveness.night_ops"
+dlow = 0.8
+dhigh = 1.1
+at = "P2"
+conf = "low"
+note = "0.8–1.1 points more of ARVN ambushes and patrols conducted at night by 1967: a man lying in an ambush in treated cloth is bitten a fraction as often, and the camouflage serves the stationary ambush best; the night is still decided by leadership and by who holds the hamlet"
+
+[[push]]
+provision = "P025a"
+var = "RFPF.effectiveness.night_patrol"
+dlow = 0.3
+dhigh = 0.4
+at = "P2"
+conf = "low"
+note = "0.3–0.4 more night ambushes and patrols a month per PF platoon by 1967: the same mechanism in the platoon that sleeps beside the paddy, where the mosquito is the commonest reason a squad stays inside the wire"
+
+[[push]]
+provision = "P025b"
+var = "ARVN.self_sufficiency.replacement"
+dlow = 0.8
+dhigh = 1.1
+at = "P2"
+conf = "low"
+note = "0.8–1.1 points more of the manoeuvre battalions' authorised strength present for duty by 1967: fewer men off their feet with immersion foot, fungal foot disease and blisters, chiefly in the Delta divisions and the Regional Force companies of IV Corps; low confidence, the RVNAF did not count foot disease"
+
+[[push]]
+provision = "P025b"
+var = "ARVN.effectiveness.night_ops"
+dlow = 1.0
+dhigh = 1.3
+at = "P2"
+conf = "low"
+note = "1.0–1.3 points more of ARVN ambushes and patrols at night by 1967: a boot that drains and dries and a sock that does not hold water let a company go back into the paddy the next night instead of the one after"
+
+[[push]]
+provision = "P025b"
+var = "RFPF.effectiveness.night_patrol"
+dlow = 0.4
+dhigh = 0.5
+at = "P2"
+conf = "low"
+note = "0.4–0.5 more night ambushes and patrols a month per PF platoon by 1967, most of it in the Delta, where the platoon that had patrolled in canvas boots or barefoot now has a boot to patrol in"
+
+[[push]]
+provision = "P025b"
+var = "FIX.capability"
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "low"
+note = "0.5–0.7 points more of located main-force units engaged before they break contact by 1967: US and ARVN infantry in the paddy can hold a cordon about a day longer before foot disease forces it out; the drying regime still binds, the boot only moves it"
+
+[[depend]]
+provision = "P025a"
+var = "LOG.ports"
+note = "every set comes from CONUS through the five ports; clothing competes with ammunition for berth and lighterage in the build-up"
+
+[[depend]]
+provision = "P025a"
+var = "LOG.distribution"
+note = "a set reaches a PF platoon only if the province supply point and the district truck reach it; the outpost at the end of the road is served last"
+
+[[depend]]
+provision = "P025a"
+var = "GVN.corruption"
+note = "uniforms are saleable; diversion at the depots decides how many reach the platoons and how many reach the market and the Front"
+
+[[depend]]
+provision = "P025a"
+var = "ADVISE.leverage"
+note = "the uniform's permethrin protects only if it is worn sleeves down and not laundered with harsh soap or boiled; enforcing that is an advisory and NCO matter (P010b)"
+
+[[depend]]
+provision = "P025b"
+var = "LOG.ports"
+note = "boots and socks come from CONUS through the five ports, about 4–8 weeks from demand to unit"
+
+[[depend]]
+provision = "P025b"
+var = "LOG.distribution"
+note = "replacement pairs reach the platoon on the same trucks and helicopters as its rations; a battalion in the Delta that is not resupplied runs out of dry socks first"
+
+[[depend]]
+provision = "P025b"
+var = "GVN.corruption"
+note = "boots are among the most saleable things the RVNAF owns; the depots' controls decide the leak"
+
+[[depend]]
+provision = "P025b"
+var = "US.political_tolerance"
+note = "after 29 March 1973 the RVNAF's replacement boots and socks are aid deliveries voted with the appropriation of the year (CONFIG provisions_sustained)"
