@@ -184,7 +184,7 @@
 | EV000-55 | P3 | 15 Nov 1968 | Commando Hunt begins | The Laotian panhandle | HIST-ALT | 000,003,005,CP04 |
 | EV020-4 | P3 | 26–27 Nov 1968 | The pickup on Route 912 | Route 912 below the Ban Karai pass, the Laotian panhandle; Nakhon Phanom, Thailand | NEW | 020 |
 | EV010-5 | P4 | 1 Jan 1969 – 31 Dec 1971 | The sergeants of the drawdown | US Army and Marine Corps units in I, II and III Corps, especially the 23rd (Americal) Infantry Division at Chu Lai and LZ Baldy, Quang Tin and Quang Nam Provinces; the NCO academies in the United States | NEW | 010,011 |
-| EV014-7 | P4 | 1 Jan 1969 – 30 Jun 1970 | The Cambodian folders | Base Areas 350, 351, 352, 353, 609 and 740, the Fishhook and the Parrot's Beak; Memot and Snoul, Kampong Cham Province; Kratie | NEW | 014,017,021 |
+| EV014-7 | P4 | 1 Jan 1969 – 30 Jun 1970 | The Cambodian folders | Base Areas 350, 351, 352, 353, 609 and 740, the Fishhook and the Parrot's Beak; Memot and Snoul, Kampong Cham Province; Kratie | NEW | 014,017,021,R08 |
 | EV018-7 | P4 | 1 Jan 1969 – 31 Dec 1971 | The companies change hands | Binh Thuy, Nha Trang, Pleiku, Bien Hoa and Da Nang air bases; the Joint General Staff compound at Tan Son Nhut; the Presidential Palace, Saigon | NEW | 018 |
 | EV024-8 | P4 | 1 Jan 1969 – 31 Dec 1971 | The last seasons on the river line and the Kep coast | The Mekong and the Bassac at Tan Chau and Chau Doc; the Kampot and Kep coast to Ha Tien, Cambodia; An Thoi, Phu Quoc; Binh Thuy; Nha Be | NEW | 024 |
 | EV000-56 | P4 | 20 Jan – Mar 1969 | Nixon takes office; Vietnamization | Washington and Saigon | HIST-ALT | 000,004,CP04 |
