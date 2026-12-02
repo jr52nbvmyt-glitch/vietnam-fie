@@ -1,0 +1,171 @@
+# Manifest for memorandum 026. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "026"
+title = "JPC 3.0 plate carriers with a Level III+ front plate, optional soft side and back armour, and MOLLE load carriage, for US forces, the RVNAF, the CIDG and the National Police"
+received = "2026-12-02"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["025", "002", "004", "016"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P026a"
+designation = "Crye Precision Jumpable Plate Carrier 3.0 (JPC 3.0), the 2026 generation of the Jumpable Plate Carrier (nylon and nylon-spandex stretch body, front plate bag with integrated magazine and admin pockets, MOLLE back panel, skeletal three-band cummerbund, two-step emergency release, drag handle), worn as standard issue with one NIJ 0101.06 Level III+ special-threat front plate (ceramic strike face on UHMWPE backer, single-curve shooter's cut, 10 x 12 in for the medium carrier), for every US serviceman in the Republic of Vietnam and every soldier, sailor and airman of the RVNAF (ARVN, VNMC, VNN, VNAF, Regional and Popular Forces), the CIDG strike forces and the National Police including its Field Force"
+category = "other"
+quantity = "one carrier and one front plate for every man in the covered forces, with a 10% float [U: standard issue; E: float]; on the 1964 strengths about 560,000–600,000 carriers and plates on first issue (US about 23,000; ARVN army about 220,000, RF about 96,000, PF about 168,000 [M025]; VNN, VNAF and VNMC about 30,000 [E: 1964 service strengths]; CIDG about 18,000–22,000 [M025]; National Police about 19,000–22,000 [M002]), rising with the forces to about 1.9–2.1 million on hand at the 1968–72 peak [E: D1]; kept supplied at a reasonable rate from CONUS [U: provisions reasonably sustained, CONFIG]"
+ceiling_spaces = "~150–250 [E: armour inspection and X-ray teams, sizing and issue teams at the training centres, and supply specialists in the depots; the wearers are already counted]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Crye JPC introduced 2010, JPC 2.0 about 2015 [S1, S2]; JPC 3.0 as the 2026 generation [U; E: D1]; NIJ 0101.06 standard 2008, Level III+ special-threat plates in commercial and police service from the 2010s [S3]"
+systems = ["SECURE", "FIX", "SUSTAIN"]
+status = "active"
+
+[[provision]]
+id = "P026b"
+designation = "NIJ 0101.06 Level IIIA soft armour inserts (pressed UHMWPE / aramid, waterproof-sealed) for the JPC 3.0: a rear panel in the back plate bag and a pair of side panels in the cummerbund, issued with every carrier and worn at the commander's option"
+category = "other"
+quantity = "one back panel and one pair of side panels with every carrier of P026a [U: optional inserts; E: issued with the carrier], about 560,000–600,000 sets on first issue rising to about 1.9–2.1 million at the peak [E: D1]; kept supplied from CONUS [U: CONFIG]"
+ceiling_spaces = "~0 [E: issued, inspected and replaced with the carrier by P026a's teams]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "NIJ 0101.06 Level IIIA panels of pressed UHMWPE in police and military service from the 2010s [S7]"
+systems = ["SECURE", "SUSTAIN"]
+status = "active"
+
+[[provision]]
+id = "P026c"
+designation = "MOLLE / PALS load-carriage set for the JPC 3.0 in its 2026 form: rifle-magazine pouches to the man's weapon, a fragmentation-grenade pouch, a dump pouch, a medical (IFAK) pouch, a general-purpose and admin pouch, a 2.0–3.0 litre hydration carrier on the back panel, radio and leader's pouches for the squad and platoon, and the attaching straps, drag handle and accessories, in nylon 500D/1000D Cordura"
+category = "other"
+quantity = "one set with every carrier of P026a, configured by role [U: includes MOLLE pouches and paraphernalia; E: D1], about 560,000–600,000 sets on first issue rising to about 1.9–2.1 million at the peak; pouches replaced at about one set every 12–18 months for infantry [E: nylon wear in the tropics]; kept supplied from CONUS [U: CONFIG]"
+ceiling_spaces = "~0 [E: issued with the carrier]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "MOLLE introduced 1997, full-rate production 2001, PALS webbing standard [S8]"
+systems = ["SUSTAIN", "FIX", "SECURE"]
+status = "active"
+
+[[push]]
+provision = "P026a"
+var = "US.casualties"
+plow = -7
+phigh = -5
+at = "P2"
+conf = "low"
+note = "5–7% fewer of 1967's American dead: a 7.62x39mm or 5.56mm bullet or a fast fragment striking the front plate over heart, great vessels and lungs is stopped, worn on patrol as standard at a compliance of about two in three; low confidence, it could plausibly be half or half again as much"
+
+[[push]]
+provision = "P026a"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 1.0
+dhigh = 1.4
+at = "P2"
+conf = "low"
+note = "1.0–1.4 points more of attacked RF and PF outposts holding by 1967: the men on the parapet facing the assault take the AK's frontal fire on the plate, and a section that loses two men instead of four in the first minutes keeps its machine gun firing"
+
+[[push]]
+provision = "P026a"
+var = "ARVN.self_sufficiency.replacement"
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "low"
+note = "0.5–0.7 points more of the manoeuvre battalions' authorised strength present for duty by 1967: fewer chest wounds that keep a man in hospital for months; offset in part by heat casualties in the first dry season"
+
+[[push]]
+provision = "P026b"
+var = "US.casualties"
+plow = -2.0
+phigh = -1.5
+at = "P2"
+conf = "low"
+note = "1.5–2% fewer of 1967's American dead: side and back fragment protection worn where commanders order it, on firebases, convoys, landing zones and in the minefields of the coastal lowlands, against the mortar and grenade fragments that dominated the wounds"
+
+[[push]]
+provision = "P026b"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 0.3
+dhigh = 0.5
+at = "P2"
+conf = "low"
+note = "0.3–0.5 points more of attacked outposts holding: the garrison under a mortar preparation wears the back panel in the trench, where the fragment comes from behind as often as in front"
+
+[[push]]
+provision = "P026c"
+var = "ARVN.effectiveness.small_unit"
+dlow = 0.5
+dhigh = 0.8
+at = "P2"
+conf = "low"
+note = "0.5–0.8 points more of company-and-below contacts opened by the ARVN by 1967: a rifleman carrying seven magazines on his chest instead of four on a canvas belt, and water on his back, fights the first fifteen minutes of an ambush longer before he must break contact"
+
+[[push]]
+provision = "P026c"
+var = "RFPF.effectiveness.night_patrol"
+dlow = 0.2
+dhigh = 0.3
+at = "P2"
+conf = "low"
+note = "0.2–0.3 more night ambushes and patrols a month per PF platoon: a fighting load that does not rattle, soak or rot and carries enough ammunition for a contact without a resupply run; the night is still decided by the platoon leader and by who holds the hamlet"
+
+[[depend]]
+provision = "P026a"
+var = "LOG.ports"
+note = "every carrier and plate comes from CONUS through the five ports; the first issue of about 600,000 competes with ammunition for berths in 1964, and the 1965–67 build-up adds about 1.3 million more"
+
+[[depend]]
+provision = "P026a"
+var = "LOG.distribution"
+note = "a plate reaches a PF platoon only if the province supply point and the district truck reach it; replacement plates for cracked ceramic follow the same road"
+
+[[depend]]
+provision = "P026a"
+var = "GVN.corruption"
+note = "a rifle plate is among the most saleable things the RVNAF will ever own; diversion at the depots decides how many reach the platoons and how many reach the market and the Front"
+
+[[depend]]
+provision = "P026a"
+var = "ARVN.leadership"
+note = "standard wear holds on patrol in the heat only where the platoon leader and the sergeant enforce it and manage the water and rest that make it bearable"
+
+[[depend]]
+provision = "P026a"
+var = "ENEMY.engagement_control"
+note = "the enemy chooses the weapons of the fight: he answers the plate with mines, RPGs, mortars, machine-gun fire at the pelvis and head, and the sapper's satchel charge, which the plate does not stop"
+
+[[depend]]
+provision = "P026a"
+var = "MED.survival"
+note = "the plate changes the wounds that reach the aid station: fewer chest wounds, a larger share of limb, pelvis and head wounds and blast injuries"
+
+[[depend]]
+provision = "P026a"
+var = "US.political_tolerance"
+note = "after 29 March 1973 the RVNAF's replacement carriers and plates are aid deliveries voted with the appropriation of the year (CONFIG provisions_sustained)"
+
+[[depend]]
+provision = "P026b"
+var = "LOG.distribution"
+note = "panels travel with the carriers; a panel soaked in a punctured cover loses nothing ballistically but must be dried and the cover replaced"
+
+[[depend]]
+provision = "P026b"
+var = "ARVN.leadership"
+note = "optional wear is a commander's decision each day; it is ordered for the firebase and the convoy and dropped for the patrol in the heat"
+
+[[depend]]
+provision = "P026c"
+var = "LOG.distribution"
+note = "pouches wear out in the jungle at about one set a year for infantry; replacement rides the same trucks and helicopters as rations"
+
+[[depend]]
+provision = "P026c"
+var = "GVN.corruption"
+note = "nylon pouches are saleable; the depots' controls decide the leak"
+
+[[depend]]
+provision = "P026c"
+var = "ARVN.self_sufficiency.logistics"
+note = "a man who carries more magazines empties more of them; the load set raises the rifle company's ammunition demand in contact"
