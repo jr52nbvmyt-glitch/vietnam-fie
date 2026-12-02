@@ -1,0 +1,206 @@
+# Manifest for memorandum 027. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "027"
+title = "M240L machine gun in place of the M60, a .300 Winchester Magnum sniper system (Mk 13 Mod 7) for every sniper, the M320A1 grenade launcher in place of the M79, and the Benelli M1014 as the only shotgun, for US forces and every Vietnamese force"
+received = "2026-12-02"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["004", "016", "026", "008"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P027a"
+designation = "FN America M240L 7.62x51mm medium machine gun (titanium receiver body, front sight post and carrying handle; steel operating group; short 4-inch-reduced barrel and collapsible stock as issued; M192 lightweight ground mount), firing linked M80A1 ball and M62 tracer on M13 links, in every slot the M60 held or would hold in US and Vietnamese hands, 2026 configuration"
+category = "ground"
+quantity = "every M60 in US and Vietnamese service, like for like on history's dates [U: 'M60s replaced with M240L'; user's ruling of 2 Dec 2026 in this thread]: US forces from their arrival, the ARVN from history's 1967-68 issue, the RF, PF and CIDG from history's 1969 issue; about 700-900 guns in 1964 (US only), about 13,000-15,000 in US hands at the 1968-69 peak, and about 26,000-30,000 cumulative by 1972 with the Vietnamese issue [E: D1, the M60's slots in US infantry, vehicles, boats and helicopter doors plus history's ARVN, RF and PF allocations, plus a 10% float and wear replacement]; kept supplied from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~150 [E: about 60 machine-gun instructors at the training centres and about 90 armourers for barrels, gas regulators and receivers; the gunners are already counted]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Type-classified FY2010; first fielded to dismounted Army and SOCOM units in Afghanistan January 2010, first unit equipped November 2010 [S1] [S2]"
+systems = ["FIX", "SECURE", "STRIKE"]
+status = "active"
+
+[[provision]]
+id = "P027b"
+designation = "Mk 13 Mod 7 sniper rifle, .300 Winchester Magnum (long-action Remington 700-pattern action in an Accuracy International chassis, 26.5-inch barrel, 5-round magazine, folding bipod), with the Nightforce ATACR 5-25x56 F1 first-focal-plane scope and Horus TReMoR3 reticle, a clip-on image-intensifier night sight, laser rangefinder, spotting scope and kestrel-type ballistic computer for the spotter, firing Mk 248 Mod 1 220-grain match ammunition, issued to every US and Vietnamese sniper who is not a squad designated marksman, 2026 configuration"
+category = "ground"
+quantity = "one rifle per sniper, on history's dates [U: 'all existing snipers beyond designated marksmen'; .300 Win Mag system of COMUSMACV's choice; like for like, user's ruling of 2 Dec 2026]; about 80-150 in 1964 rising to about 1,600-1,900 cumulative by 1972 [E: D1, the US Army and Marine sniper teams of history as they formed (Marines 1965-66, Army 1967-69) plus the SEALs and history's small ARVN, VNMC and Ranger sniper sections, plus a 10% float]; kept supplied from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~60 [E: a sniper school cadre of about 40 in-country and about 20 precision-weapons armourers; the snipers themselves are already counted]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Mk 13 Mod 7 announced as the M40's replacement April 2018, fielded to Marine scout snipers late 2018 to 2019; already in MARSOC service [S5] [S6]; Mk 248 Mod 1 in production from September 2010 [S7]"
+systems = ["FIX", "STRIKE", "SECURE"]
+status = "active"
+
+[[provision]]
+id = "P027c"
+designation = "Heckler & Koch M320A1 40mm grenade launcher module (side-opening breech, double-action trigger, under-barrel mount for the M4A1 and stand-alone stock), with the grenadier sighting system and hand-held laser rangefinder, firing the 40x46mm low-velocity family (M433 HEDP, M406 HE, M576 buckshot, illumination and smoke), in place of every M79 in US and Vietnamese service and in the slot history's M203 would have taken, 2026 configuration"
+category = "ground"
+quantity = "every M79 in US and Vietnamese service, like for like on history's dates [U: 'M79 replaced by M320'; user's ruling of 2 Dec 2026]: US forces from their arrival, the ARVN from history's 1967-68 issue, the RF, PF and CIDG from history's 1969 issue; about 400-600 in 1964 (US only), about 11,000-13,000 in US hands at the peak, and about 70,000-80,000 cumulative by 1972 [E: D1, two per US Army squad, one per Marine squad, history's ARVN, RF and PF allocations, aircrew and riverine allocations, plus a 10% float and wear replacement]; kept supplied from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~120 [E: about 50 grenadier instructors and about 70 armourers and sight technicians; the grenadiers are already counted]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "M320 fielded July 2009 at Fort Bragg [S8]; M320A1 at Marine initial operational capability FY2020 Q2 [S8]"
+systems = ["FIX", "SECURE", "STRIKE"]
+status = "active"
+
+[[provision]]
+id = "P027d"
+designation = "Benelli M1014 Joint Service Combat Shotgun (Benelli M4 Super 90), 12-gauge semi-automatic with the ARGO dual-piston gas system, 18.5-inch barrel, 7+1 tubular magazine, collapsible stock, ghost-ring sights and Picatinny rail, firing 00 and No. 4 buckshot in plastic hulls, as the only shotgun of US forces and every Vietnamese force including the National Police, 2026 configuration"
+category = "ground"
+quantity = "every shotgun in US and Vietnamese service, like for like on history's dates [U: 'all shotguns standardized to Benelli M4'; user's ruling of 2 Dec 2026]; about 6,000-9,000 in 1964 (the National Police's shotguns and the US advisers' and SEALs') rising to about 95,000-110,000 cumulative by 1972 [E: D1, history's 22,000 Ithaca 37s, more than 50,000 Stevens 77Es and the Remington 870s and Winchester 1200s of the Marines, Navy and Army [S11], plus the police and RF/PF shotguns and a 10% float]; kept supplied from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~50 [E: about 50 armourers and instructors; the men who carry the shotgun are already counted]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "M1014 contract early 1999, first 20,000 to the Marine Corps 1999 [S10]"
+systems = ["SECURE", "FIX"]
+status = "active"
+
+# ----------------------------------------------------------- pushes
+[[push]]
+provision = "P027a"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 0.3
+dhigh = 0.4
+at = "P4"
+conf = "low"
+note = "about a third of a point more attacked RF and PF posts hold by the end of 1971: from 1969, where history gave the post an M60, its belt gun keeps firing on a wet night instead of running away or jamming; the gun arrives on history's date, so the gain is only the M60's faults removed"
+
+[[push]]
+provision = "P027a"
+var = "ARVN.effectiveness.small_unit"
+dlow = 0.3
+dhigh = 0.4
+at = "P4"
+conf = "low"
+note = "about a third of a point more of company-and-below contacts initiated by the ARVN by the end of 1971: from 1968, on history's date, the platoon gun the ARVN drew is one that does not run away or lose its barrel; before 1968 the ARVN keeps the M1919 and nothing changes"
+
+[[push]]
+provision = "P027a"
+var = "US.casualties"
+dlow = -45
+dhigh = -35
+at = "P2"
+conf = "low"
+note = "35-45 fewer of 1967's Americans killed: the platoon gun keeps firing through the first two minutes of an ambush where the M60 ran away, jammed or lost its barrel; small against the year's total"
+
+[[push]]
+provision = "P027b"
+var = "US.casualties"
+dlow = -20
+dhigh = -15
+at = "P2"
+conf = "low"
+note = "15-20 fewer of 1967's Americans killed: counter-sniper and overwatch at the firebases and the DMZ positions at 1,000-1,300 m, beyond the enemy's scoped Mosin and SVD-less snipers"
+
+[[push]]
+provision = "P027b"
+var = "FIX.capability"
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "low"
+note = "about half a point more of located units engaged before they break: the sniper pair on the ridge holds a withdrawing column's lead elements at 1,000 m for minutes; marginal at theater scale"
+
+[[push]]
+provision = "P027c"
+var = "ARVN.effectiveness.small_unit"
+dlow = 0.5
+dhigh = 0.7
+at = "P4"
+conf = "low"
+note = "about half a point more of company-and-below contacts initiated by the ARVN by the end of 1971: from 1968, on history's date, the ARVN grenadier keeps his M4A1 with the launcher under it, so the squad has one more carbine in the first seconds; before 1968 the ARVN keeps its rifle grenades"
+
+[[push]]
+provision = "P027c"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 0.3
+dhigh = 0.4
+at = "P4"
+conf = "low"
+note = "about a third of a point more attacked posts hold by the end of 1971: from 1969, on history's date, the post's grenadier has a sighted launcher and a carbine; history's M79 already reached the dead ground beyond the wire, so the gain is the sight and the carbine"
+
+[[push]]
+provision = "P027c"
+var = "US.casualties"
+dlow = -40
+dhigh = -30
+at = "P2"
+conf = "low"
+note = "30-40 fewer of 1967's Americans killed: the grenadier keeps a carbine on the point and in the tree line, which history's M79 man did not until the M203 of 1969"
+
+[[push]]
+provision = "P027c"
+var = "FIX.capability"
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "low"
+note = "about half a point more of located units engaged before they break: indirect 40mm fire into the bunker line and the tree line where a breaking enemy masses"
+
+[[push]]
+provision = "P027d"
+var = "US.casualties"
+dlow = -10
+dhigh = -7
+at = "P2"
+conf = "low"
+note = "7-10 fewer of 1967's Americans killed: the point man and the tunnel and bunker teams fire a second and third load without working a pump"
+
+# ----------------------------------------------------------- depends
+[[depend]]
+provision = "P027a"
+var = "LOG.distribution"
+note = "7.62mm linked ammunition and spare barrels must reach the platoon and the post: about 600-900 rounds a gun carried, and a gun's daily ammunition weighs more than a squad's rifle rounds"
+
+[[depend]]
+provision = "P027a"
+var = "ARVN.self_sufficiency.logistics"
+note = "the ARVN's division depots must hold 7.62mm linked as well as 5.56mm; after 1973 the 7.62mm ration binds the gun"
+
+[[depend]]
+provision = "P027a"
+var = "ARVN.self_sufficiency.maintenance"
+note = "barrel and gas-regulator replacement at the depot; a burned-out barrel is the gun's first failure"
+
+[[depend]]
+provision = "P027a"
+var = "US.political_tolerance.congress"
+note = "after 29 March 1973 the RVNAF's guns, barrels and 7.62mm rounds are military aid voted in the appropriation"
+
+[[depend]]
+provision = "P027b"
+var = "ARVN.leadership"
+note = "a sniper is only as good as the commander who knows how to employ him; ARVN battalion commanders who do not will waste the pair on perimeter guard"
+
+[[depend]]
+provision = "P027b"
+var = "FIND.main_force"
+note = "the sniper engages what is found at range; he does not find the regiment under canopy"
+
+[[depend]]
+provision = "P027c"
+var = "LOG.distribution"
+note = "40mm low-velocity grenades are heavy (about 230 g each) and the grenadier's load is 24-36 rounds; the post and the patrol need regular resupply"
+
+[[depend]]
+provision = "P027c"
+var = "ARVN.self_sufficiency.logistics"
+note = "the RVNAF's 40mm rounds after 1973 are aid deliveries; the Bien Hoa arsenal can fill bodies only if its lines are tooled for them"
+
+[[depend]]
+provision = "P027c"
+var = "US.political_tolerance.congress"
+note = "the 40mm ration after 1973 is an appropriation line"
+
+[[depend]]
+provision = "P027d"
+var = "GVN.police"
+note = "the National Police's shotguns are a large share of the shotguns in the country; the constable's post is where the semi-automatic counts"
+
+[[depend]]
+provision = "P027d"
+var = "LOG.distribution"
+note = "plastic-hulled buckshot keeps in the tropics where paper hulls swelled; the gun cycles reliably only on full-power loads"
