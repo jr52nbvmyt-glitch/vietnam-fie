@@ -25,14 +25,14 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | — | — | | study (CP06, since 029) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
-| STRIKE.responsiveness | -13 to -10 against history (low) | -17 to -14 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06) |
+| STRIKE.responsiveness | -13 to -10 against history (low) | -19 to -16 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 030) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
 | TRAIL.tonnage_arriving | -5% to +5% against history (low) | -22.5% to -16.5% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +3.5 to +5 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.11 to +0.4 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 028) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.06 to +0.37 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 030) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | — | | study (CP06) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -469,6 +469,13 @@ Memorandum 029 (3 December 2026) touches the air war through the VNAF's mechanic
 - value · VNAF.capability.maintenance · P4 · Δ-1..2 · low · points of VNAF aircraft operational at the end of 1971 against history's: the study's −3..−1 and about 2–3 more from mechanics trained to the 2026 standard for their trades as the American contractors left, the parts shortage still binding
 <!-- /since -->
 
+#### Memo 030 — JWICS at every headquarters, a fibre backbone with an undersea cable, and Palantir Gotham · 2026-12-03
+<!-- since 030 -->
+Memorandum 030 (3 December 2026) adds the minutes before a coordinate reaches a strike cell, which the study does not count. From 1964 JWICS carried the agencies' and the drones' pictures to every American headquarters and, with Palantir Gotham's nomination workflow, a nationally located target went from detection to tasking about 6.5–8.5 minutes faster by 1967; the minutes that remained were flight and decision, as the study says, and the gain on the theater's median is about 2 minutes. Over the Trail and Cambodia the nominations served the panhandle watch and the Cambodian authorities without changing tonnage arriving, which this memorandum does not push. The workflow's dwelling and no-strike checks took about 30–50 civilian dead and wounded a year off the South's toll by 1967, net of the platform's wrong matches⁴⁷. The screen in the Pentagon watched the Gray Eagles' video until September 1966.
+- value · STRIKE.responsiveness · P2 · Δ-19..-16 · low · minutes from a located target to fire against history's, theater median in 1967: the study's −17..−14 and about 2 more from the network and the nomination line, which take 6.5–8.5 minutes off nationally located targets only
+- value · POP.civilian_harm · P2 · Δ0.06..0.37 · low · thousand civilian dead and wounded a year against history's in 1967: the study's 0.11..0.40 less about 0.03–0.05 from the nomination line's dwelling and no-strike checks, net of the platform's wrong matches
+<!-- /since -->
+
 ---
 
 ---
@@ -523,3 +530,4 @@ Memorandum 029 (3 December 2026) touches the air war through the VNAF's mechanic
 44. From memorandum 028's record.
 45. From memorandum 029's record.
 46. The exercise's own judgment (memo 029), not a measured figure.
+47. The exercise's own judgment (memo 030), not a measured figure.

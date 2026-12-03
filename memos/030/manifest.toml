@@ -2,9 +2,9 @@
 memo = "030"
 title = "JWICS at every headquarters, a fibre backbone with an undersea cable, and Palantir Gotham"
 received = "2026-12-03"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2"]
 links = ["028", "012", "006", "017", "002", "008"]
 
 [deviation]

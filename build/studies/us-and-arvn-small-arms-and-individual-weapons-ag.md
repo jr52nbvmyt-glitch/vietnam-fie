@@ -517,6 +517,11 @@ Memorandum 029 (3 December 2026) does not change a weapon. It changes how well t
 *Chapter values Memo 029 moved on this study's variables: P1 ARVN.self_sufficiency.replacement +1.7 to +2.2 against history (low) → +0.5 to +0.9 against history (low); P1 US.casualties 1,296–1,311 (history 1,369; low) → 1,290–1,305 (history 1,369; low); P2 ARVN.effectiveness.small_unit +2.5 to +7.8 against history (low) → +6 to +8 against history (low); P2 ARVN.self_sufficiency.maintenance unjudged → +3 to +4.5 against history (low); P2 ARVN.self_sufficiency.replacement +2.2 to +3 against history (low) → +2.6 to +3.6 against history (low); P2 US.casualties 7,350–8,340 (history 9,378; low) → 7,070–8,150 (history 9,378; low); P3 ARVN.effectiveness.small_unit +5 to +6.5 against history (low) → +6.5 to +8 against history (low); P3 US.casualties 12,850–13,340 (history 14,592; low) → 12,450–13,080 (history 14,592; low).*
 <!-- /since -->
 
+#### Memo 030 — JWICS at every headquarters, a fibre backbone with an undersea cable, and Palantir Gotham · 2026-12-03
+<!-- since 030 -->
+Memorandum 030 (3 December 2026) changes nothing in this study's area. It gives the force a network, a fibre backbone and a data platform, and no weapon, load or individual item; the fights the enemy accepted were found a little more often and went as the study describes.
+<!-- /since -->
+
 ---
 
 ---
