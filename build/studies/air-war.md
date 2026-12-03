@@ -19,7 +19,7 @@ The margin over history is therefore large inside the air war and small outside 
 |---|---|---|---|---|---|---|---|---|---|
 | AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
-| AIR.losses | -34 to -28 against history (low) | -136 to -112 against history (low) | +25 to +33 against history (low) | -14 to -11 against history (low) | -38 to -30 against history (low) | 0 against history (medium) | — | | study (CP06) |
+| AIR.losses | -42 to -34 against history (low) | -186 to -151 against history (low) | +25 to +33 against history (low) | -14 to -11 against history (low) | -38 to -30 against history (low) | 0 against history (medium) | — | | study (CP06, since 028) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
@@ -27,12 +27,12 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -17 to -14 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -19% to -14% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -22.5% to -16.5% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +3.5 to +5 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.21 to +0.48 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 027) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.11 to +0.4 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 028) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | — | | study (CP06) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -453,6 +453,16 @@ Memorandum 027 (2 December 2026) touches the air war at the helicopter's door. F
 - value · POP.civilian_harm · P2 · Δ0.21..0.48 · low · thousand civilian dead and wounded a year against history's in 1967, memorandum 027's 0.02–0.03 added to the record's 0.19..0.45: sniper pairs firing at 1,000–1,200 metres on men in the open, among them the woodcutters of Cam Lo on 14 September 1967; low confidence
 <!-- /since -->
 
+#### Memo 028 — The Defense Intelligence Agency and the National Security Agency of 2026 at full commitment, with their satellites and aircraft, from January 1964 · 2026-12-03
+<!-- since 028 -->
+Memorandum 028 (3 December 2026) adds the call of the North's air defence to the air war. From HAMMER FALL on 2 March 1965 the RC-135V/W Rivet Joints over the Gulf of Tonkin, the RC-135U Combat Sent over northern Laos and the signals satellites over the Red River heard each P-12 Spoon Rest acquisition, each SNR-75 Fan Song lock and each controller's vector to a MiG-17F or MiG-21, and called them to the strike packages in seconds; the morning imagery routed the packages round the sites as they stood at dawn⁴⁴. The North could not adapt, because it could not fight silent. About 6–8 fewer aircraft were lost in March–July 1965 and about 39–50 fewer in 1966–67, with about 25–35 fewer aircrew taken prisoner; the guns aimed by eye are untouched. Rolling Thunder's total is restated once at about 700–785 aircraft rather than 922, replacing REV022-1's 760–830; the study's own older totals, in its account of the record at CP06, its Phase III section and its *How this study judged* note (810–880, POS013-3), are twice superseded and are listed for the next checkpoint's fold; no gap line carries the figure. The Chinese anti-aircraft and engineer divisions in the North were counted from their own traffic, and the buffer did not move. The morning picture also put routes round the sites that history's armed reconnaissance flew through, and the strike packages hit fewer villages beside the guns by a little.
+- value · AIR.losses · P1 · Δ-42..-34 · low · aircraft lost over the North and Laos against history's, March 1964–July 1965: the study's −34..−28 and about 6–8 fewer from the Rivet Joints' and satellites' call of the Fan Song locks and the MiG controllers' vectors from 2 March 1965
+- value · AIR.losses · P2 · Δ-186..-151 · low · aircraft lost over the North and Laos against history's, August 1965–December 1967: the study's −136..−112 and about 39–50 fewer from the call of the air defence, 6–8 percent of the losses, the guns aimed by eye untouched
+- value · POP.civilian_harm · P2 · Δ0.11..0.40 · low · thousand civilian dead and wounded a year against history's in 1967, memorandum 028's −0.10..−0.08 added to the record's 0.21..0.48: strike packages routed on the morning picture round the gun and missile sites in the villages, and the honest target picture of DIA–NGA Forward; low confidence
+
+*Chapter values Memo 028 moved on this study's variables: P2 TRAIL.tonnage_arriving -19% to -14% against history (low) → -22.5% to -16.5% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -504,3 +514,4 @@ Memorandum 027 (2 December 2026) touches the air war at the helicopter's door. F
 41. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
 42. The exercise's own judgment (CP06), not a measured figure.
 43. The exercise's own judgment (memo 026), not a measured figure.
+44. From memorandum 028's record.

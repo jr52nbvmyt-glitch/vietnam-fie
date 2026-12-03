@@ -4,9 +4,9 @@
 memo = "028"
 title = "The Defense Intelligence Agency and the National Security Agency of 2026 at full commitment, with their satellites and aircraft, from January 1964"
 received = "2026-12-02"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3"]
 links = ["003", "012", "017", "018", "022"]
 
 [deviation]

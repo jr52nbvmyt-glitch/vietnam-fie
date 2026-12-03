@@ -25,7 +25,7 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 |---|---|---|---|---|---|---|---|---|---|
 | INFIL.sea | — | -1,650 to -1,150 against history (low) | — | — | — | — | — | | study (CP06) |
 | SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -4 to -2 against history (low) | — | — | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -19% to -14% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -22.5% to -16.5% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
@@ -189,6 +189,13 @@ What this phase adds to the study's account is the reversal it completes. The se
 ⁵ "Sihanouk Trail" — Wikipedia, https://en.wikipedia.org/wiki/Sihanouk_Trail — seaborne share of supply estimated as high as 70 percent before the Cambodian route; first shipments to Sihanoukville in October (1965 by context); Unit K-20 credited with 29,000 tons of cargo December 1966 – April 1969; Sihanouk suspended the North's arms shipments through his ports by the summer of 1969.
 
 ## Since this study
+
+#### Memo 028 — The Defense Intelligence Agency and the National Security Agency of 2026 at full commitment, with their satellites and aircraft, from January 1964 · 2026-12-03
+<!-- since 028 -->
+Memorandum 028 (3 December 2026) touches the maritime area through the patrons' shipping and the Trail's open stretches. The North's and the patrons' traffic about shipping to Haiphong and Sihanoukville was read from 1964 until Moscow and Beijing, suspecting the reading, moved the war's traffic to one-time pads; the count of the patrons then fell back on imagery. The space radar watched the open stretches of the Trail every hour, and Group 559 put more of its traffic under the trees each dry season; Phase II's tonnage arriving falls by about 2.5–3.5 points more, to about 16.5–22.5% below history's, as measured loss in transit and not as a shortfall in what the South's forces needed. Sihanoukville's route and the trawlers' closure are unchanged, because the Cambodian army's trucks and the port's cargo moved on the ground and by courier, not on the radio. No value the study holds moves.
+
+*Chapter values Memo 028 moved on this study's variables: P2 TRAIL.tonnage_arriving -19% to -14% against history (low) → -22.5% to -16.5% against history (low).*
+<!-- /since -->
 
 ---
 

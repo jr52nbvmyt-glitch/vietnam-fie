@@ -36,9 +36,9 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +1.7 to +2.2 against history (low) | +2.2 to +3 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 59–64.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 57.5–63 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +9.6 to +11.8 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 027) |
-| US.casualties | 1,300–1,314 (history 1,369; low) | 7,420–8,410 (history 9,378; low) | 12,990–13,460 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| US.casualties | 1,296–1,311 (history 1,369; low) | 7,350–8,340 (history 9,378; low) | 12,850–13,340 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -498,6 +498,13 @@ Memorandum 027 (2 December 2026) replaces four weapons. The M240L takes the M60'
 - value · FIX.capability · P2 · Δ9.6..11.8 · low · against history's by 1967, memorandum 027's 1.0–1.4 added: the platoon gun that does not stop holds the enemy in the first minute, and the grenadier's sighted launcher and the sniper pairs fix him at range on the DMZ
 
 *Chapter values Memo 027 moved on this study's variables: P1 US.casualties 1,305–1,320 (history 1,369; low) → 1,300–1,314 (history 1,369; low); P2 US.casualties 7,530–8,500 (history 9,378; low) → 7,420–8,410 (history 9,378; low); P3 ARVN.effectiveness -27% to -21% against history (low) → -28% to -22% against history (low); P3 ARVN.effectiveness.small_unit +3 to +8 against history (low) → +5 to +6.5 against history (low); P3 US.casualties 13,120–13,580 (history 14,592; low) → 12,990–13,460 (history 14,592; low); P4 ARVN.effectiveness.small_unit +1 to +5 against history (low) → +3.5 to +4.5 against history (low); P4 US.casualties 1,255–1,305 (history 1,380; low) → 1,245–1,297 (history 1,380; low).*
+<!-- /since -->
+
+#### Memo 028 — The Defense Intelligence Agency and the National Security Agency of 2026 at full commitment, with their satellites and aircraft, from January 1964 · 2026-12-03
+<!-- since 028 -->
+Memorandum 028 (3 December 2026) does not change a weapon. It changes when the men carrying them were awake. At Tet the first wave of 30–31 January 1968 came on a night the agency had given three days ahead, against American bases and compounds on full alert and an ARVN with about 60–65% of its men present rather than half. That saves about 110–150 American and about 100 ARVN lives, checked against the plates, the rifles and the courses, which save different men in the same fights; the ARVN's first-wave dead are about 1,850 against 2,788. In 1966–67 read orders put American units onto the routes and assembly areas of the B-3 Front's regiments, and the enemy's share of engagements he initiated in Phase II falls by about 1.5–2 points more. No value the study holds moves; the chapter values on US.casualties and ENEMY.engagement_control are added by the script.
+
+*Chapter values Memo 028 moved on this study's variables: P1 US.casualties 1,300–1,314 (history 1,369; low) → 1,296–1,311 (history 1,369; low); P2 ENEMY.engagement_control 59–64.5 (history 66; low) → 57.5–63 (history 66; low); P2 US.casualties 7,420–8,410 (history 9,378; low) → 7,350–8,340 (history 9,378; low); P3 US.casualties 12,990–13,460 (history 14,592; low) → 12,850–13,340 (history 14,592; low).*
 <!-- /since -->
 
 ---
