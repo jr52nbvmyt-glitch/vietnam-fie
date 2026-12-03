@@ -1,0 +1,188 @@
+# Manifest for memorandum 029.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "029"
+title = "Advanced individual training to the 2026 standard, with One Station Unit Training for infantry, for every US and RVNAF enlisted entrant from 1957, and the infantry phase for the Regional and Popular Forces"
+received = "2026-12-03"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["004", "007", "009", "010", "026", "027"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P029a"
+designation = "US advanced individual training to the 2026 standard for every enlisted entrant from 1957: the Army's Advanced Individual Training in every military occupational specialty on its 2026 programme of instruction, with the 22-week Infantry One Station Unit Training (11B infantryman, 11C indirect fire infantryman) at Fort Benning taking the infantryman from his first day through basic and infantry training in one company, and the 22-week Armor and Cavalry OSUT (19K, 19D) as the 2026 Army runs it; the Marine Corps' 29-day Marine Combat Training followed by MOS school for every non-infantry Marine, and the 14-week Infantry Marine Course with the 4-week Infantry Weapons Course for the infantry; the Navy's A-schools and the Air Force's technical training on their 2026 curricula; each with the 2026 combat lifesaver, marksmanship and fitness content, taught on the weapons the record holds; each course a gate for assignment to a unit"
+category = "institutional"
+quantity = "Every US enlisted entrant from 1957 [U]: about 450,000–550,000 a year in 1957–64 and about 800,000–1,000,000 a year at the 1966–68 peak across the four services take an AIT, MOS school, A-school or technical course [M009]; of them about 40,000–55,000 Army infantrymen a year through the 22-week OSUT in 1957–64 and about 150,000–190,000 a year at the 1966–68 peak, and about 10,000–14,000 Marine infantrymen a year through the Infantry Marine Course in 1957–64 and about 28,000–36,000 at the peak [E: D1]; the 1957–63 entrants completed it before the campaign opened [U: standing condition enlisted_ait_1957]; kept running from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~0 in RVN [E: every course is taught in the United States]; about 6,000–9,000 added instructors and support cadre in the United States at the 1966–68 peak and about 30,000–40,000 more trainee man-years in the pipeline at any time than the record's basic-only state, outside the ceiling [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "22-week Infantry OSUT permanent from 2019 (pilot 2018) [S1]; Armor and Cavalry OSUT at 22 weeks from 2019 [S2]; Infantry Marine Course from 2021, sole entry-level infantry course from January 2023 [S5]; the 1957–63 entrants are a standing condition"
+systems = ["FIX", "SECURE", "SUSTAIN"]
+status = "active"
+
+[[provision]]
+id = "P029b"
+designation = "RVNAF regular advanced individual training to the 2026 US Army standard for every enlisted entrant from 1957: a 22-week Infantry One Station Unit Training on the 2026 programme of instruction in Vietnamese for every ARVN, Airborne, Ranger and Vietnamese Marine infantry recruit, which takes in the 10-week basic course of memorandum 009 for him; Advanced Individual Training on the 2026 US Army programmes in Vietnamese for every other ARVN recruit at the branch schools (artillery, armor and cavalry, signal, engineer, ordnance, quartermaster, transportation, medical and military police); and the enlisted technical courses of the VNAF and VNN on the 2026 US Air Force technical-training and Navy A-school curricula, after the basic course of memorandum 009; taught by Vietnamese cadre with MAAG and MACV advisers; each course a gate for posting to a unit"
+category = "institutional"
+quantity = "Every RVNAF regular enlisted entrant from 1957 [U]: of the regular intake of memorandum 009 (about 30,000–45,000 a year in 1957–63, 60,000–100,000 in 1964–67 and 130,000–170,000 at the 1968–69 peak [M009]), about 20,000–30,000, 40,000–65,000 and 85,000–110,000 a year through the 22-week Infantry OSUT and the rest through branch AIT and the VNAF and VNN technical courses [E: D1, an infantry share of about two-thirds]; the 1957–63 entrants completed it before the campaign opened [U: standing condition enlisted_ait_1957]"
+ceiling_spaces = "~300–500 US personnel in RVN, of whom ~250–450 military spaces [E: D2: advisory teams added to the national and division training centres for the 22-week course, and teams of four to eight at about 12–15 branch schools and the VNAF and VNN technical schools]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "2026 US Army Infantry OSUT and AIT programmes of instruction adapted into Vietnamese [S1] [S3]; the 1957–63 entrants are a standing condition"
+systems = ["FIX", "SECURE", "ADVISE", "SUSTAIN"]
+status = "active"
+
+[[provision]]
+id = "P029c"
+designation = "The infantry phase of the 2026 Infantry One Station Unit Training for every Regional Forces and Popular Forces recruit from 1957 (every Civil Guard and Self-Defense Corps recruit before 1964): twelve weeks of the 22-week course's infantry instruction (the infantry weapons, squad and fire-team tactics, patrolling, ambush and night live fire, land navigation, the combat lifesaver course, field fortification and the culminating field exercise) in Vietnamese at the RF/PF training centres, taken after the six-week abridged basic course of memorandum 009, which stands; taught by Vietnamese cadre with US advisers; a gate for posting to a company or platoon"
+category = "institutional"
+quantity = "Every RF and PF recruit from 1957 [U]: the territorial intake of memorandum 009, about 20,000–35,000 a year in 1957–63, 40,000–70,000 in 1964–67 and 60,000–90,000 at the 1968–69 expansion [M009]; course twelve weeks, eighteen with the abridged basic course [U: the user's ruling of 3 Dec 2026 to keep the six-week basic course and add the infantry phase; E: the phase's length in D1]; the 1957–63 recruits completed it before the campaign opened [U: standing condition enlisted_ait_1957]"
+ceiling_spaces = "~200–350 US personnel in RVN, of whom ~180–320 military spaces [E: D2: advisory teams of three to six added to the 19–37 RF/PF training centres for the longer course, and a share of a tactics-instructor academy team]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Division of the 2026 Infantry OSUT into its basic and infantry portions; no real-world equivalent for a territorial force; the 1957–63 recruits are a standing condition"
+systems = ["SECURE", "FIX", "ADVISE"]
+status = "active"
+
+# ------------------------------------------------------------------ P029a
+[[push]]
+provision = "P029a"
+var = "US.casualties"
+plow = -3
+phigh = -2
+at = "P2"
+conf = "low"
+note = "2–3% fewer Americans killed by hostile action in 1967: the infantryman and the Marine rifleman arrive with 22 and 14 weeks of infantry training against history's 16 and 8, about 1,300 more rounds fired, a squad live fire at night, land navigation, and the combat lifesaver course on top of the tourniquet of memorandum 009; the saving falls in the new man's first months, when history's infantry died fastest; the enemy chooses most of the fights, so the gain is in how they go, not how many there are (POS009-1); it could plausibly be half or double"
+
+[[push]]
+provision = "P029a"
+var = "US.personnel_demand"
+dlow = -2
+dhigh = -1.5
+at = "P1"
+conf = "low"
+note = "1,500–2,000 fewer Americans in Vietnam at the end of July 1965: the infantry and Marine fillers of the first build-up spend four to six more weeks in school than in the record's basic-only state, so the replacements for the first deployments arrive about a month later; the formed units of 1965 came with men already trained and are not delayed"
+
+# ------------------------------------------------------------------ P029b
+[[push]]
+provision = "P029b"
+var = "ARVN.effectiveness.small_unit"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "2–3 more points of the company-and-below contacts opened by the ARVN by the end of 1967: the rifleman arrives with twelve more weeks of squad and fire-team tactics, patrolling, ambush and night live fire than the record's ten-week basic, and the battalion no longer has to make an infantryman of him, which historically it mostly did not; the officer and the colonel still decide whether the squad goes out"
+
+[[push]]
+provision = "P029b"
+var = "ARVN.self_sufficiency.maintenance"
+dlow = 3
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "3–4 more points of the RVNAF's major equipment operational at the end of 1967: every mechanic, signal repairman and armourer has the 2026 Army's course for his trade, where history's learned in the shop from men who had not; parts, pay and the depot still bind"
+
+[[push]]
+provision = "P029b"
+var = "ARVN.self_sufficiency.replacement"
+dlow = -1.5
+dhigh = -1
+at = "P1"
+conf = "low"
+note = "1–1.5 fewer points of the manoeuvre battalions' authorised strength present for duty in July 1965: each infantry recruit spends twelve more weeks at the centre before he joins, during the 1964–65 expansion when the battalions were short; from 1966 the better-trained men's lower losses begin to repay it"
+
+[[push]]
+provision = "P029b"
+var = "VNAF.capability.maintenance"
+dlow = 2
+dhigh = 3
+at = "P4"
+conf = "low"
+note = "2–3 more points of VNAF aircraft operational by the end of 1971: the enlisted aircraft mechanics and avionics men take the 2026 Air Force technical courses in place of history's shorter courses and on-the-job training, the gain showing as the force grows in Vietnamization"
+
+[[push]]
+provision = "P029b"
+var = "US.personnel_demand"
+dlow = 0.25
+dhigh = 0.45
+at = "P1"
+conf = "medium"
+note = "about 250–450 more American advisers at the training centres and branch schools from 1964"
+
+# ------------------------------------------------------------------ P029c
+[[push]]
+provision = "P029c"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 1.5
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "1.5–2 more points of attacked RF and PF outposts that hold by the end of 1967: every territorial has twelve weeks of the infantry course after his basic, with the machine gun, the grenade launcher, the night live fire and the casualty course; the post still falls when no relief comes (POS008-2)"
+
+[[push]]
+provision = "P029c"
+var = "RFPF.effectiveness.night_patrol"
+dlow = 0.3
+dhigh = 0.4
+at = "P2"
+conf = "low"
+note = "0.3–0.4 more night ambushes and patrols a month per PF platoon by the end of 1967: the platoon that has done squad ambushes and night movement at the centre goes out more readily; the platoon leader and the district chief still decide whether it goes"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P029a"
+var = "US.political_tolerance"
+note = "the longer course is paid for in time during the build-up, and the saving in lives is what Washington sees"
+
+[[depend]]
+provision = "P029a"
+var = "US.unit_quality"
+note = "the trained man is still an individual replacement on a twelve-month tour where memorandum 006's unit rotation does not reach"
+
+[[depend]]
+provision = "P029a"
+var = "ENEMY.engagement_control"
+note = "the enemy chooses most fights; the trained infantryman changes how they go"
+
+[[depend]]
+provision = "P029b"
+var = "ARVN.leadership"
+note = "a trained squad under an officer who will not patrol does not patrol"
+
+[[depend]]
+provision = "P029b"
+var = "ARVN.desertion"
+note = "a 22-week course invested in a man who deserts in his first year is lost"
+
+[[depend]]
+provision = "P029b"
+var = "ADVISE.leverage"
+note = "the gate that no man goes to a unit untrained holds only while advisers and the training command enforce it"
+
+[[depend]]
+provision = "P029b"
+var = "GVN.corruption"
+note = "training-centre labour, ghost trainees and sold graduation slots"
+
+[[depend]]
+provision = "P029b"
+var = "ECON.inflation"
+note = "a recruit's family lives on his pay through a course twice as long as history's"
+
+[[depend]]
+provision = "P029c"
+var = "POP.night_control"
+note = "the hamlet the territorial is trained to hold, and the posts left short while he is at the centre"
+
+[[depend]]
+provision = "P029c"
+var = "RFPF.effectiveness"
+note = "builds on the six-week basic course of memorandum 009"
+
+[[depend]]
+provision = "P029c"
+var = "GVN.admin_capacity"
+note = "the district chief controls the PF's recruiting and release to the centre"
