@@ -4,7 +4,7 @@
 memo = "028"
 title = "The Defense Intelligence Agency and the National Security Agency of 2026 at full commitment, with their satellites and aircraft, from January 1964"
 received = "2026-12-02"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["003", "012", "017", "018", "022"]
@@ -49,11 +49,11 @@ note = "1.5–2 more points of main-force contacts begun on a located unit by 19
 [[push]]
 provision = "P028a"
 var = "TRAIL.tonnage_arriving"
-plow = -3
-phigh = -2
+plow = -2
+phigh = -1.5
 at = "P2"
 conf = "low"
-note = "2–3% less tonnage arriving by 1967: the proliferated satellites' moving-target radar counts and cues trucks in the open stretches and fords of the free-fire segments every night and in every monsoon, and the analysts find the truck parks and transfer points; the Trail's redundancy and canopy carry the rest (A7)"
+note = "1.5–2% less tonnage arriving by 1967, revised down in Part 2 from 2–3% against the air-war study: the space radar watches the whole panhandle where the Global Hawk's one orbit, the Reapers and the F-35As already watch its busiest fords, so its own share is the stretches and nights they missed (F028-2); the Trail's redundancy and canopy carry the rest (A7)"
 
 [[push]]
 provision = "P028a"
@@ -122,11 +122,11 @@ note = "4–5% fewer US aircraft lost over the North and Laos in 1965–67: the 
 [[push]]
 provision = "P028b"
 var = "TRAIL.tonnage_arriving"
-plow = -2
+plow = -1.5
 phigh = -1
 at = "P2"
 conf = "low"
-note = "1–2% less tonnage arriving by 1967: Group 559's radio nets read for convoy schedules and binh tram stocks, cueing strikes in the free-fire segments; most Trail control goes by landline and runner"
+note = "1–1.5% less tonnage arriving by 1967, revised down in Part 2 from 1–2%: Group 559's radio nets read for convoy schedules and binh tram stocks, cueing strikes in the free-fire segments; the Activity already fixes the same transmitters (P017a) and most Trail control goes by landline and runner"
 
 [[push]]
 provision = "P028b"
@@ -154,6 +154,15 @@ dhigh = 3.2
 at = "P1"
 conf = "medium"
 note = "2,500–3,200 more US military personnel in Vietnam from January 1964: the forward cryptologic center, the direct-support and communications-security teams and the Army jets' detachment; about 500–600 civilians beside them"
+
+[[push]]
+provision = "P028b"
+var = "US.casualties"
+dlow = -150
+dhigh = -110
+at = "P3"
+conf = "low"
+note = "110–150 fewer Americans killed by hostile action in 1968: the date of the Tet offensive read from the B-3 and Tri-Thien fronts' traffic two to three days ahead, so American bases and the cities' defences are on alert on the night of 30–31 January and a part of the ARVN's leave is recalled (F028-24); low confidence, it could plausibly be half or double"
 
 # ------------------------------------------------------------------ depends
 [[depend]]
@@ -215,6 +224,11 @@ note = "Hanoi's instructions to its delegation in Paris and its traffic with Mos
 provision = "P028b"
 var = "INTL.communist_aid"
 note = "Soviet and Chinese shipments to the North are counted from their own traffic; counting is not stopping"
+
+[[depend]]
+provision = "P028b"
+var = "ARVN.leadership"
+note = "a warning passed to a Vietnamese commander is worth what he believes; the record's Ban Me Thuot fell on a commander's judgment, not on a sensor's (POSMT02-5)"
 
 [[depend]]
 provision = "P028b"
