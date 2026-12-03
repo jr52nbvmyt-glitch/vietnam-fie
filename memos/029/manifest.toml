@@ -4,7 +4,7 @@
 memo = "029"
 title = "Advanced individual training to the 2026 standard, with One Station Unit Training for infantry, for every US and RVNAF enlisted entrant from 1957, and the infantry phase for the Regional and Popular Forces"
 received = "2026-12-03"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["004", "007", "009", "010", "026", "027"]
@@ -93,6 +93,15 @@ dhigh = -1
 at = "P1"
 conf = "low"
 note = "1–1.5 fewer points of the manoeuvre battalions' authorised strength present for duty in July 1965: each infantry recruit spends twelve more weeks at the centre before he joins, during the 1964–65 expansion when the battalions were short; from 1966 the better-trained men's lower losses begin to repay it"
+
+[[push]]
+provision = "P029b"
+var = "ARVN.self_sufficiency.replacement"
+dlow = 0.4
+dhigh = 0.6
+at = "P2"
+conf = "low"
+note = "0.4–0.6 more points of the manoeuvre battalions' authorised strength present for duty at the end of 1967: by 1966 the better-trained infantryman is lost less often in his first months and fewer wounded die before the aid station, which repays the 1964–65 pipeline cost of the P1 push (Part 2 F029-9)"
 
 [[push]]
 provision = "P029b"
@@ -186,3 +195,13 @@ note = "builds on the six-week basic course of memorandum 009"
 provision = "P029c"
 var = "GVN.admin_capacity"
 note = "the district chief controls the PF's recruiting and release to the centre"
+
+[[depend]]
+provision = "P029a"
+var = "MED.survival"
+note = "the combat lifesaver brings more of the gravely wounded to the aid station alive, so the share who survive after reaching care can fall while more men live (Part 2 F029-15)"
+
+[[depend]]
+provision = "P029b"
+var = "ARVN.self_sufficiency.logistics"
+note = "the course's live fire after 1973 is aid ammunition under the 1974 ration"

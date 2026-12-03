@@ -30,6 +30,7 @@
 - P020a (memo 020) depends — night landing zones near hamlets the Front holds after dark are watched; the regiment's raids into contested hamlets are only as quiet as the hamlet
 - P023a (memo 023) depends — fertiliser and credit reach only the hamlets the GVN holds after dark; the rest pays the Front's tax on them
 - P024a (memo 024) depends — raids into hamlets the PF hold at night are police actions with a warrant; raids into hamlets the Front holds are not, and the political cost sits there
+- P029c (memo 029) depends — the hamlet the territorial is trained to hold, and the posts left short while he is at the centre
 
 ## POP.civilian_harm — Civilian harm from all sides' operations
 *Higher means more civilian deaths and injuries.*
@@ -96,6 +97,7 @@
 - P010b (memo 010) depends — An educated sergeant whose pay no longer feeds his family deserts or moonlights with his education (DIRMT01-9)
 - P023a (memo 023) pushes -2 to -1.5 [rise in the Saigon retail price index, % a year] by the end of P4 (low) — 1.5–2 points less a year on the Saigon retail index by 1971: fuel, kerosene, fertiliser and soap made at home and paid in piastres take a share of the import bill and the money supply off the market
 - P023b (memo 023) pushes -4 to -3 [rise in the Saigon retail price index, % a year] by the end of P6 (low) — 3–4 points less a year on the Saigon retail index in 1974: the oil shock that history's Republic paid for becomes a revenue of a few hundred million dollars, and fuel is refined at home from its own crude
+- P029b (memo 029) depends — a recruit's family lives on his pay through a course twice as long as history's
 
 ## ECON.rice_denial — Rice denial to the enemy
 *Higher means less rice reaching the VC and PAVN in the South.*
@@ -116,6 +118,7 @@
 - P009c (memo 009) depends — District and province chiefs control RF/PF recruiting and release men to the centres
 - P010b (memo 010) depends — Province and district chiefs control RF/PF manning and must release territorial NCOs to the courses (E03)
 - P023b (memo 023) depends — the revenue does the war good only through ministries that can spend it on fuel, ammunition and pay rather than on patronage
+- P029c (memo 029) depends — the district chief controls the PF's recruiting and release to the centre
 
 ## GVN.corruption — Corruption and diversion
 *Higher means more corruption.*
@@ -143,6 +146,7 @@
 - P025b (memo 025) depends — boots are among the most saleable things the RVNAF owns; the depots' controls decide the leak
 - P026a (memo 026) depends — a rifle plate is among the most saleable things the RVNAF will ever own; diversion at the depots decides how many reach the platoons and how many reach the market and the Front
 - P026c (memo 026) depends — nylon pouches are saleable; the depots' controls decide the leak
+- P029b (memo 029) depends — training-centre labour, ghost trainees and sold graduation slots
 
 ## GVN.political_stability — Political stability in Saigon
 *Higher means more stable government and junta cohesion.*
@@ -249,6 +253,7 @@
 - P025b (memo 025) depends — the cordon that lasts a day longer counts only where the enemy chooses to wait inside it; the Front answers by breaking out on the first night or not entering ground where a cordon can be laid (Part 2 F025-7)
 - P026a (memo 026) depends — the enemy chooses the weapons of the fight: he answers the plate with mines, RPGs, mortars, machine-gun fire at the pelvis and head, and the sapper's satchel charge, which the plate does not stop
 - P028b (memo 028) pushes -2 to -1.5 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 1.5–2 points fewer engagements begun by the enemy by 1967: attacks on bases and ambushes whose orders went by radio are known in advance and met or pre-empted, and the enemy's own intercept service is found sooner by communications-security monitoring; the attacks ordered by courier are untouched
+- P029a (memo 029) depends — the enemy chooses most fights; the trained infantryman changes how they go
 
 ## HANOI.will — Hanoi's commitment to armed reunification
 *Higher means more commitment.*
@@ -548,6 +553,7 @@
 - P026c (memo 026) pushes +0.5 to +0.8 [% of company-and-below contacts the ARVN initiates] by the end of P2 (low) on ARVN.effectiveness.small_unit — 0.5–0.8 points more of company-and-below contacts opened by the ARVN by 1967: a rifleman carrying seven magazines on his chest instead of four on a canvas belt, and water on his back, fights the first fifteen minutes of an ambush longer before he must break contact
 - P027a (memo 027) pushes +0.3 to +0.4 [% of company-and-below contacts the ARVN initiates] by the end of P4 (low) on ARVN.effectiveness.small_unit — about a third of a point more of company-and-below contacts initiated by the ARVN by the end of 1971: from 1968, on history's date, the platoon gun the ARVN drew is one that does not run away or lose its barrel; before 1968 the ARVN keeps the M1919 and nothing changes
 - P027c (memo 027) pushes +0.5 to +0.7 [% of company-and-below contacts the ARVN initiates] by the end of P4 (low) on ARVN.effectiveness.small_unit — about half a point more of company-and-below contacts initiated by the ARVN by the end of 1971: from 1968, on history's date, the ARVN grenadier keeps his M4A1 with the launcher under it, so the squad has one more carbine in the first seconds; before 1968 the ARVN keeps its rifle grenades
+- P029b (memo 029) pushes +2 to +3 [% of company-and-below contacts the ARVN initiates] by the end of P2 (low) on ARVN.effectiveness.small_unit — 2–3 more points of the company-and-below contacts opened by the ARVN by the end of 1967: the rifleman arrives with twelve more weeks of squad and fire-team tactics, patrolling, ambush and night live fire than the record's ten-week basic, and the battalion no longer has to make an infantryman of him, which historically it mostly did not; the officer and the colonel still decide whether the squad goes out
 
 ## ARVN.leadership — RVNAF officer selection and quality
 *Higher means better officers, selected on merit.*
@@ -573,6 +579,7 @@
 - P026b (memo 026) depends — optional wear is a commander's decision each day; it is ordered for the firebase and the convoy and dropped for the patrol in the heat
 - P027b (memo 027) depends — a sniper is only as good as the commander who knows how to employ him; ARVN battalion commanders who do not will waste the pair on perimeter guard
 - P028b (memo 028) depends — a warning passed to a Vietnamese commander is worth what he believes; the record's Ban Me Thuot fell on a commander's judgment, not on a sensor's (POSMT02-5)
+- P029b (memo 029) depends — a trained squad under an officer who will not patrol does not patrol
 
 ## ARVN.desertion — RVNAF desertion
 *Higher means more desertion.*
@@ -584,6 +591,7 @@
 - P009b (memo 009) pushes -1 [old band ≈ -4..-2] — A longer, cohesive first course with a buddy team and a drill sergeant who knows the recruit's name; modest against the pay, family and posting causes of desertion
 - P010b (memo 010) pushes -1 [old band ≈ -4..-2] — The NCO who counsels his men, knows their families and runs the leave roster; modest against pay and posting
 - P010b (memo 010) depends — The NCO corps is drawn from the men who stay; desertion drains the pool the courses draw on
+- P029b (memo 029) depends — a 22-week course invested in a man who deserts in his first year is lost
 
 ## ARVN.self_sufficiency — RVNAF self-sufficiency
 *Higher means more able to fight, maintain and supply itself without US combat support.*
@@ -620,6 +628,10 @@
 - P027a (memo 027) depends on ARVN.self_sufficiency.maintenance — barrel and gas-regulator replacement at the depot; a burned-out barrel is the gun's first failure
 - P027c (memo 027) depends on ARVN.self_sufficiency.logistics — the RVNAF's 40mm rounds after 1973 are aid deliveries; the Bien Hoa arsenal can fill bodies only if its lines are tooled for them
 - P027c (memo 027) depends on ARVN.self_sufficiency.maintenance — the grenadier sight's cells and mounts are the first part of the launcher to fail; after 1973 its cells are aid
+- P029b (memo 029) pushes +3 to +4 [% of the RVNAF's major equipment operational] by the end of P2 (low) on ARVN.self_sufficiency.maintenance — 3–4 more points of the RVNAF's major equipment operational at the end of 1967: every mechanic, signal repairman and armourer has the 2026 Army's course for his trade, where history's learned in the shop from men who had not; parts, pay and the depot still bind
+- P029b (memo 029) pushes -1.5 to -1 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P1 (low) on ARVN.self_sufficiency.replacement — 1–1.5 fewer points of the manoeuvre battalions' authorised strength present for duty in July 1965: each infantry recruit spends twelve more weeks at the centre before he joins, during the 1964–65 expansion when the battalions were short; from 1966 the better-trained men's lower losses begin to repay it
+- P029b (memo 029) pushes +0.4 to +0.6 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P2 (low) on ARVN.self_sufficiency.replacement — 0.4–0.6 more points of the manoeuvre battalions' authorised strength present for duty at the end of 1967: by 1966 the better-trained infantryman is lost less often in his first months and fewer wounded die before the aid station, which repays the 1964–65 pipeline cost of the P1 push (Part 2 F029-9)
+- P029b (memo 029) depends on ARVN.self_sufficiency.logistics — the course's live fire after 1973 is aid ammunition under the 1974 ration
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -653,6 +665,9 @@
 - P026c (memo 026) pushes +0.2 to +0.3 [night ambushes and patrols a month per PF platoon] by the end of P2 (low) on RFPF.effectiveness.night_patrol — 0.2–0.3 more night ambushes and patrols a month per PF platoon: a fighting load that does not rattle, soak or rot and carries enough ammunition for a contact without a resupply run; the night is still decided by the platoon leader and by who holds the hamlet
 - P027a (memo 027) pushes +0.3 to +0.4 [% of attacked outposts that hold] by the end of P4 (low) on RFPF.effectiveness.outpost_defence — about a third of a point more attacked RF and PF posts hold by the end of 1971: from 1969, where history gave the post an M60, its belt gun keeps firing on a wet night instead of running away or jamming; the gun arrives on history's date, so the gain is only the M60's faults removed
 - P027c (memo 027) pushes +0.3 to +0.4 [% of attacked outposts that hold] by the end of P4 (low) on RFPF.effectiveness.outpost_defence — about a third of a point more attacked posts hold by the end of 1971: from 1969, on history's date, the post's grenadier has a sighted launcher and a carbine; history's M79 already reached the dead ground beyond the wire, so the gain is the sight and the carbine
+- P029c (memo 029) pushes +1.5 to +2 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — 1.5–2 more points of attacked RF and PF outposts that hold by the end of 1967: every territorial has twelve weeks of the infantry course after his basic, with the machine gun, the grenade launcher, the night live fire and the casualty course; the post still falls when no relief comes (POS008-2)
+- P029c (memo 029) pushes +0.3 to +0.4 [night ambushes and patrols a month per PF platoon] by the end of P2 (low) on RFPF.effectiveness.night_patrol — 0.3–0.4 more night ambushes and patrols a month per PF platoon by the end of 1967: the platoon that has done squad ambushes and night movement at the centre goes out more readily; the platoon leader and the district chief still decide whether it goes
+- P029c (memo 029) depends — builds on the six-week basic course of memorandum 009
 
 ## VNAF.capability — South Vietnamese Air Force
 *Higher means more capable VNAF.*
@@ -670,6 +685,7 @@
 - P020a (memo 020) depends on VNAF.capability.lift — the VNAF's 219th Squadron flew SOG's teams in history; what the regiment takes from it is what the VNAF does not learn
 - P022b (memo 022) depends — nothing of the F-35A passes to the VNAF; its absence after 1973 is measured against the VNAF's own reconnaissance
 - P023b (memo 023) pushes +15% to +20% of history's figure by the end of P6 (low) on VNAF.capability.lift — 15–20% more VNAF helicopter flying hours a month in 1974: history's 1974 fuel price and appropriation grounded much of the lift; here JP-4 refined from Bach Ho crude is paid in piastres, not out of the aid dollar
+- P029b (memo 029) pushes +2 to +3 [% of VNAF aircraft operational] by the end of P4 (low) on VNAF.capability.maintenance — 2–3 more points of VNAF aircraft operational by the end of 1971: the enlisted aircraft mechanics and avionics men take the 2026 Air Force technical courses in place of history's shorter courses and on-the-job training, the gain showing as the force grows in Vietnamization
 
 ## ADVISE.leverage — Advisory leverage
 *Higher means advisors can change more RVNAF decisions.*
@@ -700,6 +716,7 @@
 - P019c (memo 019) depends — VNAF OA-1K crews are effective only if ARVN commanders take their calls and let them control strikes for their units
 - P023a (memo 023) depends — the RVNAF buys Vietnamese powder only if the Aid Compliance Board's domestic share makes it, as it made it buy from the arsenal (memorandum 008)
 - P025a (memo 025) depends — the uniform's permethrin protects only if it is worn sleeves down and not laundered with harsh soap or boiled; enforcing that is an advisory and NCO matter (P010b)
+- P029b (memo 029) depends — the gate that no man goes to a unit untrained holds only while advisers and the training command enforce it
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -735,6 +752,8 @@
 - P024a (memo 024) pushes +1.35 to +1.45 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 1,350–1,450 more US military personnel in Vietnam from September 1964, the whole unit less the rear at Dam Neck
 - P028a (memo 028) pushes +1.2 to +1.5 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 1,200–1,500 more US military personnel in Vietnam from January 1964: the military share of the DIA–NGA forward element; about 900–1,200 civilians beside them
 - P028b (memo 028) pushes +2.5 to +3.2 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 2,500–3,200 more US military personnel in Vietnam from January 1964: the forward cryptologic center, the direct-support and communications-security teams and the Army jets' detachment; about 500–600 civilians beside them
+- P029a (memo 029) pushes -2 to -1.5 [US military personnel in Vietnam, thousands] by the end of P1 (low) — 1,500–2,000 fewer Americans in Vietnam at the end of July 1965: the infantry and Marine fillers of the first build-up spend four to six more weeks in school than in the record's basic-only state, so the replacements for the first deployments arrive about a month later; the formed units of 1965 came with men already trained and are not delayed
+- P029b (memo 029) pushes +0.25 to +0.45 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — about 250–450 more American advisers at the training centres and branch schools from 1964
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -768,6 +787,7 @@
 - P027d (memo 027) pushes -10 to -7 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 7-10 fewer of 1967's Americans killed: the point man and the tunnel and bunker teams fire a second and third load without working a pump
 - P028b (memo 028) pushes -80 to -60 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 60–80 fewer Americans killed by hostile action in 1967: attacks known in advance from decrypted orders, and US radio traffic in the clear monitored so that the worst leaks (lift schedules, ambush sites, fire plans) are caught and stopped; the radios are unchanged; low confidence, it could plausibly be half or double
 - P028b (memo 028) pushes -150 to -110 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P3 (low) — 110–150 fewer Americans killed by hostile action in 1968: the date of the Tet offensive read from the B-3 and Tri-Thien fronts' traffic two to three days ahead, so American bases and the cities' defences are on alert on the night of 30–31 January and a part of the ARVN's leave is recalled (F028-24); low confidence, it could plausibly be half or double
+- P029a (memo 029) pushes -3% to -2% of history's figure by the end of P2 (low) — 2–3% fewer Americans killed by hostile action in 1967: the infantryman and the Marine rifleman arrive with 22 and 14 weeks of infantry training against history's 16 and 8, about 1,300 more rounds fired, a squad live fire at night, land navigation, and the combat lifesaver course on top of the tourniquet of memorandum 009; the saving falls in the new man's first months, when history's infantry died fastest; the enemy chooses most of the fights, so the gain is in how they go, not how many there are (POS009-1); it could plausibly be half or double
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -784,6 +804,7 @@
 - P011b (memo 011) pushes +1..+3 [v1.0.6 scale] (medium) — The same men in the same rifle squads, but a quarter of the Army's draftees now chose to be there; fewer reluctant men in the companies of 1969–71, when indiscipline peaked
 - P011c (memo 011) pushes -1..+1 [v1.0.6 scale] (low) — No massacre and no stain, but also no Peers inquiry and no reckoning with the command climate that produced it; direction uncertain
 - P011c (memo 011) depends — The NCO and officer reforms of memoranda 007, 009 and 010 already act on the Americal Division's companies; this removal sits on top of them
+- P029a (memo 029) depends — the trained man is still an individual replacement on a twelve-month tour where memorandum 006's unit rotation does not reach
 
 ## MED.survival — Casualty survival
 *Higher means more wounded survive (US and RVNAF).*
@@ -792,6 +813,7 @@
 - P009b (memo 009) pushes +1 [old band ≈ +2..+4] — Tactical combat casualty care for every RVNAF soldier, in an army whose evacuation was slower than the American
 - P023a (memo 023) pushes +0.3 to +0.5 [% of wounded reaching medical care who survive] by the end of P3 (low) — 0.3–0.5 points more of the wounded reaching care survive by 1968, RVNAF mostly: intravenous fluids and antibiotics made in Saigon are stocked at every province hospital and battalion aid station, not rationed from American stocks
 - P026a (memo 026) depends — the plate changes the wounds that reach the aid station: fewer chest wounds, a larger share of limb, pelvis and head wounds and blast injuries
+- P029a (memo 029) depends — the combat lifesaver brings more of the gravely wounded to the aid station alive, so the share who survive after reaching care can fall while more men live (Part 2 F029-15)
 
 ## LOG.ports — Port throughput
 *Higher means more port capacity and clearance.*
@@ -910,6 +932,7 @@
 - P027c (memo 027) depends on US.political_tolerance.congress — the 40mm ration after 1973 is an appropriation line
 - P028a (memo 028) depends — Washington's use of an honest count of the enemy and of the bombing's effect decides whether better analysis narrows the credibility gap
 - P028b (memo 028) depends — a leak of what is read ends the reading; an exposure of how is a strategic loss to the Soviet Union, not only to this war
+- P029a (memo 029) depends — the longer course is paid for in time during the build-up, and the saving in lives is what Washington sees
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
