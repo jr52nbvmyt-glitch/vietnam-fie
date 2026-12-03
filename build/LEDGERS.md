@@ -31,6 +31,7 @@
 - P023a (memo 023) depends — fertiliser and credit reach only the hamlets the GVN holds after dark; the rest pays the Front's tax on them
 - P024a (memo 024) depends — raids into hamlets the PF hold at night are police actions with a warrant; raids into hamlets the Front holds are not, and the political cost sits there
 - P029c (memo 029) depends — the hamlet the territorial is trained to hold, and the posts left short while he is at the centre
+- P030b (memo 030) depends — a buried cable runs through country the Front holds after dark; its route security is the hamlet security along Route 1 and the Highlands roads
 
 ## POP.civilian_harm — Civilian harm from all sides' operations
 *Higher means more civilian deaths and injuries.*
@@ -60,6 +61,8 @@
 - P026a (memo 026) pushes +0.3 to +0.5 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 0.3–0.5 thousand more civilian dead and wounded a year in 1965–67: the Front moves part of its killing from the aimed rifle to the mine on the dike path and the longer mortar preparation on the post beside the hamlet (Part 2 F026-19); low confidence, it could plausibly be half or double
 - P027b (memo 027) pushes +0.02 to +0.03 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — about 20-30 more civilian dead and wounded a year in 1966-67: a man in black seen at 900-1,200 m across a specified-strike paddy is shot on a judgment of his walk and his load, which history's 600-yard snipers could not make at that range (F027-19)
 - P028a (memo 028) pushes -0.1 to -0.08 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 80–100 fewer civilian dead and wounded a year in the South by 1967: strike targets and free-fire areas checked against current imagery of who lives there, and settlements mapped that the 1960s charts lacked; low confidence, it could plausibly be half or double
+- P030c (memo 030) pushes -0.05 to -0.03 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 30–50 fewer civilian dead and wounded a year in the South by 1967, net: the no-strike and dwelling checks of the nomination workflow against the confident wrong match that puts an innocent man on a raid list (F030-14); low confidence, the net could plausibly be zero
+- P030c (memo 030) depends — a confident wrong match puts an innocent man on a list with three sources; the Phung Hoang audit is the safeguard
 
 ## POP.gvn_legitimacy — Legitimacy of the Saigon government in the countryside
 *Higher means more rural acceptance of the GVN.*
@@ -186,6 +189,7 @@
 - P017a (memo 017) depends — arrests that follow its findings inside the South go through the National Police and the 1964 police statute [M002]
 - P023a (memo 023) depends — plant and magazine security against sappers inside the Saigon–Bien Hoa belt rests on the police and the territorial forces
 - P027d (memo 027) depends — the National Police's shotguns are a large share of the shotguns in the country; the constable's post is where the semi-automatic counts
+- P030c (memo 030) depends — VCI targets the platform names are arrested by Special Branch and the police field force under the 1964 statute; without them a name is only a name
 
 ## VCI.strength — The VC infrastructure
 *Higher means a stronger, better-functioning VCI.*
@@ -217,6 +221,7 @@
 
 - P004a (memo 004) pushes +1 [old band ≈ +2..+4] — Counter-direction: every outpost overrun gives the Front modern carbines and 5.56mm, so the local force rearms from our stocks rather than from the Trail
 - P012b (memo 012) pushes -3..-1 [v1.0.6 scale] (low) — the local force and guerrillas lose the cadres who recruit, supply and direct them
+- P030b (memo 030) depends — local force and guerrilla sappers can cut a buried trunk where they hold the ground at night; the second route and the satellites carry the load while it is spliced
 
 ## VC.main_force — VC main force
 *Higher means stronger southern main-force units.*
@@ -367,6 +372,9 @@
 - P027b (memo 027) depends — the sniper engages what is found at range; he does not find the regiment under canopy
 - P028a (memo 028) pushes +1.5 to +2 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 1.5–2 more points of main-force contacts begun on a located unit by 1967: space radar sees through the monsoon cloud the Global Hawks and U-2S already see through, and daily imagery of the base areas and the border crossings tells where a regiment has massed; under canopy nothing changes (POS003-1); the gain is the space layer's persistence and the analysts' fusion over what the record already flies
 - P028b (memo 028) pushes +3 to +4 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 3–4 more points of main-force contacts begun on a located unit by 1967: the front, division and regiment command nets of the Highlands, the DMZ and the B-2 Front read within hours or days instead of fixed and guessed at, so orders to move are known before the move; it falls as the enemy learns what is being read (F017-16 already counts the fixes)
+- P030a (memo 030) pushes +0.6 to +0.8 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 0.6–0.8 more points (revised down in Part 2 from 1–1.3, because memorandum 028 already put terminals at the corps and the fusion centre) of main-force contacts begun on a located unit by 1967: a brigade S-2 who can read the national order of battle, the imagery and the decrypt summaries on the night they are written plans tomorrow's air assault on them; the gain is dissemination, not new sight, and stops at the canopy (POS003-1)
+- P030c (memo 030) pushes +0.8 to +1 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 0.8–1 more points (revised down in Part 2 from 1–1.5, overlapping the agencies' own fusion of memorandum 028) of main-force contacts begun on a located unit by 1967: the radio fixes, the space radar tracks, the agent reports and the captured documents on one map and timeline show a regiment's pattern of movement that no single source shows; it fuses what the record already collects and sees nothing new under the canopy
+- P030a (memo 030) depends — the network carries what the record's sensors and agencies find (P003a, P003b, P018a, P028a, P028b); it adds no sight of its own
 
 ## FIND.vci — Identifying the VCI
 *Higher means better ability to identify VCI members inside the population.*
@@ -391,6 +399,8 @@
 - P024a (memo 024) pushes +0.035 to +0.045 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 35–45 more listed cadre of district rank or above taken a year by 1967 that neither the task force nor Delta would have reached, almost all in the lower Delta's canal country and on the river line, net of the file bottleneck (F014-4, F024-2); raised from Part 1's 30–40 because under the user's sustainment ruling the unit's night equipment does not thin in 1966–67; gross raid yield 55–135 a year; low confidence, it could plausibly be half or double
 - P024a (memo 024) depends — its targets come from the combined task force's files (P012b) and the Activity (P017a); it finishes targets others find
 - P028b (memo 028) pushes +0.02 to +0.03 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 20–30 more listed cadre of district rank or above taken a year by 1967 from the province and region committees' radio traffic to COSVN, read for names and meeting places; the hamlet and village apparatus never touches the radio, and the Activity already fixes the transmitters (P017a)
+- P030c (memo 030) pushes +0.1 to +0.13 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 100–130 more listed cadre of district rank or above neutralised a year by 1967, revised in Part 2 from Part 1's 7–9% to the variable's unit: one resolved record of each suspect across the census, the Special Branch files, the biometrics, the documents and the decrypts shows a district centre that three names are one man and who he meets; most of the gain is in the contested edge of the held belt and the II Corps coast, where files were thin and scattered; the cadre still has to be arrested in a hamlet someone holds (A6), and the senior committees at Memot are beyond the file's reach (POS014-1)
+- P030c (memo 030) depends — the platform finds patterns only in records the police census (P002a), Phung Hoang (P006a), the combined task force (P012b) and the Activity (P017a) have collected
 
 ## INTEL.penetration — Enemy penetration of the GVN and RVNAF
 *Higher means more enemy agents inside the GVN and RVNAF.*
@@ -420,6 +430,9 @@
 - P028b (memo 028) pushes -6% to -4% of history's figure by the end of P2 (low) — 4–6% fewer enemy agents inside the GVN and RVNAF by 1967: the enemy's intelligence services report to Hanoi by enciphered radio, and decrypts of those reports identify the agent by what only he could have known; the strategic agents who report by courier stay hidden
 - P028a (memo 028) depends — every product passed to the Republic's services leaks in proportion to the agents inside them; the sources and methods must not
 - P028b (memo 028) depends — decrypts passed to the Republic's services expose the source to the enemy agents inside them; the product goes as sanitised tip-offs
+- P030c (memo 030) pushes -4% to -3% of history's figure by the end of P3 (low) — 3–4% fewer enemy agents inside the GVN and RVNAF by 1968: the platform's audit trail shows who read a released product before an operation was compromised, and the census and Special Branch records cross-checked against RVNAF personnel lists surface men with two names; it cannot see what the Republic does not record
+- P030a (memo 030) depends — terminals sit inside headquarters the enemy has penetrated; Vietnamese commanders get only what their advisers release, and every release risks a source
+- P030c (memo 030) depends — data drawn from the Republic's own files carries the enemy's planted entries; releasable extracts leak
 
 ## FIX.capability — Fixing an enemy who chooses whether to fight
 *Higher means better ability to hold an enemy in place once found.*
@@ -472,6 +485,10 @@
 - P022b (memo 022) pushes -13% to -10% of history's figure by the end of P2 (low) — fixed and relocatable targets in the North and the panhandle, a target type the air-war study's median for the South does not measure, are struck 10–13% sooner (Part 1's 9–12% re-sized for a squadron held at 24) after they are found by 1967: the F-35A's electronic-support suite fixes SA-2 and gun-laying radars to a few hundred metres and its radar maps the site the same hour, and the coordinates go to the strike force by Link 16 instead of after film processing
 - P028a (memo 028) depends — a located target is worth what can be struck before it moves; the space picture reaches MACV in minutes and the strike still takes the time the record gives it
 - P028b (memo 028) depends — a decrypted order to move is worth what can be put on the move or the destination before it happens
+- P030a (memo 030) pushes -4 to -3 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 3–4 minutes less (revised down in Part 2 from 5–6 against the air-war study's record, which already counts the corps terminals of memorandum 028) from a target located by a national sensor (a space radar track, a decrypt) to fire on it, by 1967: the brigade and wing that will act see the national product directly instead of waiting for MACV J-2 to pass it down by secure voice or teletype; nothing changes for targets the unit finds itself
+- P030b (memo 030) pushes -1.5 to -1 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 1–1.5 minutes less from a located target to fire on it, by 1967: video, imagery and the drones' full-motion feeds reach every headquarters and the CONUS analysts without the satellite's queue; the gain is small because the minutes are spent deciding and flying, not transmitting
+- P030c (memo 030) pushes -3 to -2.5 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 2.5–3 minutes less (revised down in Part 2 from 3–4) from a nationally located target to fire on it, by 1967: a fused detection becomes a nomination with its no-strike checks and its coordinates in one workflow, as in the 2026 Maven system, instead of being retyped from cell to cell
+- P030c (memo 030) depends — a nomination is worth what can be struck before it moves; the platform shortens staff time, not flight time
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -632,6 +649,7 @@
 - P029b (memo 029) pushes -1.5 to -1 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P1 (low) on ARVN.self_sufficiency.replacement — 1–1.5 fewer points of the manoeuvre battalions' authorised strength present for duty in July 1965: each infantry recruit spends twelve more weeks at the centre before he joins, during the 1964–65 expansion when the battalions were short; from 1966 the better-trained men's lower losses begin to repay it
 - P029b (memo 029) pushes +0.4 to +0.6 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P2 (low) on ARVN.self_sufficiency.replacement — 0.4–0.6 more points of the manoeuvre battalions' authorised strength present for duty at the end of 1967: by 1966 the better-trained infantryman is lost less often in his first months and fewer wounded die before the aid station, which repays the 1964–65 pipeline cost of the P1 push (Part 2 F029-9)
 - P029b (memo 029) depends on ARVN.self_sufficiency.logistics — the course's live fire after 1973 is aid ammunition under the 1974 ration
+- P030b (memo 030) depends — a Vietnamese trunk on the dark fibres is a network the RVNAF can own after 1973, if its line equipment is kept
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -717,6 +735,7 @@
 - P023a (memo 023) depends — the RVNAF buys Vietnamese powder only if the Aid Compliance Board's domestic share makes it, as it made it buy from the arsenal (memorandum 008)
 - P025a (memo 025) depends — the uniform's permethrin protects only if it is worn sleeves down and not laundered with harsh soap or boiled; enforcing that is an advisory and NCO matter (P010b)
 - P029b (memo 029) depends — the gate that no man goes to a unit untrained holds only while advisers and the training command enforce it
+- P030a (memo 030) depends — the adviser with a JWICS terminal knows more than his counterpart and can tell him only part of it; this can raise his influence or poison it
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -754,6 +773,9 @@
 - P028b (memo 028) pushes +2.5 to +3.2 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 2,500–3,200 more US military personnel in Vietnam from January 1964: the forward cryptologic center, the direct-support and communications-security teams and the Army jets' detachment; about 500–600 civilians beside them
 - P029a (memo 029) pushes -2 to -1.5 [US military personnel in Vietnam, thousands] by the end of P1 (low) — 1,500–2,000 fewer Americans in Vietnam at the end of July 1965: the infantry and Marine fillers of the first build-up spend four to six more weeks in school than in the record's basic-only state, so the replacements for the first deployments arrive about a month later; the formed units of 1965 came with men already trained and are not delayed
 - P029b (memo 029) pushes +0.25 to +0.45 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — about 250–450 more American advisers at the training centres and branch schools from 1964
+- P030a (memo 030) pushes +1.7 to +2.1 [US military personnel in Vietnam, thousands] by the end of P3 (medium) — 1,700–2,100 more US military in Vietnam at the 1968–69 peak, about 700–900 in 1964: security officers, operators and network technicians at every terminal site
+- P030b (memo 030) pushes -1.2 to -0.9 [US military personnel in Vietnam, thousands] by the end of P3 (low) — 0.9–1.2 thousand fewer US military in Vietnam at the peak, net: the fibre's 1,300–1,600 operators and repairers against the 2,000–2,600 troposcatter and microwave signalmen history's long-haul system needed
+- P030c (memo 030) pushes +0.6 to +0.8 [US military personnel in Vietnam, thousands] by the end of P3 (medium) — 600–800 more US military at the peak, about 250–350 in 1964: platform administrators, data stewards and operator cells; the Palantir engineers are civilians outside the count
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -882,6 +904,7 @@
 *Higher means more engineer effort available.*
 
 - P008a (memo 008) pushes +1 [old band ≈ +2..+4] — Construction steel, prefabricated bridging and fortification material free engineer effort from waiting on shipping
+- P030b (memo 030) depends — cable repair, duct protection and the amplifier huts' power and fences fall partly to engineer units
 
 ## US.political_tolerance — American political tolerance
 *Higher means more time and money Washington will grant.*
@@ -933,6 +956,7 @@
 - P028a (memo 028) depends — Washington's use of an honest count of the enemy and of the bombing's effect decides whether better analysis narrows the credibility gap
 - P028b (memo 028) depends — a leak of what is read ends the reading; an exposure of how is a strategic loss to the Soviet Union, not only to this war
 - P029a (memo 029) depends — the longer course is paid for in time during the build-up, and the saving in lives is what Washington sees
+- P030a (memo 030) depends — video and drone feeds reaching Washington draw the President and the Secretary into tactical decisions; tolerance and interference travel the same cable
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*

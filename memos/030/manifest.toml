@@ -2,7 +2,7 @@
 memo = "030"
 title = "JWICS at every headquarters, a fibre backbone with an undersea cable, and Palantir Gotham"
 received = "2026-12-03"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["028", "012", "006", "017", "002", "008"]
@@ -49,20 +49,20 @@ status = "active"
 [[push]]
 provision = "P030a"
 var = "STRIKE.responsiveness"
-dlow = -6
-dhigh = -5
+dlow = -4
+dhigh = -3
 at = "P2"
 conf = "low"
-note = "5–6 minutes less from a target located by a national sensor (a space radar track, a decrypt) to fire on it, by 1967: the brigade and wing that will act see the national product directly instead of waiting for MACV J-2 to pass it down by secure voice or teletype; nothing changes for targets the unit finds itself"
+note = "3–4 minutes less (revised down in Part 2 from 5–6 against the air-war study's record, which already counts the corps terminals of memorandum 028) from a target located by a national sensor (a space radar track, a decrypt) to fire on it, by 1967: the brigade and wing that will act see the national product directly instead of waiting for MACV J-2 to pass it down by secure voice or teletype; nothing changes for targets the unit finds itself"
 
 [[push]]
 provision = "P030a"
 var = "FIND.main_force"
-dlow = 1
-dhigh = 1.3
+dlow = 0.6
+dhigh = 0.8
 at = "P2"
 conf = "low"
-note = "1–1.3 more points of main-force contacts begun on a located unit by 1967: a brigade S-2 who can read the national order of battle, the imagery and the decrypt summaries on the night they are written plans tomorrow's air assault on them; the gain is dissemination, not new sight, and stops at the canopy (POS003-1)"
+note = "0.6–0.8 more points (revised down in Part 2 from 1–1.3, because memorandum 028 already put terminals at the corps and the fusion centre) of main-force contacts begun on a located unit by 1967: a brigade S-2 who can read the national order of battle, the imagery and the decrypt summaries on the night they are written plans tomorrow's air assault on them; the gain is dissemination, not new sight, and stops at the canopy (POS003-1)"
 
 [[push]]
 provision = "P030a"
@@ -86,39 +86,39 @@ note = "0.9–1.2 thousand fewer US military in Vietnam at the peak, net: the fi
 [[push]]
 provision = "P030b"
 var = "STRIKE.responsiveness"
-dlow = -2
+dlow = -1.5
 dhigh = -1
 at = "P2"
 conf = "low"
-note = "1–2 minutes less from a located target to fire on it, by 1967: video, imagery and the drones' full-motion feeds reach every headquarters and the CONUS analysts without the satellite's queue; the gain is small because the minutes are spent deciding and flying, not transmitting"
+note = "1–1.5 minutes less from a located target to fire on it, by 1967: video, imagery and the drones' full-motion feeds reach every headquarters and the CONUS analysts without the satellite's queue; the gain is small because the minutes are spent deciding and flying, not transmitting"
 
 # ------------------------------------------------------------------ P030c pushes
 [[push]]
 provision = "P030c"
 var = "FIND.vci"
-plow = 7
-phigh = 9
+dlow = 0.1
+dhigh = 0.13
 at = "P2"
 conf = "low"
-note = "7–9% more VCI neutralised from a prior target list by 1967: one resolved record of each suspect across the census, the Special Branch files, the biometrics, the documents and the decrypts lets a district centre see that three names are one man and who he meets; the cadre still has to be arrested in a hamlet someone holds (A6)"
+note = "100–130 more listed cadre of district rank or above neutralised a year by 1967, revised in Part 2 from Part 1's 7–9% to the variable's unit: one resolved record of each suspect across the census, the Special Branch files, the biometrics, the documents and the decrypts shows a district centre that three names are one man and who he meets; most of the gain is in the contested edge of the held belt and the II Corps coast, where files were thin and scattered; the cadre still has to be arrested in a hamlet someone holds (A6), and the senior committees at Memot are beyond the file's reach (POS014-1)"
 
 [[push]]
 provision = "P030c"
 var = "FIND.main_force"
-dlow = 1
-dhigh = 1.5
+dlow = 0.8
+dhigh = 1
 at = "P2"
 conf = "low"
-note = "1–1.5 more points of main-force contacts begun on a located unit by 1967: the radio fixes, the space radar tracks, the agent reports and the captured documents on one map and timeline show a regiment's pattern of movement that no single source shows; it fuses what the record already collects and sees nothing new under the canopy"
+note = "0.8–1 more points (revised down in Part 2 from 1–1.5, overlapping the agencies' own fusion of memorandum 028) of main-force contacts begun on a located unit by 1967: the radio fixes, the space radar tracks, the agent reports and the captured documents on one map and timeline show a regiment's pattern of movement that no single source shows; it fuses what the record already collects and sees nothing new under the canopy"
 
 [[push]]
 provision = "P030c"
 var = "STRIKE.responsiveness"
-dlow = -4
-dhigh = -3
+dlow = -3
+dhigh = -2.5
 at = "P2"
 conf = "low"
-note = "3–4 minutes less from a located target to fire on it, by 1967: a fused detection becomes a nomination with its no-strike checks and its coordinates in one workflow, as in the 2026 Maven system, instead of being retyped from cell to cell"
+note = "2.5–3 minutes less (revised down in Part 2 from 3–4) from a nationally located target to fire on it, by 1967: a fused detection becomes a nomination with its no-strike checks and its coordinates in one workflow, as in the 2026 Maven system, instead of being retyped from cell to cell"
 
 [[push]]
 provision = "P030c"
@@ -188,3 +188,27 @@ note = "data drawn from the Republic's own files carries the enemy's planted ent
 provision = "P030c"
 var = "STRIKE.responsiveness"
 note = "a nomination is worth what can be struck before it moves; the platform shortens staff time, not flight time"
+
+[[push]]
+provision = "P030c"
+var = "POP.civilian_harm"
+dlow = -0.05
+dhigh = -0.03
+at = "P2"
+conf = "low"
+note = "30–50 fewer civilian dead and wounded a year in the South by 1967, net: the no-strike and dwelling checks of the nomination workflow against the confident wrong match that puts an innocent man on a raid list (F030-14); low confidence, the net could plausibly be zero"
+
+[[depend]]
+provision = "P030a"
+var = "US.political_tolerance"
+note = "video and drone feeds reaching Washington draw the President and the Secretary into tactical decisions; tolerance and interference travel the same cable"
+
+[[depend]]
+provision = "P030b"
+var = "ARVN.self_sufficiency"
+note = "a Vietnamese trunk on the dark fibres is a network the RVNAF can own after 1973, if its line equipment is kept"
+
+[[depend]]
+provision = "P030c"
+var = "POP.civilian_harm"
+note = "a confident wrong match puts an innocent man on a list with three sources; the Phung Hoang audit is the safeguard"
