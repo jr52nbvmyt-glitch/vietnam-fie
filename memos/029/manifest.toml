@@ -4,9 +4,9 @@
 memo = "029"
 title = "Advanced individual training to the 2026 standard, with One Station Unit Training for infantry, for every US and RVNAF enlisted entrant from 1957, and the infantry phase for the Regional and Popular Forces"
 received = "2026-12-03"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3"]
 links = ["004", "007", "009", "010", "026", "027"]
 
 [deviation]

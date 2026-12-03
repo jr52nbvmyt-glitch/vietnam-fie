@@ -23,7 +23,7 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
-| VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -3 to -1 against history (low) | — | — | — | | study (CP06) |
+| VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | — | — | | study (CP06, since 029) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -17 to -14 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
@@ -463,6 +463,12 @@ Memorandum 028 (3 December 2026) adds the call of the North's air defence to the
 *Chapter values Memo 028 moved on this study's variables: P2 TRAIL.tonnage_arriving -19% to -14% against history (low) → -22.5% to -16.5% against history (low).*
 <!-- /since -->
 
+#### Memo 029 — Advanced individual training to the 2026 standard, with One Station Unit Training for infantry, for every US and RVNAF enlisted entrant from 1957, and the infantry phase for the Regional and Popular Forces · 2026-12-03
+<!-- since 029 -->
+Memorandum 029 (3 December 2026) touches the air war through the VNAF's mechanics. From 1957 every VNAF enlisted technician did the 2026 course for his trade after his basic course, the aircraft mechanic, the avionics and armament technicians and the engine shop alike⁴⁵. Through the American years the VNAF's sorties were flown on American parts and American contractors, and the trained mechanic shows little. From 1969, as the contractors left and the VNAF took on the UH-1H, the C-130A and the A-37B, the trained men kept about 2–3 points more of its aircraft flying by the end of 1971 than the study holds⁴⁶. Parts and the depot still bind, and the study's sorties and losses are not changed. The 1972 and 1975 air wars are untouched.
+- value · VNAF.capability.maintenance · P4 · Δ-1..2 · low · points of VNAF aircraft operational at the end of 1971 against history's: the study's −3..−1 and about 2–3 more from mechanics trained to the 2026 standard for their trades as the American contractors left, the parts shortage still binding
+<!-- /since -->
+
 ---
 
 ---
@@ -515,3 +521,5 @@ Memorandum 028 (3 December 2026) adds the call of the North's air defence to the
 42. The exercise's own judgment (CP06), not a measured figure.
 43. The exercise's own judgment (memo 026), not a measured figure.
 44. From memorandum 028's record.
+45. From memorandum 029's record.
+46. The exercise's own judgment (memo 029), not a measured figure.
