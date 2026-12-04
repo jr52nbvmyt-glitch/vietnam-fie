@@ -1731,6 +1731,7 @@ def cmd_pack(a):
         _, st_txt = studies_pack_section(touched, 2)
         if st_txt:
             parts.append(st_txt)
+        parts.append(wholewar_pack_section())
     elif a.part == 3:
         es = read(HIST / "endstate.toml")
         rows = []
@@ -1764,6 +1765,7 @@ def cmd_pack(a):
         parts.append("## Recurring persons\n\n" + ("\n".join(latest_by_key(register_lines("persons.md"))) or "None yet."))
         parts.append(f"## Trajectory Log — last {lim['log_entries_in_pack']} entries\n\n" +
                      ("".join(entries[-lim['log_entries_in_pack']:]).strip() or "No entries yet."))
+        parts.append(wholewar_pack_section())
         _, st_txt = studies_pack_section(touched, 3)
         if st_txt:
             parts.append(st_txt)
@@ -1814,6 +1816,7 @@ def pack_review(tok: str):
     parts.append("## End state and its history\n\n```toml\n" + read(HIST / "endstate.toml").strip() + "\n```")
     parts.append("## Settled positions\n\n" + ("\n".join(register_lines("positions.md")) or "None."))
     parts.append("## Standing directives\n\n" + ("\n".join(register_lines("directives.md")) or "None."))
+    parts.append(wholewar_pack_section())
     parts.append("## Gap register (latest status)\n\n" + ("\n".join(latest_by_key(register_lines("gaps.md"))) or "None."))
     parts.append("## Provision index\n\n" + ("\n".join(provision_index_lines()) or "None."))
     if kind == "CP" and study_slugs():
@@ -2159,6 +2162,10 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
             if section(text, 2, h) is None:
                 errors.append(f"part2: heading '## {h} …' is missing")
         pa = section(text, 2, "§2 Part A") or ""
+        if tok.isdigit() and int(tok) >= WHOLEWAR_FROM_MEMO:
+            if "Against the stack" not in [h for h, _ in sections(pa, 3)]:
+                errors.append("part2: '### Against the stack' is missing from §2 Part A — sum this provision's pushes with every earlier "
+                              "provision's on the same variables and say where the stack now lands (A9a)")
         ec = re.findall(r"^#### (EC(\d{3})-(\d+)) · (.+)$", pa, re.M)
         for full, memo_no, _, _ in ec:
             if memo_no != tok:
@@ -2347,6 +2354,18 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
         for h in ["§4.H Historical comparison", "§4.N Net assessment", "§5 Delta ledger", "§6 Changed / not changed"]:
             if section(text, 2, h) is None:
                 errors.append(f"part3: '## {h}' is missing")
+        sweep = "n/a"
+        if tok.isdigit() and int(tok) >= WHOLEWAR_FROM_MEMO:
+            ww = section(text, 2, "§4.W")
+            if ww is None:
+                errors.append("part3: '## §4.W The whole war' is missing (A9a, procedures/PART3.md)")
+                ww = ""
+            heads = [h for h, _ in sections(ww, 3)]
+            for h in ["The stack", "Interactions", "The ledger", "The trajectory"]:
+                if h not in heads:
+                    errors.append(f"part3 §4.W: '### {h}' is missing")
+            check_wholewar_block(ww, "part3 §4.W", errors)
+            sweep = check_sweep(ww, "part3 §4.W", errors, warnings)
         s6 = section(text, 2, "§6") or ""
         ch = sum(1 for l in (section(s6, 3, "What has changed") or "").splitlines() if re.match(r"\s*[-*] ", l))
         nch = sum(1 for l in (section(s6, 3, "What has not changed") or "").splitlines() if re.match(r"\s*[-*] ", l))
@@ -2392,7 +2411,7 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
                  f"clock stated: {clocks} phase(s) · enemy initiative: {init} · free play: {free} · ripple flags: {len(ripple)}"
                  f"{' (' + ', '.join(ripple) + ')' if ripple else ''} · end state: {'CHANGED' if es_changed else 'unchanged'} "
                  f"(rung {es.get('rung')}; rung test supports {sup}) · studies updated: {', '.join(s_ for s_, _ in STUDY_BLOCK.findall(text)) or 'none'} · "
-                 f"structural deviation: {dev}")
+                 f"whole-war sweep: {sweep} categories changed · structural deviation: {dev}")
     else:
         die("--part must be 1, 2 or 3")
     return errors, warnings, audit, info
@@ -2400,6 +2419,57 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
 
 def rung_conditions() -> list[dict]:
     return load_toml(ROOT / "rules" / "RUNGS.toml").get("condition", [])
+
+
+# ----------------------------------------------------------------------------- the whole war (RULES A9a, R10)
+
+WHOLEWAR_FROM_MEMO = 31        # memoranda from 031 on carry §4.W and '### Against the stack'
+WHOLEWAR_FROM_CP = 7           # checkpoints from CP07 on carry the whole-war account in Part 2
+WHOLEWAR_FROM_MT = 4           # meta-checkpoints from MT04 on test it in Part 1
+SWEEP_LINE = re.compile(r"[-*]\s*\**(W\d{2})\**\s*·\s*(CHANGED|NIL)\s*·\s*(\S.*)$")
+
+
+def wholewar_categories() -> list[dict]:
+    p = ROOT / "rules" / "WHOLEWAR.toml"
+    return load_toml(p).get("category", []) if p.exists() else []
+
+
+def check_sweep(text: str, label: str, errors: list, warnings: list) -> str:
+    """Read the <!-- sweep --> block: one line per category in rules/WHOLEWAR.toml,
+    '- W03 · CHANGED|NIL · <what, or why not>'. Return 'changed/total'."""
+    cats = wholewar_categories()
+    blocks = block_bodies(text, "sweep")
+    if not blocks:
+        errors.append(f"{label}: the <!-- sweep --> … <!-- /sweep --> block is missing — one line per effect category in rules/WHOLEWAR.toml (A9a)")
+        return "0/" + str(len(cats))
+    seen, changed = {}, 0
+    for l in [x.strip() for x in blocks[0].splitlines() if x.strip()]:
+        mm = SWEEP_LINE.match(l)
+        if not mm:
+            errors.append(f"{label}: sweep line does not read '- W03 · CHANGED|NIL · <what, or why not>': “{l[:80]}”")
+            continue
+        seen[mm.group(1)] = mm.group(2)
+        changed += mm.group(2) == "CHANGED"
+        if words(mm.group(3)) < 8:
+            warnings.append(f"{label}: sweep line {mm.group(1)} is {words(mm.group(3))} words — a CHANGED line gives the figure and years, a NIL line its reason")
+    for c_ in cats:
+        if c_["id"] not in seen:
+            errors.append(f"{label}: the sweep has no line for {c_['id']} · {c_['name']} — say what the stack now does to it, or why nothing (A9a)")
+    return f"{changed}/{len(cats)}"
+
+
+def check_wholewar_block(text: str, label: str, errors: list):
+    b = block_bodies(text, "wholewar")
+    if len(b) != 1 or not b[0]:
+        errors.append(f"{label}: exactly one non-empty <!-- wholewar --> … <!-- /wholewar --> block is required — the whole-war ledger restated in full, with this work's increments (A9a)")
+
+
+def wholewar_pack_section() -> str:
+    cur = read(HIST / "WHOLE-WAR.md").strip()
+    cats = "\n".join(f"- **{c_['id']} · {c_['name']}** — {c_['includes']}" for c_ in wholewar_categories())
+    return ("## The whole war: the ledger as it stands (history/WHOLE-WAR.md)\n\n"
+            + (demote(cur.split("\n", 1)[1] if cur.startswith("# ") else cur, 1) if cur else "Not yet written.")
+            + "\n\n## The whole war: effect categories to sweep (rules/WHOLEWAR.toml)\n\n" + (cats or "None."))
 
 
 def rung_test(text: str, label: str, errors: list) -> str:
@@ -2501,6 +2571,13 @@ def append_registers(text: str, tok: str, title: str):
             cur = cur.rstrip("\n") + "\n\n" + entry
         write(p, cur)
         print("Wrote the Trajectory Log entry")
+    ww = block_bodies(text, "wholewar")
+    if ww and ww[0]:
+        label_ = f"memorandum {tok}" if re.fullmatch(r"\d{3}", tok) else tok
+        write(HIST / "WHOLE-WAR.md", f"# The whole war — the ledger as it stands after {label_}\n\n"
+              f"*Written by fie.py from the <!-- wholewar --> block of {label_}; replaced by the next. Never edit by hand (RULES A9a).*\n\n"
+              + ww[0].strip() + "\n")
+        print("Wrote history/WHOLE-WAR.md")
     menus = [l for b in block_bodies(text, "menu") for l in b.splitlines() if l.strip()]
     if menus:
         p = HIST / "menus.md"
@@ -2686,6 +2763,19 @@ def cmd_review(a):
             for k_, p_, _v in value_lines(txt_):
                 if (k_, p_) not in kept:
                     warnings.append(f"study {sp_.stem} (staged): the since-entry value for {k_} in {p_} is not in the folded [values] — carry it or say in '## Judgments' why it was dropped")
+    num = int(tok[2:]) if re.fullmatch(r"(?:CP|MT|R0|R\d)\d+", tok) and tok[2:].isdigit() else 0
+    if kind == "CP" and num >= WHOLEWAR_FROM_CP and texts.get("part2.md", "").strip():
+        p2_ = texts["part2.md"]
+        check_wholewar_block(p2_, f"{tok}/part2.md", errors)
+        check_sweep(p2_, f"{tok}/part2.md", errors, warnings)
+    if kind == "MT" and num >= WHOLEWAR_FROM_MT and texts.get("part1.md", "").strip():
+        if "<!-- sweep -->" not in texts["part1.md"]:
+            warnings.append(f"{tok}/part1.md: no <!-- sweep --> block — META Part 1 item 8 tests the whole-war ledger against every category in rules/WHOLEWAR.toml")
+    for n, t in texts.items():
+        if "<!-- sweep -->" in t:
+            check_sweep(t, f"{tok}/{n}", errors, warnings)
+        if "<!-- wholewar -->" in t:
+            check_wholewar_block(t, f"{tok}/{n}", errors)
     es = load_toml(HIST / "endstate.toml")
     if es.get("last_changed") == tok and not any(h.get("by") == tok for h in es.get("history", [])):
         errors.append(f"endstate.toml: last_changed is {tok} but no [[history]] entry for it")
@@ -2755,7 +2845,7 @@ def build_card(tok: str, m: dict, short: bool = False) -> str:
         pushes = [f"{x['var']} {fmt_push(x)}" for x in m.get("push", []) if x.get("provision") == pid]
         deps = [x["var"] for x in m.get("depend", []) if x.get("provision") == pid]
         out.append(f"**Pushes:** {', '.join(pushes) or '-'} · **Depends on:** {', '.join(deps) or '-'}")
-    for k, lab in [("findings", "Findings"), ("concepts", "Employment concepts"), ("interactions", "Interactions")]:
+    for k, lab in [("findings", "Findings"), ("concepts", "Employment concepts"), ("interactions", "Interactions"), ("stack", "Against the stack")]:
         b = [x for kk, _, x in cb2 if kk == k and x]
         if b:
             out.append(f"## {lab}\n{b[0]}")

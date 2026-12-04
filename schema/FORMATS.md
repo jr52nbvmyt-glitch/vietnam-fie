@@ -15,6 +15,8 @@ Everything `scripts/fie.py` reads is defined here. The script checks these forma
 | `history/chapters/Pk.md` | The war: one chapter per phase, the only copy of events | `fie.py finish` (promotion) and BASELINE |
 | `history/phases.toml` | Phase list and dates | Checkpoints (G2) |
 | `history/endstate.toml` | The end state of the war | You, when a part changes it |
+| `history/WHOLE-WAR.md` | The whole-war ledger as it stands: the latest `<!-- wholewar -->` block, replaced by the next (A9a) | `fie.py` only |
+| `rules/WHOLEWAR.toml` | The effect categories every whole-war sweep covers (A9a) | The user's rulings, by revision |
 | `history/TRAJECTORY-LOG.md`, `positions.md`, `persons.md`, `directives.md`, `gaps.md` | Registers | `fie.py` only, from blocks in your text |
 | `reviews/CPnn`, `reviews/MTnn`, `reviews/TNA` | Checkpoints, meta-checkpoints, the Theater Needs Assessment | You |
 | `studies/<slug>.md` | A study: one area of the war, phase by phase, with its tags and its own values (§8) | A study run (`reviews/STnn/`); entries appended by `fie.py` from Part 3 and revision blocks; folded by checkpoints |
@@ -82,6 +84,9 @@ HTML comments are invisible in the reading copies.
 | `<!-- ripple-addressed -->` | Inside a null | The null addresses the moved end vector of the phase before it |
 | `<!-- initiative -->` | Part 3 | Marks the enemy's unprovoked decision (G3) |
 | `<!-- log -->` … `<!-- /log -->` | Part 3 | This memo's Trajectory Log entry |
+| `<!-- card:stack -->` … | Part 2 §2 Part A, `### Against the stack` | The stack's sums on this provision's variables and the decisive events to test, one line each; carried on the card (A9a) |
+| `<!-- wholewar -->` … `<!-- /wholewar -->` | Part 3 §4.W; checkpoint Part 2; a revision | The whole-war ledger restated in full; the latest becomes `history/WHOLE-WAR.md` |
+| `<!-- sweep -->` … `<!-- /sweep -->` | Part 3 §4.W; checkpoint Part 2; META Part 1 | One line per category in `rules/WHOLEWAR.toml`: `- W03 · CHANGED|NIL · <what, or why not>` |
 | `<!-- positions -->` … `<!-- /positions -->` | Any part or review | Lines appended to `history/positions.md` |
 | `<!-- persons -->` … `<!-- /persons -->` | Part 3 or review | Lines appended to `history/persons.md` |
 | `<!-- directives -->` … `<!-- /directives -->` | Reviews | Lines appended to `history/directives.md` |
@@ -98,11 +103,11 @@ Register lines are bullets in the register's own format (see the head of each re
 
 **Part 1** — per provision: `## §1.<n> <Designation> — P005a`, then `### D1 · …` through `### D16 · …` (field names in `procedures/PART1.md`).
 
-**Part 2** — `## §2 Part A — Integration` · `### Against the studies` when the pack loads a study (one `<!-- against <slug>: … -->` per study) · `### Employment concepts` with `#### EC005-1 · <name>` (add `(abandoned)` to the name of an abandoned concept) · `## §2 Part B — Channels` with one `### <channel>` per channel, named exactly: Displacement · Bottleneck migration · Own-force opportunity cost · Counterfactual erasure · Perverse effect · Anticipation · Enemy detection and learning · Enemy adaptation cost · Cross-boundary feedback · Open channel · `## §2 Part C — Counter-directional finding and strongest positive effect` · `## §2 Findings register` · `## §3 Changes to existing forces`.
+**Part 2** — `## §2 Part A — Integration` · `### Against the stack` (from memorandum 031, with its `card:stack` block) · `### Against the studies` when the pack loads a study (one `<!-- against <slug>: … -->` per study) · `### Employment concepts` with `#### EC005-1 · <name>` (add `(abandoned)` to the name of an abandoned concept) · `## §2 Part B — Channels` with one `### <channel>` per channel, named exactly: Displacement · Bottleneck migration · Own-force opportunity cost · Counterfactual erasure · Perverse effect · Anticipation · Enemy detection and learning · Enemy adaptation cost · Cross-boundary feedback · Open channel · `## §2 Part C — Counter-directional finding and strongest positive effect` · `## §2 Findings register` · `## §3 Changes to existing forces`.
 
 A finding is a paragraph that opens with its bold ID: `**F005-7** (SECURE) …`. The counter-directional finding opens `**F005-12 · Counter-directional** …`; the strongest positive `**F005-13 · Strongest positive** …`.
 
-**Part 3** — `## §4.0 The course of the war` · one `## §4.Pk <phase title>` per phase in `history/phases.toml` · `## §4.H Historical comparison` · `## §4.N Net assessment and end state` · `## §5 Delta ledger` · `## §6 Changed / not changed` with `### What has changed` and `### What has not changed` as bullet lists.
+**Part 3** — `## §4.0 The course of the war` · one `## §4.Pk <phase title>` per phase in `history/phases.toml` · `## §4.H Historical comparison` · `## §4.W The whole war` (from memorandum 031) with `### The stack` · `### Interactions` · `### The ledger` (holding the `wholewar` and `sweep` blocks) · `### The trajectory` · `## §4.N Net assessment and end state` · `## §5 Delta ledger` · `## §6 Changed / not changed` with `### What has changed` and `### What has not changed` as bullet lists.
 
 A revised phase section holds `<!-- chapter Pk -->` and then `### Mechanism` · `### Enemy response and initiative` · `### Causal chains` · `### Downstream` · and, from the phase named by `clock_from_phase` on, `### Clock`. An unrevised phase section holds `<!-- null Pk -->` and the null.
 

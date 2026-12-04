@@ -1,0 +1,95 @@
+# Vietnam Force-Injection Exercise — the whole war (RULES A9a, revision R10)
+#
+# The effect categories every memorandum's §4.W and every checkpoint's Part 2 sweep, one line each,
+# in a <!-- sweep --> … <!-- /sweep --> block:
+#   - W03 · CHANGED · <what this provision, with the stack, does to it: figure, years, and the stack's new total>
+#   - W07 · NIL · <why neither this provision nor its interaction with the stack reaches it>
+# A NIL is a defended claim, as a stated null is: name the reason. The script refuses a missing key
+# and a line without its reason.
+#
+# The list exists because the record has twice summed the war and left lines out (MT03 Part 2's
+# ledger; erratum E09 and revision R09 added nine). Each category's "includes" names what was
+# missed before, so that it is looked for every time.
+#
+# A category is the war's, not a provision's: the question each time is what the whole stack,
+# with this memorandum's provision added, now does to it, across every year it reaches.
+
+[[category]]
+id = "W01"
+name = "Enemy permanent losses"
+includes = "the North's and the Front's men killed, dead of wounds and disease, lost on the Trail and among its porters, and crippled, by year; netted against what any provision spared him (the artemisinin leak of F023-25)"
+
+[[category]]
+id = "W02"
+name = "Enemy taken alive, rallied or deserted"
+includes = "prisoners kept and those returned in the exchanges of 1973, ralliers under Chieu Hoi and the capture-first rules, deserters; counted beside the killed, not left out because they lived (E09 line 5)"
+
+[[category]]
+id = "W03"
+name = "Enemy leadership and cadre quality"
+includes = "senior cadre and commanders taken or killed and what their loss did beyond head count: the committees' collections, governing by courier, the cadres the North sent to replace them, command methods such as Nguyen Chi Thanh's radio (E09 line 1, POSR09-1)"
+
+[[category]]
+id = "W04"
+name = "Enemy manpower draw and regeneration"
+includes = "the Front's southern recruits not raised, the North's annual class and its replacements, labour drawn into repair, carrying and air defence (the opening strike's 1965–66 labour, E09 line 2), divisions held at home"
+
+[[category]]
+id = "W05"
+name = "Enemy logistics, sanctuary and interdiction"
+includes = "tonnage arriving and lost in transit, stocks by year and the year they would have been spent, men and tons held in Laos and on the Cambodian route and the sea (E09 line 3), the sanctuaries' capacity and the Trail's spare capacity, the North's war economy and imports"
+
+[[category]]
+id = "W06"
+name = "Enemy decisions, learning and timing"
+includes = "what the Politburo, COSVN, the B-2 Front and the field commands decided and when, what they learned from the provisions and how fast, offensives brought forward, delayed or reshaped, and what each adaptation cost him"
+
+[[category]]
+id = "W07"
+name = "Outside powers"
+includes = "Soviet and Chinese aid, advisers, air defence and food (Beijing's rice of 1966), the Sino-Soviet split inside the Politburo, Cambodia, Laos and Thailand as states with their own decisions"
+
+[[category]]
+id = "W08"
+name = "American lives, wounded and prisoners"
+includes = "American dead, hospitalized wounded and amputees, aircrew and others taken prisoner, man-days lost to disease and injury; by year, and the same man counted once across provisions (E09 line 7)"
+
+[[category]]
+id = "W09"
+name = "South Vietnamese military lives and strength"
+includes = "ARVN, RF/PF and police dead, wounded and amputees (E09 line 8), strength present for duty in battalion-equivalents (DIRMT03-8), desertion and the third choice of going home to an occupied province, the units raised and lost"
+
+[[category]]
+id = "W10"
+name = "Other allies"
+includes = "the Korean, Australian, New Zealand, Thai and Philippine forces: their dead and wounded, their conduct and their areas, the provisions that reached them and those that did not (E09 line 6, POSR09-5)"
+
+[[category]]
+id = "W11"
+name = "Civilians, on every side of every border"
+includes = "civilians killed and wounded in the South, the North, Cambodia and Laos (E09 line 6, REVR09-2), refugees and displacement, and who killed them; the provisions' credit and their cost stated side by side and not netted away"
+
+[[category]]
+id = "W12"
+name = "The countryside and its economy"
+includes = "who holds the hamlets after dark, the VCI's administration, taxes and rice on both sides, land, prices and the piaster, the labour market round the bases"
+
+[[category]]
+id = "W13"
+name = "The Republic as a state"
+includes = "Saigon's government, the generals and corps commanders, corruption and promotions, legitimacy, the sects and the Highland peoples, the Republic's own industry, arsenals and refineries, and what it could make or keep after March 1973 under the ration (DIRMT03-3)"
+
+[[category]]
+id = "W14"
+name = "The American clock"
+includes = "political tolerance, the press and the credibility gap, Congress, the appropriation cycle and the aid votes of 1973–76, troop withdrawals, the negotiating position and the terms of Paris"
+
+[[category]]
+id = "W15"
+name = "Early effects carried forward"
+includes = "effects whose first date is early (the opening strike of March 1965, the first campaigns, the standing conditions from 1957, the industry of 1964) followed year by year to the end of the war: what each later phase inherits from them, and where they compound or fade"
+
+[[category]]
+id = "W16"
+name = "Leaks, gifts to the enemy, and double counting"
+includes = "what the enemy captured, copied, learned or was handed from the provisions (the artemisinin and the treated cloth of E09 line 9), what a provision's success pushed elsewhere, and anything two provisions both claimed, the same lives above all (MT03 Part 2: about a third of the life-saving claims were the same men counted twice)"

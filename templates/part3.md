@@ -7,6 +7,22 @@ PHASE_SECTIONS
 
 ## §4.H Historical comparison
 
+## §4.W The whole war
+
+### The stack
+
+### Interactions
+
+### The ledger
+
+<!-- wholewar -->
+<!-- /wholewar -->
+
+<!-- sweep -->
+<!-- /sweep -->
+
+### The trajectory
+
 ## §4.N Net assessment and end state
 
 <!-- rungtest -->
