@@ -4,7 +4,7 @@
 memo = "031"
 title = "Every EB-66 removed from the war, and sixteen EA-37B Compass Call electronic attack aircraft given to the USAF in their place"
 received = "2026-12-04"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["005", "013", "022", "028", "030"]
@@ -41,30 +41,30 @@ status = "active"
 [[push]]
 provision = "P031a"
 var = "AIR.losses"
-dlow = 22
-dhigh = 30
+dlow = 18
+dhigh = 24
 at = "P2"
 conf = "low"
-note = "22–30 more US aircraft lost over the North and Laos in August 1965–December 1967 with the removal alone: no standoff jammer blinds the P-12 acquisition radars and the GCI radars that put the SA-2s and MiGs on the packages, and no EB-66C maps the Fan Songs for the Wild Weasels; the strike aircraft's own ALQ-71 and QRC-160 pods, the Navy's EKA-3Bs and EA-6As and the record's signals warning (F028-3) carry most of the load; net of about 3–4 EB-66s that history lost in combat in those years and that now cannot be lost; low confidence, it could be half or half again"
+note = "18–24 (revised in Part 2 from Part 1's 22–30 against the stack: this war's air defence was struck on its first night, its MiGs flew from China and its SA-2 battalions radiated less under the F-35A hunt, so the threats history's jammers screened were already about a fifth thinner, studies/air-war P2) more US aircraft lost over the North and Laos in August 1965–December 1967 with the removal alone: no standoff jammer blinds the P-12 acquisition radars and the GCI radars that put the SA-2s and MiGs on the packages, and no EB-66C maps the Fan Songs for the Wild Weasels; the strike aircraft's own ALQ-71 and QRC-160 pods, the Navy's EKA-3Bs and EA-6As and the record's signals warning (F028-3) carry most of the load; net of about 3–4 EB-66s that history lost in combat in those years and that now cannot be lost; low confidence, it could be half or half again"
 
 [[push]]
 provision = "P031a"
 var = "AIR.losses"
-dlow = 8
-dhigh = 11
+dlow = 7
+dhigh = 10
 at = "P5"
 conf = "low"
-note = "8–11 more US aircraft lost over the North and Laos in 1972 with the removal alone: Linebacker and Linebacker II fly without the EB-66B, C and E orbits that history's crews credited with paralysing Hanoi's defences (S5); the B-52Js' own suites, the EA-6Bs and the chaff corridors remain; net of the EB-66C shot down near Cam Lo in April 1972 (M019), which now is not; low confidence"
+note = "7–10 (revised in Part 2 from 8–11: the B-52Js of Linebacker II released from about twelve miles out and lost six rather than fifteen, EV000-82, so the orbits' share of the bombers' protection was smaller) more US aircraft lost over the North and Laos in 1972 with the removal alone: Linebacker and Linebacker II fly without the EB-66B, C and E orbits that history's crews credited with paralysing Hanoi's defences (S5); the B-52Js' own suites, the EA-6Bs and the chaff corridors remain; net of the EB-66C shot down near Cam Lo in April 1972 (M019), which now is not; low confidence"
 
 # ------------------------------------------------------------------ P031b pushes (16 EA-37B, other things equal)
 [[push]]
 provision = "P031b"
 var = "AIR.losses"
-dlow = -38
-dhigh = -29
+dlow = -33
+dhigh = -26
 at = "P2"
 conf = "low"
-note = "29–38 fewer US aircraft lost over the North and Laos in August 1965–December 1967 on the EA-37B's account: from 40,000–45,000 feet over Laos and the Gulf it jams the controllers' VHF voice to the MiG-17Fs and MiG-21s, the P-12 Spoon Rest and P-35 acquisition radars and the radio-relay links of the air-defence net, so fewer MiGs reach a firing position and fewer Fan Songs are cued onto a package; the Fan Song in its own engagement and the guns aimed by eye are not reliably touched; it overlaps the signals warning of F028-3 and the two do not add fully; low confidence, could be half or half again"
+note = "26–33 (revised in Part 2 from Part 1's 29–38: the record's signals call of F028-3 already warns of the same vectors, and a stack that cut the North's losses by about a fifth leaves a fifth fewer to save; the MiGs' dependence on ground control from Chinese fields compounds and offsets part) fewer US aircraft lost over the North and Laos in August 1965–December 1967 on the EA-37B's account: from 40,000–45,000 feet over Laos and the Gulf it jams the controllers' VHF voice to the MiG-17Fs and MiG-21s, the P-12 Spoon Rest and P-35 acquisition radars and the radio-relay links of the air-defence net, so fewer MiGs reach a firing position and fewer Fan Songs are cued onto a package; the Fan Song in its own engagement and the guns aimed by eye are not reliably touched; it overlaps the signals warning of F028-3 and the two do not add fully; low confidence, could be half or half again"
 
 [[push]]
 provision = "P031b"
@@ -87,11 +87,29 @@ note = "1.0–1.3 points more of located main-force units engaged before they br
 [[push]]
 provision = "P031b"
 var = "ENEMY.engagement_control"
-dlow = -0.8
-dhigh = -0.6
+dlow = -0.6
+dhigh = -0.4
 at = "P2"
 conf = "low"
-note = "0.6–0.8 points fewer of platoon-and-larger engagements initiated by the enemy by 1967: a regimental attack timed by radio against a firebase or a column now starts late or ragged when its net is jammed at H-hour, and a few are called off; most attacks are set by courier days ahead and start on the clock regardless"
+note = "0.4–0.6 (revised in Part 2 from 0.6–0.8: the attacks ordered by radio are the same attacks memorandum 028 reads and pre-empts, 1.5–2 points, so the jammer works on the remainder whose orders were not read in time) points fewer of platoon-and-larger engagements initiated by the enemy by 1967: a regimental attack timed by radio against a firebase or a column now starts late or ragged when its net is jammed at H-hour, and a few are called off; most attacks are set by courier days ahead and start on the clock regardless"
+
+[[push]]
+provision = "P031a"
+var = "US.casualties"
+dlow = -8
+dhigh = -6
+at = "P5"
+conf = "low"
+note = "6–8 fewer Americans killed by hostile action in 1972 with the removal alone: the EB-66C shot down near Cam Lo on 2 April 1972 does not exist, so its five dead and the dead of the rescue that memorandum 019 rewrote without OV-10s, about 5–8 more, do not die (F019-14), less about 4–5 more aircrew killed in the 7–10 more aircraft lost over the North in 1972; low confidence"
+
+[[push]]
+provision = "P031b"
+var = "US.casualties"
+dlow = -6
+dhigh = -4
+at = "P5"
+conf = "low"
+note = "4–6 fewer Americans killed by hostile action in 1972 on the EA-37B's account: about half the crews of the 9–12 aircraft not lost over the North and Laos would have been killed or missing [E: the air war's ratio of aircrew killed or missing to aircraft lost]; 1965–67's share in 1967, about 2–4, is inside the record's rates and is not pushed"
 
 # ------------------------------------------------------------------ depends
 [[depend]]
