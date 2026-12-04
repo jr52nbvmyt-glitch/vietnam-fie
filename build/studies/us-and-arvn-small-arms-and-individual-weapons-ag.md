@@ -20,7 +20,7 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
 | ARVN.effectiveness | -21% to -15% against history (low) | -30% to -22% against history (low) | -28% to -22% against history (low) | -23% to -17% against history (low) | -19% to -13% against history (low) | -28% to -22% against history (low) | -30% to -25% against history (low) | -20% to -15% against history (low) | chapters |
-| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +6 to +8 against history (low) | +6.5 to +8 against history (low) | +3.5 to +4.5 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +6 to +8 against history (low) | +6.5 to +8 against history (low) | +3.5 to +4.5 against history (low) | unjudged | unjudged | +3 to +4 against history (low) | unjudged | chapters |
 | ARVN.effectiveness.combined_arms | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.anti_armor | unjudged | unjudged | unjudged | unjudged | +3 to +4 against history (low) | +2 to +3 against history (low) | +2.5 to +3.5 against history (low) | +1.5 to +2.5 against history (low) | chapters |
 | ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
