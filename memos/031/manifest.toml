@@ -1,0 +1,120 @@
+# Manifest for memorandum 031. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "031"
+title = "Every EB-66 removed from the war, and sixteen EA-37B Compass Call electronic attack aircraft given to the USAF in their place"
+received = "2026-12-04"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["005", "013", "022", "028", "030"]
+
+[deviation]
+part1 = "P031a is a removal, not an injection. By the user's grant of 4 December 2026 every EB-66 is deleted from history, which takes the USAF's RB-66C and EB-66C electronic reconnaissance aircraft, its B-66B Brown Cradle and EB-66B jammers and its EB-66E communications and radar jammers out of the war from 1 January 1964. The procedures cover adding forces, not removing historical ones, so P031a's sixteen fields are read as what the war loses: D1 what is removed, from whom and in what numbers; D2 the spaces released; D3 the jamming and receiving payload that leaves with it; D4 the electronic ears that leave; D9 what the RVNAF loses; D13 the margin by which the replacement covers it; D14 what the removal does not take away; D15 what the removal gives back to the enemy; D16 the honest verdict on the loss."
+part2 = "none"
+part3 = "none"
+
+# ------------------------------------------------------------------ provisions
+[[provision]]
+id = "P031a"
+designation = "Removal from the war of every Douglas EB-66 Destroyer in every electronic-warfare variant — the RB-66C (EB-66C from 1966) electronic reconnaissance aircraft, the B-66B Brown Cradle (EB-66B) jammers and the EB-66E radar and communications jammers — deleted from history from 1 January 1964 [U]"
+category = "air"
+quantity = "every EB-66 [U]: 22 by the end of 1965 (nine RB-66C forming the 41st TRS and 13 B-66B Brown Cradle) [S6], about 25–35 in Thailand at the 1967–68 peak in the 41st and 42nd Tactical Electronic Warfare Squadrons [E: two squadrons, with the 51 jammers taken from storage during the war feeding conversions and attrition, S6], eight EB-66E sent to Korat on 5 April 1972 [S6]; 17 lost in the war, 1 to MiGs, 5 to SA-2s and 11 in accidents [S4] (the air-war study holds 14 E/RB-66 lost, studies/air-war)"
+ceiling_spaces = "about −900 to −1,100 at the 1967–68 peak, almost all in Thailand and outside the Republic [E: two squadrons of 12–18 aircraft, crews of three in the B and six to seven in the C and E (S5), about 1.3 crews an aircraft, maintainers of an out-of-production type and squadron support; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "RB-66C and B-66B in USAF service from the late 1950s; first RB-66s in South Vietnam 9 April 1965 [S5]; 41st TRS at Takhli from 20 October 1965 [S7]; last EB-66C retired 15 March 1974 [S6]; all removed from 1 January 1964 [U]"
+systems = ["STRIKE", "INTERDICT", "FIND"]
+status = "active"
+
+[[provision]]
+id = "P031b"
+designation = "L3Harris / BAE Systems EA-37B Compass Call, USAF, 2026 configuration: Gulfstream G550 conformal airborne early warning airframe with two Rolls-Royce BR710C4-11 turbofans, rehosted Compass Call prime mission equipment in Baseline 3 (software-defined radios, open architecture, the ARCS radar countermeasure set), expanded satellite connectivity and upgraded data-link terminals; wide-area airborne electronic attack against communications, information processing, navigation, early-warning and acquisition radars and radio-controlled threats; unarmed"
+category = "air"
+quantity = "16 aircraft [U]; held at strength, losses replaced under the standing condition provisions_sustained (CONFIG), a replacement built and converted to order and on the ramp about 10–12 months after the loss [E: the G550 green airframe from Savannah, the L3Harris modification at Waco and the BAE mission system, against E08's 3–4 months for an MH-47G; low confidence, it could be half again]"
+ceiling_spaces = "~560–680 [E: two squadrons of eight, about 1.75–2 crews an aircraft at nine to a crew (S1), about 10–13 maintainers an aircraft with the mission-system technicians, an L3Harris and BAE field team, and an operations, mission-planning and cryptologic support cell; D2], of whom about 120–160 in the Republic (a forward detachment at Tan Son Nhut and Da Nang) and the rest in Thailand from 1965; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "first flight 25 August 2021, first delivery 12 September 2023, first operational aircraft to Air Combat Command 23 August 2024, IOT&E completed July 2025, IOC planned for 2026 [S3] [S2]"
+systems = ["STRIKE", "INTERDICT", "FIX", "FIND"]
+status = "active"
+
+# ------------------------------------------------------------------ P031a pushes (the removal alone, other things equal)
+[[push]]
+provision = "P031a"
+var = "AIR.losses"
+dlow = 22
+dhigh = 30
+at = "P2"
+conf = "low"
+note = "22–30 more US aircraft lost over the North and Laos in August 1965–December 1967 with the removal alone: no standoff jammer blinds the P-12 acquisition radars and the GCI radars that put the SA-2s and MiGs on the packages, and no EB-66C maps the Fan Songs for the Wild Weasels; the strike aircraft's own ALQ-71 and QRC-160 pods, the Navy's EKA-3Bs and EA-6As and the record's signals warning (F028-3) carry most of the load; net of about 3–4 EB-66s that history lost in combat in those years and that now cannot be lost; low confidence, it could be half or half again"
+
+[[push]]
+provision = "P031a"
+var = "AIR.losses"
+dlow = 8
+dhigh = 11
+at = "P5"
+conf = "low"
+note = "8–11 more US aircraft lost over the North and Laos in 1972 with the removal alone: Linebacker and Linebacker II fly without the EB-66B, C and E orbits that history's crews credited with paralysing Hanoi's defences (S5); the B-52Js' own suites, the EA-6Bs and the chaff corridors remain; net of the EB-66C shot down near Cam Lo in April 1972 (M019), which now is not; low confidence"
+
+# ------------------------------------------------------------------ P031b pushes (16 EA-37B, other things equal)
+[[push]]
+provision = "P031b"
+var = "AIR.losses"
+dlow = -38
+dhigh = -29
+at = "P2"
+conf = "low"
+note = "29–38 fewer US aircraft lost over the North and Laos in August 1965–December 1967 on the EA-37B's account: from 40,000–45,000 feet over Laos and the Gulf it jams the controllers' VHF voice to the MiG-17Fs and MiG-21s, the P-12 Spoon Rest and P-35 acquisition radars and the radio-relay links of the air-defence net, so fewer MiGs reach a firing position and fewer Fan Songs are cued onto a package; the Fan Song in its own engagement and the guns aimed by eye are not reliably touched; it overlaps the signals warning of F028-3 and the two do not add fully; low confidence, could be half or half again"
+
+[[push]]
+provision = "P031b"
+var = "AIR.losses"
+dlow = -12
+dhigh = -9
+at = "P5"
+conf = "low"
+note = "9–12 fewer US aircraft lost over the North and Laos in 1972 on the EA-37B's account: the controllers' voice nets and the acquisition radars jammed for Linebacker and Linebacker II, with the MiG-21's ground control, which it depended on, cut first; low confidence"
+
+[[push]]
+provision = "P031b"
+var = "FIX.capability"
+dlow = 1.0
+dhigh = 1.3
+at = "P2"
+conf = "low"
+note = "1.0–1.3 points more of located main-force units engaged before they break contact by 1967: during a fight the regiment's and division's HF and VHF nets to their battalions and their mortar and rocket fire-direction nets are jammed for the hours that matter, so the order to break contact travels by runner; the battalion fights on its own plan, which was always written to break contact without the radio, so the gain is small"
+
+[[push]]
+provision = "P031b"
+var = "ENEMY.engagement_control"
+dlow = -0.8
+dhigh = -0.6
+at = "P2"
+conf = "low"
+note = "0.6–0.8 points fewer of platoon-and-larger engagements initiated by the enemy by 1967: a regimental attack timed by radio against a firebase or a column now starts late or ragged when its net is jammed at H-hour, and a few are called off; most attacks are set by courier days ahead and start on the clock regardless"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P031a"
+var = "AIR.north_defences"
+note = "what the removal gives back to the North is measured against its radars, SA-2 battalions and MiG regiments as the record has them (studies/air-war)"
+
+[[depend]]
+provision = "P031b"
+var = "AIR.north_defences"
+note = "the EA-37B attacks the air-defence net's communications and acquisition radars; its value scales with the SA-2 battalions and MiG regiments the North fields and with how far the net depends on radio rather than landline"
+
+[[depend]]
+provision = "P031b"
+var = "FIND.main_force"
+note = "the EA-37B jams the nets it is told about; the cryptologic picture of the main force's radio nets (P028b) tells it which, and jamming a net also silences what the collectors were reading"
+
+[[depend]]
+provision = "P031b"
+var = "STRIKE.responsiveness"
+note = "jamming a regiment's net matters most in the hour when fires and air can reach it; the EA-37B's effect on the South's battles rides on the strike chain of memoranda 005, 015, 018 and 030"
+
+[[depend]]
+provision = "P031b"
+var = "US.political_tolerance"
+note = "the EA-37Bs leave with the Americans: Thai-based aircraft fly until the bombing halt of 15 August 1973 and none returns in 1975 or 1976 without a vote for American air power"
