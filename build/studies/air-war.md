@@ -19,7 +19,7 @@ The margin over history is therefore large inside the air war and small outside 
 |---|---|---|---|---|---|---|---|---|---|
 | AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
-| AIR.losses | -42 to -34 against history (low) | -186 to -151 against history (low) | +25 to +33 against history (low) | -14 to -11 against history (low) | -38 to -30 against history (low) | 0 against history (medium) | — | | study (CP06, since 028) |
+| AIR.losses | -45 to -36 against history (low) | -201 to -153 against history (low) | +22 to +32 against history (low) | -14 to -11 against history (low) | -43 to -29 against history (low) | 0 against history (medium) | — | | study (CP06, since 031) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
@@ -476,6 +476,15 @@ Memorandum 030 (3 December 2026) adds the minutes before a coordinate reaches a 
 - value · POP.civilian_harm · P2 · Δ0.06..0.37 · low · thousand civilian dead and wounded a year against history's in 1967: the study's 0.11..0.40 less about 0.03–0.05 from the nomination line's dwelling and no-strike checks, net of the platform's wrong matches
 <!-- /since -->
 
+#### Memo 031 — Every EB-66 removed from the war, and sixteen EA-37B Compass Call electronic attack aircraft given to the USAF in their place · 2026-12-04
+<!-- since 031 -->
+Memorandum 031 (4 December 2026) takes every EB-66 out of the war from 1 January 1964 and gives the USAF sixteen EA-37B Compass Calls in the 41st and 42nd Tactical Electronic Warfare Squadrons, flying from Takhli and Da Nang from March 1965. Over the North the EA-37B jams the P-12 and P-35 acquisition radars, the radio-relay links and the controllers' VHF voice from standoff orbits over Laos and the Gulf; it does not reliably blind the Fan Song in its engagement, which history's EB-66s had filled with noise, and touches no gun aimed by eye. The North answered by May 1965 with landline, observers and pre-briefed intercepts, and from 1966 with Soviet radios of more channels. The trade's net is about 2–3 fewer aircraft lost in the spring of 1965, 2–15 fewer in August 1965–December 1967, 1–3 fewer in the summer of 1968 and between five fewer and one more in 1972, where Operation SILENT TOWER took the MiG-21's ground control in Linebacker⁴⁸⁴⁹. Rolling Thunder's total is now about 680–780 aircraft rather than 922; the study's text at its line on REV028-2 still carries 700–785 and is for the next checkpoint's fold. No EB-66C falls near Cam Lo on 2 April 1972, and the study's count of 14 E/RB-66 lost no longer applies to this war. Linebacker II's six Js stand.
+- value · AIR.losses · P1 · Δ-45..-36 · low · aircraft lost over the North and Laos against history's, March 1964–July 1965: the record's −42..−34 and about 2–3 fewer from the EA-37Bs' jamming of the MiG-17F controllers and the warning net from 2 March 1965, inside the Rivet Joints' call
+- value · AIR.losses · P2 · Δ-201..-153 · low · aircraft lost over the North and Laos against history's, August 1965–December 1967: the record's −186..−151 and the trade of jammers' net 2–15 fewer, the removal 18–24 more and the EA-37B 26–33 fewer, sharing the MiG fight with memorandum 028's call
+- value · AIR.losses · P3 · Δ22..32 · low · aircraft lost over the North and Laos against history's in 1968: the record's +25..+33 from the summer above the 19th parallel, less about 1–3 for the trade of jammers over the delta
+- value · AIR.losses · P5 · Δ-43..-29 · low · aircraft lost over the North and Laos against history's in 1972: the record's −38..−30 and the trade's net between five fewer and one more, SILENT TOWER's 9–12 fewer to MiGs against 7–10 more to SA-2s and guns without the EB-66 orbits; no EB-66C at Cam Lo
+<!-- /since -->
+
 ---
 
 ---
@@ -531,3 +540,5 @@ Memorandum 030 (3 December 2026) adds the minutes before a coordinate reaches a 
 45. From memorandum 029's record.
 46. The exercise's own judgment (memo 029), not a measured figure.
 47. The exercise's own judgment (memo 030), not a measured figure.
+48. From memorandum 031's record.
+49. The exercise's own judgment (memo 031), not a measured figure.

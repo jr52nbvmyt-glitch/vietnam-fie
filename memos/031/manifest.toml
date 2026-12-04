@@ -4,9 +4,9 @@
 memo = "031"
 title = "Every EB-66 removed from the war, and sixteen EA-37B Compass Call electronic attack aircraft given to the USAF in their place"
 received = "2026-12-04"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3", "P5"]
 links = ["005", "013", "022", "028", "030"]
 
 [deviation]

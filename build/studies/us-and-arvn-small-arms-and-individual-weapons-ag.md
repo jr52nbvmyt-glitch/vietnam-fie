@@ -36,9 +36,9 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +2.6 to +3.6 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 57.5–63 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
-| FIX.capability | — | +9.6 to +11.8 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 027) |
-| US.casualties | 1,290–1,305 (history 1,369; low) | 7,070–8,150 (history 9,378; low) | 12,450–13,080 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 280–292 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 57–62.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
+| FIX.capability | — | +10.6 to +13.1 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 031) |
+| US.casualties | 1,290–1,305 (history 1,369; low) | 7,070–8,150 (history 9,378; low) | 12,450–13,080 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 266–282 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -522,6 +522,14 @@ Memorandum 029 (3 December 2026) does not change a weapon. It changes how well t
 Memorandum 030 (3 December 2026) changes nothing in this study's area. It gives the force a network, a fibre backbone and a data platform, and no weapon, load or individual item; the fights the enemy accepted were found a little more often and went as the study describes.
 <!-- /since -->
 
+#### Memo 031 — Every EB-66 removed from the war, and sixteen EA-37B Compass Call electronic attack aircraft given to the USAF in their place · 2026-12-04
+<!-- since 031 -->
+Memorandum 031 (4 December 2026) touches this area's fights only through the radio. From August 1965 the EA-37Bs jammed, by the approval of a board at J-2, the battle nets of PAVN regiments in fights already begun: at LZ Juliet above the Ia Drang on 8 August 1966 the 66th Regiment's order to break contact went by runner and two companies were caught on the valley floor at first light, and at Dak To in November 1967 a company of the 174th Regiment was still on Hill 875's crest when the paratroopers reached it. The infantry's own weapons decided those fights as before; what the jammer changed was how long the enemy stayed in them, about 1.0–1.3 points more of located main-force units engaged before they broke contact by 1967 and 0.4–0.6 fewer of engagements the enemy initiated⁴⁸. In 1972 at An Loc, a T-54 company that reached the town without its infantry on 11 May was killed by the 5th Division's M72 teams. At Duc Lap in February 1964 the jammer cut a Regional Forces post's PRC-10 for forty minutes and the post held with its Brownings and its mortar. American dead in 1972 are 266–282 rather than 280–292, the Cam Lo shoot-down not happening; 1965–68's figures do not move.
+- value · FIX.capability · P2 · Δ10.6..13.1 · low · points more of located main-force units engaged before they break contact by 1967: the record's +9.6..+11.8 and the EA-37B's 1.0–1.3 from battle nets jammed in fights already begun, compounding with the orbits that find the battalion at first light
+
+*Chapter values Memo 031 moved on this study's variables: P2 ENEMY.engagement_control 57.5–63 (history 66; low) → 57–62.5 (history 66; low); P5 US.casualties 280–292 (history 300; low) → 266–282 (history 300; low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -577,3 +585,4 @@ Memorandum 030 (3 December 2026) changes nothing in this study's area. It gives 
 45. From memorandum 025's record.
 46. From memorandum 026's record.
 47. From memorandum 027's record.
+48. The exercise's own judgment (memo 031), not a measured figure.
