@@ -8,49 +8,6 @@ Phase **P7** (rotating through P1, P2, P3, P4, P5, P6, P7).
 
 ## Interaction sweep — suggested variables
 
-### SANCT.cambodia
-- P003b (memo 003) depends — From South Vietnamese airspace the radar looks 150–200 km into Cambodia and sees the road traffic from Sihanoukville to the border base areas; what it sees there cannot be attacked under the present constraints, but the argument over how the sanctuary is supplied is settled by evidence (F003-3, F003-17)
-- P005d (memo 005) depends — Sihanoukville and the Mekong into Cambodia are neutral waters
-- P013b (memo 013) pushes +0..+1 [v1.0.6 scale] (low) — With the North's rail and road south battered without pause, Hanoi's freight for B-2 leans harder on the Chinese-flag ships to Sihanoukville that the record already opened in June 1965; the southern route gains as the northern one costs more
-- P014a (memo 014) pushes -2 to 0 [enemy main-force battalions based in Cambodia] by the end of P4 (low) — 0–2 fewer main-force battalions based in Cambodia by 1971, revised down against the maritime study and POS003-2, which hold that the sanctuary's value lay in the ground bar that nothing in the force changes, from reconnaissance from 1967 and target-finding for the bombing of 1969 and the incursion of May 1970; Delta cannot enter Cambodia on the ground except as history's forces did
-- P017a (memo 017) depends — from 1966–67 the senior apparatus it reports on lives across the Cambodian border, where its aircraft can hear COSVN and nothing may act on the ground until September 1967 or from the air until 1969 [M014]
-- P018b (memo 018) depends — the Cambodian base areas may be watched from the border but not struck while cambodia_air is MODELLED
-- P020a (memo 020) depends — insertions into the Cambodian base areas are on foot reconnaissance's terms from September 1967; the regiment flies there only where and when the teams may go
-- P021b (memo 021) pushes -12% to -9% of history's figure by the end of P2 (low) — 9–12% fewer enemy main-force battalions based in Cambodia by 1967 than history's, revised down in Part 2 from 20–25% against the maritime study and MENU's record: fourteen months of B-52s in 1969–70 dispersed the base areas without emptying them [S1], and the ground bar on divisions stays until May 1970; the regiments that leave rest in the South's own base areas (F021-5); low confidence
-- P022b (memo 022) depends — imagery of the Cambodian base areas matters as far as the strike authority of memorandum 021 lets it be used
-- P024a (memo 024) pushes -1 to -0.7 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — 0.7–1 fewer main-force battalions based in Cambodia by 1967, revised down in Part 2 from 1.5–2 against the maritime study: the base areas that held the battalions face III Corps, where Delta, the pursuit and the air already press, and the Delta's own main force rests in the U Minh and the Plain of Reeds, not across the line; the unit's share is the few battalions on the river line opposite Chau Doc and Kien Phong
-- P024a (memo 024) depends — its Cambodian raids run on P021b's authority; a change in Washington's appetite after an exposure ends them
-- P028a (memo 028) depends — the base areas in Cambodia are watched daily; striking them rests on P021b
-- P033a (memo 033) pushes -2 to -1.5 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — 1.5–2 fewer main-force battalions based in Cambodia by 1967 (raised in Part 2 from 1–1.5 under the user's 96-hour ruling): battalion and company raids under P021b on depots, training camps and rear services in the Fishhook, the Parrot's Beak and Base Areas 350–354, which Delta and DEVGRU, at troop strength, could visit but not clear; the enemy moves the camps west, beyond the 160th's radius with fuel, rather than giving up the sanctuary
-- P033a (memo 033) depends — its Cambodian raids run on P021b's authority for MACV-JSOC's units; an exposure or a change in Washington's appetite ends them
-
-### LOG.ports
-- P004a (memo 004) depends — About 600,000 weapons and hundreds of millions of rounds in the first year through five ports
-- P006b (memo 006) depends — Whole units and their equipment move at each relief
-- P008a (memo 008) depends — Scrap, alloying metals, coke, electrodes, explosives for filling and machine tools all arrive by sea
-- P008b (memo 008) depends — Transistors, crystals, zinc, manganese dioxide and copper arrive by sea
-- P013b (memo 013) depends — The theater's own air bases and fuel in Thailand and the South set the sortie rate
-- P020a (memo 020) depends — the regiment's fuel and spares arrive through the five ports
-- P022b (memo 022) depends — F135 engines, low-observable materials and pod spares arrive by air and sea through the theatre's ports and Clark
-- P023a (memo 023) depends — crude oil (until Bach Ho supplies it), sulfur, phosphate rock, cotton linters and wood pulp, catalysts and lead compounds land at Saigon and Nha Be
-- P023b (memo 023) depends — Vung Tau's supply base and the tankers to Nha Be
-- P025a (memo 025) depends — every set comes from CONUS through the five ports; clothing competes with ammunition for berth and lighterage in the build-up
-- P025b (memo 025) depends — boots and socks come from CONUS through the five ports, about 4–8 weeks from demand to unit
-- P026a (memo 026) depends — every carrier and plate comes from CONUS through the five ports; the first issue of about 600,000 competes with ammunition for berths in 1964, and the 1965–67 build-up adds about 1.3 million more
-
-### TRAIL.capacity
-- P003b (memo 003) depends — Moving-target radar sees trucks only where the Trail has trucks and open road; the 1964 Trail is mostly porters under canopy
-- P005b (memo 005) pushes -1 [old band ≈ -4..-2] — Chokepoints and fords cut reliably in all weather; repair capacity and redundancy blunt it
-- P005b (memo 005) depends — The Trail's redundancy decides whether a cut chokepoint matters
-- P005d (memo 005) depends — A closed waterway matters only as far as the road net cannot carry what the boats did
-- P013a (memo 013) pushes -2..+0 [v1.0.6 scale] (low) — The rail and road bridges between Hanoi and the panhandle fall at once; the Trail itself is porters and bicycles in 1965 and is barely touched
-- P013b (memo 013) depends — Strikes in the North cut supply only if the Trail's own capacity is the binding limit
-- P015a (memo 015) depends — how many trucks a night move, and how much slack the Trail has, decides whether trucks killed become tons denied
-- P018b (memo 018) depends — the Trail's spare capacity and repair tempo decide how much of what the aircraft kills reaches the tonnage
-- P021c (memo 021) depends — the Trail's spare capacity decides how much of the killed traffic is simply replaced
-- P022b (memo 022) depends — the panhandle's fords, parks and bridges are what the long-range camera and the radar map by day and night
-- P033a (memo 033) depends — raids on the Trail's depots and junctions in Laos are worth what the system's redundancy and repair capacity let them be; spare capacity absorbs a destroyed depot within weeks
-
 ### RFPF.effectiveness.outpost_defence
 - P015a (memo 015) pushes +2 to +7 [% of attacked outposts that hold] by the end of P2 (low) — 2–7 points more of the attacked RF and PF outposts hold: the attack on an outpost is a night attack, and a gunship over it by the second hour turns the assault into a withdrawal under fire; bounded by the share of attacks a gunship can reach in time
 - P015b (memo 015) pushes +2 to +6 [% of attacked outposts that hold] by the end of P4 (low) — 2–6 points more of the attacked RF and PF outposts hold by 1971: a Vietnamese gunship over a Vietnamese outpost, answering a Vietnamese call on a Vietnamese net, with radar fire through monsoon cloud
@@ -64,16 +21,48 @@ Phase **P7** (rotating through P1, P2, P3, P4, P5, P6, P7).
 - P027c (memo 027) pushes +0.3 to +0.4 [% of attacked outposts that hold] by the end of P4 (low) — about a third of a point more attacked posts hold by the end of 1971: from 1969, on history's date, the post's grenadier has a sighted launcher and a carbine; history's M79 already reached the dead ground beyond the wire, so the gain is the sight and the carbine
 - P029c (memo 029) pushes +1.5 to +2 [% of attacked outposts that hold] by the end of P2 (low) — 1.5–2 more points of attacked RF and PF outposts that hold by the end of 1967: every territorial has twelve weeks of the infantry course after his basic, with the machine gun, the grenade launcher, the night live fire and the casualty course; the post still falls when no relief comes (POS008-2)
 
-### US.credibility_gap
-- P001b (memo 001) pushes -1 [old band ≈ -4..-2] — Independent musters and audits give MACV strength and expenditure figures that do not pass through the reporting chain (G-10)
-- P002b (memo 002) pushes -1 [old band ≈ -4..-2] — An Inspectorate that verifies province reporting gives MACV a check on figures produced by the men rated on them (A13)
-- P006a (memo 006) pushes +1 [old band ≈ +2..+4] — An American-designed targeting programme is a press story from 1965, whatever its rules
-- P006c (memo 006) pushes -1 [old band ≈ -4..-2] — Advisers with protected careers and language report what they see
-- P011c (memo 011) pushes -3..-1 [v1.0.6 scale] (medium) — No cover-up to come apart in November 1969: the starkest single proof that MACV's reports could hide a massacre never reaches the press
-- P011a (memo 011) depends — A president whose word is believed at home can spend that credit on Saigon's behalf
-- P012b (memo 012) pushes +0..+3 [v1.0.6 scale] (low) — an American-led killing-and-capture campaign inside the population is the story the press will tell about it, as it told it about Phoenix
-- P021b (memo 021) pushes -2 to -1 [% of Americans who believe the administration is not telling the truth about the war] by the end of P4 (low) — 1–2 points fewer Americans by 1971 who believe the administration is not telling the truth about the war: the strikes in Cambodia are an acknowledged authority from 1964, so there is no falsified dual reporting of MENU, no leak of May 1969 and no wiretaps, and the incursion of 1970 is not the first the public hears of Cambodia (F021-9)
-- P032e (memo 032) pushes +1 to +2 [% of Americans who believe the administration is not telling the truth about the war] by the end of P3 (low) — 1–2 more points of Americans who believe the administration is not telling the truth about the war by 1968: covert funding of a foreign government's politics is the story the press and Congress will find, and the Agency's covert war in Laos is half-known already; low confidence
+### INTL.chinese_intervention_risk
+- P003a (memo 003) depends — SIGINT tracks along the Chinese border and any loss over or near China carry a political cost
+- P003b (memo 003) depends — A Gulf of Tonkin orbit, reachable only by satellite control (E01), runs within radar sight of Hainan; a loss there is an incident with China as well as with Hanoi
+- P005b (memo 005) depends — Strikes near the Chinese border and on Hanoi remain constrained
+- P005d (memo 005) depends — Mining near the Chinese coast and of Soviet-flag shipping is politically bounded
+- P013a (memo 013) pushes +1..+3 [v1.0.6 scale] (low) — Strikes at Hanoi in the first week and a 15-mile buffer bring US aircraft to the edge of Chinese airspace in the year Beijing is deciding how far to commit
+- P013b (memo 013) pushes +1..+2 [v1.0.6 scale] (medium) — A 15-mile buffer instead of history's 25–30 nautical miles puts the northeast rail line's strikes inside Beijing's warning radius
+- P023b (memo 023) depends — Beijing's interest in the South China Sea rises with a producing basin on the Republic's shelf
+- P028a (memo 028) depends — the imagery of the Chinese border, the rail lines and the PLA's units in the North is the evidence on which Washington judges the risk
+- P033a (memo 033) depends — raids into North Vietnam under the 96-hour ruling are held by COMUSMACV south of the 20th parallel, far from the Chinese border and the Chinese engineer and air-defence troops of 1965–68; a raid near them would test Beijing's line
+
+### ARVN.self_sufficiency.fire_support
+- P012a (memo 012) pushes -4..+0 [v1.0.6 scale] (medium) — an ARVN that plans and fights inside a combined staff learns to depend on it; the staff and its fires leave with the Americans
+- P015b (memo 015) pushes +2 to +6 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) — 2–6 points more of the RVNAF's fire support delivered by its own aircraft by 1971: about 400–800 VNAF gunship sorties a month, each worth several hours of night fire, in place of US gunship and tactical air at night
+- P015b (memo 015) pushes +3 to +8 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P6 (low) — 3–8 points more of the RVNAF's fire support its own by the end of 1974, if the U is flown and maintained after the Americans leave; bounded by the SA-7 and radar AAA that historically drove VNAF aircraft above useful altitudes
+- P018c (memo 018) pushes +0.5 to +1 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) — 0.5–1 point more of the RVNAF's fire support delivered by its own means by 1971: Vietnamese-operated Gray Eagles firing their own Hellfire and designating for VNAF and ARVN guns
+- P019a (memo 019) pushes -1.5 to -1.2 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) — 1.2–1.5 points less of the RVNAF's fire support delivered by its own means by 1971: the A-37 squadrons and the liaison arm are gone; the A-1s stay (Part 2 F019-4)
+- P019b (memo 019) pushes +3 to +3.5 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) — 3–3.5 points more of the RVNAF's fire support delivered by its own means by 1971: eight VNAF A-29C squadrons flying guided strikes for ARVN units in Vietnamese (Part 2 F019-4, EC019-7)
+- P019c (memo 019) pushes +0.6 to +0.8 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P4 (low) — 0.6–0.8 points more of the RVNAF's fire support delivered by its own means by 1971: VNAF OA-1K flights control VNAF strikes and adjust ARVN guns without American controllers (Part 2 EC019-7)
+- P023a (memo 023) pushes +3 to +4 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P6 (low) — 3–4 points more of the RVNAF's fire support delivered by its own guns by the end of 1974: the Bien Hoa shell bodies are filled with Vietnamese TNT and propelled by Vietnamese powder, so the 1974 ration no longer buys the filling abroad and the guns fire about a fifth more rounds than the appropriation alone allows; low confidence, because it rests on the arsenal running at rate and the RVNAF buying from it
+- P023b (memo 023) pushes +2 to +3 [% of the RVNAF's fire support delivered by its own guns and aircraft] by the end of P6 (low) — 2–3 points more of the RVNAF's fire support delivered by itself by the end of 1974: the government's oil revenue, about $270–320 million a year after the price rise, buys artillery ammunition and aviation fuel outside the American appropriation
+
+### AIR.north_effect
+- P003a (memo 003) pushes +1 [old band ≈ +2..+4] — Target folders, radar and EO imagery of rail, bridges and ports in the North, and same-day damage assessment, so fewer sorties are wasted on targets already down or never there
+- P003b (memo 003) pushes +1 [old band ≈ +2..+4] — Under the standing condition (E01) an orbit over the Gulf of Tonkin, outside the SA-2 belt, watches the coastal road and rail net from Vinh to Thanh Hoa and the lighter traffic out of Haiphong in any weather; armed reconnaissance is sent to what is moving rather than to where traffic used to be
+- P005a (memo 005) pushes +1 [old band ≈ +2..+4] — Twenty independently aimed 2,000 lb weapons a sortie in any weather against fixed targets, where Washington allows
+- P005b (memo 005) pushes +1 [old band ≈ +2..+4] — Bridges, ferries, depots and power plants struck in monsoon cloud with few sorties
+- P005d (memo 005) pushes +1 [old band ≈ +2..+4] — Inland waterways and coastal shipping south of the 20th parallel mined persistently
+- P013a (memo 013) pushes +3..+5 [v1.0.6 scale] (low) — Power, fuel bulk storage, the rail bridges and the airfields fall in the first days, before the North has dispersed anything; the effect on capacity is large and on will uncertain
+- P013b (memo 013) pushes +2..+4 [v1.0.6 scale] (low) — Restrike at the repair rate and choice of targets by the theater keep the bridges, power and rail down; the North still moves by night, by sea and by porter
+- P022a (memo 022) pushes -0.5 to -0.3 [% of the North's 1964 power-generating and bulk-fuel capacity out of action] by the end of P3 (low) — 0.3–0.5 points less of the North's 1964 power and bulk-fuel capacity out of action by 1968 with the removal alone: the low-level post-strike photography under the cloud is gone, and a share of restrikes is flown against targets already destroyed or skipped against targets still standing; the U-2S's radar and camera passes cover most of it, and the North's measurable economy was wrecked in March 1965 (studies/air-war), so the loss is small
+- P022b (memo 022) pushes +0.7 to +0.9 [% of the North's 1964 power-generating and bulk-fuel capacity out of action] by the end of P3 (low) — 0.7–0.9 points more (Part 1's 0.6–0.8 re-sized for a squadron held at 24 by replacement) of the North's 1964 power and bulk-fuel capacity out of action by 1968: same-day synthetic-aperture-radar and long-range photographic damage assessment of every major target, through the northeast monsoon's cloud, lets the restrike go to what still stands; each F-35A pass maps a target complex the RF-4C photographed one run at a time; small, because after March 1965 the North owned little that a restrike could still find (studies/air-war)
+
+### VCI.strength
+- P002a (memo 002) pushes -1 [old band ≈ -4..-2] — Village cadre identified and arrested on evidence, legal cadre forced underground; slow, cumulative and confined to villages the state holds
+- P006a (memo 006) pushes -1 [old band ≈ -4..-2] — Cadres above the hamlet named, arrested and tried from 1965 rather than 1968, where night security exists
+- P012b (memo 012) pushes -5..-2 [v1.0.6 scale] (medium) — a raid force acting on fused intelligence within hours, night after night, removes cadres faster than the province committee can re-form a network, where night security lets it reach them
+- P014a (memo 014) pushes -0.4 to 0 [VCI cadre in the South, thousands] by the end of P2 (low) — 0–400 fewer VCI cadre in the South by the end of 1967: the senior cadre Delta takes, less those the task force would have taken anyway and less the replacements the Front promotes within weeks
+- P016a (memo 016) depends — the pistol is the assassin's and the cadre's weapon: captured Glocks go to the Front's security sections
+- P017a (memo 017) pushes -0.35 to -0.28 [VCI cadre in the South, thousands] by the end of P2 (low) — 280–350 fewer VCI cadre in the South by the end of 1967, the senior layer taken faster than the Front can promote and train replacements, against an infrastructure in the tens of thousands
+- P018b (memo 018) pushes -0.2 to -0.15 [VCI cadre in the South, thousands] by the end of P2 (low) — 150–200 fewer VCI cadre in the South by the end of 1967, revised down with FIND.vci: district committee members and couriers of the held belt taken on confirmed addresses in 1965–66 faster than the Front replaced them, less those the raid force and the Activity would have taken anyway
+- P032a (memo 032) pushes -1.5% to -1% of history's figure by the end of P2 (low) — 1–1.5% fewer VCI cadre in the South than history's by the end of 1967, added in Part 2: the district and province committee members taken on the service's reporting are replaced from the North and the cadre schools within six to eighteen months (F012-12), so the stock falls by less than the flow suggests; the gain is concentrated on the II Corps coast and in the committees displaced to Cambodia; low confidence
 
 ## Causal chains from these memoranda
 

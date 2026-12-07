@@ -187,3 +187,4 @@ Format: `- **<Name>** · <role> · <origin: HIST or invented in <work>> · <one 
 - **Earl J. Whitcomb** · Captain, B Company, 3rd Ranger Battalion · invented in 033 · Landed his standby company at Nam Dong at 0351 on 6 July 1964
 - **Michael J. Dunne** · Captain, A Company, 3rd Ranger Battalion · invented in 033 · Lost eleven Rangers on the Xe Bang Hieng in January 1967 and wrote that the battalion had spent them to burn what three Chinooks could carry
 - **Leon T. Marchand** · Staff Sergeant, C Company, 1st Ranger Battalion · invented in 033 · Captured on the Krek road on 22 February 1967 and shown to the press in Phnom Penh on 9 March
+- **Le Van Phuoc** · finance cadre of the Long My district committee, Chuong Thien, 1966–74 · invented in CP07 · Collected about half of the committee's expected rice in February 1974 from a household list eight years old, after the keeper of the 1972 list was taken in June 1973 (EV015-8)
