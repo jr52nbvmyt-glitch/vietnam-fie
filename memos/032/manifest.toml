@@ -4,7 +4,7 @@
 memo = "032"
 title = "The CIA Directorate of Operations of 2026 at full commitment, from January 1964"
 received = "2026-12-06"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["006", "012", "014", "017", "021", "024", "028", "030"]
@@ -83,20 +83,20 @@ note = "7–9% fewer enemy agents inside the GVN and RVNAF by 1967: a counterint
 [[push]]
 provision = "P032a"
 var = "FIND.vci"
-dlow = 0.12
-dhigh = 0.16
+dlow = 0.09
+dhigh = 0.12
 at = "P2"
 conf = "low"
-note = "120–160 more listed cadre of district rank or above neutralised a year by 1967: recruited penetrations inside district and province committees, handled to 2026 standard and validated, name the men above the hamlet that the police census and the platforms only infer; the record's task force and Phoenix centres act on them (M006, M012); bound by the few officers with working Vietnamese; low confidence"
+note = "90–120 more listed cadre of district rank or above neutralised a year by 1967, revised down in Part 2 from 120–160 because the Activity's recruited sources and the platform's resolved records already supply many of the same addresses (P017a, P030c) and the senior committees were at Memot from late 1966 (POS017-1); what is the service's own is the agent who moves with a committee across the border and the district committees of the II Corps coast: recruited penetrations inside district and province committees, handled to 2026 standard and validated, name the men above the hamlet that the police census and the platforms only infer; the record's task force and Phoenix centres act on them (M006, M012); bound by the few officers with working Vietnamese; low confidence"
 
 [[push]]
 provision = "P032a"
 var = "SUBVERT.defection"
-dlow = 1.5
-dhigh = 2
+dlow = 1
+dhigh = 1.4
 at = "P2"
 conf = "low"
-note = "1.5–2 thousand more Chieu Hoi ralliers a year by 1967, most of them the cadre and men who bring names: defection offered privately to named men, through families and go-betweens, with resettlement and money the officer can actually deliver; the count stays an A13 count, and the gain is in who comes, not how many; low confidence"
+note = "1–1.4 thousand more Chieu Hoi ralliers a year by 1967, revised down in Part 2 from 1.5–2 because the named offer of the district centres and the task force (EC006-2, EC012-10) already reaches many of the same men and the raids drive senior cadre to Memot rather than to the offer (POSCP04-2); most of them the cadre and men who bring names: defection offered privately to named men, through families and go-betweens, with resettlement and money the officer can actually deliver; the count stays an A13 count, and the gain is in who comes, not how many; low confidence"
 
 [[push]]
 provision = "P032a"
@@ -110,39 +110,48 @@ note = "1–1.5 more points of main-force contacts begun on located units by 196
 [[push]]
 provision = "P032a"
 var = "GVN.political_stability"
-dlow = -1
-dhigh = -0.5
+dlow = -0.6
+dhigh = -0.4
 at = "P1"
 conf = "low"
-note = "half to one change of government fewer in 1964–mid-1965 (history 4): a station that has recruited inside every faction of the junta and the Buddhist leadership sees the plots weeks out, tells the embassy which one the Americans can stop, and the ambassador says no in time; it cannot make the generals agree, and it cannot stop a coup the embassy does not wish to stop; low confidence"
+note = "the station's share, about 0.4–0.6, of the half to one change of government fewer in 1964–mid-1965 that it and the Political Action Group claim together (history 4; this war 3–5 in the Phase I vector); split in Part 2 so the one effect is counted once: a station that has recruited inside every faction of the junta and the Buddhist leadership sees the plots weeks out, tells the embassy which one the Americans can stop, and the ambassador says no in time; it cannot make the generals agree, and it cannot stop a coup the embassy does not wish to stop; low confidence"
 
 [[push]]
 provision = "P032a"
 var = "US.casualties"
-dlow = -40
-dhigh = -30
+dlow = -30
+dhigh = -22
 at = "P2"
 conf = "low"
-note = "30–40 fewer Americans killed by hostile action in 1967: agent warning of attacks on bases and of ambushes laid on the roads and the vetting of the Vietnamese employees and interpreters who passed plans and drew the sapper maps, net of the officers the service itself loses in the provinces; overlaps the signals warning of M028; low confidence"
+note = "22–30 fewer Americans killed by hostile action in 1967, revised down in Part 2 from 30–40 because the signals warning of memorandum 028 already gives many of the same attacks a date (P028b): agent warning of attacks on bases and of ambushes laid on the roads and the vetting of the Vietnamese employees and interpreters who passed plans and drew the sapper maps, net of the officers the service itself loses in the provinces; overlaps the signals warning of M028; low confidence"
+
+[[push]]
+provision = "P032a"
+var = "VCI.strength"
+plow = -1.5
+phigh = -1
+at = "P2"
+conf = "low"
+note = "1–1.5% fewer VCI cadre in the South than history's by the end of 1967, added in Part 2: the district and province committee members taken on the service's reporting are replaced from the North and the cadre schools within six to eighteen months (F012-12), so the stock falls by less than the flow suggests; the gain is concentrated on the II Corps coast and in the committees displaced to Cambodia; low confidence"
 
 # ------------------------------------------------------------------ P032b pushes
 [[push]]
 provision = "P032b"
 var = "TRAIL.tonnage_arriving"
-plow = -3
-phigh = -2
+plow = -2
+phigh = -1.5
 at = "P2"
 conf = "low"
-note = "2–3% less tonnage arriving by 1967: road-watch teams of Lao irregulars led by paramilitary officers sit on the panhandle's routes with satellite radios and laser designators, call the strike aircraft of the Trail segments (M021) onto convoys and parks, and mine and ambush the feeder roads; the Trail's redundancy and its small requirement against its capacity carry most of it (A7); low confidence"
+note = "1.5–2% less tonnage arriving by 1967, revised down in Part 2 from 2–3% because the fords and open stretches are already watched by the Global Hawk, the Reapers and the record's teams (EVR05-5, P014a, P020a), so the department's own share is the stretches under canopy that only a man on the ground sees: formerly 2–3% less tonnage arriving by 1967: road-watch teams of Lao irregulars led by paramilitary officers sit on the panhandle's routes with satellite radios and laser designators, call the strike aircraft of the Trail segments (M021) onto convoys and parks, and mine and ambush the feeder roads; the Trail's redundancy and its small requirement against its capacity carry most of it (A7); low confidence"
 
 [[push]]
 provision = "P032b"
 var = "SANCT.laos"
-dlow = 2
-dhigh = 3
+dlow = 1.5
+dhigh = 2
 at = "P2"
 conf = "low"
-note = "2–3 thousand more men of Group 559 and attached units in Laos by 1967 (worse for the allies in the unit's sense, better in effect): Hanoi must guard the Trail's flanks against irregular battalions led by Americans, which costs it labour and security troops it otherwise sends south; the sign follows the unit, and Part 2 must read it as a cost to the enemy; low confidence"
+note = "1.5–2 thousand more men (revised down in Part 2 from 2–3 thousand: part of the flank guard the free-fire segments already drew, P021c) of Group 559 and attached units in Laos by 1967 (worse for the allies in the unit's sense, better in effect): Hanoi must guard the Trail's flanks against irregular battalions led by Americans, which costs it labour and security troops it otherwise sends south; the sign follows the unit, and Part 2 must read it as a cost to the enemy; low confidence"
 
 [[push]]
 provision = "P032b"
@@ -166,11 +175,11 @@ note = "6–9 more Americans killed by hostile action in 1967: the paramilitary 
 [[push]]
 provision = "P032c"
 var = "SANCT.laos"
-dlow = 0.5
-dhigh = 1
+dlow = 0.3
+dhigh = 0.5
 at = "P2"
 conf = "low"
-note = "0.5–1 thousand more of Hanoi's men held in Laos by 1967 to guard against irregulars the Air Department lifts and supplies at night: its share of P032b's effect, the part that rests on the aircraft; low confidence"
+note = "0.3–0.5 thousand (revised down in Part 2 from 0.5–1 with P032b) more of Hanoi's men held in Laos by 1967 to guard against irregulars the Air Department lifts and supplies at night: its share of P032b's effect, the part that rests on the aircraft; low confidence"
 
 [[push]]
 provision = "P032c"
@@ -195,11 +204,11 @@ note = "1–2% less of the seaborne and Cambodian-port tonnage reaching the enem
 [[push]]
 provision = "P032e"
 var = "GVN.political_stability"
-dlow = -1
-dhigh = -0.5
+dlow = -0.4
+dhigh = -0.3
 at = "P1"
 conf = "low"
-note = "half to one change of government fewer in 1964–mid-1965 (history 4): covert money and counsel bind the junta's factions to one civilian-military arrangement and buy the Buddhist moderates a stake in it; the effect needs P032a's warning and the ambassador's will, and it overlaps them; low confidence"
+note = "the group's share, about 0.3–0.4, of the change of government fewer in 1964–mid-1965 it claims with the station (P032a), split in Part 2 so the effect is counted once: covert money and counsel bind the junta's factions to one civilian-military arrangement and buy the Buddhist moderates a stake in it; the effect needs P032a's warning and the ambassador's will, and it overlaps them; low confidence"
 
 [[push]]
 provision = "P032e"
@@ -259,6 +268,11 @@ note = "works inside the record's coastal surveillance and its rules for the Cam
 provision = "P032e"
 var = "GVN.political_stability"
 note = "covert political action works on generals who command troops; it cannot replace the embassy's policy"
+
+[[depend]]
+provision = "P032e"
+var = "GVN.corruption"
+note = "covert money given to generals and sects in a state where office is bought is spent as the state spends; the group pays for loyalty it cannot audit (added in Part 2)"
 
 [[depend]]
 provision = "P032e"
