@@ -37,8 +37,8 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +2.6 to +3.6 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 57–62.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
-| FIX.capability | — | +10.6 to +13.1 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 031) |
-| US.casualties | 1,290–1,305 (history 1,369; low) | 7,050–8,130 (history 9,378; low) | 12,430–13,060 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 266–282 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| FIX.capability | — | +11.6 to +14.6 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 033) |
+| US.casualties | 1,300–1,315 (history 1,369; low) | 7,070–8,165 (history 9,378; low) | 12,430–13,060 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 266–282 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -537,6 +537,14 @@ Memorandum 032 (7 December 2026) touches this area's fights only through warning
 *Chapter values Memo 032 moved on this study's variables: P2 US.casualties 7,070–8,150 (history 9,378; low) → 7,050–8,130 (history 9,378; low); P3 US.casualties 12,450–13,080 (history 14,592; low) → 12,430–13,060 (history 14,592; low).*
 <!-- /since -->
 
+#### Memo 033 — 75th Ranger Regiment at full commitment, attached to MACV-JSOC · 2026-12-07
+<!-- since 033 -->
+Memorandum 033 (7 December 2026) brings the 75th Ranger Regiment with its own 2026 small arms and no 6.8mm weapon: the M4A1, the M249 and Mk 46, the Mk 48 and M240L, the Mk 20 and the M3A1 Carl Gustaf, with binocular night goggles and infrared lasers on every weapon⁵⁰⁵⁰. It changes no weapon in American or Vietnamese hands outside the regiment. It is the first force in the area that chooses which fights happen: its fights are night raids in the enemy's rear, short and at close range, where night vision and the belt-fed gun decide them, as at the ford on the Suoi Ray behind Binh Gia and the stream crossing beyond the Ia Drang. The study's verdict that the small arms changed how fights went and never which fights the enemy accepted stands for every other force.
+- value · FIX.capability · P2 · Δ11.6..14.6 · low · the study's +10.6 to +13.1 and the Rangers' hook blocks behind withdrawing units, most of them in 1964–65 before the airmobile division and the pursuit carried the hook
+
+*Chapter values Memo 033 moved on this study's variables: P1 US.casualties 1,290–1,305 (history 1,369; low) → 1,300–1,315 (history 1,369; low); P2 US.casualties 7,050–8,130 (history 9,378; low) → 7,070–8,165 (history 9,378; low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -594,3 +602,4 @@ Memorandum 032 (7 December 2026) touches this area's fights only through warning
 47. From memorandum 027's record.
 48. The exercise's own judgment (memo 031), not a measured figure.
 49. The exercise's own judgment (memo 032), not a measured figure.
+50. From memorandum 033's record.

@@ -549,3 +549,11 @@ Memorandum 032 (7 December 2026) touches this area's fights only through warning
 
 *Chapter values Memo 032 moved on this study's variables: P2 US.casualties 7,070–8,150 (history 9,378; low) → 7,050–8,130 (history 9,378; low); P3 US.casualties 12,450–13,080 (history 14,592; low) → 12,430–13,060 (history 14,592; low).*
 <!-- /since -->
+
+### Memo 033 — 75th Ranger Regiment at full commitment, attached to MACV-JSOC · 2026-12-07
+<!-- since 033 -->
+Memorandum 033 (7 December 2026) brings the 75th Ranger Regiment with its own 2026 small arms and no 6.8mm weapon: the M4A1, the M249 and Mk 46, the Mk 48 and M240L, the Mk 20 and the M3A1 Carl Gustaf, with binocular night goggles and infrared lasers on every weapon [M033·S6] [M033·S7]. It changes no weapon in American or Vietnamese hands outside the regiment. It is the first force in the area that chooses which fights happen: its fights are night raids in the enemy's rear, short and at close range, where night vision and the belt-fed gun decide them, as at the ford on the Suoi Ray behind Binh Gia (EV000-9) and the stream crossing beyond the Ia Drang (EV000-23). The study's verdict that the small arms changed how fights went and never which fights the enemy accepted (POS004-1) stands for every other force.
+- value · FIX.capability · P2 · Δ11.6..14.6 · low · the study's +10.6 to +13.1 and the Rangers' hook blocks behind withdrawing units, most of them in 1964–65 before the airmobile division and the pursuit carried the hook (EV000-9, EV000-23, F033-4)
+
+*Chapter values Memo 033 moved on this study's variables: P1 US.casualties 1,290–1,305 (history 1,369; low) → 1,300–1,315 (history 1,369; low); P2 US.casualties 7,050–8,130 (history 9,378; low) → 7,070–8,165 (history 9,378; low).*
+<!-- /since -->

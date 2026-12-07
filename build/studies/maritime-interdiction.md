@@ -25,7 +25,7 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 |---|---|---|---|---|---|---|---|---|---|
 | INFIL.sea | — | -1,850 to -1,230 against history (low) | — | — | — | — | — | | study (since 032) |
 | SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -4 to -2 against history (low) | — | — | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -24.5% to -18% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -20% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
@@ -203,6 +203,13 @@ Memorandum 032 (7 December 2026) adds the Special Activities Center's Maritime D
 - value · INFIL.sea · P2 · Δ-1850..-1230 · low · tons a year reaching the enemy by sea and through Cambodian ports at the end of 1967 against history's: the study's −1,650..−1,150 and about 80–200 more from the Maritime Department's agents on the Kampot coast and watch on the river mouths
 
 *Chapter values Memo 032 moved on this study's variables: P2 TRAIL.tonnage_arriving -22.5% to -16.5% against history (low) → -24.5% to -18% against history (low).*
+<!-- /since -->
+
+#### Memo 033 — 75th Ranger Regiment at full commitment, attached to MACV-JSOC · 2026-12-07
+<!-- since 033 -->
+Memorandum 033 (7 December 2026) changes nothing at sea or on the Sihanoukville route. The 75th Ranger Regiment's boxes in Cambodia fall on the base areas where the port's cargo ends, not on the quays or the FARK convoys, which stay excluded; they scatter the B-2 Front's rear into small caches from November 1964, which is where the study's sanctuary value lies, but the study has not judged SANCT.cambodia in units, and this memorandum leaves that judgment to the re-run the study is already advised to have.
+
+*Chapter values Memo 033 moved on this study's variables: P2 TRAIL.tonnage_arriving -24.5% to -18% against history (low) → -26.5% to -20% against history (low).*
 <!-- /since -->
 
 ---

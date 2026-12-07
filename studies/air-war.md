@@ -542,3 +542,12 @@ Memorandum 032 (7 December 2026) puts the 2026 CIA Directorate of Operations int
 
 *Chapter values Memo 032 moved on this study's variables: P2 TRAIL.tonnage_arriving -22.5% to -16.5% against history (low) → -24.5% to -18% against history (low).*
 <!-- /since -->
+
+### Memo 033 — 75th Ranger Regiment at full commitment, attached to MACV-JSOC · 2026-12-07
+<!-- since 033 -->
+Memorandum 033 (7 December 2026) puts the 75th Ranger Regiment into the war from January 1964, under MACV-JSOC from August, and the user's ruling lets MACV-JSOC's units raid across every border for 96 hours. For the air war it adds a ground half to the strikes on the sanctuaries: the ground box, a Ranger battalion inside a depot complex for up to four days while the Ghostriders and drones hold its exits (EC033-3), in the Fishhook from November 1964 (EV021-1) and in the panhandle in LONG REACH and STONE GRANARY (EV033-2, EV033-3). The boxes burned about 3,500–4,700 tons in 1964–67 and took tonnage arriving about 1.5–2.5 points lower in 1967, through stocks the Trail's redundancy does not protect (POS005-4, F033-3). They also scattered the rear, so that the B-52J cells lost fixed aimpoints in Cambodia after the dry season of 1965 rather than 1966 (F033-21, C021-2 reviewed). Hanoi sent a guard to Laos in April 1965, a year early (EV033-2). The 160th's spare hours went to the regiment (F033-10); theater helicopter hours are unchanged.
+- value · SANCT.laos · P2 · Δ7.3..10 · low · thousands more of Group 559's people in Laos at the end of 1967: the study's 5.3–7.5 and about 2,000–3,000 of the security regiments and gun battalions Hanoi sent in April 1965 against the Rangers' boxes, net of those already counted against the segments and HIGH TIMBER (EV033-2, EV033-3)
+- value · POP.civilian_harm · P2 · Δ0.10..0.43 · low · the study's +0.06 to +0.37 and about 40–60 more civilians killed and wounded a year in the South by 1967 in the base areas' fringes (F033-13); the Cambodians and Lao beside the boxes are on the whole-war ledger, not on this variable
+
+*Chapter values Memo 033 moved on this study's variables: P2 TRAIL.tonnage_arriving -24.5% to -18% against history (low) → -26.5% to -20% against history (low).*
+<!-- /since -->

@@ -180,3 +180,10 @@ Format: `- **<Name>** · <role> · <origin: HIST or invented in <work>> · <one 
 - **Tran Quoc Hoan** · Minister of Public Security of the North · HIST · Ran the doubled teams as a channel and learned in 1966 that they had fed him nothing true; carried out the arrests of July 1967 (EV032-1)
 - **Hoang Minh Chinh** · Party theorist in Hanoi · HIST · First arrested in the Revisionist Anti-Party Affair on 27 July 1967, which cost the station its sideways sources
 - **Otis Pike** · US Representative, chairman of the House Select Committee on Intelligence · HIST · His committee's chapter on the Saigon purse was in the members' hands at the vote of 15 April 1976 (EVCP06-4)
+- **Robert E. Hale** · Lieutenant Colonel, commander of the 1st Ranger Battalion at Bien Hoa, 1964–65 · invented in 033 · Led the first ground box of the war in the Fishhook on 11–14 November 1964
+- **Arthur L. Pruett** · Lieutenant Colonel, commander of the 3rd Ranger Battalion at Da Nang, 1964–66 · invented in 033 · Led LONG REACH's first box west of Tchepone on 9–12 January 1965
+- **James M. Tierney** · Lieutenant Colonel, commander of the 2nd Ranger Battalion at Pleiku, 1965–66 · invented in 033 · Boxed the 33rd Regiment's rear on the Chu Pong in September 1965 and held the stream crossing behind the 66th in November
+- **Raymond T. Voss** · Captain, A Company, 1st Ranger Battalion · invented in 033 · Led the regiment's first camp strike in War Zone D on 14–15 February 1964 and the block at the Suoi Ray ford after Binh Gia
+- **Earl J. Whitcomb** · Captain, B Company, 3rd Ranger Battalion · invented in 033 · Landed his standby company at Nam Dong at 0351 on 6 July 1964
+- **Michael J. Dunne** · Captain, A Company, 3rd Ranger Battalion · invented in 033 · Lost eleven Rangers on the Xe Bang Hieng in January 1967 and wrote that the battalion had spent them to burn what three Chinooks could carry
+- **Leon T. Marchand** · Staff Sergeant, C Company, 1st Ranger Battalion · invented in 033 · Captured on the Krek road on 22 February 1967 and shown to the press in Phnom Penh on 9 March

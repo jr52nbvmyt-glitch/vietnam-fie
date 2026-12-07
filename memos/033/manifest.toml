@@ -4,9 +4,9 @@
 memo = "033"
 title = "75th Ranger Regiment at full commitment, attached to MACV-JSOC"
 received = "2026-12-07"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2"]
 links = ["014", "017", "020", "021", "024", "032"]
 
 [deviation]

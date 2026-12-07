@@ -27,12 +27,12 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -19 to -16 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 030) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -24.5% to -18% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
-| SANCT.laos | 0 against history (medium) | +5.3 to +7.5 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 032) |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -20% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| SANCT.laos | 0 against history (medium) | +7.3 to +10 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 033) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.06 to +0.37 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 030) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.1 to +0.43 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 033) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | — | | study (CP06) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -491,6 +491,15 @@ Memorandum 032 (7 December 2026) puts the 2026 CIA Directorate of Operations int
 - value · SANCT.laos · P2 · Δ5.3..7.5 · low · thousands more of Group 559's people in Laos at the end of 1967: the study's +3.5..+5 and about 1,800–2,500 security troops held on the southern legs against HIGH TIMBER's road-watch battalions, a compounding cost, not a saturation
 
 *Chapter values Memo 032 moved on this study's variables: P2 TRAIL.tonnage_arriving -22.5% to -16.5% against history (low) → -24.5% to -18% against history (low).*
+<!-- /since -->
+
+#### Memo 033 — 75th Ranger Regiment at full commitment, attached to MACV-JSOC · 2026-12-07
+<!-- since 033 -->
+Memorandum 033 (7 December 2026) puts the 75th Ranger Regiment into the war from January 1964, under MACV-JSOC from August, and the user's ruling lets MACV-JSOC's units raid across every border for 96 hours. For the air war it adds a ground half to the strikes on the sanctuaries: the ground box, a Ranger battalion inside a depot complex for up to four days while the Ghostriders and drones hold its exits, in the Fishhook from November 1964 and in the panhandle in LONG REACH and STONE GRANARY. The boxes burned about 3,500–4,700 tons in 1964–67 and took tonnage arriving about 1.5–2.5 points lower in 1967, through stocks the Trail's redundancy does not protect. They also scattered the rear, so that the B-52J cells lost fixed aimpoints in Cambodia after the dry season of 1965 rather than 1966 (F033-21, C021-2 reviewed). Hanoi sent a guard to Laos in April 1965, a year early. The 160th's spare hours went to the regiment; theater helicopter hours are unchanged.
+- value · SANCT.laos · P2 · Δ7.3..10 · low · thousands more of Group 559's people in Laos at the end of 1967: the study's 5.3–7.5 and about 2,000–3,000 of the security regiments and gun battalions Hanoi sent in April 1965 against the Rangers' boxes, net of those already counted against the segments and HIGH TIMBER
+- value · POP.civilian_harm · P2 · Δ0.10..0.43 · low · the study's +0.06 to +0.37 and about 40–60 more civilians killed and wounded a year in the South by 1967 in the base areas' fringes; the Cambodians and Lao beside the boxes are on the whole-war ledger, not on this variable
+
+*Chapter values Memo 033 moved on this study's variables: P2 TRAIL.tonnage_arriving -24.5% to -18% against history (low) → -26.5% to -20% against history (low).*
 <!-- /since -->
 
 ---

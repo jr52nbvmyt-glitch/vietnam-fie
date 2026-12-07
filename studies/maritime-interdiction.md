@@ -219,3 +219,10 @@ Memorandum 032 (7 December 2026) adds the Special Activities Center's Maritime D
 
 *Chapter values Memo 032 moved on this study's variables: P2 TRAIL.tonnage_arriving -22.5% to -16.5% against history (low) → -24.5% to -18% against history (low).*
 <!-- /since -->
+
+### Memo 033 — 75th Ranger Regiment at full commitment, attached to MACV-JSOC · 2026-12-07
+<!-- since 033 -->
+Memorandum 033 (7 December 2026) changes nothing at sea or on the Sihanoukville route. The 75th Ranger Regiment's boxes in Cambodia fall on the base areas where the port's cargo ends, not on the quays or the FARK convoys, which stay excluded (EV021-1, EV033-4); they scatter the B-2 Front's rear into small caches from November 1964, which is where the study's sanctuary value lies, but the study has not judged SANCT.cambodia in units, and this memorandum leaves that judgment to the re-run the study is already advised to have.
+
+*Chapter values Memo 033 moved on this study's variables: P2 TRAIL.tonnage_arriving -24.5% to -18% against history (low) → -26.5% to -20% against history (low).*
+<!-- /since -->
