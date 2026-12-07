@@ -4,9 +4,9 @@
 memo = "032"
 title = "The CIA Directorate of Operations of 2026 at full commitment, from January 1964"
 received = "2026-12-06"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3", "P7"]
 links = ["006", "012", "014", "017", "021", "024", "028", "030"]
 
 [deviation]

@@ -27,8 +27,8 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -19 to -16 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 030) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -22.5% to -16.5% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
-| SANCT.laos | 0 against history (medium) | +3.5 to +5 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06) |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -24.5% to -18% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| SANCT.laos | 0 against history (medium) | +5.3 to +7.5 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 032) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
@@ -485,6 +485,14 @@ Memorandum 031 (4 December 2026) takes every EB-66 out of the war from 1 January
 - value · AIR.losses · P5 · Δ-43..-29 · low · aircraft lost over the North and Laos against history's in 1972: the record's −38..−30 and the trade's net between five fewer and one more, SILENT TOWER's 9–12 fewer to MiGs against 7–10 more to SA-2s and guns without the EB-66 orbits; no EB-66C at Cam Lo
 <!-- /since -->
 
+#### Memo 032 — The CIA Directorate of Operations of 2026 at full commitment, from January 1964 · 2026-12-07
+<!-- since 032 -->
+Memorandum 032 (7 December 2026) puts the 2026 CIA Directorate of Operations into the war from January 1964, and with it the Special Activities Center's Ground and Air Departments in Laos. From 1965 the Xe Kong road-watch battalions of Operation HIGH TIMBER, Lao Theung irregulars led by the Ground Department's officers and flown by the Air Department's Mi-17s and short-takeoff turboprops from Udorn and the Lima Sites, watched Routes 96 and 110 under canopy where the Reapers and the Global Hawk saw nothing, and called the segments' strikes of memorandum 021 on what they saw. They add about 1.5–2 points to the Trail's tonnage lost in transit in 1966–67, inside the measured loss the study already carries, and the 559th answered with security battalions on the southern legs: at Ban Bac on 21 February 1967 a company of the third battalion lost 41 killed, its two American officers and a Mi-17 with its crew of three⁵⁰. The irregulars' war moved Hanoi's offensives toward the Hmong's bases earlier. The Air Department's 500–700 hours a month fly for the Agency's own teams and do not touch the theater's helicopter lift, so LOG.helicopter_hours is not moved. The battalions end with the bombing in 1973.
+- value · SANCT.laos · P2 · Δ5.3..7.5 · low · thousands more of Group 559's people in Laos at the end of 1967: the study's +3.5..+5 and about 1,800–2,500 security troops held on the southern legs against HIGH TIMBER's road-watch battalions, a compounding cost, not a saturation
+
+*Chapter values Memo 032 moved on this study's variables: P2 TRAIL.tonnage_arriving -22.5% to -16.5% against history (low) → -24.5% to -18% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -542,3 +550,4 @@ Memorandum 031 (4 December 2026) takes every EB-66 out of the war from 1 January
 47. The exercise's own judgment (memo 030), not a measured figure.
 48. From memorandum 031's record.
 49. The exercise's own judgment (memo 031), not a measured figure.
+50. The exercise's own judgment (memo 032), not a measured figure.

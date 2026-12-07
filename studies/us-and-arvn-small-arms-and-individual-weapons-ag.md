@@ -542,3 +542,10 @@ Memorandum 031 (4 December 2026) touches this area's fights only through the rad
 
 *Chapter values Memo 031 moved on this study's variables: P2 ENEMY.engagement_control 57.5–63 (history 66; low) → 57–62.5 (history 66; low); P5 US.casualties 280–292 (history 300; low) → 266–282 (history 300; low).*
 <!-- /since -->
+
+### Memo 032 — The CIA Directorate of Operations of 2026 at full commitment, from January 1964 · 2026-12-07
+<!-- since 032 -->
+Memorandum 032 (7 December 2026) touches this area's fights only through warning and the shut door. The clandestine service's penetrations and its counterintelligence, with the decrypts of memorandum 028, took the enemy's agent in the combined staff's plans cell in January 1967 (EV032-4), so that about a fifth fewer of the task force's and raid forces' operations in 1966–68 walked into an enemy that knew they were coming; and the sappers' attack on the compound of 1968 met defenders who had been warned by a clerk at Memot where, not when, and lost seven killed (EV012-7, EV012-8). The weapons that decided those fights are the study's own. The chapters' American dead move from 7,050–8,130 in 1967 and 12,430–13,060 in 1968, a net of about 13–24 and 15–25 fewer, inside the study's rounding [X-032]. The Armor and Special Programs Department's foreign weapons for the irregulars in Laos lie outside the area.
+
+*Chapter values Memo 032 moved on this study's variables: P2 US.casualties 7,070–8,150 (history 9,378; low) → 7,050–8,130 (history 9,378; low); P3 US.casualties 12,450–13,080 (history 14,592; low) → 12,430–13,060 (history 14,592; low).*
+<!-- /since -->

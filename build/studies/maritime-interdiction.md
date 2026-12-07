@@ -23,9 +23,9 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
-| INFIL.sea | — | -1,650 to -1,150 against history (low) | — | — | — | — | — | | study (CP06) |
+| INFIL.sea | — | -1,850 to -1,230 against history (low) | — | — | — | — | — | | study (since 032) |
 | SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -4 to -2 against history (low) | — | — | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -22.5% to -16.5% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -24.5% to -18% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
@@ -197,6 +197,14 @@ Memorandum 028 (3 December 2026) touches the maritime area through the patrons' 
 *Chapter values Memo 028 moved on this study's variables: P2 TRAIL.tonnage_arriving -19% to -14% against history (low) → -22.5% to -16.5% against history (low).*
 <!-- /since -->
 
+#### Memo 032 — The CIA Directorate of Operations of 2026 at full commitment, from January 1964 · 2026-12-07
+<!-- since 032 -->
+Memorandum 032 (7 December 2026) adds the Special Activities Center's Maritime Department from January 1964: about 50–70 maritime paramilitary officers with fast craft, inflatables and one or two covered support vessels, based at Da Nang beside the naval special warfare and at Vung Tau or An Thoi for the Gulf of Thailand. It puts agents among the fishing fleets of the Kampot coast and Ha Tien, watches the river mouths, and lands agents on the North's coast in the calm months. Its effect on the area's variable is small: about 1–2% of history's seaborne and Cambodian-port tonnage in Phase II, on the Kampot coast and the river legs, inside the study's low confidence and consistent with its account of a sea route closed in 1964 and a port carried in the FARK's trucks, which the rules exclude and no knowledge makes strikable²¹. Its agents landed in the North were read by the Ministry of Public Security as history's had been until the station's counterintelligence closed the doubled teams in 1964.
+- value · INFIL.sea · P2 · Δ-1850..-1230 · low · tons a year reaching the enemy by sea and through Cambodian ports at the end of 1967 against history's: the study's −1,650..−1,150 and about 80–200 more from the Maritime Department's agents on the Kampot coast and watch on the river mouths
+
+*Chapter values Memo 032 moved on this study's variables: P2 TRAIL.tonnage_arriving -22.5% to -16.5% against history (low) → -24.5% to -18% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -225,3 +233,4 @@ Memorandum 028 (3 December 2026) touches the maritime area through the patrons' 
 18. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
 19. The exercise's own judgment (memo 011), not a measured figure.
 20. The exercise's own judgment (CP06), not a measured figure.
+21. The exercise's own judgment (memo 032), not a measured figure.
