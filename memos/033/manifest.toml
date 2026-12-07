@@ -4,7 +4,7 @@
 memo = "033"
 title = "75th Ranger Regiment at full commitment, attached to MACV-JSOC"
 received = "2026-12-07"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["014", "017", "020", "021", "024", "032"]
@@ -16,7 +16,7 @@ part3 = "none"
 
 [[provision]]
 id = "P033a"
-designation = "75th Ranger Regiment, US Army, in its 2026 configuration and at full commitment: the regimental headquarters and headquarters company, the 1st, 2nd and 3rd Ranger Battalions, the Regimental Special Troops Battalion and the Regimental Military Intelligence Battalion, with their 2026 equipment, which the user's replacements and removals of equipment do not touch, except that no 6.8mm weapon comes (no XM7/M7 rifle, no XM250/M250 automatic rifle, no 6.8x51mm ammunition): the regiment fights with the 5.56mm and 7.62mm weapons it carried before the Next Generation Squad Weapon; the whole regiment committed to Vietnam for the war, its Ranger Assessment and Selection Program and training company remaining at Fort Benning as the replacement pipeline; attached to the MACV Joint Special Operations Command of memorandum 014 (P014b) beside SFOD-D, the Activity, the 160th SOAR and DEVGRU; employed as COMUSMACV sees fit, the user suggesting raids on base areas, training facilities and cadre, blocking forces for the Tier 1 units, armed reconnaissance and quick reaction; borders on the record's present rules (P021a, P021b); kept supplied and its losses replaced from CONUS"
+designation = "75th Ranger Regiment, US Army, in its 2026 configuration and at full commitment: the regimental headquarters and headquarters company, the 1st, 2nd and 3rd Ranger Battalions, the Regimental Special Troops Battalion and the Regimental Military Intelligence Battalion, with their 2026 equipment, which the user's replacements and removals of equipment do not touch, except that no 6.8mm weapon comes (no XM7/M7 rifle, no XM250/M250 automatic rifle, no 6.8x51mm ammunition): the regiment fights with the 5.56mm and 7.62mm weapons it carried before the Next Generation Squad Weapon; the whole regiment committed to Vietnam for the war, its Ranger Assessment and Selection Program and training company remaining at Fort Benning as the replacement pipeline; attached to the MACV Joint Special Operations Command of memorandum 014 (P014b) beside SFOD-D, the Activity, the 160th SOAR and DEVGRU; employed as COMUSMACV sees fit, the user suggesting raids on base areas, training facilities and cadre, blocking forces for the Tier 1 units, armed reconnaissance and quick reaction; borders on the record's present rules (P021a, P021b) as widened by the user's ruling of 7 Dec 2026 in this memorandum's thread: from 5 August 1964 MACV-JSOC's units may cross every border of the Republic, into Cambodia, Laos and North Vietnam, on raids of up to 96 hours on the ground; kept supplied and its losses replaced from CONUS"
 category = "ground"
 quantity = "the whole regiment, full commitment [U]; ~3,350–3,450 soldiers and ~30–50 civilians in theater, of whom ~2,250–2,450 in the three Ranger battalions [E: D1–D2, against 3,623 authorised (3,566 military, 57 civilian) per S1, less the Selection and Training Company left at Fort Benning]; kept supplied and topped up at a reasonable rate for the war, its 2026 equipment replaced from CONUS with production and shipping times, its losses in men replaced through RASP at Fort Benning [U: CONFIG provisions_sustained]"
 ceiling_spaces = "~3,350–3,450 military spaces, plus ~30–50 civilians [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
@@ -37,11 +37,11 @@ note = "1–1.5 points more of the located main-force units engaged before they 
 [[push]]
 provision = "P033a"
 var = "SANCT.cambodia"
-dlow = -1.5
-dhigh = -1
+dlow = -2
+dhigh = -1.5
 at = "P2"
 conf = "low"
-note = "1–1.5 fewer main-force battalions based in Cambodia by 1967: battalion and company raids under P021b on depots, training camps and rear services in the Fishhook, the Parrot's Beak and Base Areas 350–354, which Delta and DEVGRU, at troop strength, could visit but not clear; the enemy moves the camps west, beyond the 160th's radius with fuel, rather than giving up the sanctuary"
+note = "1.5–2 fewer main-force battalions based in Cambodia by 1967 (raised in Part 2 from 1–1.5 under the user's 96-hour ruling): battalion and company raids under P021b on depots, training camps and rear services in the Fishhook, the Parrot's Beak and Base Areas 350–354, which Delta and DEVGRU, at troop strength, could visit but not clear; the enemy moves the camps west, beyond the 160th's radius with fuel, rather than giving up the sanctuary"
 
 [[push]]
 provision = "P033a"
@@ -118,3 +118,45 @@ note = "targets passed through Vietnamese channels are compromised in proportion
 provision = "P033a"
 var = "US.political_tolerance"
 note = "a Ranger company lost or captured in Cambodia is a public event in a way a Delta troop is not; it can close the authority"
+
+[[push]]
+provision = "P033a"
+var = "TRAIL.tonnage_arriving"
+plow = -2.5
+phigh = -1.5
+at = "P2"
+conf = "low"
+note = "1.5–2.5% less tonnage arriving in the South by 1967 under the user's 96-hour ruling: company and battalion raids on the binh tram depots, truck parks and fords of Base Areas 604 and 611 and the Tchepone and Ban Bak junctions destroy stocks in place each dry season; the Trail's redundancy and spare capacity (POS005-4) absorb most of the loss within weeks, so the raids tax the stock more than the flow; low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P033a"
+var = "SANCT.laos"
+dlow = 3
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "3–4 thousand more of Hanoi's men held in Laos by 1967 (a cost to the enemy, though the variable counts it as value): Group 559 answers raids on its depots with security battalions at each binh tram and reaction companies at the junctions, drawn from the infiltration stream and the North's class; partly the same men the free-fire segments and the irregulars already hold (P021c, P032b)"
+
+[[push]]
+provision = "P033a"
+var = "US.political_tolerance.public"
+dlow = -1
+dhigh = -0.5
+at = "P2"
+conf = "low"
+note = "a half to one point fewer Americans telling Gallup the war was not a mistake by the end of 1967: American infantry companies fighting in Laos and North Vietnam for four days at a time cannot stay secret, the Laotian incursions break the Geneva fiction in public, and a lost company would be a scandal; partly offset by a regiment whose dead are volunteers"
+
+[[depend]]
+provision = "P033a"
+var = "TRAIL.capacity"
+note = "raids on the Trail's depots and junctions in Laos are worth what the system's redundancy and repair capacity let them be; spare capacity absorbs a destroyed depot within weeks"
+
+[[depend]]
+provision = "P033a"
+var = "INTL.chinese_intervention_risk"
+note = "raids into North Vietnam under the 96-hour ruling are held by COMUSMACV south of the 20th parallel, far from the Chinese border and the Chinese engineer and air-defence troops of 1965–68; a raid near them would test Beijing's line"
+
+[[depend]]
+provision = "P033a"
+var = "AIR.north_defences"
+note = "a raid into the North's panhandle flies through the air defences that the opening strike broke and Moscow rebuilt"
