@@ -1,0 +1,266 @@
+# Manifest for memorandum 032.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "032"
+title = "The CIA Directorate of Operations of 2026 at full commitment, from January 1964"
+received = "2026-12-06"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["006", "012", "014", "017", "021", "024", "028", "030"]
+
+[deviation]
+part1 = "The provision names one directorate; triage divides it into five provisions by what each part of it does in the war, because the parts act through different systems in different places: the clandestine human-intelligence and counterintelligence service (P032a), and the four parts of the Special Activities Center: the Ground Department (P032b), the Air Department (P032c), the Maritime Department (P032d) and the Political Action Group (P032e). The DO's officers are civilians; D2 counts the spaces they take in the theater and says where they stand against a ceiling that CONFIG sets at none. P032a and P032e are institutional and programme provisions and read D3–D7 as procedures/PART1.md directs."
+part2 = "none"
+part3 = "none"
+
+# ------------------------------------------------------------------ provisions
+[[provision]]
+id = "P032a"
+designation = "CIA Directorate of Operations of 2026, clandestine human-intelligence and counterintelligence service at full commitment: the operations officers (case officers), collection management officers, staff operations officers, targeting officers and language officers of the DO's regional and functional mission centers, the Counterintelligence Center and its asset-validation, polygraph and vetting staff, the DO's cover, documentation and disguise support groups and its technical-operations officers, and the Community HUMINT Coordination Center, working the war and the countries bound up in it (North Vietnam, the Republic, Laos, Cambodia, Thailand, China, the Soviet Union and the North's embassies and trading houses abroad) as a force added to the historical 1964 Saigon Station and Far East Division; without the CIA's Directorates of Analysis, Science and Technology, Digital Innovation and Support, and without the foreign agents the 2026 DO runs today, who stay where they are"
+category = "institutional"
+quantity = "the whole clandestine service less the Special Activities Center, full commitment [U]: about 5,000–5,600 officers [E: a CIA believed to be about 22,000 people in 2025 (S6), about 1,200 positions cut over several years (S6), and a DO share of about a quarter to three-tenths of the agency, the remainder of which is analysts, scientists, digital and support staff; low confidence, the figure is classified]; of them about 2,600–3,000 forward in the theater (D1); kept supplied and replaced from CONUS (CONFIG provisions_sustained)"
+ceiling_spaces = "~2,100–2,500 people in the Republic of Vietnam, of whom ~100–150 military detailees [E: D2: a 2026 station in Saigon of about 450–550, four regional bases of about 120–160 each, province officers in all 44 provinces at three to six each, a counterintelligence and vetting staff of about 150–200, and the targeting and exploitation cell beside the record's fusion centres]; ~500–600 more in Laos, Thailand, Cambodia, Hong Kong, Tokyo, Vientiane, Paris and the capitals where the North keeps embassies [E: D2]; the remaining ~2,200–2,700 work from Langley and the mission centers; civilians, against a ceiling CONFIG sets at none"
+arrival = "1964-01-01"
+in_service = "the Directorate of Plans of 1951 renamed the Directorate of Operations in 1973, the National Clandestine Service in 2004 and the Directorate of Operations again in 2015, when the mission centers were created [S1] [S5]; the 2026 directorate is the reference configuration [U]"
+systems = ["FIND", "SUBVERT", "SECURE", "ADVISE"]
+status = "active"
+
+[[provision]]
+id = "P032b"
+designation = "CIA Special Activities Center, Special Operations Group, Ground Department (Ground Branch until the 2015–16 reorganisation) of 2026 at full commitment: the paramilitary operations officers of the Agency's covert ground arm, most of them recruited from the Tier 1 and other special operations units and trained through the Clandestine Service Trainee programme, at Camp Peary and at Harvey Point, organised in small pilot teams and advisory cells for unconventional warfare with indigenous irregulars, area preparation ahead of US special operations forces, agent-team and black-entry operations, and the raising, leading and paying of tribal, ethnic and partisan forces, with the Armor and Special Programs Department's covert procurement of foreign weapons; as a force added to the historical 1964 CIA paramilitary effort in Laos and the Republic"
+category = "ground"
+quantity = "the whole Ground Department, full commitment [U]: about 220–280 paramilitary operations officers [E: SAC described as several hundred officers in all (S2), of which the ground arm is the largest share]; organised in about 25–30 teams of six to ten for the field and a headquarters and training cadre of about 40–60 [E: the JAWBREAKER team of seven officers (S4) and the 2001 campaign's more than 100 core officers with about 300 Special Forces (S3)]; kept supplied and replaced from CONUS (CONFIG provisions_sustained): a lost officer is replaced from the Agency's paramilitary pipeline, which takes 18 months and more to make one"
+ceiling_spaces = "~110–150 in the Republic of Vietnam [E: D2: advisory cells with the record's Phoenix provincial units, the CIDG camps of the border and a base in I Corps for the Laos panhandle]; ~100–130 in Laos and Thailand [E: D2: with the Hmong of Military Region II, the panhandle's road-watch and Lao irregular battalions, and the Thai PARU and training bases at Udorn and Hua Hin]; civilians, against a ceiling CONFIG sets at none"
+arrival = "1964-01-01"
+in_service = "the Agency's paramilitary arm from 1947–51, the Special Activities Division until 2015 and the Special Activities Center from 2016 [S2]; the 2026 department is the reference configuration [U]"
+systems = ["FIND", "INTERDICT", "SECURE", "SUBVERT", "FIX"]
+status = "active"
+
+[[provision]]
+id = "P032c"
+designation = "CIA Special Activities Center, Special Operations Group, Air Department (Air Branch until the 2015–16 reorganisation) of 2026 at full commitment: the Agency's covert and covered air arm, its pilots, aircrew, flight mechanics, air-operations officers and maintainers, with a mixed fleet of foreign-built and commercial-pattern aircraft flown under cover: Mil Mi-17 (Mi-8MTV) medium helicopters of the type that carried the JAWBREAKER team into the Panjshir, short-takeoff turboprop transports of the Pilatus PC-6 and PC-12, de Havilland Canada DHC-6 Twin Otter and CASA C-212 classes, and twin-turboprop medium transports, all with night-vision cockpits, GPS navigation and satellite communications; as a force added to the historical Air America and Continental Air Services"
+category = "air"
+quantity = "the whole Air Department, full commitment [U], estimated because its fleet and strength are not published: about 28–36 aircraft, of which about 10–14 Mi-17 helicopters, about 12–16 short-takeoff turboprops and about 4–6 twin-turboprop transports [E: the cover fleets of 2001–21 seen in public, an Air Department sized to support several hundred SAC officers in two or three theaters at once; low confidence], with about 260–330 aircrew, air-operations officers and maintainers [E: D2]; kept supplied and replaced from CONUS (CONFIG provisions_sustained): a lost turboprop replaced in about 2–4 months; a lost Mi-17 in about 5–8 months, or by a US-built medium helicopter in commercial paint where no Mi-17 can be bought [E: E08's 3–4 months for an MH-47G, and the covert purchase of a foreign type; D8]"
+ceiling_spaces = "~70–100 in the Republic of Vietnam [E: D2: a detachment at Da Nang or Nha Trang for the Republic's border, the province officers and the agent-team inserts]; ~190–230 in Thailand and Laos [E: D2: the main base at Udorn beside Air America, and forward sites at Long Tieng and the Lima Sites]; civilians, against a ceiling CONFIG sets at none"
+arrival = "1964-01-01"
+in_service = "the Agency's air arm from Civil Air Transport (1950) and Air America (1959), the Air Branch of the Special Activities Division until 2015 and the Air Department of the Special Activities Center from 2016 [S2]; the Mi-17 of JAWBREAKER flew in September 2001 [S4]; the 2026 department is the reference configuration [U]"
+systems = ["SUSTAIN", "INTERDICT", "FIND", "SUBVERT"]
+status = "active"
+
+[[provision]]
+id = "P032d"
+designation = "CIA Special Activities Center, Special Operations Group, Maritime Department (Maritime Branch until the 2015–16 reorganisation) of 2026 at full commitment: the Agency's covert maritime arm, its maritime paramilitary officers, boat crews and combat divers, with commercial-pattern fast craft, rigid-hull inflatables and covered support vessels, for clandestine landings, agent and team infiltration and exfiltration by sea, maritime reconnaissance and covert interdiction; as a force added to the historical CIA maritime effort that passed to MACV-SOG in February 1964"
+category = "naval"
+quantity = "the whole Maritime Department, full commitment [U], estimated because its size is not published: about 50–70 maritime paramilitary officers and boat specialists [E: the smallest of the operations group's departments, within SAC's several hundred (S2); low confidence], with about 8–12 fast craft of 11–14 metres, about 10–16 rigid-hull inflatables and 1–2 covered support vessels of 40–60 metres [E: D1]; kept supplied and replaced from CONUS (CONFIG provisions_sustained)"
+ceiling_spaces = "~40–60 in the Republic of Vietnam [E: D2: a base at Da Nang beside the record's naval special warfare and the historical Nasty-boat base, and a detachment at Vung Tau or An Thoi for the Gulf of Thailand]; ~10–20 afloat and in Thailand [E: D2]; civilians, against a ceiling CONFIG sets at none"
+arrival = "1964-01-01"
+in_service = "the Agency's maritime operations from the 1950s, the Maritime Branch of the Special Activities Division until 2015 and the Maritime Department of the Special Activities Center from 2016 [S2]; the 2026 department is the reference configuration [U]"
+systems = ["INTERDICT", "FIND", "SUBVERT"]
+status = "active"
+
+[[provision]]
+id = "P032e"
+designation = "CIA Special Activities Center, Political Action Group of 2026 at full commitment: the Agency's covert political-action arm, its political-action, influence, propaganda (black, gray and white), economic-warfare and cyber officers, conducting covert influence on governments, parties, armed forces, religious bodies, unions, students and the press, covert funding of favoured candidates and organisations, deniable media, and economic and financial operations against an adversary, under a presidential finding; as a force added to the historical CIA covert political action in the Republic and in the region"
+category = "institutional"
+quantity = "the whole Political Action Group, full commitment [U], estimated because its size is not published: about 90–130 officers [E: within SAC's several hundred (S2), a political-action staff sized for several national campaigns at once; low confidence]; with the covert-action funds the President's finding grants it, here about $90–120 million a year in 1964 dollars at the war's height [E: D3: a share of a 2013 CIA covert-action budget of $2.6 billion (S7) deflated by about ten to 1964 prices and weighted to the theater]; kept supplied and replaced from CONUS (CONFIG provisions_sustained)"
+ceiling_spaces = "~50–70 in the Republic of Vietnam [E: D2: a political-action staff in the Saigon station and officers with the four regional bases]; ~15–25 in Vientiane, Bangkok, Phnom Penh, Hong Kong, Tokyo and Paris [E: D2]; the rest at Langley; civilians, against a ceiling CONFIG sets at none"
+arrival = "1964-01-01"
+in_service = "the Agency's covert political action from 1948, the Political Action Group of the Special Activities Division and Center [S2]; the 2026 group is the reference configuration [U]"
+systems = ["SUBVERT", "ADVISE", "SECURE"]
+status = "active"
+
+# ------------------------------------------------------------------ P032a pushes
+[[push]]
+provision = "P032a"
+var = "INTEL.penetration"
+dlow = -9
+dhigh = -7
+at = "P2"
+conf = "low"
+note = "7–9% fewer enemy agents inside the GVN and RVNAF by 1967: a counterintelligence centre of 2026 practice, with asset validation, polygraph, financial and travel tracing and the vetting of every Vietnamese who sees an American plan, works against the Central Research Agency's and the Security Ministry's networks from the first month; the record's fusion and signals already find some (M012, M028, M030), so this is the human half the machines do not reach; low confidence, could be half or half again"
+
+[[push]]
+provision = "P032a"
+var = "FIND.vci"
+dlow = 0.12
+dhigh = 0.16
+at = "P2"
+conf = "low"
+note = "120–160 more listed cadre of district rank or above neutralised a year by 1967: recruited penetrations inside district and province committees, handled to 2026 standard and validated, name the men above the hamlet that the police census and the platforms only infer; the record's task force and Phoenix centres act on them (M006, M012); bound by the few officers with working Vietnamese; low confidence"
+
+[[push]]
+provision = "P032a"
+var = "SUBVERT.defection"
+dlow = 1.5
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "1.5–2 thousand more Chieu Hoi ralliers a year by 1967, most of them the cadre and men who bring names: defection offered privately to named men, through families and go-betweens, with resettlement and money the officer can actually deliver; the count stays an A13 count, and the gain is in who comes, not how many; low confidence"
+
+[[push]]
+provision = "P032a"
+var = "FIND.main_force"
+dlow = 1
+dhigh = 1.5
+at = "P2"
+conf = "low"
+note = "1–1.5 more points of main-force contacts begun on located units by 1967: agents in the villages around the base areas and among the porters and rice suppliers report the regiment's arrival, which the signals and space layers of M028 confirm; human reporting is slow, so its share is the units that kept radio silence; low confidence"
+
+[[push]]
+provision = "P032a"
+var = "GVN.political_stability"
+dlow = -1
+dhigh = -0.5
+at = "P1"
+conf = "low"
+note = "half to one change of government fewer in 1964–mid-1965 (history 4): a station that has recruited inside every faction of the junta and the Buddhist leadership sees the plots weeks out, tells the embassy which one the Americans can stop, and the ambassador says no in time; it cannot make the generals agree, and it cannot stop a coup the embassy does not wish to stop; low confidence"
+
+[[push]]
+provision = "P032a"
+var = "US.casualties"
+dlow = -40
+dhigh = -30
+at = "P2"
+conf = "low"
+note = "30–40 fewer Americans killed by hostile action in 1967: agent warning of attacks on bases and of ambushes laid on the roads and the vetting of the Vietnamese employees and interpreters who passed plans and drew the sapper maps, net of the officers the service itself loses in the provinces; overlaps the signals warning of M028; low confidence"
+
+# ------------------------------------------------------------------ P032b pushes
+[[push]]
+provision = "P032b"
+var = "TRAIL.tonnage_arriving"
+plow = -3
+phigh = -2
+at = "P2"
+conf = "low"
+note = "2–3% less tonnage arriving by 1967: road-watch teams of Lao irregulars led by paramilitary officers sit on the panhandle's routes with satellite radios and laser designators, call the strike aircraft of the Trail segments (M021) onto convoys and parks, and mine and ambush the feeder roads; the Trail's redundancy and its small requirement against its capacity carry most of it (A7); low confidence"
+
+[[push]]
+provision = "P032b"
+var = "SANCT.laos"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "2–3 thousand more men of Group 559 and attached units in Laos by 1967 (worse for the allies in the unit's sense, better in effect): Hanoi must guard the Trail's flanks against irregular battalions led by Americans, which costs it labour and security troops it otherwise sends south; the sign follows the unit, and Part 2 must read it as a cost to the enemy; low confidence"
+
+[[push]]
+provision = "P032b"
+var = "FIND.main_force"
+dlow = 0.8
+dhigh = 1.2
+at = "P2"
+conf = "low"
+note = "0.8–1.2 more points of main-force contacts begun on located units by 1967: Montagnard and Khmer Krom irregulars led and paid by paramilitary officers watch the border base areas and the corridors out of Cambodia and Laos, and report the regiments the satellites see massing; low confidence"
+
+[[push]]
+provision = "P032b"
+var = "US.casualties"
+dlow = 6
+dhigh = 9
+at = "P2"
+conf = "low"
+note = "6–9 more Americans killed by hostile action in 1967: the paramilitary officers' own losses in Laos, on the border and in agent-team operations, counted because they are Americans killed by the enemy; low confidence"
+
+# ------------------------------------------------------------------ P032c pushes
+[[push]]
+provision = "P032c"
+var = "SANCT.laos"
+dlow = 0.5
+dhigh = 1
+at = "P2"
+conf = "low"
+note = "0.5–1 thousand more of Hanoi's men held in Laos by 1967 to guard against irregulars the Air Department lifts and supplies at night: its share of P032b's effect, the part that rests on the aircraft; low confidence"
+
+[[push]]
+provision = "P032c"
+var = "LOG.helicopter_hours"
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "medium"
+note = "500–700 more helicopter flying hours a month in the theater by 1967: 10–14 Mi-17s at about 50 hours a month each, flown for the Agency's own teams, agents and irregulars rather than for MACV's divisions"
+
+# ------------------------------------------------------------------ P032d pushes
+[[push]]
+provision = "P032d"
+var = "INFIL.sea"
+plow = -2
+phigh = -1
+at = "P2"
+conf = "low"
+note = "1–2% less of the seaborne and Cambodian-port tonnage reaching the enemy by 1967: covert boats watching the North's coastal shipping and the Cambodian coast's junk traffic, and agents in the fishing fleets and the ports, add a human layer to the record's sea surveillance; low confidence"
+
+# ------------------------------------------------------------------ P032e pushes
+[[push]]
+provision = "P032e"
+var = "GVN.political_stability"
+dlow = -1
+dhigh = -0.5
+at = "P1"
+conf = "low"
+note = "half to one change of government fewer in 1964–mid-1965 (history 4): covert money and counsel bind the junta's factions to one civilian-military arrangement and buy the Buddhist moderates a stake in it; the effect needs P032a's warning and the ambassador's will, and it overlaps them; low confidence"
+
+[[push]]
+provision = "P032e"
+var = "POP.gvn_legitimacy.IV_corps"
+dlow = 1.5
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "1.5–2 more points of the Delta's rural population preferring the government by 1967, where the Hoa Hao and the Cao Dai live and the group's money goes furthest; I–III Corps about half that through the Catholic and Buddhist lay bodies: covert support to the Hoa Hao, the Cao Dai, the Catholic and Buddhist lay bodies, the tenant unions and the province press that carry the government's case in their own voice; a puppet's money discovered undoes it; low confidence"
+
+[[push]]
+provision = "P032e"
+var = "US.credibility_gap"
+dlow = 1
+dhigh = 2
+at = "P3"
+conf = "low"
+note = "1–2 more points of Americans who believe the administration is not telling the truth about the war by 1968: covert funding of a foreign government's politics is the story the press and Congress will find, and the Agency's covert war in Laos is half-known already; low confidence"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P032a"
+var = "POP.night_control"
+note = "an agent in a hamlet the Front holds after dark is reached only by the people who live there; the service recruits where the PF hold the night"
+
+[[depend]]
+provision = "P032a"
+var = "GVN.police"
+note = "arrests on the service's reporting are made by the Special Branch and the record's police (M002)"
+
+[[depend]]
+provision = "P032a"
+var = "ADVISE.leverage"
+note = "what the station learns of a general's plot is worth what the ambassador can do with it"
+
+[[depend]]
+provision = "P032b"
+var = "SANCT.laos"
+note = "the irregulars operate where the Laotian government and the Geneva accords of 1962 let them"
+
+[[depend]]
+provision = "P032b"
+var = "STRIKE.responsiveness"
+note = "a road-watch team's sighting is worth the minutes it takes the aircraft of the Trail segments to arrive"
+
+[[depend]]
+provision = "P032c"
+var = "AIR.north_defences"
+note = "the Air Department flies at night over Laos and, for agent drops, into the North, under the guns and radars there"
+
+[[depend]]
+provision = "P032d"
+var = "INFIL.sea"
+note = "works inside the record's coastal surveillance and its rules for the Cambodian coast"
+
+[[depend]]
+provision = "P032e"
+var = "GVN.political_stability"
+note = "covert political action works on generals who command troops; it cannot replace the embassy's policy"
+
+[[depend]]
+provision = "P032e"
+var = "US.political_tolerance"
+note = "a finding authorises it and Congress funds it; its exposure is a political cost at home"
