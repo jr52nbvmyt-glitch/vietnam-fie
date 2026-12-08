@@ -33,6 +33,12 @@
 - P029c (memo 029) depends — the hamlet the territorial is trained to hold, and the posts left short while he is at the centre
 - P030b (memo 030) depends — a buried cable runs through country the Front holds after dark; its route security is the hamlet security along Route 1 and the Highlands roads
 - P032a (memo 032) depends — an agent in a hamlet the Front holds after dark is reached only by the people who live there; the service recruits where the PF hold the night
+- P035b (memo 035) depends — a cantonment is only as safe as the ground around it after dark
+
+## POP.displacement — Displacement and forced urbanisation
+*Higher means more refugees and more rural depopulation.*
+
+- P035b (memo 035) depends — where the front gives way the cantonments become refugee columns
 
 ## POP.civilian_harm — Civilian harm from all sides' operations
 *Higher means more civilian deaths and injuries.*
@@ -65,6 +71,7 @@
 - P030c (memo 030) pushes -0.05 to -0.03 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 30–50 fewer civilian dead and wounded a year in the South by 1967, net: the no-strike and dwelling checks of the nomination workflow against the confident wrong match that puts an innocent man on a raid list (F030-14); low confidence, the net could plausibly be zero
 - P030c (memo 030) depends — a confident wrong match puts an innocent man on a list with three sources; the Phung Hoang audit is the safeguard
 - P033a (memo 033) pushes +0.04 to +0.06 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 40–60 more civilian dead and wounded a year in the South by 1967: company raids and blocking fights in contested hamlets and the base areas' fringe, at night, with a lighter file than the Tier 1 units work from; low confidence
+- P035b (memo 035) pushes +0.3 to +0.5 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — thousand more civilian dead and wounded a year by 1967: the cantonments are fixed targets for mortar and sapper attack on soldiers' families, as the dependants' quarters of history's bases were
 
 ## POP.gvn_legitimacy — Legitimacy of the Saigon government in the countryside
 *Higher means more rural acceptance of the GVN.*
@@ -104,6 +111,9 @@
 - P023a (memo 023) pushes -2 to -1.5 [rise in the Saigon retail price index, % a year] by the end of P4 (low) — 1.5–2 points less a year on the Saigon retail index by 1971: fuel, kerosene, fertiliser and soap made at home and paid in piastres take a share of the import bill and the money supply off the market
 - P023b (memo 023) pushes -4 to -3 [rise in the Saigon retail price index, % a year] by the end of P6 (low) — 3–4 points less a year on the Saigon retail index in 1974: the oil shock that history's Republic paid for becomes a revenue of a few hundred million dollars, and fuel is refined at home from its own crude
 - P029b (memo 029) depends — a recruit's family lives on his pay through a course twice as long as history's
+- P035a (memo 035) pushes -5 to -3 [rise in the Saigon retail price index, % a year] by the end of P2 (low) — points less on the Saigon retail price index a year in 1965–67: the pay bill, the largest item the GVN financed by printing piasters, is paid from dollars the National Bank sells to importers, which soaks up the piasters it pays out; the soldiers' families spend more, which takes part of the gain back; low confidence, it could be half or double
+- P035a (memo 035) pushes -9 to -6 [rise in the Saigon retail price index, % a year] by the end of P6 (low) — points less a year in 1973–74, when the deficit and the oil shock drove history's 65%: the pay bill no longer prints money, though the oil price and the rice harvest still drive most of it
+- P035a (memo 035) depends — indexation keeps the pay's value only if the soldier's price index is surveyed honestly and paid on time each quarter
 
 ## ECON.rice_denial — Rice denial to the enemy
 *Higher means less rice reaching the VC and PAVN in the South.*
@@ -125,6 +135,7 @@
 - P010b (memo 010) depends — Province and district chiefs control RF/PF manning and must release territorial NCOs to the courses (E03)
 - P023b (memo 023) depends — the revenue does the war good only through ministries that can spend it on fuel, ammunition and pay rather than on patronage
 - P029c (memo 029) depends — the district chief controls the PF's recruiting and release to the centre
+- P035a (memo 035) depends — province pay offices and post offices must exist and be open for family pay to reach the hamlet
 
 ## GVN.corruption — Corruption and diversion
 *Higher means more corruption.*
@@ -154,6 +165,9 @@
 - P026c (memo 026) depends — nylon pouches are saleable; the depots' controls decide the leak
 - P029b (memo 029) depends — training-centre labour, ghost trainees and sold graduation slots
 - P032e (memo 032) depends — covert money given to generals and sects in a state where office is bought is spent as the state spends; the group pays for loyalty it cannot audit (added in Part 2)
+- P035a (memo 035) pushes -2 to -1.5 [% of the RVNAF's paid strength that is ghost or ornamental soldiers] by the end of P4 (low) — points fewer ghost and ornamental soldiers on the RVNAF's paid strength by 1971, beyond what the record's muster and pay at the parade (P001b) already removed: fingerprints find the double-enrolled and the dead whom a muster counts as present on a borrowed face, and a living wage removes most of the reason to pay one's commander to be elsewhere (Part 2 refined from 2–3 for the overlap with P001b)
+- P035a (memo 035) depends — pay by name reaches the soldier only where the pay-point staff and the muster are honest; the record's muster and pay verification (P001b) is the machinery it runs through
+- P035b (memo 035) depends — construction contracts were the classic site of diversion
 
 ## GVN.political_stability — Political stability in Saigon
 *Higher means more stable government and junta cohesion.*
@@ -181,6 +195,7 @@
 - P032a (memo 032) pushes -0.6 to -0.4 [changes of government in the phase: coups, coup attempts and forced resignations of the head of government] by the end of P1 (low) — the station's share, about 0.4–0.6, of the half to one change of government fewer in 1964–mid-1965 that it and the Political Action Group claim together (history 4; this war 3–5 in the Phase I vector); split in Part 2 so the one effect is counted once: a station that has recruited inside every faction of the junta and the Buddhist leadership sees the plots weeks out, tells the embassy which one the Americans can stop, and the ambassador says no in time; it cannot make the generals agree, and it cannot stop a coup the embassy does not wish to stop; low confidence
 - P032e (memo 032) pushes -0.4 to -0.3 [changes of government in the phase: coups, coup attempts and forced resignations of the head of government] by the end of P1 (low) — the group's share, about 0.3–0.4, of the change of government fewer in 1964–mid-1965 it claims with the station (P032a), split in Part 2 so the effect is counted once: covert money and counsel bind the junta's factions to one civilian-military arrangement and buy the Buddhist moderates a stake in it; the effect needs P032a's warning and the ambassador's will, and it overlaps them; low confidence
 - P032e (memo 032) depends — covert political action works on generals who command troops; it cannot replace the embassy's policy
+- P035a (memo 035) depends — a coup that seizes the Finance Directorate cannot seize the trust fund's dollars, but can stall the pay points
 
 ## GVN.police — National Police in the countryside
 *Higher means more capable and present rural police.*
@@ -624,6 +639,9 @@
 - P027a (memo 027) pushes +0.3 to +0.4 [% of company-and-below contacts the ARVN initiates] by the end of P4 (low) on ARVN.effectiveness.small_unit — about a third of a point more of company-and-below contacts initiated by the ARVN by the end of 1971: from 1968, on history's date, the platoon gun the ARVN drew is one that does not run away or lose its barrel; before 1968 the ARVN keeps the M1919 and nothing changes
 - P027c (memo 027) pushes +0.5 to +0.7 [% of company-and-below contacts the ARVN initiates] by the end of P4 (low) on ARVN.effectiveness.small_unit — about half a point more of company-and-below contacts initiated by the ARVN by the end of 1971: from 1968, on history's date, the ARVN grenadier keeps his M4A1 with the launcher under it, so the squad has one more carbine in the first seconds; before 1968 the ARVN keeps its rifle grenades
 - P029b (memo 029) pushes +2 to +3 [% of company-and-below contacts the ARVN initiates] by the end of P2 (low) on ARVN.effectiveness.small_unit — 2–3 more points of the company-and-below contacts opened by the ARVN by the end of 1967: the rifleman arrives with twelve more weeks of squad and fire-team tactics, patrolling, ambush and night live fire than the record's ten-week basic, and the battalion no longer has to make an infantryman of him, which historically it mostly did not; the officer and the colonel still decide whether the squad goes out
+- P035b (memo 035) pushes -3 to -2 [% of ARVN withdrawals under pressure completed with the unit intact] by the end of P5 (low) on ARVN.effectiveness.mobile_defence — points fewer withdrawals under pressure completed intact in 1972: the 3rd Division's families live in the cantonment at Ai Tu, in the path of the Easter offensive, with no plan to move them, and the division's withdrawal from Quang Tri carries them down Route 1 (Part 2 F035-12)
+- P035b (memo 035) pushes +1.5 to +2 [% of ARVN withdrawals under pressure completed with the unit intact] by the end of P6 (low) on ARVN.effectiveness.mobile_defence — points more withdrawals under pressure completed intact in 1975, reversed in Part 2 from 3–4 fewer: by 1975 every cantonment has a register and a movement annex written after Ai Tu, so the families-first plans the record's Truong and Phu already used reach the 2nd Division's families at Quang Ngai and Tam Ky and the 23rd's survivors at Phuoc An; the cantonments closer to the front are a hostage only where no plan moves them first (Part 2 F035-19, EC035-8)
+- P035b (memo 035) depends — the families' safety depends on the units holding the line in front of them
 
 ## ARVN.leadership — RVNAF officer selection and quality
 *Higher means better officers, selected on merit.*
@@ -650,6 +668,7 @@
 - P027b (memo 027) depends — a sniper is only as good as the commander who knows how to employ him; ARVN battalion commanders who do not will waste the pair on perimeter guard
 - P028b (memo 028) depends — a warning passed to a Vietnamese commander is worth what he believes; the record's Ban Me Thuot fell on a commander's judgment, not on a sensor's (POSMT02-5)
 - P029b (memo 029) depends — a trained squad under an officer who will not patrol does not patrol
+- P035a (memo 035) pushes +2 to +3 [% of ARVN battalion commanders rated effective by their advisers] by the end of P4 (low) — points more battalion commanders rated effective by 1971: a major who can live on his pay can be relieved without ruining his family, and the officer who bought his post to recoup it has less to recoup
 
 ## ARVN.desertion — RVNAF desertion
 *Higher means more desertion.*
@@ -662,6 +681,9 @@
 - P010b (memo 010) pushes -1 [old band ≈ -4..-2] — The NCO who counsels his men, knows their families and runs the leave roster; modest against pay and posting
 - P010b (memo 010) depends — The NCO corps is drawn from the men who stay; desertion drains the pool the courses draw on
 - P029b (memo 029) depends — a 22-week course invested in a man who deserts in his first year is lost
+- P035a (memo 035) pushes -24% to -18% of history's figure by the end of P2 (low) — a private's pay that keeps his family, paid by name every month, and a survivor's pension that keeps it if he dies cut the desertion that followed pay and the family by about a fifth in 1965–67; it does not touch the single man's desertion from boredom and leave, which was most of it in the combat units
+- P035a (memo 035) pushes -34% to -26% of history's figure by the end of P6 (low) — deserters a year across 1973–75, measured at the end of 1975: from 1973 the indexed pay holds its rice while history's lost half of it in a year, and the trust fund pays it whatever Congress votes, so the slow desertion of 1973–74 runs about a third below history's; the dissolution of March 1975 toward the families is a different mechanism and this push does not count it
+- P035b (memo 035) pushes -10% to -7% of history's figure by the end of P2 (low) — the married soldier whose family lives in a cantonment twenty kilometres behind his battalion sees it on a pass, not by deserting; the unapproved leave that turned into desertion in 1965 falls for the married men, about a third of the force's deserters
 
 ## ARVN.self_sufficiency — RVNAF self-sufficiency
 *Higher means more able to fight, maintain and supply itself without US combat support.*
@@ -703,6 +725,9 @@
 - P029b (memo 029) pushes +0.4 to +0.6 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P2 (low) on ARVN.self_sufficiency.replacement — 0.4–0.6 more points of the manoeuvre battalions' authorised strength present for duty at the end of 1967: by 1966 the better-trained infantryman is lost less often in his first months and fewer wounded die before the aid station, which repays the 1964–65 pipeline cost of the P1 push (Part 2 F029-9)
 - P029b (memo 029) depends on ARVN.self_sufficiency.logistics — the course's live fire after 1973 is aid ammunition under the 1974 ration
 - P030b (memo 030) depends — a Vietnamese trunk on the dark fibres is a network the RVNAF can own after 1973, if its line equipment is kept
+- P035a (memo 035) pushes +3 to +4 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P2 (low) on ARVN.self_sufficiency.replacement — points more of the manoeuvre battalions' authorised strength present for duty at the end of 1967: fewer deserters and fewer ghosts on the roll, so the strength on paper and in the line close
+- P035a (memo 035) pushes +5 to +7 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P6 (low) on ARVN.self_sufficiency.replacement — points more of the remaining manoeuvre battalions' strength present for duty at the end of 1975: history's pay fell to a third of a family's needs in 1974 and its battalions ran far below strength; the trust fund's pay is the one budget the aid cuts cannot reach, and in the camps of 1975 it pays the family where it is
+- P035b (memo 035) pushes +2 to +3 [% of authorised strength present for duty in the manoeuvre battalions] by the end of P2 (low) on ARVN.self_sufficiency.replacement — points more of the manoeuvre battalions' strength present by the end of 1967: men on pass return from a family an hour away
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -739,6 +764,8 @@
 - P029c (memo 029) pushes +1.5 to +2 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — 1.5–2 more points of attacked RF and PF outposts that hold by the end of 1967: every territorial has twelve weeks of the infantry course after his basic, with the machine gun, the grenade launcher, the night live fire and the casualty course; the post still falls when no relief comes (POS008-2)
 - P029c (memo 029) pushes +0.3 to +0.4 [night ambushes and patrols a month per PF platoon] by the end of P2 (low) on RFPF.effectiveness.night_patrol — 0.3–0.4 more night ambushes and patrols a month per PF platoon by the end of 1967: the platoon that has done squad ambushes and night movement at the centre goes out more readily; the platoon leader and the district chief still decide whether it goes
 - P029c (memo 029) depends — builds on the six-week basic course of memorandum 009
+- P035a (memo 035) pushes +2 to +3 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — points more of attacked outposts holding by the end of 1967: the Popular Forces' pay, the lowest in the armed forces, rises to keep a family, so the platoon stays at strength and the men who stand the night are not the ones who could not leave
+- P035b (memo 035) pushes +3 to +4 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — points more attacked outposts hold by the end of 1967: the Popular Forces platoon whose families live in quarters inside the hamlet it defends does not abandon the post, as the record's posts of 1975 that kept their families did not
 
 ## VNAF.capability — South Vietnamese Air Force
 *Higher means more capable VNAF.*
@@ -790,6 +817,7 @@
 - P029b (memo 029) depends — the gate that no man goes to a unit untrained holds only while advisers and the training command enforce it
 - P030a (memo 030) depends — the adviser with a JWICS terminal knows more than his counterpart and can tell him only part of it; this can raise his influence or poison it
 - P032a (memo 032) depends — what the station learns of a general's plot is worth what the ambassador can do with it
+- P035a (memo 035) depends — the donor's power to withhold disbursement is the lever that keeps the payroll honest
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -936,6 +964,7 @@
 - P027a (memo 027) depends — 7.62mm linked ammunition and spare barrels must reach the platoon and the post: about 600-900 rounds a gun carried, and a gun's daily ammunition weighs more than a squad's rifle rounds
 - P027c (memo 027) depends — 40mm low-velocity grenades are heavy (about 230 g each) and the grenadier's load is 24-36 rounds; the post and the patrol need regular resupply
 - P027d (memo 027) depends — plastic-hulled buckshot keeps in the tropics where paper hulls swelled; the gun cycles reliably only on full-power loads
+- P035b (memo 035) depends — cement, roofing and pipe move to the cantonments on the same interdicted roads as the war
 
 ## LOG.helicopter_hours — Helicopter hours available
 *Higher means more lift hours available.*
@@ -968,6 +997,8 @@
 
 - P008a (memo 008) pushes +1 [old band ≈ +2..+4] — Construction steel, prefabricated bridging and fortification material free engineer effort from waiting on shipping
 - P030b (memo 030) depends — cable repair, duct protection and the amplifier huts' power and fences fall partly to engineer units
+- P035b (memo 035) pushes -1.2 to -0.8 [engineer battalions in the theater] by the end of P2 (low) — engineer battalions' worth of effort fewer for the war in 1966–67: the ARVN engineers and US construction advisers who site, inspect and build the cantonments' water, roads and perimeters are not building roads and bases
+- P035b (memo 035) depends — siting, water and perimeters need engineers
 
 ## US.political_tolerance — American political tolerance
 *Higher means more time and money Washington will grant.*
@@ -1025,6 +1056,7 @@
 - P033a (memo 033) pushes -1 to -0.5 [% telling Gallup that sending troops to Vietnam was not a mistake] by the end of P2 (low) on US.political_tolerance.public — a half to one point fewer Americans telling Gallup the war was not a mistake by the end of 1967: American infantry companies fighting in Laos and North Vietnam for four days at a time cannot stay secret, the Laotian incursions break the Geneva fiction in public, and a lost company would be a scandal; partly offset by a regiment whose dead are volunteers
 - P033a (memo 033) depends — a Ranger company lost or captured in Cambodia is a public event in a way a Delta troop is not; it can close the authority
 - P034a (memo 034) depends — a new heavy bomber deployment is a visible escalation and consumes political tolerance
+- P035a (memo 035) depends — the trust fund insulates pay from the appropriation; everything else the RVNAF needs still depends on it
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*

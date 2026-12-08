@@ -4,7 +4,7 @@
 memo = "035"
 title = "RVNAF pay overhaul under a UN guarantee, and family housing near the front"
 received = "2026-12-08"
-status = "part1"
+status = "part2"
 version = "1.0.9"
 phases_changed = []
 links = ["001", "009", "011", "023"]
@@ -53,7 +53,7 @@ plow = -34
 phigh = -26
 at = "P6"
 conf = "low"
-note = "from 1973 the indexed pay holds its rice while history's lost half of it in a year, and the trust fund pays it whatever Congress votes: desertion in 1974 runs about a third below history's; the rout of March 1975 is a different mechanism and this push does not reach it"
+note = "deserters a year across 1973–75, measured at the end of 1975: from 1973 the indexed pay holds its rice while history's lost half of it in a year, and the trust fund pays it whatever Congress votes, so the slow desertion of 1973–74 runs about a third below history's; the dissolution of March 1975 toward the families is a different mechanism and this push does not count it"
 
 [[push]]
 provision = "P035a"
@@ -71,16 +71,16 @@ dlow = 5
 dhigh = 7
 at = "P6"
 conf = "low"
-note = "points more present for duty at the end of 1974, the year history's pay fell to a third of a family's needs and battalions ran at half strength; the trust fund's pay is the one budget the aid cuts cannot reach"
+note = "points more of the remaining manoeuvre battalions' strength present for duty at the end of 1975: history's pay fell to a third of a family's needs in 1974 and its battalions ran far below strength; the trust fund's pay is the one budget the aid cuts cannot reach, and in the camps of 1975 it pays the family where it is"
 
 [[push]]
 provision = "P035a"
 var = "GVN.corruption"
-dlow = -3
-dhigh = -2
+dlow = -2
+dhigh = -1.5
 at = "P4"
 conf = "low"
-note = "points fewer ghost and ornamental soldiers on the RVNAF's paid strength by 1971: pay by name to an enrolled soldier at a pay point outside his chain of command, audited by a donor that can withhold, removes the commander's handling of the cash, and a living wage removes most of the reason to buy one's way home"
+note = "points fewer ghost and ornamental soldiers on the RVNAF's paid strength by 1971, beyond what the record's muster and pay at the parade (P001b) already removed: fingerprints find the double-enrolled and the dead whom a muster counts as present on a borrowed face, and a living wage removes most of the reason to pay one's commander to be elsewhere (Part 2 refined from 2–3 for the overlap with P001b)"
 
 [[push]]
 provision = "P035a"
@@ -149,11 +149,20 @@ note = "points more attacked outposts hold by the end of 1967: the Popular Force
 [[push]]
 provision = "P035b"
 var = "ARVN.effectiveness.mobile_defence"
-dlow = -4
-dhigh = -3
+dlow = -3
+dhigh = -2
+at = "P5"
+conf = "low"
+note = "points fewer withdrawals under pressure completed intact in 1972: the 3rd Division's families live in the cantonment at Ai Tu, in the path of the Easter offensive, with no plan to move them, and the division's withdrawal from Quang Tri carries them down Route 1 (Part 2 F035-12)"
+
+[[push]]
+provision = "P035b"
+var = "ARVN.effectiveness.mobile_defence"
+dlow = 1.5
+dhigh = 2
 at = "P6"
 conf = "low"
-note = "points fewer withdrawals under pressure completed with the unit intact in 1975: the families now live in permanent cantonments closer to the front, in the path of an offensive, and a unit ordered back past its own cantonment stops to carry its families or breaks to find them"
+note = "points more withdrawals under pressure completed intact in 1975, reversed in Part 2 from 3–4 fewer: by 1975 every cantonment has a register and a movement annex written after Ai Tu, so the families-first plans the record's Truong and Phu already used reach the 2nd Division's families at Quang Ngai and Tam Ky and the 23rd's survivors at Phuoc An; the cantonments closer to the front are a hostage only where no plan moves them first (Part 2 F035-19, EC035-8)"
 
 [[push]]
 provision = "P035b"
