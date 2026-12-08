@@ -1,0 +1,235 @@
+# Manifest for memorandum 035. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "035"
+title = "RVNAF pay overhaul under a UN guarantee, and family housing near the front"
+received = "2026-12-08"
+status = "part1"
+version = "1.0.9"
+phases_changed = []
+links = ["001", "009", "011", "023"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P035a"
+designation = "RVNAF Pay Overhaul, 1964, guaranteed by a United Nations trust fund to 31 December 1976: a new pay statute for every serving member of the ARVN, VNAF, VNN, VNMC, Regional Forces and Popular Forces, with a base scale set against the cost of keeping a soldier's family, family allowances, a rice allowance, quarterly indexation to a soldier's price index, combat and outpost pay, death gratuity and survivor and disability pensions, and pay by name direct to the soldier or his family, financed in full by a UN-administered multi-donor trust fund on the model of the Law and Order Trust Fund for Afghanistan"
+category = "institutional"
+quantity = "One programme covering the whole RVNAF pay bill [U: 'total ARVN pay overhaul, guaranteed by UN funding until end of 1976']; about 515,000–600,000 men paid in 1964 rising to about 1.05–1.10 million at the 1972–74 peak [E: D1, S5's strengths and the record's]; about $270–310 million a year in 1964–65 rising to about $820–940 million a year at the 1973–74 peak, about $7.0–8.2 billion over 1964–76 [E: D1, D5]"
+ceiling_spaces = "~180–240 US personnel, of whom ~120–160 military spaces [E: D2: finance, audit and pay-point advisers with the JGS Finance Directorate and each corps; the trust fund's own UN staff of about 250–350 are outside US spaces]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "LOTFA, the model, established 2002"
+systems = ["ADVISE", "SUSTAIN", "SECURE"]
+status = "active"
+
+[[provision]]
+id = "P035b"
+designation = "RVNAF Family Housing Programme, 1964: permanent family quarters for married soldiers in defended family cantonments built beside the division, regiment and Regional Forces battalion bases inside each corps tactical zone, within about 5–25 km of the units' areas of operation, with water, latrines, a primary school, a dispensary, a commissary and a pay office in each cantonment, and Popular Forces family quarters in the hamlet each platoon defends"
+category = "infrastructure"
+quantity = "About 400,000–440,000 family units by the end of 1972, about 40,000–50,000 of them for Popular Forces families at posts away from their home hamlets [E: D1: about 60% of the peak force married, less the Regional and Popular Forces who live at home and the families already housed]; about 50,000–55,000 units a year at full rate from 1966 [E: D5]; about $520–620 million over 1964–72 [E: D1, D8]"
+ceiling_spaces = "~350–450 US personnel, of whom ~250–330 military spaces [E: D2: engineer advisers and construction inspectors with the RVNAF Directorate of Engineers and each corps, and contracting and audit officers]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "historical dependent housing from April 1961; dependent shelter programme 1969–73"
+systems = ["SUSTAIN", "SECURE"]
+status = "active"
+
+# ---------------- P035a pushes ----------------
+[[push]]
+provision = "P035a"
+var = "ARVN.desertion"
+plow = -24
+phigh = -18
+at = "P2"
+conf = "low"
+note = "a private's pay that keeps his family, paid by name every month, and a survivor's pension that keeps it if he dies cut the desertion that followed pay and the family by about a fifth in 1965–67; it does not touch the single man's desertion from boredom and leave, which was most of it in the combat units"
+
+[[push]]
+provision = "P035a"
+var = "ARVN.desertion"
+plow = -34
+phigh = -26
+at = "P6"
+conf = "low"
+note = "from 1973 the indexed pay holds its rice while history's lost half of it in a year, and the trust fund pays it whatever Congress votes: desertion in 1974 runs about a third below history's; the rout of March 1975 is a different mechanism and this push does not reach it"
+
+[[push]]
+provision = "P035a"
+var = "ARVN.self_sufficiency.replacement"
+dlow = 3
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "points more of the manoeuvre battalions' authorised strength present for duty at the end of 1967: fewer deserters and fewer ghosts on the roll, so the strength on paper and in the line close"
+
+[[push]]
+provision = "P035a"
+var = "ARVN.self_sufficiency.replacement"
+dlow = 5
+dhigh = 7
+at = "P6"
+conf = "low"
+note = "points more present for duty at the end of 1974, the year history's pay fell to a third of a family's needs and battalions ran at half strength; the trust fund's pay is the one budget the aid cuts cannot reach"
+
+[[push]]
+provision = "P035a"
+var = "GVN.corruption"
+dlow = -3
+dhigh = -2
+at = "P4"
+conf = "low"
+note = "points fewer ghost and ornamental soldiers on the RVNAF's paid strength by 1971: pay by name to an enrolled soldier at a pay point outside his chain of command, audited by a donor that can withhold, removes the commander's handling of the cash, and a living wage removes most of the reason to buy one's way home"
+
+[[push]]
+provision = "P035a"
+var = "ECON.inflation"
+dlow = -5
+dhigh = -3
+at = "P2"
+conf = "low"
+note = "points less on the Saigon retail price index a year in 1965–67: the pay bill, the largest item the GVN financed by printing piasters, is paid from dollars the National Bank sells to importers, which soaks up the piasters it pays out; the soldiers' families spend more, which takes part of the gain back; low confidence, it could be half or double"
+
+[[push]]
+provision = "P035a"
+var = "ECON.inflation"
+dlow = -9
+dhigh = -6
+at = "P6"
+conf = "low"
+note = "points less a year in 1973–74, when the deficit and the oil shock drove history's 65%: the pay bill no longer prints money, though the oil price and the rice harvest still drive most of it"
+
+[[push]]
+provision = "P035a"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "points more of attacked outposts holding by the end of 1967: the Popular Forces' pay, the lowest in the armed forces, rises to keep a family, so the platoon stays at strength and the men who stand the night are not the ones who could not leave"
+
+[[push]]
+provision = "P035a"
+var = "ARVN.leadership"
+dlow = 2
+dhigh = 3
+at = "P4"
+conf = "low"
+note = "points more battalion commanders rated effective by 1971: a major who can live on his pay can be relieved without ruining his family, and the officer who bought his post to recoup it has less to recoup"
+
+# ---------------- P035b pushes ----------------
+[[push]]
+provision = "P035b"
+var = "ARVN.desertion"
+plow = -10
+phigh = -7
+at = "P2"
+conf = "low"
+note = "the married soldier whose family lives in a cantonment twenty kilometres behind his battalion sees it on a pass, not by deserting; the unapproved leave that turned into desertion in 1965 falls for the married men, about a third of the force's deserters"
+
+[[push]]
+provision = "P035b"
+var = "ARVN.self_sufficiency.replacement"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "points more of the manoeuvre battalions' strength present by the end of 1967: men on pass return from a family an hour away"
+
+[[push]]
+provision = "P035b"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 3
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "points more attacked outposts hold by the end of 1967: the Popular Forces platoon whose families live in quarters inside the hamlet it defends does not abandon the post, as the record's posts of 1975 that kept their families did not"
+
+[[push]]
+provision = "P035b"
+var = "ARVN.effectiveness.mobile_defence"
+dlow = -4
+dhigh = -3
+at = "P6"
+conf = "low"
+note = "points fewer withdrawals under pressure completed with the unit intact in 1975: the families now live in permanent cantonments closer to the front, in the path of an offensive, and a unit ordered back past its own cantonment stops to carry its families or breaks to find them"
+
+[[push]]
+provision = "P035b"
+var = "LOG.engineers"
+dlow = -1.2
+dhigh = -0.8
+at = "P2"
+conf = "low"
+note = "engineer battalions' worth of effort fewer for the war in 1966–67: the ARVN engineers and US construction advisers who site, inspect and build the cantonments' water, roads and perimeters are not building roads and bases"
+
+[[push]]
+provision = "P035b"
+var = "POP.civilian_harm"
+dlow = 0.3
+dhigh = 0.5
+at = "P2"
+conf = "low"
+note = "thousand more civilian dead and wounded a year by 1967: the cantonments are fixed targets for mortar and sapper attack on soldiers' families, as the dependants' quarters of history's bases were"
+
+# ---------------- depends ----------------
+[[depend]]
+provision = "P035a"
+var = "GVN.corruption"
+note = "pay by name reaches the soldier only where the pay-point staff and the muster are honest; the record's muster and pay verification (P001b) is the machinery it runs through"
+
+[[depend]]
+provision = "P035a"
+var = "ECON.inflation"
+note = "indexation keeps the pay's value only if the soldier's price index is surveyed honestly and paid on time each quarter"
+
+[[depend]]
+provision = "P035a"
+var = "US.political_tolerance"
+note = "the trust fund insulates pay from the appropriation; everything else the RVNAF needs still depends on it"
+
+[[depend]]
+provision = "P035a"
+var = "GVN.political_stability"
+note = "a coup that seizes the Finance Directorate cannot seize the trust fund's dollars, but can stall the pay points"
+
+[[depend]]
+provision = "P035a"
+var = "ADVISE.leverage"
+note = "the donor's power to withhold disbursement is the lever that keeps the payroll honest"
+
+[[depend]]
+provision = "P035a"
+var = "GVN.admin_capacity"
+note = "province pay offices and post offices must exist and be open for family pay to reach the hamlet"
+
+[[depend]]
+provision = "P035b"
+var = "LOG.distribution"
+note = "cement, roofing and pipe move to the cantonments on the same interdicted roads as the war"
+
+[[depend]]
+provision = "P035b"
+var = "LOG.engineers"
+note = "siting, water and perimeters need engineers"
+
+[[depend]]
+provision = "P035b"
+var = "POP.night_control"
+note = "a cantonment is only as safe as the ground around it after dark"
+
+[[depend]]
+provision = "P035b"
+var = "POP.displacement"
+note = "where the front gives way the cantonments become refugee columns"
+
+[[depend]]
+provision = "P035b"
+var = "ARVN.effectiveness"
+note = "the families' safety depends on the units holding the line in front of them"
+
+[[depend]]
+provision = "P035b"
+var = "GVN.corruption"
+note = "construction contracts were the classic site of diversion"
