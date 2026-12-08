@@ -4,7 +4,7 @@
 memo = "034"
 title = "B-1B Lancer heavy bomber squadron"
 received = "2026-12-08"
-status = "part1"
+status = "part2"
 version = "1.0.9"
 phases_changed = []
 links = ["005"]
@@ -89,3 +89,13 @@ note = "JP-4 fuel for eight B-1Bs at sustained tempo requires about 600,000–80
 provision = "P034a"
 var = "US.political_tolerance"
 note = "a new heavy bomber deployment is a visible escalation and consumes political tolerance"
+
+[[depend]]
+provision = "P034a"
+var = "TRAIL.capacity"
+note = "the B-1B's interdiction compounds with the B-52J's against a Trail whose spare capacity absorbs much of the precision effort"
+
+[[depend]]
+provision = "P034a"
+var = "STRIKE.responsiveness"
+note = "the B-1B's value over the Trail depends on how fast a coordinate reaches it; without fast targeting the standoff release hits empty ground"

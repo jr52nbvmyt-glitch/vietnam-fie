@@ -293,6 +293,8 @@
 - P021c (memo 021) depends — the Trail's spare capacity decides how much of the killed traffic is simply replaced
 - P022b (memo 022) depends — the panhandle's fords, parks and bridges are what the long-range camera and the radar map by day and night
 - P033a (memo 033) depends — raids on the Trail's depots and junctions in Laos are worth what the system's redundancy and repair capacity let them be; spare capacity absorbs a destroyed depot within weeks
+- P034a (memo 034) pushes -15 to -10 [tons a day the Trail system can deliver at the dry season's peak] by the end of P3 (low) — eight B-1Bs add about 100–140 precision sorties a month against fixed infrastructure — truck parks, bridges, fords and storage areas on the Trail — reducing peak dry-season throughput capacity by about 10–15 tons a day beyond the B-52J's effect, low confidence because the Trail's repair crews reconstitute within days
+- P034a (memo 034) depends — the B-1B's interdiction compounds with the B-52J's against a Trail whose spare capacity absorbs much of the precision effort
 
 ## TRAIL.tonnage_arriving — Tonnage arriving in the South
 *Higher means more tonnage reaching RVN and the border base areas.*
@@ -314,6 +316,7 @@
 - P028b (memo 028) pushes -1.5% to -1% of history's figure by the end of P2 (low) — 1–1.5% less tonnage arriving by 1967, revised down in Part 2 from 1–2%: Group 559's radio nets read for convoy schedules and binh tram stocks, cueing strikes in the free-fire segments; the Activity already fixes the same transmitters (P017a) and most Trail control goes by landline and runner
 - P032b (memo 032) pushes -2% to -1.5% of history's figure by the end of P2 (low) — 1.5–2% less tonnage arriving by 1967, revised down in Part 2 from 2–3% because the fords and open stretches are already watched by the Global Hawk, the Reapers and the record's teams (EVR05-5, P014a, P020a), so the department's own share is the stretches under canopy that only a man on the ground sees: formerly 2–3% less tonnage arriving by 1967: road-watch teams of Lao irregulars led by paramilitary officers sit on the panhandle's routes with satellite radios and laser designators, call the strike aircraft of the Trail segments (M021) onto convoys and parks, and mine and ambush the feeder roads; the Trail's redundancy and its small requirement against its capacity carry most of it (A7); low confidence
 - P033a (memo 033) pushes -2.5% to -1.5% of history's figure by the end of P2 (low) — 1.5–2.5% less tonnage arriving in the South by 1967 under the user's 96-hour ruling: company and battalion raids on the binh tram depots, truck parks and fords of Base Areas 604 and 611 and the Tchepone and Ban Bak junctions destroy stocks in place each dry season; the Trail's redundancy and spare capacity (POS005-4) absorb most of the loss within weeks, so the raids tax the stock more than the flow; low confidence, it could plausibly be half or double
+- P034a (memo 034) pushes -800 to -500 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P3 (medium) — eight B-1Bs at sustained tempo deliver about 100–140 precision sorties a month against Trail chokepoints from 1965, each sortie dropping 24–144 GPS weapons (JDAM or GBU-39 SDB) on truck parks, fords, storage areas and repair depots; the GBU-39's 60+ nm standoff range lets the B-1B release outside AAA envelopes; the tonnage reduction compounds with the B-52J's interdiction but saturates against the Trail's repair capacity and redundancy
 
 ## INFIL.sea — Seaborne and Sihanoukville infiltration
 *Higher means more supply arriving by sea or through Cambodian ports.*
@@ -364,6 +367,7 @@
 - P032b (memo 032) depends — the irregulars operate where the Laotian government and the Geneva accords of 1962 let them
 - P033a (memo 033) pushes +3 to +4 [enemy logistic personnel in Laos (Group 559 and attached), thousands] by the end of P2 (low) — 3–4 thousand more of Hanoi's men held in Laos by 1967 (a cost to the enemy, though the variable counts it as value): Group 559 answers raids on its depots with security battalions at each binh tram and reaction companies at the junctions, drawn from the infiltration stream and the North's class; partly the same men the free-fire segments and the irregulars already hold (P021c, P032b)
 - P033a (memo 033) depends — in Laos only the 8 km, 48-hour pursuit of P021a; base areas 604–611 beyond the line are not Ranger targets
+- P034a (memo 034) depends — the B-1B's interdiction effect on Trail tonnage depends on the Trail's capacity and repair infrastructure in the Laotian sanctuary
 
 ## FIND.main_force — Finding the main force
 *Higher means better ability to locate PAVN and VC main-force units.*
@@ -525,6 +529,8 @@
 - P031b (memo 031) depends — jamming a regiment's net matters most in the hour when fires and air can reach it; the EA-37B's effect on the South's battles rides on the strike chain of memoranda 005, 015, 018 and 030
 - P032b (memo 032) depends — a road-watch team's sighting is worth the minutes it takes the aircraft of the Trail segments to arrive
 - P033a (memo 033) depends — a blocking force or a raid in contact lives on the gunships (P015a, P015b), the 160th's DAP and the theater's air
+- P034a (memo 034) pushes -5 to -3 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P3 (medium) — a B-1B on strip alert at U-Tapao reaches any target in the South in about 60–90 minutes at Mach 0.9 and drops GPS weapons through weather without a FAC; the median time from request to ordnance on a preplanned interdiction target falls about 3–5 minutes against a baseline of 30–45 minutes for a fighter-bomber strike requiring a FAC
+- P034a (memo 034) depends — the B-1B's value over the Trail depends on how fast a coordinate reaches it; without fast targeting the standoff release hits empty ground
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -538,6 +544,7 @@
 - P013b (memo 013) pushes +2..+4 [v1.0.6 scale] (low) — Restrike at the repair rate and choice of targets by the theater keep the bridges, power and rail down; the North still moves by night, by sea and by porter
 - P022a (memo 022) pushes -0.5 to -0.3 [% of the North's 1964 power-generating and bulk-fuel capacity out of action] by the end of P3 (low) — 0.3–0.5 points less of the North's 1964 power and bulk-fuel capacity out of action by 1968 with the removal alone: the low-level post-strike photography under the cloud is gone, and a share of restrikes is flown against targets already destroyed or skipped against targets still standing; the U-2S's radar and camera passes cover most of it, and the North's measurable economy was wrecked in March 1965 (studies/air-war), so the loss is small
 - P022b (memo 022) pushes +0.7 to +0.9 [% of the North's 1964 power-generating and bulk-fuel capacity out of action] by the end of P3 (low) — 0.7–0.9 points more (Part 1's 0.6–0.8 re-sized for a squadron held at 24 by replacement) of the North's 1964 power and bulk-fuel capacity out of action by 1968: same-day synthetic-aperture-radar and long-range photographic damage assessment of every major target, through the northeast monsoon's cloud, lets the restrike go to what still stands; each F-35A pass maps a target complex the RF-4C photographed one run at a time; small, because after March 1965 the North owned little that a restrike could still find (studies/air-war)
+- P034a (memo 034) pushes +3 to +5 [% of the North's 1964 power-generating and bulk-fuel capacity out of action] by the end of P5 (medium) — eight B-1Bs add about 25–40 precision sorties a month against the North's industrial, transport and military targets from March 1965, each dropping 24 GBU-31s on a bridge, rail yard, power plant or petroleum facility; the effect compounds with the B-52J but is bounded by the North's small industrial base and by Soviet and Chinese replacement
 
 ## AIR.north_defences — Air defence density over the North
 *Higher means denser and more lethal air defence.*
@@ -561,6 +568,7 @@
 - P031b (memo 031) depends — the EA-37B attacks the air-defence net's communications and acquisition radars; its value scales with the SA-2 battalions and MiG regiments the North fields and with how far the net depends on radio rather than landline
 - P032c (memo 032) depends — the Air Department flies at night over Laos and, for agent drops, into the North, under the guns and radars there
 - P033a (memo 033) depends — a raid into the North's panhandle flies through the air defences that the opening strike broke and Moscow rebuilt
+- P034a (memo 034) depends — the B-1B's survivability over the North depends on the SA-2 and AAA density it flies into; its ALQ-161 ECM suite and low-altitude high-speed penetration are designed against Soviet-era air defences but are degraded by the growing SA-2 and MiG threat
 
 ## AIR.losses — US aircraft losses
 *Higher means more aircraft lost.*
@@ -583,6 +591,7 @@
 - P031a (memo 031) pushes +7 to +10 [US aircraft lost over the North and Laos in the phase] by the end of P5 (low) — 7–10 (revised in Part 2 from 8–11: the B-52Js of Linebacker II released from about twelve miles out and lost six rather than fifteen, EV000-82, so the orbits' share of the bombers' protection was smaller) more US aircraft lost over the North and Laos in 1972 with the removal alone: Linebacker and Linebacker II fly without the EB-66B, C and E orbits that history's crews credited with paralysing Hanoi's defences (S5); the B-52Js' own suites, the EA-6Bs and the chaff corridors remain; net of the EB-66C shot down near Cam Lo in April 1972 (M019), which now is not; low confidence
 - P031b (memo 031) pushes -33 to -26 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — 26–33 (revised in Part 2 from Part 1's 29–38: the record's signals call of F028-3 already warns of the same vectors, and a stack that cut the North's losses by about a fifth leaves a fifth fewer to save; the MiGs' dependence on ground control from Chinese fields compounds and offsets part) fewer US aircraft lost over the North and Laos in August 1965–December 1967 on the EA-37B's account: from 40,000–45,000 feet over Laos and the Gulf it jams the controllers' VHF voice to the MiG-17Fs and MiG-21s, the P-12 Spoon Rest and P-35 acquisition radars and the radio-relay links of the air-defence net, so fewer MiGs reach a firing position and fewer Fan Songs are cued onto a package; the Fan Song in its own engagement and the guns aimed by eye are not reliably touched; it overlaps the signals warning of F028-3 and the two do not add fully; low confidence, could be half or half again
 - P031b (memo 031) pushes -12 to -9 [US aircraft lost over the North and Laos in the phase] by the end of P5 (low) — 9–12 fewer US aircraft lost over the North and Laos in 1972 on the EA-37B's account: the controllers' voice nets and the acquisition radars jammed for Linebacker and Linebacker II, with the MiG-21's ground control, which it depended on, cut first; low confidence
+- P034a (memo 034) pushes -15 to -8 [US aircraft lost over the North and Laos in the phase] by the end of P5 (low) — each B-1B sortie over the North replaces about two to four F-105 or F-4 sorties on the same target; about 8–15 fewer tactical aircraft lost per year over the North and Laos because the B-1B's speed, ECM suite and low-altitude penetration make it survivable against SA-2 and AAA, low confidence because the SA-2 threat adapts
 
 ## ARVN.effectiveness — ARVN combat effectiveness
 *Higher means more effective ARVN units in combat.*
@@ -903,6 +912,7 @@
 - P025a (memo 025) depends — every set comes from CONUS through the five ports; clothing competes with ammunition for berth and lighterage in the build-up
 - P025b (memo 025) depends — boots and socks come from CONUS through the five ports, about 4–8 weeks from demand to unit
 - P026a (memo 026) depends — every carrier and plate comes from CONUS through the five ports; the first issue of about 600,000 competes with ammunition for berths in 1964, and the 1965–67 build-up adds about 1.3 million more
+- P034a (memo 034) depends — JP-4 fuel for eight B-1Bs at sustained tempo requires about 600,000–800,000 gallons a month delivered to the basing airfield; the aircraft are based outside RVN at U-Tapao or Andersen but their fuel and munitions consume port and airlift capacity
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*
@@ -1014,6 +1024,7 @@
 - P032e (memo 032) depends — a finding authorises it and Congress funds it; its exposure is a political cost at home
 - P033a (memo 033) pushes -1 to -0.5 [% telling Gallup that sending troops to Vietnam was not a mistake] by the end of P2 (low) on US.political_tolerance.public — a half to one point fewer Americans telling Gallup the war was not a mistake by the end of 1967: American infantry companies fighting in Laos and North Vietnam for four days at a time cannot stay secret, the Laotian incursions break the Geneva fiction in public, and a lost company would be a scandal; partly offset by a regiment whose dead are volunteers
 - P033a (memo 033) depends — a Ranger company lost or captured in Cambodia is a public event in a way a Delta troop is not; it can close the authority
+- P034a (memo 034) depends — a new heavy bomber deployment is a visible escalation and consumes political tolerance
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
