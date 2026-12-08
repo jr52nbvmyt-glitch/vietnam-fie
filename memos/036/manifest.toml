@@ -1,0 +1,132 @@
+# Manifest for memorandum 036. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "036"
+title = "C-130J with FOPEN radar and LIDAR for foliage-penetrating surveillance"
+received = "2026-12-08"
+status = "part1"
+version = "1.0.9"
+phases_changed = []
+links = ["021", "033"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P036a"
+designation = "C-130J Super Hercules with mounted FOPEN (foliage-penetrating) synthetic-aperture radar"
+category = "isr"
+quantity = "8 airframes [U]"
+ceiling_spaces = "~200 [E: 3 flight crew per aircraft × 8 = 24, plus ~22 sensor operators/technicians per aircraft for mission crew and ground processing, totalling ~176 mission personnel, plus maintenance and support; about 200 total]"
+arrival = "1964-01-01"
+in_service = "FOPEN SAR technology demonstrated 1998 (DARPA); C-130J first delivery 1999"
+systems = ["FIND", "INTERDICT"]
+status = "active"
+
+[[provision]]
+id = "P036b"
+designation = "C-130J Super Hercules with mounted airborne LIDAR (Geiger-mode light detection and ranging)"
+category = "isr"
+quantity = "8 airframes [U]"
+ceiling_spaces = "~200 [E: same crew and support structure as P036a; 3 flight crew per aircraft, ~22 sensor operators/technicians/ground processors per aircraft, plus maintenance; about 200 total]"
+arrival = "1964-01-01"
+in_service = "Geiger-mode LIDAR demonstrated 2003 (MIT Lincoln Laboratory); C-130J first delivery 1999"
+systems = ["FIND", "INTERDICT", "STRIKE"]
+status = "active"
+
+# --- Pushes for P036a (FOPEN radar) ---
+
+[[push]]
+provision = "P036a"
+var = "FIND.main_force"
+dlow = 4
+dhigh = 6
+at = "P2"
+conf = "medium"
+note = "FOPEN SAR detects vehicles and formations under triple canopy that photo reconnaissance and SLAR cannot see; 4–6 points more of main-force contacts initiated on located units by the end of the main-force war"
+
+[[push]]
+provision = "P036a"
+var = "ENEMY.engagement_control"
+dlow = -5
+dhigh = -3
+at = "P2"
+conf = "medium"
+note = "the enemy loses 3–5 points of his control of engagements because FOPEN sees his assembly areas and staging under canopy before he moves to contact"
+
+[[push]]
+provision = "P036a"
+var = "TRAIL.tonnage_arriving"
+dlow = -3
+dhigh = -2
+at = "P2"
+conf = "low"
+note = "FOPEN radar locates 2–3% more of the Trail's truck parks, way-stations and storage under canopy in Laos; a modest contribution to interdiction, low confidence because the Trail's redundancy absorbs point strikes"
+
+# --- Pushes for P036b (LIDAR) ---
+
+[[push]]
+provision = "P036b"
+var = "FIND.main_force"
+dlow = 3
+dhigh = 5
+at = "P2"
+conf = "medium"
+note = "LIDAR's foliage-penetrating point cloud detects fortified positions, bunker complexes and dug-in formations under canopy with centimetre resolution; 3–5 points more of main-force contacts initiated on located units"
+
+[[push]]
+provision = "P036b"
+var = "TRAIL.capacity"
+dlow = -15
+dhigh = -10
+at = "P3"
+conf = "low"
+note = "LIDAR mapping reveals the Trail's road network, fords, bypass routes and repair segments under canopy; 10–15 fewer tons a day of capacity by the Easter Offensive as targeting improves, low confidence because the enemy repairs faster than strikes destroy"
+
+[[push]]
+provision = "P036b"
+var = "STRIKE.responsiveness"
+dlow = -8
+dhigh = -5
+at = "P2"
+conf = "medium"
+note = "LIDAR terrain mapping gives strike aircraft and artillery precise elevation data under canopy, cutting 5–8 minutes from the median time to effective fire on targets in forested terrain"
+
+# --- Dependencies ---
+
+[[depend]]
+provision = "P036a"
+var = "TRAIL.capacity"
+note = "the FOPEN radar's interdiction value depends on the Trail's total capacity and repair rate"
+
+[[depend]]
+provision = "P036a"
+var = "SANCT.laos"
+note = "the sanctuary limits what can be done with FOPEN-derived targeting in Laos"
+
+[[depend]]
+provision = "P036a"
+var = "AIR.north_defences"
+note = "FOPEN aircraft operating over the Trail face anti-aircraft fire"
+
+[[depend]]
+provision = "P036b"
+var = "TRAIL.capacity"
+note = "LIDAR mapping value for interdiction depends on what the Trail carries and how fast it repairs"
+
+[[depend]]
+provision = "P036b"
+var = "SANCT.laos"
+note = "sanctuary limits exploitation of LIDAR-derived intelligence in Laos"
+
+[[depend]]
+provision = "P036b"
+var = "AIR.north_defences"
+note = "LIDAR aircraft face anti-aircraft fire over the Trail"
+
+[[depend]]
+provision = "P036b"
+var = "POP.night_control"
+note = "LIDAR terrain data for hamlet security operations depends on who holds the hamlets"
