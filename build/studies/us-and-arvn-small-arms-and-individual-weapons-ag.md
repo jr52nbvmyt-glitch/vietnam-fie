@@ -38,7 +38,7 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +2.6 to +3.6 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 57–62.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +11.6 to +14.6 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 033) |
-| US.casualties | 1,300–1,315 (history 1,369; low) | 7,070–8,165 (history 9,378; low) | 12,430–13,060 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 266–282 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| US.casualties | 1,300–1,315 (history 1,369; low) | 7,070–8,165 (history 9,378; low) | 12,430–13,060 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 262–279 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |

@@ -27,7 +27,7 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -19 to -16 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 030) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -20% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -20% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +7.3 to +10 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 033) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
@@ -502,6 +502,13 @@ Memorandum 033 (7 December 2026) puts the 75th Ranger Regiment into the war from
 *Chapter values Memo 033 moved on this study's variables: P2 TRAIL.tonnage_arriving -24.5% to -18% against history (low) → -26.5% to -20% against history (low).*
 <!-- /since -->
 
+#### Memo 034 — B-1B Lancer heavy bomber squadron · 2026-12-08
+<!-- since 034 -->
+Memorandum 034 added eight B-1B Lancers to the air war from December 1968. On the Trail the B-1B joined Commando Hunt as its fifth instrument, putting 144 GBU-39s per sortie on the defended passes from standoff. The Trail's tonnage arriving at the end of P3 moved from about -13% to -9% to about -15% to -11% (the chapter's end vector), the B-1B's share about a fiftieth of the flow. The bottleneck on interdiction migrated from weapons-on-target to coordinates-per-night within a month, and the anticipation effect thinned the targets within one dry season. Over the North the B-1B flew about 4–8 sorties a month on defended targets during the continuation of Rolling Thunder through the summer of 1968. In Linebacker II about fifty to sixty Lancer sorties took the most defended approaches over Hanoi without a loss; the first-night strikes on the Thai Nguyen corridor thinned the northwest defences and contributed to reducing the total bomber losses from fifteen to about five, the crew captured from thirty-three to about nine. AIR.losses moved at P5: the chapter's end vector carries about -43 to -29 at P5 (low); the B-1B's share is the approaches it flew without loss and the two to three Js it saved from the Thai Nguyen corridor, stated apart from memo 005's J-specific improvements⁵¹. AIR.north_effect moved at P5: the chapter does not carry a separate end-vector entry for this variable at P5 (it was already judged), but the B-1B adds +3 to +5 at P5 (medium) from Part 2's against-the-stack analysis, compounding with the J on the defended targets in Linebacker. STRIKE.responsiveness moved at P3: the B-1B on strip alert is faster than any fighter-bomber needing a FAC on preplanned interdiction targets, pushing -5 to -3 at P3 (medium) from Part 2's against-the-stack analysis. The Trail's capacity is pushed -15 to -10 tons a day at P3 (low), inside the study's existing estimate. No study value line is added because the moved variables are headline variables held in the chapters' end vectors.
+
+*Chapter values Memo 034 moved on this study's variables: P3 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15% to -11% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -560,3 +567,4 @@ Memorandum 033 (7 December 2026) puts the 75th Ranger Regiment into the war from
 48. From memorandum 031's record.
 49. The exercise's own judgment (memo 031), not a measured figure.
 50. The exercise's own judgment (memo 032), not a measured figure.
+51. From memorandum 034's record.

@@ -25,7 +25,7 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 |---|---|---|---|---|---|---|---|---|---|
 | INFIL.sea | — | -1,850 to -1,230 against history (low) | — | — | — | — | — | | study (since 032) |
 | SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -4 to -2 against history (low) | — | — | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -20% against history (low) | -13% to -9% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -20% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
@@ -210,6 +210,13 @@ Memorandum 032 (7 December 2026) adds the Special Activities Center's Maritime D
 Memorandum 033 (7 December 2026) changes nothing at sea or on the Sihanoukville route. The 75th Ranger Regiment's boxes in Cambodia fall on the base areas where the port's cargo ends, not on the quays or the FARK convoys, which stay excluded; they scatter the B-2 Front's rear into small caches from November 1964, which is where the study's sanctuary value lies, but the study has not judged SANCT.cambodia in units, and this memorandum leaves that judgment to the re-run the study is already advised to have.
 
 *Chapter values Memo 033 moved on this study's variables: P2 TRAIL.tonnage_arriving -24.5% to -18% against history (low) → -26.5% to -20% against history (low).*
+<!-- /since -->
+
+#### Memo 034 — B-1B Lancer heavy bomber squadron · 2026-12-08
+<!-- since 034 -->
+Memorandum 034's B-1B operates on the overland Trail, not on the sea, the port, or the coastal and riverine war. Its Trail interdiction compounds with the stack's but operates on a different system. TRAIL.tonnage_arriving moved at P3 (the chapter's end vector, from about -13% to -9% to about -15% to -11%), and the maritime-interdiction study carries this variable from the chapters. No other value the study holds moves, and nothing in the maritime or riverine area changed.
+
+*Chapter values Memo 034 moved on this study's variables: P3 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15% to -11% against history (low).*
 <!-- /since -->
 
 ---

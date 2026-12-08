@@ -4,9 +4,9 @@
 memo = "034"
 title = "B-1B Lancer heavy bomber squadron"
 received = "2026-12-08"
-status = "part2"
+status = "complete"
 version = "1.0.9"
-phases_changed = []
+phases_changed = ["P3", "P5"]
 links = ["005"]
 
 [deviation]

@@ -224,7 +224,7 @@
 | EV000-53 | P3 | 31 Oct – 13 Nov 1968 | The bombing halt, the talks and the American election | Washington, Paris and Saigon | HIST-ALT | 000,013,022,028,031 |
 | EV000-54 | P3 | 1 Nov 1968 – Jan 1969 | The Accelerated Pacification Campaign and Phoenix | The countryside of South Vietnam | HIST-ALT | 000,001,002,006,CP07 |
 | EV003-5 | P3 | 1 Nov – 31 Dec 1968 | The halt measured | The coastal road and railway from Thanh Hoa to Vinh and Dong Hoi, Route 15 to the Mu Gia pass, and the ferries at Quang Khe, North Vietnam | NEW | 003,022 |
-| EV000-55 | P3 | 15 Nov 1968 | Commando Hunt begins | The Laotian panhandle | HIST-ALT | 000,003,005,CP04 |
+| EV000-55 | P3 | 15 Nov 1968 | Commando Hunt begins | The Laotian panhandle | HIST-ALT | 034 |
 | EV020-4 | P3 | 26–27 Nov 1968 | The pickup on Route 912 | Route 912 below the Ban Karai pass, the Laotian panhandle; Nakhon Phanom, Thailand | NEW | 020 |
 | EVCP06-1 | P4 | Jan 1969 – Dec 1970 | The North rebuilds behind the halt | Hanoi and the Red River delta; Military Regions 3 and 4 of North Vietnam; the training camps of Nghe An and Ha Tinh; the Laotian panhandle | HIST-ALT | CP06 |
 | EV010-5 | P4 | 1 Jan 1969 – 31 Dec 1971 | The sergeants of the drawdown | US Army and Marine Corps units in I, II and III Corps, especially the 23rd (Americal) Infantry Division at Chu Lai and LZ Baldy, Quang Tin and Quang Nam Provinces; the NCO academies in the United States | NEW | 010,011,CP06 |
@@ -269,7 +269,7 @@
 | EVMT01-1 | P5 | Apr – Aug 1972 | The northern districts of Binh Dinh | Hoai Nhon, Tam Quan and Hoai An districts, Binh Dinh Province | HIST-ALT | MT01 |
 | EVMT01-2 | P5 | Apr – Oct 1972 | The Delta during the offensive | Chuong Thien and Kien Giang provinces; the U Minh forest | HIST-ALT | MT01,CP04,CP05 |
 | EV000-75 | P5 | 5 Apr – 23 Oct 1972 | Freedom Train, Pocket Money and Linebacker | North Vietnam, Haiphong harbour and the approaches to the DMZ | HIST-ALT | 000,003,005,CP05,031 |
-| EV000-76 | P5 | 7 Apr – 18 Jun 1972 | Loc Ninh and the siege of An Loc | Loc Ninh and An Loc, Binh Long Province, on Route 13 | HIST-ALT | 018,019,CP06,031 |
+| EV000-76 | P5 | 7 Apr – 18 Jun 1972 | Loc Ninh and the siege of An Loc | Loc Ninh and An Loc, Binh Long Province, on Route 13 | HIST-ALT | 034 |
 | EV000-77 | P5 | 24 Apr – 9 Jun 1972 | Tan Canh, Dak To and the battle of Kontum | Tan Canh, Dak To, Ben Het and Kontum city, Kontum Province | HIST-ALT | 018,019,031 |
 | EV000-78 | P5 | 27 Apr – 2 May 1972 | The fall of Quang Tri | Quang Tri City and Highway 1 south to the My Chanh River | HIST-ALT | 000,007,019 |
 | EV031-3 | P5 | 10 May – 23 Oct 1972 | Operation SILENT TOWER: the MiG-21's controllers jammed | The VPAF's ground-control centres at Bach Mai and Phuc Yen and its radar companies of the Red River delta; the 921st and 927th Fighter Regiments at Phuc Yen, Kep and Yen Bai; orbits over Sam Neua, Laos, and the Gulf of Tonkin; Korat and Takhli, Thailand | NEW | 031 |
@@ -277,7 +277,7 @@
 | EV000-79 | P5 | 28 Jun – 16 Sep 1972 | The recapture of Quang Tri City | Quang Tri Province south of the Thach Han River and the Quang Tri Citadel | HIST | 000 |
 | EV000-80 | P5 | Aug 1972 | The last American ground combat units leave | South Vietnam | HIST | 000 |
 | EV000-81 | P5 | 8 Oct – 13 Dec 1972 | The October agreement and Thieu's refusal | Paris, Saigon and Washington | HIST | 000 |
-| EV000-82 | P5 | 18–29 Dec 1972 | Linebacker II | Hanoi, Haiphong and their surroundings | HIST-ALT | 000,005,CP05,031 |
+| EV000-82 | P5 | 18–29 Dec 1972 | Linebacker II | Hanoi, Haiphong and their surroundings | HIST-ALT | 034 |
 | EV000-83 | P6 | 27 Jan 1973 | The Paris Agreement | Paris | HIST | 000 |
 | EV000-84 | P6 | 28 Jan – Dec 1973 | The ceasefire that never held | The countryside of South Vietnam | HIST-ALT | 000,006,015,CP06 |
 | EV000-85 | P6 | 12 Feb – 29 Mar 1973 | Operation Homecoming and the last American troops | Hanoi, Clark Air Base and Saigon | HIST | 000 |

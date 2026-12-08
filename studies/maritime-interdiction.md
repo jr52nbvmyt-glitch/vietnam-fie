@@ -226,3 +226,10 @@ Memorandum 033 (7 December 2026) changes nothing at sea or on the Sihanoukville 
 
 *Chapter values Memo 033 moved on this study's variables: P2 TRAIL.tonnage_arriving -24.5% to -18% against history (low) → -26.5% to -20% against history (low).*
 <!-- /since -->
+
+### Memo 034 — B-1B Lancer heavy bomber squadron · 2026-12-08
+<!-- since 034 -->
+Memorandum 034's B-1B operates on the overland Trail, not on the sea, the port, or the coastal and riverine war. Its Trail interdiction compounds with the stack's but operates on a different system. TRAIL.tonnage_arriving moved at P3 (the chapter's end vector, from about -13% to -9% to about -15% to -11%), and the maritime-interdiction study carries this variable from the chapters. No other value the study holds moves, and nothing in the maritime or riverine area changed.
+
+*Chapter values Memo 034 moved on this study's variables: P3 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15% to -11% against history (low).*
+<!-- /since -->
