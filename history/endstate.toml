@@ -5,12 +5,12 @@
 rung = "b"
 rung_label = "Dependent survival"
 off_ladder = ""
-summary = "A delayed collapse: a reprieve of a year and a week. The Republic of Vietnam loses the Highlands, northern I Corps and the central coast in the spring offensive of 1975, three to five weeks later than history's collapse, is not attacked at Saigon, and holds III and IV Corps, the coast from Nha Trang south and the southern plateau through the rains under Thieu, refining its own fuel and filling its own rounds. In the dry season of 1976 five PAVN corps take the coast and the plateau in March; the 18th Division holds Xuan Loc for twenty-nine days while the Airborne reopens its road at Hung Nghia; the capital's belt holds in the field for about twelve days and breaks from behind when the camps' families take to the roads and the units raised in the occupied provinces go home. Saigon falls on 7 May 1976 and IV Corps lays down its arms on 9 May, with no American air power, which the House refused on 15 April."
+summary = "A delayed collapse: a reprieve of a year and twelve days. The Republic of Vietnam loses the Highlands, northern I Corps and the central coast in the spring offensive of 1975, three to five weeks later than history's collapse, keeps two-fifths of the 2nd Division, is not attacked at Saigon, and holds III and IV Corps, the coast from Nha Trang south and the southern plateau through the rains under Thieu, refining its own fuel, filling its own rounds and paying its army through a United Nations trust fund. In the dry season of 1976 five PAVN corps take the coast and the plateau in March; the 18th Division holds Xuan Loc for twenty-nine days while the Airborne reopens its road at Hung Nghia; the capital's belt holds in the field for about twelve days, its camps three-fifths emptied of the northern units' families, and breaks from behind on 29 April at one seam where the families were still behind the PAVN's line. Saigon falls on 12 May 1976 and IV Corps lays down its arms on 14 May, with no American air power, which the House refused on 15 April."
 saigon_falls = "yes"             # yes | no | open
-saigon_falls_date = "1976-05-07"
+saigon_falls_date = "1976-05-12"
 us_combat_forces = "Withdrawn by March 1973 under the Paris Peace Accords; American combat in Indochina ended by law on 15 August 1973"
-hanoi_posture = "Committed to armed reunification throughout; in March 1975 it put the offensive on Saigon back to the dry season of 1975–76, and took Saigon on 7 May 1976 in the Ho Chi Minh Campaign"
-last_changed = "MT03"
+hanoi_posture = "Committed to armed reunification throughout; in March 1975 it put the offensive on Saigon back to the dry season of 1975–76, and took Saigon on 12 May 1976 in the Ho Chi Minh Campaign"
+last_changed = "035"
 
 [[history]]
 by = "000"
@@ -36,3 +36,8 @@ reason = "Phase VII opened and fought (DIRMT02-10, approved by the user): Saigon
 by = "MT03"
 rung = "b"
 reason = "Phase VII re-fought with every provision stacked together (MT03 M-1), because memoranda 025–030 had each tested their own provision against it alone under DIRCP06-1: the infantry of memoranda 025–029 together reopens the road to Xuan Loc at Hung Nghia, the 18th Division holds twenty-nine days instead of twenty-five, and every later date moves with it; Saigon falls on 7 May 1976, four days later, inside REV023-2's window of March to May 1976, and the belt still breaks from behind through the camps' families. Rung (b) stands on condition b2 alone (REVMT03-1)."
+
+[[history]]
+by = "035"
+rung = "b"
+reason = "The RVNAF's pay through a UN trust fund and family cantonments from 1964: the Directorate of Military Housing rehouses about 230,000-260,000 of the northern units' families out of the capital's belt in the rains of 1975, the camps at Long Binh and Bien Hoa hold 140,000-170,000 rather than 400,000, and the belt's line holds on 24 April and breaks from behind on 29 April at the 22nd Division's seam; Saigon falls on 12 May 1976, five days later, inside REV023-2's window of March to May 1976. Rung (b) stands on condition b2 alone (REV035-1)."

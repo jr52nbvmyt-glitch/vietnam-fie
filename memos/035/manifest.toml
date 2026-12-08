@@ -4,9 +4,9 @@
 memo = "035"
 title = "RVNAF pay overhaul under a UN guarantee, and family housing near the front"
 received = "2026-12-08"
-status = "part2"
+status = "complete"
 version = "1.0.9"
-phases_changed = []
+phases_changed = ["P2", "P5", "P6", "P7"]
 links = ["001", "009", "011", "023"]
 
 [deviation]

@@ -25,17 +25,17 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.effectiveness.anti_armor | unjudged | unjudged | unjudged | unjudged | +3 to +4 against history (low) | +2 to +3 against history (low) | +2.5 to +3.5 against history (low) | +1.5 to +2.5 against history (low) | chapters |
 | ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
-| ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | +2.5 to +3.5 against history (low) | +8 to +11 against history (low) | +4 to +6 against history (low) | unjudged | chapters |
+| ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | 0 to +1 against history (low) | +10 to +13 against history (low) | +5 to +7 against history (low) | unjudged | chapters |
 | ARVN.effectiveness.night_ops | +1.4 to +1.8 against history (low) | +1.8 to +2.4 against history (low) | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | RFPF.effectiveness | +4 to +10 against history (low) | +13.4 to +16.9 against history (low) | +6 to +14 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06, since 027, since 029) |
-| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +13.4 to +16.9 against history (low) | +7 to +15 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06, since 026, since 027, since 029) |
+| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +18.4 to +23.9 against history (low) | +7 to +15 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06, since 026, since 027, since 035) |
 | RFPF.effectiveness.night_patrol | — | +1.2 to +1.6 against history (low) | — | — | — | — | — | | study (since 029) |
 | RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | — | | study (CP06) |
 | ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | +0.4 to +0.6 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +11 to +15 against history (low) | +9 to +12 against history (low) | +10 to +13 against history (low) | chapters |
 | ARVN.self_sufficiency.maintenance | unjudged | +3 to +4.5 against history (low) | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +2.6 to +3.6 against history (low) | unjudged | 0 to +3 against history (low) | unjudged | +0.35 to +0.5 against history (low) | unjudged | +0.8 to +1.1 against history (low) | chapters |
+| ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | unjudged | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 57–62.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +11.6 to +14.6 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 033) |
 | US.casualties | 1,300–1,315 (history 1,369; low) | 7,070–8,165 (history 9,378; low) | 12,430–13,060 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 262–279 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
@@ -545,6 +545,14 @@ Memorandum 033 (7 December 2026) brings the 75th Ranger Regiment with its own 20
 *Chapter values Memo 033 moved on this study's variables: P1 US.casualties 1,290–1,305 (history 1,369; low) → 1,300–1,315 (history 1,369; low); P2 US.casualties 7,050–8,130 (history 9,378; low) → 7,070–8,165 (history 9,378; low).*
 <!-- /since -->
 
+#### Memo 035 — RVNAF pay overhaul under a UN guarantee, and family housing near the front · 2026-12-08
+<!-- since 035 -->
+Memorandum 035 changes no weapon and no round; it changes how many of the men trained to carry them stay in the army. Desertion in 1965–67 runs about a quarter to three-tenths below history's, and the 25th Division keeps about 1,100–1,300 more of the men who had taken the twenty-two-week course and drawn the Bien Hoa rifles through the devaluation of 1966. Fewer deserters' rifles reach the Front's district companies. The Popular Forces' outposts gain most: an eighth more of outpost pay and the PF family's house in the hamlet the platoon defends make the post the soldier's village. The manoeuvre battalions are about seven to ten points nearer strength at the end of 1967 and about five to seven when the offensive of 1976 opens (the chapters' end vectors), so that the 18th and the Airborne at Hung Nghia carried more of memorandum 029's riflemen than the record's.
+- value · RFPF.effectiveness.outpost_defence · P2 · Δ18.4..23.9 · low · points against history at the end of 1967: the study's +13.4 to +16.9 and about +5 to +7 from outpost pay, the honest pay point and the Popular Forces' families housed in the hamlets their platoons defend⁵¹
+
+*Chapter values Memo 035 moved on this study's variables: P2 ARVN.self_sufficiency.replacement +2.6 to +3.6 against history (low) → +7 to +10 against history (low); P5 ARVN.effectiveness.mobile_defence +2.5 to +3.5 against history (low) → 0 to +1 against history (low); P5 ARVN.self_sufficiency.replacement unjudged → +5 to +7 against history (low); P6 ARVN.effectiveness.mobile_defence +8 to +11 against history (low) → +10 to +13 against history (low); P6 ARVN.self_sufficiency.replacement +0.35 to +0.5 against history (low) → +5.5 to +7.5 against history (low); P6 snapshot ARVN.self_sufficiency.replacement +0.8 to +1.1 against history (low) → +6 to +8 against history (low); P7 ARVN.effectiveness.mobile_defence +4 to +6 against history (low) → +5 to +7 against history (low); P7 ARVN.self_sufficiency.replacement unjudged → +5 to +7 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
+<!-- /since -->
+
 ---
 
 ---
@@ -603,3 +611,4 @@ Memorandum 033 (7 December 2026) brings the 75th Ranger Regiment with its own 20
 48. The exercise's own judgment (memo 031), not a measured figure.
 49. The exercise's own judgment (memo 032), not a measured figure.
 50. From memorandum 033's record.
+51. From memorandum 035's record.

@@ -558,3 +558,9 @@ Memorandum 034 added eight B-1B Lancers to the air war from December 1968. On th
 
 *Chapter values Memo 034 moved on this study's variables: P3 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15% to -11% against history (low).*
 <!-- /since -->
+
+### Memo 035 — RVNAF pay overhaul under a UN guarantee, and family housing near the front · 2026-12-08
+<!-- since 035 -->
+Memorandum 035 changes nothing in the air war's sorties, targets or losses; its effect on the area is on the civilian harm the study holds. The Front's mortar and rocket attacks on the family cantonments, beginning with the forty 82mm rounds on the 25th Division's rows at Cu Chi on 3 November 1966, added about 300–500 civilian killed and wounded a year in the South from 1966 to 1971, a tenth of the provinces' civilian casualties where the cantonments stood (EV035-2, F035-2). On 1 May 1972 the PAVN's 130mm fire on Highway 1 killed about 200 more people than the record's because the 3rd Division's families from Ai Tu were on the road (EV035-3, EV000-78, F035-12). No air provision changes either: the VNAF's strikes on the guns over the road are memorandum 019's and unchanged.
+- value · POP.civilian_harm · P2 · Δ0.4..0.93 · low · thousands more civilians killed and wounded a year in the South at the end of 1967: the study's +0.10 to +0.43 and about 300–500 a year in the cantonments of III Corps and the coast from the Front's mortars and rockets (EV035-2, F035-2) [M035·S1]
+<!-- /since -->

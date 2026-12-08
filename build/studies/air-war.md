@@ -32,7 +32,7 @@ The margin over history is therefore large inside the air war and small outside 
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.1 to +0.43 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 033) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.4 to +0.93 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 035) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | — | | study (CP06) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -509,6 +509,12 @@ Memorandum 034 added eight B-1B Lancers to the air war from December 1968. On th
 *Chapter values Memo 034 moved on this study's variables: P3 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15% to -11% against history (low).*
 <!-- /since -->
 
+#### Memo 035 — RVNAF pay overhaul under a UN guarantee, and family housing near the front · 2026-12-08
+<!-- since 035 -->
+Memorandum 035 changes nothing in the air war's sorties, targets or losses; its effect on the area is on the civilian harm the study holds. The Front's mortar and rocket attacks on the family cantonments, beginning with the forty 82mm rounds on the 25th Division's rows at Cu Chi on 3 November 1966, added about 300–500 civilian killed and wounded a year in the South from 1966 to 1971, a tenth of the provinces' civilian casualties where the cantonments stood. On 1 May 1972 the PAVN's 130mm fire on Highway 1 killed about 200 more people than the record's because the 3rd Division's families from Ai Tu were on the road. No air provision changes either: the VNAF's strikes on the guns over the road are memorandum 019's and unchanged.
+- value · POP.civilian_harm · P2 · Δ0.4..0.93 · low · thousands more civilians killed and wounded a year in the South at the end of 1967: the study's +0.10 to +0.43 and about 300–500 a year in the cantonments of III Corps and the coast from the Front's mortars and rockets⁵²
+<!-- /since -->
+
 ---
 
 ---
@@ -568,3 +574,4 @@ Memorandum 034 added eight B-1B Lancers to the air war from December 1968. On th
 49. The exercise's own judgment (memo 031), not a measured figure.
 50. The exercise's own judgment (memo 032), not a measured figure.
 51. From memorandum 034's record.
+52. From memorandum 035's record.
