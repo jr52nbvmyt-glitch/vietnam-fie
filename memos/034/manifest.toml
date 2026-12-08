@@ -32,7 +32,7 @@ dlow = -800
 dhigh = -500
 at = "P3"
 conf = "medium"
-note = "eight B-1Bs at sustained tempo deliver about 100–140 JDAM sorties a month against Trail chokepoints from 1965, each sortie dropping 24–84 GPS weapons on truck parks, fords, storage areas and repair depots; the tonnage reduction compounds with the B-52J's interdiction but saturates against the Trail's repair capacity and redundancy"
+note = "eight B-1Bs at sustained tempo deliver about 100–140 precision sorties a month against Trail chokepoints from 1965, each sortie dropping 24–144 GPS weapons (JDAM or GBU-39 SDB) on truck parks, fords, storage areas and repair depots; the GBU-39's 60+ nm standoff range lets the B-1B release outside AAA envelopes; the tonnage reduction compounds with the B-52J's interdiction but saturates against the Trail's repair capacity and redundancy"
 
 [[push]]
 provision = "P034a"
