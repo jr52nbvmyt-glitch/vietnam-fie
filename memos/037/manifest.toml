@@ -1,0 +1,102 @@
+# Manifest for memorandum 037. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "037"
+title = "Gerald R. Ford-class carriers for TF 77: two on Yankee, one on Dixie, one for surge"
+received = "2026-12-09"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["013", "019", "022", "005", "021", "030", "031"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P037a"
+designation = "Gerald R. Ford-class (CVN-78) nuclear-powered aircraft carriers, 2026 configuration (AN/SPY-3/SPY-4 Dual Band Radar, EMALS, Advanced Arresting Gear, Advanced Weapons Elevators, ESSM, RAM and Phalanx self-defence), replacing every US attack carrier (CVA, CVAN) and every ASW support carrier (CVS) in the war, fitted to launch and recover the contemporary carrier air wings, which they embark in place of 2026 aircraft [U]; a standing commitment of two carriers on Yankee Station, one on Dixie Station and one available for surge at all times [U]"
+category = "naval"
+quantity = "12 ships [E: four carriers committed at all times (three on line, one surge) need about five in the Western Pacific to cover upkeep periods, and about 2.4–2.6 hulls per deployed hull on a wartime cycle of roughly 7½ months in theatre in 18–19 from a West Coast homeport (D1)]; standing commitment 2 Yankee + 1 Dixie + 1 surge [U]"
+ceiling_spaces = "0 in RVN [E: afloat, outside the in-country count, as TF 77 was]; ship's companies about 31,000–32,000 Navy afloat [E: about 2,600 a ship [S2] × 12]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "2017-07-22 (CVN-78 commissioned)"
+systems = ["STRIKE", "INTERDICT", "FIND", "SUSTAIN"]
+status = "active"
+
+[[push]]
+provision = "P037a"
+var = "STRIKE.responsiveness"
+dlow = -3
+dhigh = -2
+at = "P2"
+conf = "low"
+note = "for troops in contact in III and IV Corps: the Dixie carrier kept on station all war adds deck-alert A-4s and A-6s 100–150 nm off the coast, which shortens the queue at peak demand by 2–3 minutes; not faster per sortie than the strip alert at Bien Hoa; low confidence, it could be half that"
+
+[[push]]
+provision = "P037a"
+var = "SANCT.cambodia"
+dlow = -2
+dhigh = -1
+at = "P4"
+conf = "low"
+note = "the Dixie carrier's A-6s strike the Cambodian base areas by night and in the monsoon under the suspended Cambodian air constraint; one or two fewer main-force battalions find the border bases worth holding by the end of 1971"
+
+[[push]]
+provision = "P037a"
+var = "AIR.losses"
+dlow = -8
+dhigh = -5
+at = "P2"
+conf = "low"
+note = "the Fords' 2026 air picture over the Gulf and the coastal North gives Navy strike packages earlier MiG warning; 5–8 fewer Navy aircraft lost to MiGs and in recovery accidents over the North by end 1967; the SAM and gun losses that dominate are untouched"
+
+[[push]]
+provision = "P037a"
+var = "TRAIL.tonnage_arriving"
+dlow = -400
+dhigh = -250
+at = "P2"
+conf = "low"
+note = "the Dixie carrier's A-6As add night and all-weather sorties against the southern Laotian panhandle within the Trail free-fire segments; a few hundred tons a year fewer arrive, small against the system's slack"
+
+[[depend]]
+provision = "P037a"
+var = "AIR.north_defences"
+note = "Navy strike losses and the value of the carriers' strike effort over the North turn on the North's guns and SA-2s"
+
+[[depend]]
+provision = "P037a"
+var = "AIR.north_effect"
+note = "two carriers on Yankee rather than history's usual three; the Fords' larger decks and magazines roughly offset the missing hull, and the 1972 six-carrier surge cannot be repeated"
+
+[[depend]]
+provision = "P037a"
+var = "LOG.ports"
+note = "ordnance and aviation fuel come by underway replenishment from Subic Bay and the Service Force, not RVN ports"
+
+[[depend]]
+provision = "P037a"
+var = "US.political_tolerance"
+note = "Yankee and Dixie Stations are manned until Washington ends US air operations; the carriers leave on the record's dates"
+
+[[depend]]
+provision = "P037a"
+var = "INTL.chinese_intervention_risk"
+note = "Hainan and the Tonkin Gulf: nuclear carriers 90 nm off the North and within MiG and Il-28 range of Hainan"
+
+[[depend]]
+provision = "P037a"
+var = "ARVN.effectiveness.fire_coordination"
+note = "Dixie Station sorties reach the ARVN only through the DASC and US FACs; the carriers do not talk to the ARVN"
+
+[[depend]]
+provision = "P037a"
+var = "TRAIL.capacity"
+note = "carrier strikes in Steel Tiger and Barrel Roll act on a system with slack"
+
+[[depend]]
+provision = "P037a"
+var = "VNAF.capability"
+note = "the Dixie carrier covers in-country close support where the VNAF and USAF are thin after the A-1, A-37 and FAC removals of memorandum 019"
