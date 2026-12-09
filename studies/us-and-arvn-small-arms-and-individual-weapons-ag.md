@@ -6,8 +6,8 @@ tags = ["ARVN.effectiveness", "RFPF.effectiveness", "ARVN.self_sufficiency", "EN
 written = "ST03"     # the study run that wrote this text
 as_of = "024"
 folded = "CP06"
-rerun = false
-rerun_reason = ""
+rerun = true
+rerun_reason = "CP08: eleven since-entries (memoranda 025–036); memoranda 026 and 027 replaced the armour, the M60, the M79, the sniper rifle and the shotgun that the study still teaches, it has no Primer or Inventory under R06, and memorandum 035's outpost value was re-judged at CP08 (POSCP08-2)"
 
 # The study's own judgments, for variables and facets that are NOT headline variables (those live in the
 # chapters' end vectors and are judged there with an amend file). One table per phase, as at the phase's end
@@ -571,4 +571,12 @@ Memorandum 035 changes no weapon and no round; it changes how many of the men tr
 Memorandum 036 changed nothing in the soldier's weapons. Its effect on the enemy's control of engagements, about 1.5 points by the end of 1967, came from assembly areas seen under the canopy before the move to contact, not from how the fights the enemy accepted were fought (EV036-3, F036-13). The sweeps of 1966–67 walked to mapped camps with the same rifles, squad guns and plates, and the fights there went as the study describes.
 
 *Chapter values Memo 036 moved on this study's variables: P2 ENEMY.engagement_control 57–62.5 (history 66; low) → 55.5–61 (history 66; low); P2 US.casualties 7,070–8,165 (history 9,378; low) → 7,030–8,125 (history 9,378; low).*
+<!-- /since -->
+
+### CP08 — Checkpoint · 2026-12-09
+<!-- since CP08 -->
+CP08 re-judges memorandum 035's addition to the outposts that hold. Every earlier push on the variable assumed a post whose platoon was present: the gunship overhead, the plate, the infantry course, the radio. Memorandum 035's gain is the platoon being present. A post the families keep manned is the same post the gunship then saves, and the record counts it once (POSCP08-2). The net addition is about three to four points by the end of 1967, not five to seven. The re-run should also teach the M240L and the M320A1 in place of the M60 and the M79.
+- value · RFPF.effectiveness.outpost_defence · P2 · Δ16.4..20.9 · low · points of attacked outposts that hold by the end of 1967 against history's: the study's +13.4..+16.9 and about +3..+4 from memorandum 035's pay and family quarters, not +5..+7, because the earlier pushes already assumed the platoon present (POSCP08-2)
+
+*Chapter values CP08 moved on this study's variables: P1 ARVN.effectiveness.night_ops +1.4 to +1.8 against history (low) → +1.4 to +1.8 against history (low); P1 ARVN.self_sufficiency.replacement +0.5 to +0.9 against history (low) → +0.5 to +0.9 against history (low); P1 US.casualties 1,300–1,315 (history 1,369; low) → 1,300–1,315 (history 1,369; low); P2 US.casualties 7,030–8,125 (history 9,378; low) → 7,026–8,122 (history 9,378; low); P3 ARVN.self_sufficiency.replacement unjudged → +6 to +8 against history (low); P3 US.casualties 12,430–13,060 (history 14,592; low) → 12,418–13,052 (history 14,592; low).*
 <!-- /since -->

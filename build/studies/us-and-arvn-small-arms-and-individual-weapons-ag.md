@@ -1,5 +1,5 @@
 # Study: US and ARVN small arms and individual weapons against the enemy's and against history (`studies/us-and-arvn-small-arms-and-individual-weapons-ag.md`)
-*Written ST03 · reflects the record after memo 024 · last folded CP06 · tags: ARVN.effectiveness, RFPF.effectiveness, ARVN.self_sufficiency, ENEMY.engagement_control, FIX.capability, US.casualties, VC.main_force, VC.local_force, INTL.communist_aid*
+*Written ST03 · reflects the record after memo 024 · last folded CP06 · tags: ARVN.effectiveness, RFPF.effectiveness, ARVN.self_sufficiency, ENEMY.engagement_control, FIX.capability, US.casualties, VC.main_force, VC.local_force, INTL.communist_aid · RE-RUN ADVISED: CP08: eleven since-entries (memoranda 025–036); memoranda 026 and 027 replaced the armour, the M60, the M79, the sniper rifle and the shotgun that the study still teaches, it has no Primer or Inventory under R06, and memorandum 035's outpost value was re-judged at CP08*
 
 ## Summary — the state of the area now
 
@@ -28,17 +28,17 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | 0 to +1 against history (low) | +10 to +13 against history (low) | +5 to +7 against history (low) | unjudged | chapters |
 | ARVN.effectiveness.night_ops | +1.4 to +1.8 against history (low) | +1.8 to +2.4 against history (low) | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | RFPF.effectiveness | +4 to +10 against history (low) | +13.4 to +16.9 against history (low) | +6 to +14 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06, since 027, since 029) |
-| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +18.4 to +23.9 against history (low) | +7 to +15 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06, since 026, since 027, since 035) |
+| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +16.4 to +20.9 against history (low) | +7 to +15 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06, since 026, since 027, since CP08) |
 | RFPF.effectiveness.night_patrol | — | +1.2 to +1.6 against history (low) | — | — | — | — | — | | study (since 029) |
 | RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | — | | study (CP06) |
 | ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | +0.4 to +0.6 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +11 to +15 against history (low) | +9 to +12 against history (low) | +10 to +13 against history (low) | chapters |
 | ARVN.self_sufficiency.maintenance | unjudged | +3 to +4.5 against history (low) | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | unjudged | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
+| ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | +6 to +8 against history (low) | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 55.5–61 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +11.6 to +14.6 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 033) |
-| US.casualties | 1,300–1,315 (history 1,369; low) | 7,030–8,125 (history 9,378; low) | 12,430–13,060 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 262–279 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| US.casualties | 1,300–1,315 (history 1,369; low) | 7,026–8,122 (history 9,378; low) | 12,418–13,052 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 262–279 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -558,6 +558,14 @@ Memorandum 035 changes no weapon and no round; it changes how many of the men tr
 Memorandum 036 changed nothing in the soldier's weapons. Its effect on the enemy's control of engagements, about 1.5 points by the end of 1967, came from assembly areas seen under the canopy before the move to contact, not from how the fights the enemy accepted were fought. The sweeps of 1966–67 walked to mapped camps with the same rifles, squad guns and plates, and the fights there went as the study describes.
 
 *Chapter values Memo 036 moved on this study's variables: P2 ENEMY.engagement_control 57–62.5 (history 66; low) → 55.5–61 (history 66; low); P2 US.casualties 7,070–8,165 (history 9,378; low) → 7,030–8,125 (history 9,378; low).*
+<!-- /since -->
+
+#### CP08 — Checkpoint · 2026-12-09
+<!-- since CP08 -->
+CP08 re-judges memorandum 035's addition to the outposts that hold. Every earlier push on the variable assumed a post whose platoon was present: the gunship overhead, the plate, the infantry course, the radio. Memorandum 035's gain is the platoon being present. A post the families keep manned is the same post the gunship then saves, and the record counts it once. The net addition is about three to four points by the end of 1967, not five to seven. The re-run should also teach the M240L and the M320A1 in place of the M60 and the M79.
+- value · RFPF.effectiveness.outpost_defence · P2 · Δ16.4..20.9 · low · points of attacked outposts that hold by the end of 1967 against history's: the study's +13.4..+16.9 and about +3..+4 from memorandum 035's pay and family quarters, not +5..+7, because the earlier pushes already assumed the platoon present
+
+*Chapter values CP08 moved on this study's variables: P1 ARVN.effectiveness.night_ops +1.4 to +1.8 against history (low) → +1.4 to +1.8 against history (low); P1 ARVN.self_sufficiency.replacement +0.5 to +0.9 against history (low) → +0.5 to +0.9 against history (low); P1 US.casualties 1,300–1,315 (history 1,369; low) → 1,300–1,315 (history 1,369; low); P2 US.casualties 7,030–8,125 (history 9,378; low) → 7,026–8,122 (history 9,378; low); P3 ARVN.self_sufficiency.replacement unjudged → +6 to +8 against history (low); P3 US.casualties 12,430–13,060 (history 14,592; low) → 12,418–13,052 (history 14,592; low).*
 <!-- /since -->
 
 ---

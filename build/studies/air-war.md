@@ -1,5 +1,5 @@
 # Study: Air War (`studies/air-war.md`)
-*Written ST04 · reflects the record after memo 024 · last folded CP06 · tags: AIR.north_effect, AIR.north_defences, AIR.losses, VNAF.capability, STRIKE.responsiveness, TRAIL.capacity, TRAIL.tonnage_arriving, SANCT.laos, SANCT.cambodia, ARVN.effectiveness.fire_coordination, ARVN.self_sufficiency.fire_support, POP.civilian_harm, LOG.helicopter_hours*
+*Written ST04 · reflects the record after memo 024 · last folded CP06 · tags: AIR.north_effect, AIR.north_defences, AIR.losses, VNAF.capability, STRIKE.responsiveness, TRAIL.capacity, TRAIL.tonnage_arriving, SANCT.laos, SANCT.cambodia, ARVN.effectiveness.fire_coordination, ARVN.self_sufficiency.fire_support, POP.civilian_harm, LOG.helicopter_hours · RE-RUN ADVISED: CP08: twelve since-entries (memoranda 025–036) and a drift of 53 points at the midpoint; memorandum 031 replaced the EB-66 with the EA-37B, memorandum 034 added the B-1B and CP08 put it in the war from 1964, so a fold would rewrite the study's account of the North, the Trail and electronic warfare in every phase; Q-10 (where the VNAF's aircraft went at the fall) is open*
 
 ## Summary — the state of the area now
 
@@ -19,7 +19,7 @@ The margin over history is therefore large inside the air war and small outside 
 |---|---|---|---|---|---|---|---|---|---|
 | AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
-| AIR.losses | -45 to -36 against history (low) | -201 to -153 against history (low) | +22 to +32 against history (low) | -14 to -11 against history (low) | -43 to -29 against history (low) | 0 against history (medium) | — | | study (CP06, since 031) |
+| AIR.losses | -45 to -36 against history (low) | -214 to -166 against history (low) | +15 to +27 against history (low) | -14 to -11 against history (low) | -43 to -29 against history (low) | 0 against history (medium) | — | | study (CP06, since 031, since CP08) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
@@ -27,7 +27,7 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -21 to -18 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 036) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -28% to -21.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -29% to -22.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +10.3 to +14 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 036) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
@@ -522,6 +522,15 @@ Memorandum 036 put sixteen C-130Js over the war from January 1964, eight with a 
 - value · SANCT.laos · P2 · Δ10.3..14 · low · thousands more of Group 559's people in Laos at the end of 1967: the study's 7.3–10 and about 3,000–4,000 drawn into the dispersed stores after February 1966
 
 *Chapter values Memo 036 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -20% against history (low) → -28% to -21.5% against history (low).*
+<!-- /since -->
+
+#### CP08 — Checkpoint · 2026-12-09
+<!-- since CP08 -->
+CP08 puts memorandum 034's eight B-1Bs in the air war from 1 January 1964, as its manifest gives them, not from December 1968. From Andersen until April 1967 and from U-Tapao after, they took the defended targets inside the Hanoi gun belt in the fighter-bombers' place. They also laid standoff carpets on the batteries at the Mu Gia, Ban Karai and Ban Raving passes, and stood alert for Khe Sanh. They changed what the air war cost, not what it achieved: about 18–24 fewer aircraft lost in 1965–68, no Lancer lost, and one point more of the Trail's tonnage lost in transit, bounded by the analysts' coordinates. The Rolling Thunder total is now about 660–765 aircraft against 922. The re-run should teach the B-1B as a weapon of 1964–72, not of 1969–72.
+- value · AIR.losses · P2 · Δ-214..-166 · low · aircraft lost over the North and Laos against history's, August 1965–December 1967: the record's −201..−153 and about 10–13 fewer over the North and 2–3 fewer over the passes, the B-1Bs flying the Hanoi gun belt's targets and the passes' batteries in the fighter-bombers' place
+- value · AIR.losses · P3 · Δ15..27 · low · aircraft lost over the North and Laos against history's in 1968: the record's +22..+32, less about 5–7 over the North in the summer and about one over the passes, the B-1Bs taking about a third of the gun belt's targets
+
+*Chapter values CP08 moved on this study's variables: P2 TRAIL.tonnage_arriving -28% to -21.5% against history (low) → -29% to -22.5% against history (low).*
 <!-- /since -->
 
 ---

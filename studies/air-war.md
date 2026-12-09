@@ -6,8 +6,8 @@ tags = ["AIR.north_effect", "AIR.north_defences", "AIR.losses", "VNAF.capability
 written = "ST04"     # the study run that wrote this text
 as_of = "024"
 folded = "CP06"
-rerun = false
-rerun_reason = ""
+rerun = true
+rerun_reason = "CP08: twelve since-entries (memoranda 025–036) and a drift of 53 points at the midpoint; memorandum 031 replaced the EB-66 with the EA-37B, memorandum 034 added the B-1B and CP08 put it in the war from 1964 (POSCP08-1, REVCP08-1), so a fold would rewrite the study's account of the North, the Trail and electronic warfare in every phase; Q-10 (where the VNAF's aircraft went at the fall) is open"
 
 # The study's own judgments, for variables and facets that are NOT headline variables (those live in the
 # chapters' end vectors and are judged there with an amend file). One table per phase, as at the phase's end
@@ -572,4 +572,13 @@ Memorandum 036 put sixteen C-130Js over the war from January 1964, eight with a 
 - value · SANCT.laos · P2 · Δ10.3..14 · low · thousands more of Group 559's people in Laos at the end of 1967: the study's 7.3–10 and about 3,000–4,000 drawn into the dispersed stores after February 1966 (EV036-4, F036-11)
 
 *Chapter values Memo 036 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -20% against history (low) → -28% to -21.5% against history (low).*
+<!-- /since -->
+
+### CP08 — Checkpoint · 2026-12-09
+<!-- since CP08 -->
+CP08 puts memorandum 034's eight B-1Bs in the air war from 1 January 1964, as its manifest gives them, not from December 1968 (POSCP08-1). From Andersen until April 1967 and from U-Tapao after, they took the defended targets inside the Hanoi gun belt in the fighter-bombers' place. They also laid standoff carpets on the batteries at the Mu Gia, Ban Karai and Ban Raving passes, and stood alert for Khe Sanh (EVCP02-4, EV021-6, EV013-6, EV000-41). They changed what the air war cost, not what it achieved: about 18–24 fewer aircraft lost in 1965–68, no Lancer lost, and one point more of the Trail's tonnage lost in transit, bounded by the analysts' coordinates. The Rolling Thunder total is now about 660–765 aircraft against 922 (REVCP08-1). The re-run should teach the B-1B as a weapon of 1964–72, not of 1969–72.
+- value · AIR.losses · P2 · Δ-214..-166 · low · aircraft lost over the North and Laos against history's, August 1965–December 1967: the record's −201..−153 and about 10–13 fewer over the North and 2–3 fewer over the passes, the B-1Bs flying the Hanoi gun belt's targets and the passes' batteries in the fighter-bombers' place (EVCP02-4, EV021-6, POSCP08-1)
+- value · AIR.losses · P3 · Δ15..27 · low · aircraft lost over the North and Laos against history's in 1968: the record's +22..+32, less about 5–7 over the North in the summer and about one over the passes, the B-1Bs taking about a third of the gun belt's targets (EV013-6, EV021-6)
+
+*Chapter values CP08 moved on this study's variables: P2 TRAIL.tonnage_arriving -28% to -21.5% against history (low) → -29% to -22.5% against history (low).*
 <!-- /since -->
