@@ -565,3 +565,10 @@ Memorandum 035 changes no weapon and no round; it changes how many of the men tr
 
 *Chapter values Memo 035 moved on this study's variables: P2 ARVN.self_sufficiency.replacement +2.6 to +3.6 against history (low) → +7 to +10 against history (low); P5 ARVN.effectiveness.mobile_defence +2.5 to +3.5 against history (low) → 0 to +1 against history (low); P5 ARVN.self_sufficiency.replacement unjudged → +5 to +7 against history (low); P6 ARVN.effectiveness.mobile_defence +8 to +11 against history (low) → +10 to +13 against history (low); P6 ARVN.self_sufficiency.replacement +0.35 to +0.5 against history (low) → +5.5 to +7.5 against history (low); P6 snapshot ARVN.self_sufficiency.replacement +0.8 to +1.1 against history (low) → +6 to +8 against history (low); P7 ARVN.effectiveness.mobile_defence +4 to +6 against history (low) → +5 to +7 against history (low); P7 ARVN.self_sufficiency.replacement unjudged → +5 to +7 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
 <!-- /since -->
+
+### Memo 036 — C-130J with FOPEN radar and LIDAR for foliage-penetrating surveillance · 2026-12-09
+<!-- since 036 -->
+Memorandum 036 changed nothing in the soldier's weapons. Its effect on the enemy's control of engagements, about 1.5 points by the end of 1967, came from assembly areas seen under the canopy before the move to contact, not from how the fights the enemy accepted were fought (EV036-3, F036-13). The sweeps of 1966–67 walked to mapped camps with the same rifles, squad guns and plates, and the fights there went as the study describes.
+
+*Chapter values Memo 036 moved on this study's variables: P2 ENEMY.engagement_control 57–62.5 (history 66; low) → 55.5–61 (history 66; low); P2 US.casualties 7,070–8,165 (history 9,378; low) → 7,030–8,125 (history 9,378; low).*
+<!-- /since -->

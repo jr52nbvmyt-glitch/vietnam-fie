@@ -25,7 +25,7 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 |---|---|---|---|---|---|---|---|---|---|
 | INFIL.sea | — | -1,850 to -1,230 against history (low) | — | — | — | — | — | | study (since 032) |
 | SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -4 to -2 against history (low) | — | — | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -20% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -28% to -21.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
@@ -217,6 +217,13 @@ Memorandum 033 (7 December 2026) changes nothing at sea or on the Sihanoukville 
 Memorandum 034's B-1B operates on the overland Trail, not on the sea, the port, or the coastal and riverine war. Its Trail interdiction compounds with the stack's but operates on a different system. TRAIL.tonnage_arriving moved at P3 (the chapter's end vector, from about -13% to -9% to about -15% to -11%), and the maritime-interdiction study carries this variable from the chapters. No other value the study holds moves, and nothing in the maritime or riverine area changed.
 
 *Chapter values Memo 034 moved on this study's variables: P3 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15% to -11% against history (low).*
+<!-- /since -->
+
+#### Memo 036 — C-130J with FOPEN radar and LIDAR for foliage-penetrating surveillance · 2026-12-09
+<!-- since 036 -->
+Memorandum 036 changed nothing at sea or on the Sihanoukville route. Its radar and LIDAR were flown over the forest of the base areas and the Laotian panhandle, and the Cambodian route's convoys moved on open roads the record's other sensors already watched; the strike north of Memot on 9 April 1967 was on a camp, not on the cargo line. The tonnage it took was on the Trail, in the panhandle's dispersed parks.
+
+*Chapter values Memo 036 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -20% against history (low) → -28% to -21.5% against history (low).*
 <!-- /since -->
 
 ---

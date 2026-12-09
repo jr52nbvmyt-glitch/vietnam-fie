@@ -4,9 +4,9 @@
 memo = "036"
 title = "C-130J with FOPEN radar and LIDAR for foliage-penetrating surveillance"
 received = "2026-12-08"
-status = "part2"
+status = "complete"
 version = "1.0.9"
-phases_changed = []
+phases_changed = ["P1", "P2"]
 links = ["021", "033"]
 
 [deviation]

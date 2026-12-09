@@ -36,9 +36,9 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | unjudged | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 57–62.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 55.5–61 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +11.6 to +14.6 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 033) |
-| US.casualties | 1,300–1,315 (history 1,369; low) | 7,070–8,165 (history 9,378; low) | 12,430–13,060 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 262–279 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| US.casualties | 1,300–1,315 (history 1,369; low) | 7,030–8,125 (history 9,378; low) | 12,430–13,060 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 262–279 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -551,6 +551,13 @@ Memorandum 035 changes no weapon and no round; it changes how many of the men tr
 - value · RFPF.effectiveness.outpost_defence · P2 · Δ18.4..23.9 · low · points against history at the end of 1967: the study's +13.4 to +16.9 and about +5 to +7 from outpost pay, the honest pay point and the Popular Forces' families housed in the hamlets their platoons defend⁵¹
 
 *Chapter values Memo 035 moved on this study's variables: P2 ARVN.self_sufficiency.replacement +2.6 to +3.6 against history (low) → +7 to +10 against history (low); P5 ARVN.effectiveness.mobile_defence +2.5 to +3.5 against history (low) → 0 to +1 against history (low); P5 ARVN.self_sufficiency.replacement unjudged → +5 to +7 against history (low); P6 ARVN.effectiveness.mobile_defence +8 to +11 against history (low) → +10 to +13 against history (low); P6 ARVN.self_sufficiency.replacement +0.35 to +0.5 against history (low) → +5.5 to +7.5 against history (low); P6 snapshot ARVN.self_sufficiency.replacement +0.8 to +1.1 against history (low) → +6 to +8 against history (low); P7 ARVN.effectiveness.mobile_defence +4 to +6 against history (low) → +5 to +7 against history (low); P7 ARVN.self_sufficiency.replacement unjudged → +5 to +7 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
+<!-- /since -->
+
+#### Memo 036 — C-130J with FOPEN radar and LIDAR for foliage-penetrating surveillance · 2026-12-09
+<!-- since 036 -->
+Memorandum 036 changed nothing in the soldier's weapons. Its effect on the enemy's control of engagements, about 1.5 points by the end of 1967, came from assembly areas seen under the canopy before the move to contact, not from how the fights the enemy accepted were fought. The sweeps of 1966–67 walked to mapped camps with the same rifles, squad guns and plates, and the fights there went as the study describes.
+
+*Chapter values Memo 036 moved on this study's variables: P2 ENEMY.engagement_control 57–62.5 (history 66; low) → 55.5–61 (history 66; low); P2 US.casualties 7,070–8,165 (history 9,378; low) → 7,030–8,125 (history 9,378; low).*
 <!-- /since -->
 
 ---

@@ -233,3 +233,10 @@ Memorandum 034's B-1B operates on the overland Trail, not on the sea, the port, 
 
 *Chapter values Memo 034 moved on this study's variables: P3 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15% to -11% against history (low).*
 <!-- /since -->
+
+### Memo 036 — C-130J with FOPEN radar and LIDAR for foliage-penetrating surveillance · 2026-12-09
+<!-- since 036 -->
+Memorandum 036 changed nothing at sea or on the Sihanoukville route. Its radar and LIDAR were flown over the forest of the base areas and the Laotian panhandle, and the Cambodian route's convoys moved on open roads the record's other sensors already watched; the strike north of Memot on 9 April 1967 was on a camp, not on the cargo line (EV036-3). The tonnage it took was on the Trail, in the panhandle's dispersed parks (EV036-4).
+
+*Chapter values Memo 036 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -20% against history (low) → -28% to -21.5% against history (low).*
+<!-- /since -->

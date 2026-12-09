@@ -25,10 +25,10 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | — | — | | study (CP06, since 029) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
-| STRIKE.responsiveness | -13 to -10 against history (low) | -19 to -16 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 030) |
+| STRIKE.responsiveness | -13 to -10 against history (low) | -21 to -18 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 036) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -20% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
-| SANCT.laos | 0 against history (medium) | +7.3 to +10 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 033) |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -28% to -21.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| SANCT.laos | 0 against history (medium) | +10.3 to +14 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 036) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
@@ -513,6 +513,15 @@ Memorandum 034 added eight B-1B Lancers to the air war from December 1968. On th
 <!-- since 035 -->
 Memorandum 035 changes nothing in the air war's sorties, targets or losses; its effect on the area is on the civilian harm the study holds. The Front's mortar and rocket attacks on the family cantonments, beginning with the forty 82mm rounds on the 25th Division's rows at Cu Chi on 3 November 1966, added about 300–500 civilian killed and wounded a year in the South from 1966 to 1971, a tenth of the provinces' civilian casualties where the cantonments stood. On 1 May 1972 the PAVN's 130mm fire on Highway 1 killed about 200 more people than the record's because the 3rd Division's families from Ai Tu were on the road. No air provision changes either: the VNAF's strikes on the guns over the road are memorandum 019's and unchanged.
 - value · POP.civilian_harm · P2 · Δ0.4..0.93 · low · thousands more civilians killed and wounded a year in the South at the end of 1967: the study's +0.10 to +0.43 and about 300–500 a year in the cantonments of III Corps and the coast from the Front's mortars and rockets⁵²
+<!-- /since -->
+
+#### Memo 036 — C-130J with FOPEN radar and LIDAR for foliage-penetrating surveillance · 2026-12-09
+<!-- since 036 -->
+Memorandum 036 put sixteen C-130Js over the war from January 1964, eight with a foliage-penetrating radar and eight with Geiger-mode LIDAR, and gave the GPS bombers targets under the canopy for the first time. The B-52Js struck the Chu Pong's camps on the LIDAR's ground heights from 15 November 1965 and the 9th Division's camps northwest of Dau Tieng on 1 November 1966; on the Trail the radar found nine to twelve parks and stores a night in the dry season of 1965–66 and the segments' strikes and Ghostriders took about 1.5 points more of the tonnage in transit, until Group 559 buried its stores in two-ton lots. A radar C-130J was lost to a 57mm battery near Ban Karai on 17 January 1967, seven killed and two captured, and its pod's remains reached Soviet specialists. The B-1B's bottleneck of coordinates per night on the passes was eased by about a fifth in 1969–72, with no effect on tonnage, low confidence. From 1967 and 1971 the aircraft were the VNAF's.
+- value · STRIKE.responsiveness · P2 · Δ-21..-18 · low · minutes from a located target to fire against history's by the end of 1967: the study's −19..−16 and about 2 minutes more in the national median from the LIDAR's ground heights under canopy, which cut 5–8 minutes for targets in forested terrain
+- value · SANCT.laos · P2 · Δ10.3..14 · low · thousands more of Group 559's people in Laos at the end of 1967: the study's 7.3–10 and about 3,000–4,000 drawn into the dispersed stores after February 1966
+
+*Chapter values Memo 036 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -20% against history (low) → -28% to -21.5% against history (low).*
 <!-- /since -->
 
 ---
