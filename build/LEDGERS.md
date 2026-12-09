@@ -34,6 +34,7 @@
 - P030b (memo 030) depends — a buried cable runs through country the Front holds after dark; its route security is the hamlet security along Route 1 and the Highlands roads
 - P032a (memo 032) depends — an agent in a hamlet the Front holds after dark is reached only by the people who live there; the service recruits where the PF hold the night
 - P035b (memo 035) depends — a cantonment is only as safe as the ground around it after dark
+- P036b (memo 036) depends — LIDAR terrain data for hamlet security operations depends on who holds the hamlets
 
 ## POP.displacement — Displacement and forced urbanisation
 *Higher means more refugees and more rural depopulation.*
@@ -284,6 +285,7 @@
 - P028b (memo 028) pushes -2 to -1.5 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 1.5–2 points fewer engagements begun by the enemy by 1967: attacks on bases and ambushes whose orders went by radio are known in advance and met or pre-empted, and the enemy's own intercept service is found sooner by communications-security monitoring; the attacks ordered by courier are untouched
 - P029a (memo 029) depends — the enemy chooses most fights; the trained infantryman changes how they go
 - P031b (memo 031) pushes -0.6 to -0.4 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 0.4–0.6 (revised in Part 2 from 0.6–0.8: the attacks ordered by radio are the same attacks memorandum 028 reads and pre-empts, 1.5–2 points, so the jammer works on the remainder whose orders were not read in time) points fewer of platoon-and-larger engagements initiated by the enemy by 1967: a regimental attack timed by radio against a firebase or a column now starts late or ragged when its net is jammed at H-hour, and a few are called off; most attacks are set by courier days ahead and start on the clock regardless
+- P036a (memo 036) pushes -5 to -3 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (medium) — the enemy loses 3–5 points of his control of engagements because FOPEN sees his assembly areas and staging under canopy before he moves to contact
 
 ## HANOI.will — Hanoi's commitment to armed reunification
 *Higher means more commitment.*
@@ -310,6 +312,9 @@
 - P033a (memo 033) depends — raids on the Trail's depots and junctions in Laos are worth what the system's redundancy and repair capacity let them be; spare capacity absorbs a destroyed depot within weeks
 - P034a (memo 034) pushes -15 to -10 [tons a day the Trail system can deliver at the dry season's peak] by the end of P3 (low) — eight B-1Bs add about 100–140 precision sorties a month against fixed infrastructure — truck parks, bridges, fords and storage areas on the Trail — reducing peak dry-season throughput capacity by about 10–15 tons a day beyond the B-52J's effect, low confidence because the Trail's repair crews reconstitute within days
 - P034a (memo 034) depends — the B-1B's interdiction compounds with the B-52J's against a Trail whose spare capacity absorbs much of the precision effort
+- P036b (memo 036) pushes -15 to -10 [tons a day the Trail system can deliver at the dry season's peak] by the end of P3 (low) — LIDAR mapping reveals the Trail's road network, fords, bypass routes and repair segments under canopy; 10–15 fewer tons a day of capacity by the Easter Offensive as targeting improves, low confidence because the enemy repairs faster than strikes destroy
+- P036a (memo 036) depends — the FOPEN radar's interdiction value depends on the Trail's total capacity and repair rate
+- P036b (memo 036) depends — LIDAR mapping value for interdiction depends on what the Trail carries and how fast it repairs
 
 ## TRAIL.tonnage_arriving — Tonnage arriving in the South
 *Higher means more tonnage reaching RVN and the border base areas.*
@@ -332,6 +337,7 @@
 - P032b (memo 032) pushes -2% to -1.5% of history's figure by the end of P2 (low) — 1.5–2% less tonnage arriving by 1967, revised down in Part 2 from 2–3% because the fords and open stretches are already watched by the Global Hawk, the Reapers and the record's teams (EVR05-5, P014a, P020a), so the department's own share is the stretches under canopy that only a man on the ground sees: formerly 2–3% less tonnage arriving by 1967: road-watch teams of Lao irregulars led by paramilitary officers sit on the panhandle's routes with satellite radios and laser designators, call the strike aircraft of the Trail segments (M021) onto convoys and parks, and mine and ambush the feeder roads; the Trail's redundancy and its small requirement against its capacity carry most of it (A7); low confidence
 - P033a (memo 033) pushes -2.5% to -1.5% of history's figure by the end of P2 (low) — 1.5–2.5% less tonnage arriving in the South by 1967 under the user's 96-hour ruling: company and battalion raids on the binh tram depots, truck parks and fords of Base Areas 604 and 611 and the Tchepone and Ban Bak junctions destroy stocks in place each dry season; the Trail's redundancy and spare capacity (POS005-4) absorb most of the loss within weeks, so the raids tax the stock more than the flow; low confidence, it could plausibly be half or double
 - P034a (memo 034) pushes -800 to -500 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P3 (medium) — eight B-1Bs at sustained tempo deliver about 100–140 precision sorties a month against Trail chokepoints from 1965, each sortie dropping 24–144 GPS weapons (JDAM or GBU-39 SDB) on truck parks, fords, storage areas and repair depots; the GBU-39's 60+ nm standoff range lets the B-1B release outside AAA envelopes; the tonnage reduction compounds with the B-52J's interdiction but saturates against the Trail's repair capacity and redundancy
+- P036a (memo 036) pushes -3 to -2 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P2 (low) — FOPEN radar locates 2–3% more of the Trail's truck parks, way-stations and storage under canopy in Laos; a modest contribution to interdiction, low confidence because the Trail's redundancy absorbs point strikes
 
 ## INFIL.sea — Seaborne and Sihanoukville infiltration
 *Higher means more supply arriving by sea or through Cambodian ports.*
@@ -383,6 +389,8 @@
 - P033a (memo 033) pushes +3 to +4 [enemy logistic personnel in Laos (Group 559 and attached), thousands] by the end of P2 (low) — 3–4 thousand more of Hanoi's men held in Laos by 1967 (a cost to the enemy, though the variable counts it as value): Group 559 answers raids on its depots with security battalions at each binh tram and reaction companies at the junctions, drawn from the infiltration stream and the North's class; partly the same men the free-fire segments and the irregulars already hold (P021c, P032b)
 - P033a (memo 033) depends — in Laos only the 8 km, 48-hour pursuit of P021a; base areas 604–611 beyond the line are not Ranger targets
 - P034a (memo 034) depends — the B-1B's interdiction effect on Trail tonnage depends on the Trail's capacity and repair infrastructure in the Laotian sanctuary
+- P036a (memo 036) depends — the sanctuary limits what can be done with FOPEN-derived targeting in Laos
+- P036b (memo 036) depends — sanctuary limits exploitation of LIDAR-derived intelligence in Laos
 
 ## FIND.main_force — Finding the main force
 *Higher means better ability to locate PAVN and VC main-force units.*
@@ -420,6 +428,8 @@
 - P032a (memo 032) pushes +1 to +1.5 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 1–1.5 more points of main-force contacts begun on located units by 1967: agents in the villages around the base areas and among the porters and rice suppliers report the regiment's arrival, which the signals and space layers of M028 confirm; human reporting is slow, so its share is the units that kept radio silence; low confidence
 - P032b (memo 032) pushes +0.8 to +1.2 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 0.8–1.2 more points of main-force contacts begun on located units by 1967: Montagnard and Khmer Krom irregulars led and paid by paramilitary officers watch the border base areas and the corridors out of Cambodia and Laos, and report the regiments the satellites see massing; low confidence
 - P033a (memo 033) depends — blocking forces and base-area raids need a located unit or a located camp; the regiment finds little beyond its own patrols
+- P036a (memo 036) pushes +4 to +6 [% of main-force contacts the allies initiate on units already located] by the end of P2 (medium) — FOPEN SAR detects vehicles and formations under triple canopy that photo reconnaissance and SLAR cannot see; 4–6 points more of main-force contacts initiated on located units by the end of the main-force war
+- P036b (memo 036) pushes +3 to +5 [% of main-force contacts the allies initiate on units already located] by the end of P2 (medium) — LIDAR's foliage-penetrating point cloud detects fortified positions, bunker complexes and dug-in formations under canopy with centimetre resolution; 3–5 points more of main-force contacts initiated on located units
 
 ## FIND.vci — Identifying the VCI
 *Higher means better ability to identify VCI members inside the population.*
@@ -546,6 +556,7 @@
 - P033a (memo 033) depends — a blocking force or a raid in contact lives on the gunships (P015a, P015b), the 160th's DAP and the theater's air
 - P034a (memo 034) pushes -5 to -3 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P3 (medium) — a B-1B on strip alert at U-Tapao reaches any target in the South in about 60–90 minutes at Mach 0.9 and drops GPS weapons through weather without a FAC; the median time from request to ordnance on a preplanned interdiction target falls about 3–5 minutes against a baseline of 30–45 minutes for a fighter-bomber strike requiring a FAC
 - P034a (memo 034) depends — the B-1B's value over the Trail depends on how fast a coordinate reaches it; without fast targeting the standoff release hits empty ground
+- P036b (memo 036) pushes -8 to -5 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (medium) — LIDAR terrain mapping gives strike aircraft and artillery precise elevation data under canopy, cutting 5–8 minutes from the median time to effective fire on targets in forested terrain
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -584,6 +595,8 @@
 - P032c (memo 032) depends — the Air Department flies at night over Laos and, for agent drops, into the North, under the guns and radars there
 - P033a (memo 033) depends — a raid into the North's panhandle flies through the air defences that the opening strike broke and Moscow rebuilt
 - P034a (memo 034) depends — the B-1B's survivability over the North depends on the SA-2 and AAA density it flies into; its ALQ-161 ECM suite and low-altitude high-speed penetration are designed against Soviet-era air defences but are degraded by the growing SA-2 and MiG threat
+- P036a (memo 036) depends — FOPEN aircraft operating over the Trail face anti-aircraft fire
+- P036b (memo 036) depends — LIDAR aircraft face anti-aircraft fire over the Trail
 
 ## AIR.losses — US aircraft losses
 *Higher means more aircraft lost.*
