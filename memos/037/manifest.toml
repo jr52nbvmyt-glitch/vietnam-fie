@@ -4,7 +4,7 @@
 memo = "037"
 title = "Gerald R. Ford-class carriers for TF 77: two on Yankee, one on Dixie, one for surge"
 received = "2026-12-09"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["013", "019", "022", "005", "021", "030", "031"]
@@ -28,38 +28,38 @@ status = "active"
 [[push]]
 provision = "P037a"
 var = "STRIKE.responsiveness"
-dlow = -3
-dhigh = -2
+dlow = -2
+dhigh = -1.5
 at = "P2"
 conf = "low"
-note = "for troops in contact in III and IV Corps: the Dixie carrier kept on station all war adds deck-alert A-4s and A-6s 100–150 nm off the coast, which shortens the queue at peak demand by 2–3 minutes; not faster per sortie than the strip alert at Bien Hoa; low confidence, it could be half that"
+note = "minutes off the median from a call by US or ARVN troops in contact in III and IV Corps to ordnance on the target, by day at peak demand, by the end of 1967; revised down in Part 2 from 2–3 against the stack: the Dixie carrier's deck-alert pairs shorten the queue for aircraft, but under the modelled rules every strike in the South waits for a controller who can see the target (P019a, POS019-1), so most of the carrier's gain is weight of fire, not minutes (F037-3, F037-6); low confidence, it could be half that"
 
 [[push]]
 provision = "P037a"
 var = "SANCT.cambodia"
-dlow = -2
-dhigh = -1
+dlow = -1
+dhigh = -0.7
 at = "P4"
 conf = "low"
-note = "the Dixie carrier's A-6s strike the Cambodian base areas by night and in the monsoon under the suspended Cambodian air constraint; one or two fewer main-force battalions find the border bases worth holding by the end of 1971"
+note = "0.7–1 fewer main-force battalions based in Cambodia at the end of 1971, revised down in Part 2 from 1–2 against the stack and the maritime study (P4 −4 to −2): the Dixie carrier's A-6A squadron adds the night and the monsoon to strikes the B-52Js, the B-1Bs, the Ghostriders and the Rangers' boxes already make on a rear that has been dispersed since November 1964 (POS033-1, POSCP07-2), so the carrier mostly saturates; its own share is the camps within about 200 nm of the station on nights of low cloud, which the Intruder alone can bomb (F037-4)"
 
 [[push]]
 provision = "P037a"
 var = "AIR.losses"
-dlow = -8
-dhigh = -5
+dlow = -6
+dhigh = -4
 at = "P2"
 conf = "low"
-note = "the Fords' 2026 air picture over the Gulf and the coastal North gives Navy strike packages earlier MiG warning; 5–8 fewer Navy aircraft lost to MiGs and in recovery accidents over the North by end 1967; the SAM and gun losses that dominate are untouched"
+note = "4–6 fewer US aircraft lost over the North and Laos in August 1965–December 1967, revised down in Part 2 from 5–8 against the stack: the Ford's combat information centre fuses the Global Hawk, the Rivet Joints, the EA-37B and the F-35A into one air picture and calls MiGs to the Navy's packages by voice, but memoranda 028, 022 and 031 already call the same MiGs and the study's P2 loss figure is already about a fifth below history's, so most of the warning is shared (F037-1); losses to guns and SA-2s, the great majority, are untouched; low confidence"
 
 [[push]]
 provision = "P037a"
 var = "TRAIL.tonnage_arriving"
-dlow = -400
-dhigh = -250
+dlow = -300
+dhigh = -200
 at = "P2"
 conf = "low"
-note = "the Dixie carrier's A-6As add night and all-weather sorties against the southern Laotian panhandle within the Trail free-fire segments; a few hundred tons a year fewer arrive, small against the system's slack"
+note = "200–300 tons a year less arriving in 1966–67, revised down in Part 2 from 250–400 against the stack: the Dixie carrier's A-6As add night and all-weather strikes on the southern legs inside the Trail segments (P021c) at the edge of their radius, but the bottleneck on the passes is coordinates a night (F034-2) and the Trail's redundancy absorbs most of what they kill (POS005-4); a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence"
 
 [[depend]]
 provision = "P037a"
@@ -100,3 +100,8 @@ note = "carrier strikes in Steel Tiger and Barrel Roll act on a system with slac
 provision = "P037a"
 var = "VNAF.capability"
 note = "the Dixie carrier covers in-country close support where the VNAF and USAF are thin after the A-1, A-37 and FAC removals of memorandum 019"
+
+[[depend]]
+provision = "P037a"
+var = "POP.civilian_harm"
+note = "the Dixie carrier's unguided bombs fall in III and IV Corps beside the hamlets under the forward air controllers' clearance, and in the Cambodian base areas' fringes; its civilian cost is set by the clearance chain and the controller who sees the target (F037-3, F037-9)"
