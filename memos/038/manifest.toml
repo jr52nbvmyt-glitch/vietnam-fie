@@ -4,9 +4,9 @@
 memo = "038"
 title = "F/A-18E/F Super Hornet air wings for the Ford-class carriers: three squadrons of twelve a wing"
 received = "2026-12-14"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P4", "P5"]
 links = ["037", "005", "013", "019", "020", "021", "022", "028", "031", "034"]
 
 [deviation]

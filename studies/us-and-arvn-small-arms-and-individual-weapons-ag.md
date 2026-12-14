@@ -585,3 +585,10 @@ CP08 re-judges memorandum 035's addition to the outposts that hold. Every earlie
 <!-- since 037 -->
 Memorandum 037 changed nothing in the soldier's weapons. Its effect on the ARVN in III and IV Corps was on fire, not on rifles or squad guns: a battalion that waited for the Dixie carrier's pair fought the minutes before it came with the M4A1s, M249s and M1919s the study describes, as the 2nd Battalion, 33rd Regiment did north of Kien Long on 22 September 1967 (EV037-2). The chapters' fire-coordination ranges already carry the corps' dependence on American air, and this memorandum adds no separable increment to them.
 <!-- /since -->
+
+### Memo 038 — F/A-18E/F Super Hornet air wings for the Ford-class carriers: three squadrons of twelve a wing · 2026-12-14
+<!-- since 038 -->
+Memorandum 038 changed nothing in the soldier's weapons. Its effect on the ARVN in III and IV Corps was on fire, not on rifles or squad guns: a battalion that waited for the Dixie pair fought the minutes before it came with the M4A1s, M249s and M1919s the study describes, as the 2nd Battalion, 33rd Regiment did north of Kien Long on 22 September 1967, and the pair's first-pass GBU-12s then did in ten minutes what the battalion's own 105mm battery could have begun half an hour earlier (EV037-2). The 1st Cavalry's columns on Route 7 in May 1970 met the rearguards' guns already broken by the pairs (EV000-66). The chapters' fire-coordination ranges already carry the corps' dependence on American air, and this memorandum adds no separable increment to them.
+
+*Chapter values Memo 038 moved on this study's variables: P1 US.casualties 1,300–1,315 (history 1,369; low) → 1,298–1,314 (history 1,369; low); P2 US.casualties 7,026–8,122 (history 9,378; low) → 7,012–8,112 (history 9,378; low); P5 US.casualties 262–279 (history 300; low) → 253–273 (history 300; low).*
+<!-- /since -->

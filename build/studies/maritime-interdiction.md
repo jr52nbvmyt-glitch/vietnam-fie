@@ -24,7 +24,7 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
 | INFIL.sea | — | -1,850 to -1,230 against history (low) | — | — | — | — | — | | study (since 032) |
-| SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -4.7 to -3 against history (low) | — | — | — | | study (CP06, since 037) |
+| SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -5.4 to -3.5 against history (low) | — | — | — | | study (CP06, since 038) |
 | TRAIL.tonnage_arriving | -5% to +5% against history (low) | -29% to -22.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -230,6 +230,12 @@ Memorandum 036 changed nothing at sea or on the Sihanoukville route. Its radar a
 <!-- since 037 -->
 Memorandum 037 changed nothing at sea and nothing on the Sihanoukville route. The Fords' air-search radars and E-1Bs saw the Gulf's aircraft, not its junks or trawlers, and the sea route had closed in 1964 under the Global Hawk's watch. On the Cambodian base areas the Dixie carrier's A-4Cs flew about a fifth of the strikes of 1964–65, counted inside EV021-1; its A-6As drove the B-2 Front's night traffic off the open roads near the coast from 1965–66 and onto the ship's replenishment nights; and in the rains of 1971 MONSOON LAMP struck the 5th and 9th Divisions' rest camps in the Chup and Mimot rubber, and about one battalion's worth moved back into War Zone C or beyond the ship's radius toward Kratie. The incursion's haul of May 1970 is unchanged, absorbed by the dispersal of 1964.
 - value · SANCT.cambodia · P4 · Δ-4.7..-3 · low · enemy main-force battalions based in Cambodia at the end of 1971 against history's: the study's −4..−2, narrowed under A12b, and about 0.7–1 fewer from MONSOON LAMP's season in the Kampong Cham rubber
+<!-- /since -->
+
+#### Memo 038 — F/A-18E/F Super Hornet air wings for the Ford-class carriers: three squadrons of twelve a wing · 2026-12-14
+<!-- since 038 -->
+Memorandum 038 changed nothing at sea and nothing on the Sihanoukville route. The Super Hornets' radars saw the Gulf's aircraft and, on 2 August 1964, the P-4 boats, one of which an AGM-65F sank; they did not watch junks or trawlers, and the sea route had closed in 1964 under the Global Hawk's watch. The wing laid Quickstrikes in the panhandle's estuaries from 1967 inside EV005-2's fields and led the mining of Haiphong on 9 May 1972. On the Cambodian base areas its strikes of 1964–65 are counted inside EV021-1; its night sorties drove the B-2 Front's traffic off the open roads near the coast as the Intruders had; and in the rains of 1971 MONSOON LAMP's GPS bombs through the monsoon cloud drove about 1.2–1.7 battalions' worth out of the Chup and Mimot rubber, half a battalion more than the Intruders, with about 6–10 Khmer killed by JSOW-A bomblets before the wing stopped using them there. The incursion's haul is unchanged.
+- value · SANCT.cambodia · P4 · Δ-5.4..-3.5 · low · enemy main-force battalions based in Cambodia at the end of 1971 against history's: the study's −4.7..−3 and about 0.5–0.7 more from MONSOON LAMP's GPS bombs on the Super Hornet's own radar map and the LIDAR's heights, through any cloud
 <!-- /since -->
 
 ---

@@ -17,22 +17,22 @@ The margin over history is therefore large inside the air war and small outside 
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
-| AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06) |
+| AIR.north_effect | 73–78 (history 0; medium) | +9.5 to +14 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06, since 038) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
-| AIR.losses | -45 to -36 against history (low) | -220 to -170 against history (low) | +15 to +27 against history (low) | -14 to -11 against history (low) | -43 to -29 against history (low) | 0 against history (medium) | — | | study (CP06, since 031, since 037, since CP08) |
+| AIR.losses | -51 to -40 against history (low) | -305 to -240 against history (low) | +3 to +18 against history (low) | -14 to -11 against history (low) | -65 to -47 against history (low) | 0 against history (medium) | — | | study (CP06, since 038) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | — | — | | study (CP06, since 029) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
-| STRIKE.responsiveness | -13 to -10 against history (low) | -22 to -18.5 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 037) |
+| STRIKE.responsiveness | -13 to -10 against history (low) | -22.5 to -19 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 038) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
 | TRAIL.tonnage_arriving | -5% to +5% against history (low) | -29% to -22.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +10.3 to +14 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 036) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.44 to +0.99 against history (low) | +0.22 to +0.3 against history (low) | +0.07 to +0.14 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 037) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.16 to +0.79 against history (low) | +0.22 to +0.3 against history (low) | -0.21 to -0.06 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 038) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | — | | study (CP06) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -540,6 +540,19 @@ Memorandum 037 replaced every American carrier in the war with a Gerald R. Ford-
 - value · AIR.losses · P2 · Δ-220..-170 · low · US aircraft lost over the North and Laos in the phase against history's: the study's −214..−166 and about 4–6 fewer from the Ford's fused air picture over the Gulf in 1965–67
 - value · POP.civilian_harm · P2 · Δ0.44..0.99 · low · thousands a year of civilian dead and wounded in the South against history's: the study's +0.4..+0.93 and about 40–60 more a year by 1967 from the Dixie carrier's preplanned strikes on the base areas' fringes
 - value · POP.civilian_harm · P4 · Δ0.07..0.14 · low · the study's +0.02..+0.08 and about 40–60 more a year in 1969–71 from the same strikes
+<!-- /since -->
+
+#### Memo 038 — F/A-18E/F Super Hornet air wings for the Ford-class carriers: three squadrons of twelve a wing · 2026-12-14
+<!-- since 038 -->
+Memorandum 038 replaced the whole air wing of every Ford with thirty-six F/A-18E/F Super Hornets from January 1964 to August 1973. Over the North they bombed from 15,000–25,000 feet with GPS and laser weapons, above the guns that took two-thirds of history's losses, and hunted the SA-2 with HARM and decoys on the F-35A's fixes: about 4–6 fewer aircraft lost in March–July 1965, 70–85 in August 1965–December 1967, 9–12 in 1968 and 18–22 in 1972, about three fewer in Linebacker II; Rolling Thunder's losses now stand at about 550–680. SECOND LOOK restruck the coast's rebuilt plants within a day. The North answered with smoke, 180–220 more Soviet heavy guns, diesel sets and the coast's light guns moved to the passes, where the Air Force's Ghostriders lost two crewmen over the Ban Laboy ford and flew higher. The smoke at the Doumer bridge cost the Air Force its strike of 10 May 1972. On Dixie Station the first-pass bomb took about 1–1.5 minutes more off the wait in contact and spared about 200–280 civilians a year. The three carrier fires do not happen.
+- value · AIR.losses · P1 · Δ-51..-40 · low · US aircraft lost over the North and Laos in the phase against history's: the study's −45..−36 and about 4–6 fewer Navy aircraft in HAMMER FALL's second wave and the spring's coastal strikes, bombing from above the guns aimed by eye
+- value · AIR.losses · P2 · Δ-305..-240 · low · the study's −220..−170 and about 70–85 fewer Navy aircraft in August 1965–December 1967, on the guns the stack had not touched, net of 3–5 more without the old wing's jammers and warning aircraft and of two Reapers lost when the coast's guns went to the passes
+- value · AIR.losses · P3 · Δ3..18 · low · the study's +15..+27 and about 9–12 fewer Navy aircraft in the summer of 1968's coastal packages
+- value · AIR.losses · P5 · Δ-65..-47 · low · the study's −43..−29 and about 18–22 fewer Navy aircraft in Freedom Train, Pocket Money and Linebacker and about three in Linebacker II, partly saturated by SILENT TOWER
+- value · AIR.north_effect · P2 · Δ9.5..14 · low · points of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967 against history's: the study's +8..+12 and about 1.5–2 more from SECOND LOOK's restrikes of the coast's rebuilt halls and tank farms, until the North moved its power into diesel sets
+- value · STRIKE.responsiveness · P2 · Δ-22.5..-19 · low · minutes from a located target to fire against history's by the end of 1967: the study's −22..−18.5 and about 0.3–0.6 more in the national median from the Dixie deck's first-pass bombs, whose 1–1.5 minutes for troops in contact in III and IV Corps are diluted across the country and bound by the controllers
+- value · POP.civilian_harm · P2 · Δ0.16..0.79 · low · thousands a year of civilian dead and wounded in the South against history's: the study's +0.44..+0.99 less about 0.2–0.28 from the Dixie deck's precise bombs on the base areas' fringes and beside the hamlets, net of strikes cleared because they would land where aimed
+- value · POP.civilian_harm · P4 · Δ-0.21..-0.06 · low · the study's +0.07..+0.14 less the same 0.2–0.28 a year in 1969–71
 <!-- /since -->
 
 ---

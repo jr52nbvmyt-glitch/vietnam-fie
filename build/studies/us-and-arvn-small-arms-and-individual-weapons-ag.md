@@ -38,7 +38,7 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | +6 to +8 against history (low) | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 55.5–61 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +11.6 to +14.6 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 033) |
-| US.casualties | 1,300–1,315 (history 1,369; low) | 7,026–8,122 (history 9,378; low) | 12,418–13,052 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 262–279 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| US.casualties | 1,298–1,314 (history 1,369; low) | 7,012–8,112 (history 9,378; low) | 12,418–13,052 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 253–273 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -571,6 +571,13 @@ CP08 re-judges memorandum 035's addition to the outposts that hold. Every earlie
 #### Memo 037 — Gerald R. Ford-class carriers for TF 77: two on Yankee, one on Dixie, one for surge · 2026-12-14
 <!-- since 037 -->
 Memorandum 037 changed nothing in the soldier's weapons. Its effect on the ARVN in III and IV Corps was on fire, not on rifles or squad guns: a battalion that waited for the Dixie carrier's pair fought the minutes before it came with the M4A1s, M249s and M1919s the study describes, as the 2nd Battalion, 33rd Regiment did north of Kien Long on 22 September 1967. The chapters' fire-coordination ranges already carry the corps' dependence on American air, and this memorandum adds no separable increment to them.
+<!-- /since -->
+
+#### Memo 038 — F/A-18E/F Super Hornet air wings for the Ford-class carriers: three squadrons of twelve a wing · 2026-12-14
+<!-- since 038 -->
+Memorandum 038 changed nothing in the soldier's weapons. Its effect on the ARVN in III and IV Corps was on fire, not on rifles or squad guns: a battalion that waited for the Dixie pair fought the minutes before it came with the M4A1s, M249s and M1919s the study describes, as the 2nd Battalion, 33rd Regiment did north of Kien Long on 22 September 1967, and the pair's first-pass GBU-12s then did in ten minutes what the battalion's own 105mm battery could have begun half an hour earlier. The 1st Cavalry's columns on Route 7 in May 1970 met the rearguards' guns already broken by the pairs. The chapters' fire-coordination ranges already carry the corps' dependence on American air, and this memorandum adds no separable increment to them.
+
+*Chapter values Memo 038 moved on this study's variables: P1 US.casualties 1,300–1,315 (history 1,369; low) → 1,298–1,314 (history 1,369; low); P2 US.casualties 7,026–8,122 (history 9,378; low) → 7,012–8,112 (history 9,378; low); P5 US.casualties 262–279 (history 300; low) → 253–273 (history 300; low).*
 <!-- /since -->
 
 ---
