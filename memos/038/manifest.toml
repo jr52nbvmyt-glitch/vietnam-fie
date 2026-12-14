@@ -1,0 +1,120 @@
+# Manifest for memorandum 038. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "038"
+title = "F/A-18E/F Super Hornet air wings for the Ford-class carriers: three squadrons of twelve a wing"
+received = "2026-12-14"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["037", "005", "013", "019", "020", "021", "022", "028", "031", "034"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P038a"
+designation = "Boeing F/A-18E/F Super Hornet, 2026 configuration (Block II with AN/APG-79 AESA radar, AN/ASQ-228 ATFLIR, AN/ALQ-214 IDECM, AN/ALE-55 towed decoy, JHMCS, MIDS Link 16, buddy-tanking store), replacing the whole contemporary carrier air wing of every Ford-class carrier of memorandum 037 [U]: three strike fighter squadrons of twelve a wing (two VFA of F/A-18E, one VFA of F/A-18F) [U: three squadrons of twelve; split E/F chosen], armed only with the M61A2 gun, AIM-120C, AIM-9X, GBU-10/12/16, GBU-31/32/38, Mk 62/63/65 Quickstrike mines, AGM-65E/F, AGM-88C, AGM-154A and ADM-141 TALD [U]"
+category = "air"
+quantity = "432 aircraft in 36 squadrons forming 12 air wings, one for each Ford on the rotation of memorandum 037 [U: 3 squadrons × 12; numbers chosen] [D: 12 × 36]; about 144 forward on the four committed decks and about 180 in the Western Pacific [D: 4 and 5 wings × 36]; replacement aircraft and stores from CONUS at a reasonable rate (CONFIG provisions_sustained) [U]"
+ceiling_spaces = "0 in RVN [E: afloat, as TF 77 was]; about 1,450–1,600 men a wing afloat, about 17,500–19,000 across twelve wings [E: 2026 VFA squadrons of about 210–240 plus a wing staff and intermediate maintenance share, D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "1999 fleet service; IOC September 2001 (VFA-115)"
+systems = ["STRIKE", "INTERDICT", "FIND", "FIX"]
+status = "active"
+
+[[push]]
+provision = "P038a"
+var = "AIR.losses"
+dlow = -90
+dhigh = -70
+at = "P2"
+conf = "low"
+note = "70–90 fewer US aircraft lost over the North and Laos in August 1965–December 1967: every Navy strike is flown by a Super Hornet bombing by GPS and laser from 15,000–25,000 ft above the 37mm and 57mm guns that killed most of history's Navy aircraft, with IDECM, a towed decoy, HARM and TALD against the SA-2, and far fewer sorties per target; before the stack, which already holds the study's P2 losses about a fifth below history; low confidence, it could be two-thirds or half again as large"
+
+[[push]]
+provision = "P038a"
+var = "AIR.north_effect"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "2–3 points more of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967: two Yankee decks drop 2,000-lb JDAMs and Paveways on generator halls, transformer yards and tank farms with one aircraft a target where history's Navy needed a strike package; small because the B-52Js of HAMMER FALL already put 70–80 percent of it out of action in March 1965 (EV013-1) and the wing mostly restrikes repairs; low confidence"
+
+[[push]]
+provision = "P038a"
+var = "STRIKE.responsiveness"
+dlow = -3
+dhigh = -2
+at = "P2"
+conf = "low"
+note = "2–3 minutes off the median from a call by US or ARVN troops in contact in III and IV Corps to ordnance on the target, by day at peak demand, by the end of 1967: the Dixie Super Hornets find the mark themselves with ATFLIR, take the grid by voice and drop a GBU-38 or GBU-12 on the first pass in place of an A-4's dive-bomb run-in, but every strike still waits for a controller who can see the target (POS019-1); low confidence"
+
+[[push]]
+provision = "P038a"
+var = "TRAIL.tonnage_arriving"
+dlow = -600
+dhigh = -450
+at = "P2"
+conf = "low"
+note = "450–600 tons a year less arriving in 1966–67: the Dixie and surge Super Hornets hunt the southern Trail segments at night with ATFLIR and the APG-79's ground moving-target mode and kill trucks, fords and bridges with GBU-12s, AGM-65Fs and JSOW-As in place of the A-6A's unguided bombs, and seed river crossings with Quickstrikes; a measured loss in transit, never a shortage in the South (POSMT02-2), and the Trail's redundancy absorbs most of it (POS005-4); low confidence"
+
+[[push]]
+provision = "P038a"
+var = "SANCT.cambodia"
+dlow = -1.5
+dhigh = -1
+at = "P4"
+conf = "low"
+note = "1–1.5 fewer main-force battalions based in Cambodia at the end of 1971: precise night and all-weather strikes on the base areas within about 400 nm of Dixie Station from August 1964 (P021b), on top of the B-52Js, B-1Bs and the Rangers' boxes; the rear has dispersed since November 1964 (POS033-1), so much of it saturates; low confidence"
+
+[[push]]
+provision = "P038a"
+var = "POP.civilian_harm"
+dlow = -0.4
+dhigh = -0.3
+at = "P2"
+conf = "low"
+note = "300–400 fewer civilian dead and wounded a year in the South by 1967: the Dixie carrier's bombs now fall within metres of the controller's mark (GPS and laser, 500-lb class) instead of dive-bombed Mk 82s and Mk 83s beside the hamlets; offset in part by more strikes the precision invites; low confidence"
+
+[[depend]]
+provision = "P038a"
+var = "AIR.north_defences"
+note = "the value of medium-altitude precision bombing turns on the North's SA-2 battalions and its 85mm and 100mm guns, which reach the bombing altitudes; the 37mm and 57mm do not"
+
+[[depend]]
+provision = "P038a"
+var = "LOG.ports"
+note = "JP-5, bombs, guidance kits and missiles reach the carriers by underway replenishment from Subic Bay; Super Hornet spares fly from CONUS through Cubi Point"
+
+[[depend]]
+provision = "P038a"
+var = "US.political_tolerance"
+note = "the wings fly until Washington ends US air operations; their losses are men the public counts as prisoners"
+
+[[depend]]
+provision = "P038a"
+var = "INTL.chinese_intervention_risk"
+note = "AIM-120 shots and GPS strikes near the 15-mile buffer and Hainan"
+
+[[depend]]
+provision = "P038a"
+var = "ARVN.effectiveness.fire_coordination"
+note = "the Super Hornets reach the ARVN only through US controllers and the DASC; ARC-210 radios do not talk to ARVN sets"
+
+[[depend]]
+provision = "P038a"
+var = "TRAIL.capacity"
+note = "precision kills on a system with slack and repair crews"
+
+[[depend]]
+provision = "P038a"
+var = "VNAF.capability"
+note = "the Dixie wing covers close support where the VNAF and USAF are thin after memorandum 019"
+
+[[depend]]
+provision = "P038a"
+var = "INFIL.sea"
+note = "Quickstrike mines can close the North's coastal lighterage and river mouths, under the mining prohibition (haiphong_mining MODELLED) until May 1972"
