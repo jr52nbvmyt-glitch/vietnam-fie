@@ -19,20 +19,20 @@ The margin over history is therefore large inside the air war and small outside 
 |---|---|---|---|---|---|---|---|---|---|
 | AIR.north_effect | 73–78 (history 0; medium) | +8 to +12 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
-| AIR.losses | -45 to -36 against history (low) | -214 to -166 against history (low) | +15 to +27 against history (low) | -14 to -11 against history (low) | -43 to -29 against history (low) | 0 against history (medium) | — | | study (CP06, since 031, since CP08) |
+| AIR.losses | -45 to -36 against history (low) | -220 to -170 against history (low) | +15 to +27 against history (low) | -14 to -11 against history (low) | -43 to -29 against history (low) | 0 against history (medium) | — | | study (CP06, since 031, since 037, since CP08) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | — | — | | study (CP06, since 029) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
-| STRIKE.responsiveness | -13 to -10 against history (low) | -21 to -18 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 036) |
+| STRIKE.responsiveness | -13 to -10 against history (low) | -22 to -18.5 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 037) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
 | TRAIL.tonnage_arriving | -5% to +5% against history (low) | -29% to -22.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +10.3 to +14 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 036) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -7 to -5 against history (low) | -6 to -4 against history (low) | -6 to -4 against history (low) | -7 to -5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -2.5 to -1 against history (low) | +13 to +17 against history (low) | +10 to +13 against history (low) | +12 to +15 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.4 to +0.93 against history (low) | +0.22 to +0.3 against history (low) | +0.02 to +0.08 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 035) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | +0.44 to +0.99 against history (low) | +0.22 to +0.3 against history (low) | +0.07 to +0.14 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 037) |
 | LOG.helicopter_hours | — | -5 to -3.3 against history (low) | — | — | — | — | — | | study (CP06) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -531,6 +531,15 @@ CP08 puts memorandum 034's eight B-1Bs in the air war from 1 January 1964, as it
 - value · AIR.losses · P3 · Δ15..27 · low · aircraft lost over the North and Laos against history's in 1968: the record's +22..+32, less about 5–7 over the North in the summer and about one over the passes, the B-1Bs taking about a third of the gun belt's targets
 
 *Chapter values CP08 moved on this study's variables: P2 TRAIL.tonnage_arriving -28% to -21.5% against history (low) → -29% to -22.5% against history (low).*
+<!-- /since -->
+
+#### Memo 037 — Gerald R. Ford-class carriers for TF 77: two on Yankee, one on Dixie, one for surge · 2026-12-14
+<!-- since 037 -->
+Memorandum 037 replaced every American carrier in the war with a Gerald R. Ford-class ship from January 1964, two on Yankee Station, one on Dixie and one for surge, flying the air wings of their years. Over the North the Navy flew history's weight from fewer hulls, and the Ford's fused picture of the Global Hawk, the Rivet Joints, the EA-37B and the F-35A called MiGs to the Navy's packages and kept about 4–6 aircraft from being lost in 1965–67; Rolling Thunder's losses now stand at about 655–760. Dixie Station was manned from January 1964 to August 1973: through 1964 it could strike only in Cambodia, from February 1965 it flew close support through Bien Hoa, and by 1967 it flew a fifth to a quarter of III and IV Corps' strike sorties, about 1.5–2 minutes off the wait in contact, bound by the controllers. Its preplanned surplus killed and wounded about 40–60 more civilians a year by 1967. Its A-6As struck the Cambodian base areas and the southern segments by night and moved a battalion out of the Kampong Cham rubber in 1971. At An Loc it took about a tenth of the VNAF's daylight work. The three carrier fires killed about 80–95 fewer.
+- value · STRIKE.responsiveness · P2 · Δ-22..-18.5 · low · minutes from a located target to fire against history's by the end of 1967: the study's −21..−18 and about 0.5–1 minute more in the national median from the Dixie carrier's alert pairs, whose 1.5–2 minutes for troops in contact in III and IV Corps are diluted across the country and bound by the controllers
+- value · AIR.losses · P2 · Δ-220..-170 · low · US aircraft lost over the North and Laos in the phase against history's: the study's −214..−166 and about 4–6 fewer from the Ford's fused air picture over the Gulf in 1965–67
+- value · POP.civilian_harm · P2 · Δ0.44..0.99 · low · thousands a year of civilian dead and wounded in the South against history's: the study's +0.4..+0.93 and about 40–60 more a year by 1967 from the Dixie carrier's preplanned strikes on the base areas' fringes
+- value · POP.civilian_harm · P4 · Δ0.07..0.14 · low · the study's +0.02..+0.08 and about 40–60 more a year in 1969–71 from the same strikes
 <!-- /since -->
 
 ---

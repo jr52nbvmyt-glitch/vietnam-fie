@@ -240,3 +240,9 @@ Memorandum 036 changed nothing at sea or on the Sihanoukville route. Its radar a
 
 *Chapter values Memo 036 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -20% against history (low) → -28% to -21.5% against history (low).*
 <!-- /since -->
+
+### Memo 037 — Gerald R. Ford-class carriers for TF 77: two on Yankee, one on Dixie, one for surge · 2026-12-14
+<!-- since 037 -->
+Memorandum 037 changed nothing at sea and nothing on the Sihanoukville route. The Fords' air-search radars and E-1Bs saw the Gulf's aircraft, not its junks or trawlers, and the sea route had closed in 1964 under the Global Hawk's watch (EV003-1). On the Cambodian base areas the Dixie carrier's A-4Cs flew about a fifth of the strikes of 1964–65, counted inside EV021-1 (EV037-1); its A-6As drove the B-2 Front's night traffic off the open roads near the coast from 1965–66 and onto the ship's replenishment nights (EV037-2, F037-11); and in the rains of 1971 MONSOON LAMP struck the 5th and 9th Divisions' rest camps in the Chup and Mimot rubber, and about one battalion's worth moved back into War Zone C or beyond the ship's radius toward Kratie (EV037-5). The incursion's haul of May 1970 is unchanged, absorbed by the dispersal of 1964 (EV000-66).
+- value · SANCT.cambodia · P4 · Δ-4.7..-3 · low · enemy main-force battalions based in Cambodia at the end of 1971 against history's: the study's −4..−2, narrowed under A12b, and about 0.7–1 fewer from MONSOON LAMP's season in the Kampong Cham rubber (EV037-5, F037-4)
+<!-- /since -->

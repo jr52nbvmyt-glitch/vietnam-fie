@@ -568,6 +568,11 @@ CP08 re-judges memorandum 035's addition to the outposts that hold. Every earlie
 *Chapter values CP08 moved on this study's variables: P1 ARVN.effectiveness.night_ops +1.4 to +1.8 against history (low) → +1.4 to +1.8 against history (low); P1 ARVN.self_sufficiency.replacement +0.5 to +0.9 against history (low) → +0.5 to +0.9 against history (low); P1 US.casualties 1,300–1,315 (history 1,369; low) → 1,300–1,315 (history 1,369; low); P2 US.casualties 7,030–8,125 (history 9,378; low) → 7,026–8,122 (history 9,378; low); P3 ARVN.self_sufficiency.replacement unjudged → +6 to +8 against history (low); P3 US.casualties 12,430–13,060 (history 14,592; low) → 12,418–13,052 (history 14,592; low).*
 <!-- /since -->
 
+#### Memo 037 — Gerald R. Ford-class carriers for TF 77: two on Yankee, one on Dixie, one for surge · 2026-12-14
+<!-- since 037 -->
+Memorandum 037 changed nothing in the soldier's weapons. Its effect on the ARVN in III and IV Corps was on fire, not on rifles or squad guns: a battalion that waited for the Dixie carrier's pair fought the minutes before it came with the M4A1s, M249s and M1919s the study describes, as the 2nd Battalion, 33rd Regiment did north of Kien Long on 22 September 1967. The chapters' fire-coordination ranges already carry the corps' dependence on American air, and this memorandum adds no separable increment to them.
+<!-- /since -->
+
 ---
 
 ---
