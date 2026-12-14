@@ -4,7 +4,7 @@
 memo = "038"
 title = "F/A-18E/F Super Hornet air wings for the Ford-class carriers: three squadrons of twelve a wing"
 received = "2026-12-14"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["037", "005", "013", "019", "020", "021", "022", "028", "031", "034"]
@@ -28,56 +28,74 @@ status = "active"
 [[push]]
 provision = "P038a"
 var = "AIR.losses"
-dlow = -90
+dlow = -85
 dhigh = -70
 at = "P2"
 conf = "low"
-note = "70–90 fewer US aircraft lost over the North and Laos in August 1965–December 1967: every Navy strike is flown by a Super Hornet bombing by GPS and laser from 15,000–25,000 ft above the 37mm and 57mm guns that killed most of history's Navy aircraft, with IDECM, a towed decoy, HARM and TALD against the SA-2, and far fewer sorties per target; before the stack, which already holds the study's P2 losses about a fifth below history; low confidence, it could be two-thirds or half again as large"
+note = "70–85 fewer US aircraft lost over the North and Laos in August 1965–December 1967, revised in Part 2 from Part 1's 70–90 against the stack: the study's P2 figure (−220 to −170) was won mostly against the MiGs and the SA-2's warning (F028-3, F031-1, F037-1), and this provision's saving is on the guns, which took about two-thirds of history's losses and which a Super Hornet bombing by GPS and laser from 15,000–25,000 ft flies above; it compounds with the stack there and saturates only on the MiG warning its own radar now duplicates; includes about 10–15 RA-5C and RF-8 not there to lose, net of about 3–5 more lost without the EKA-3B and the E-1B and E-2A; low confidence, it could be two-thirds or half again (F038-1, F038-19)"
+
+[[push]]
+provision = "P038a"
+var = "AIR.losses"
+dlow = -12
+dhigh = -9
+at = "P3"
+conf = "low"
+note = "9–12 fewer US aircraft lost over the North and Laos in 1968: the Navy's share of the summer's packages above the 19th parallel and in Route Package I flown from medium altitude with HARM and TALD; inside the study's +15 to +27 for the year, which the summer over Hanoi set; low confidence (F038-19)"
+
+[[push]]
+provision = "P038a"
+var = "AIR.losses"
+dlow = -22
+dhigh = -18
+at = "P5"
+conf = "low"
+note = "18–22 fewer US aircraft lost over the North and Laos in 1972: four Super Hornet wings fly Freedom Train, Pocket Money and Linebacker with GPS and laser weapons from medium altitude, HARM, TALD and AIM-120 against the 1972 defence, where history's A-4s, A-7s, A-6As and F-4s dived into it; partly saturated by the EA-37B's SILENT TOWER on the MiGs (EV031-3); low confidence (F038-19)"
 
 [[push]]
 provision = "P038a"
 var = "AIR.north_effect"
-dlow = 2
-dhigh = 3
+dlow = 1.5
+dhigh = 2
 at = "P2"
 conf = "low"
-note = "2–3 points more of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967: two Yankee decks drop 2,000-lb JDAMs and Paveways on generator halls, transformer yards and tank farms with one aircraft a target where history's Navy needed a strike package; small because the B-52Js of HAMMER FALL already put 70–80 percent of it out of action in March 1965 (EV013-1) and the wing mostly restrikes repairs; low confidence"
+note = "1.5–2 points more of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967, revised down in Part 2 from 2–3 against the stack: HAMMER FALL put 73–78% out in March 1965 and the study holds +8 to +12 at P2, so the Yankee Super Hornets add only the restrike of repaired generator halls and the coastal tank farms between Thanh Hoa and Vinh within a day of the repair, one aircraft a target; the Navy's own post-strike film (RA-5C, RF-8) is gone and its ATFLIR video replaces part of it; low confidence (F038-1)"
 
 [[push]]
 provision = "P038a"
 var = "STRIKE.responsiveness"
-dlow = -3
-dhigh = -2
+dlow = -1.5
+dhigh = -1
 at = "P2"
 conf = "low"
-note = "2–3 minutes off the median from a call by US or ARVN troops in contact in III and IV Corps to ordnance on the target, by day at peak demand, by the end of 1967: the Dixie Super Hornets find the mark themselves with ATFLIR, take the grid by voice and drop a GBU-38 or GBU-12 on the first pass in place of an A-4's dive-bomb run-in, but every strike still waits for a controller who can see the target (POS019-1); low confidence"
+note = "1–1.5 minutes off the median from a call by US or ARVN troops in contact in III and IV Corps to ordnance on the target, by day at peak demand, by the end of 1967, beyond memorandum 037's 1.5–2 for the same deck's alert pairs; revised down in Part 2 from 2–3: the Super Hornet confirms the controller's mark on its ATFLIR and kills on the first pass where an A-4 needed a second, but every strike in the South still waits for a controller who can see the target (POS019-1), and that wait is most of the minutes; low confidence (F038-3)"
 
 [[push]]
 provision = "P038a"
 var = "TRAIL.tonnage_arriving"
-dlow = -600
-dhigh = -450
+dlow = -320
+dhigh = -240
 at = "P2"
 conf = "low"
-note = "450–600 tons a year less arriving in 1966–67: the Dixie and surge Super Hornets hunt the southern Trail segments at night with ATFLIR and the APG-79's ground moving-target mode and kill trucks, fords and bridges with GBU-12s, AGM-65Fs and JSOW-As in place of the A-6A's unguided bombs, and seed river crossings with Quickstrikes; a measured loss in transit, never a shortage in the South (POSMT02-2), and the Trail's redundancy absorbs most of it (POS005-4); low confidence"
+note = "240–320 tons a year less arriving in 1966–67, about one per cent of the flow, revised in Part 2 from 450–600 against the stack: memorandum 037's 200–300 tons were the same deck's Intruders on the southern segments and are now flown by Super Hornets, so this is only the increment that ATFLIR, the APG-79's moving-target mode and the GBU-12 and AGM-65F add over the A-6A's radar bombing; the bottleneck on the passes is coordinates a night (F034-2) and the gunships already work the fords; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence (F038-4)"
 
 [[push]]
 provision = "P038a"
 var = "SANCT.cambodia"
-dlow = -1.5
-dhigh = -1
+dlow = -0.7
+dhigh = -0.5
 at = "P4"
 conf = "low"
-note = "1–1.5 fewer main-force battalions based in Cambodia at the end of 1971: precise night and all-weather strikes on the base areas within about 400 nm of Dixie Station from August 1964 (P021b), on top of the B-52Js, B-1Bs and the Rangers' boxes; the rear has dispersed since November 1964 (POS033-1), so much of it saturates; low confidence"
+note = "0.5–0.7 fewer main-force battalions based in Cambodia at the end of 1971, revised down in Part 2 from 1–1.5 against the maritime study (P4 −4.7 to −3) and memorandum 037's 0.7–1, which the same deck's Intruders earned in MONSOON LAMP and which the Super Hornets now fly: the increment is GPS weapons on the LIDAR's and the radar's coordinates through the monsoon cloud in the Chup and Mimot rubber, on a rear dispersed since November 1964 (POS033-1); mostly saturated; low confidence (F038-5)"
 
 [[push]]
 provision = "P038a"
 var = "POP.civilian_harm"
-dlow = -0.4
-dhigh = -0.3
+dlow = -0.28
+dhigh = -0.2
 at = "P2"
 conf = "low"
-note = "300–400 fewer civilian dead and wounded a year in the South by 1967: the Dixie carrier's bombs now fall within metres of the controller's mark (GPS and laser, 500-lb class) instead of dive-bombed Mk 82s and Mk 83s beside the hamlets; offset in part by more strikes the precision invites; low confidence"
+note = "200–280 fewer civilian dead and wounded a year in the South by 1967, revised down in Part 2 from 300–400 against the stack: the Dixie deck's bombs now fall within metres of the controller's mark, which takes back most of memorandum 037's 40–60 a year on the base areas' fringes and about 150–220 a year of the dive-bombing scatter beside the hamlets of III and IV Corps; offset by about 20–40 a year from more strikes cleared because they are precise and from JSOW-A bomblets that did not go off; low confidence, it could plausibly be half or double (F038-12)"
 
 [[depend]]
 provision = "P038a"
@@ -117,4 +135,22 @@ note = "the Dixie wing covers close support where the VNAF and USAF are thin aft
 [[depend]]
 provision = "P038a"
 var = "INFIL.sea"
-note = "Quickstrike mines can close the North's coastal lighterage and river mouths, under the mining prohibition (haiphong_mining MODELLED) until May 1972"
+note = "Quickstrike mines can close the North's coastal lighterage and river mouths, under the mining prohibition (haiphong_mining MODELLED) until May 1972; the sea route to the South closed in 1964 (POS003-2), so the mines act on the North's own coastal freight, not on this variable"
+
+[[push]]
+provision = "P038a"
+var = "US.casualties"
+dlow = -14
+dhigh = -10
+at = "P2"
+conf = "low"
+note = "10–14 fewer Americans killed by hostile action in 1967: the Navy aircrew of the about 30–35 aircraft of that year not lost over the North and Laos, at about two-fifths killed for each loss, the rest rescued or taken prisoner; checked against the signals call (F028-3), the EA-37B and the Gulf picture, which saved men from the MiGs and the SA-2 and not from the guns; the fires' dead are deaths not by hostile action and are not here (POS037-2); low confidence (F038-19)"
+
+[[push]]
+provision = "P038a"
+var = "US.casualties"
+dlow = -9
+dhigh = -6
+at = "P5"
+conf = "low"
+note = "6–9 fewer Americans killed by hostile action in 1972: the Navy aircrew of the 18–22 aircraft not lost over the North in Freedom Train, Pocket Money and Linebacker; low confidence (F038-19)"
