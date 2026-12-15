@@ -1,0 +1,263 @@
+# Manifest for memorandum 041. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "041"
+title = "The rest of the modern air wing for the Ford-class carriers: Growlers, F-35Cs, E-2Ds, MH-60Ss, MQ-25s and C-2As"
+received = "2026-12-15"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["037", "038", "022", "031", "020", "013", "019", "021", "028", "005"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P041a"
+designation = "Boeing EA-18G Growler, 2026 configuration (F414-GE-400 engines, AN/APG-79 AESA radar, AN/ALQ-218(V)2 wideband receiver, AN/ALQ-227 communication countermeasures set, INCANS interference cancellation, MIDS Link 16, JTT-R satellite terminal), carrying the AN/ALQ-99 tactical jamming pod, the AIM-120C AMRAAM and the AGM-88C HARM [U], added to every Ford-class carrier air wing of memoranda 037 and 038: one electronic attack squadron (VAQ) of eight a wing [U]"
+category = "air"
+quantity = "96 aircraft in 12 squadrons of 8, one squadron in each of the 12 air wings [U: 8 a wing; reading: every carrier air wing, P038a's twelve] [D: 12 × 8]; 32 forward on the four committed decks, about 40 in the Western Pacific [D: 4 and 5 wings × 8]; kept at strength from CONUS, a lost Growler replaced in about 3–5 months by an F/A-18F airframe converted to EA-18G standard on the St. Louis line [E: CONFIG provisions_sustained; Growler new production closed, Super Hornet line open, E08's 3–4 months for a converted MH-47G]"
+ceiling_spaces = "0 in RVN [E: afloat, as TF 77 was]; about 230–260 men a squadron afloat, about 2,800–3,100 across twelve [E: 2026 VAQ squadron of five to six aircraft at about 180–200, scaled to eight; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "IOC September 2009 (VAQ-132); first combat Libya, March 2011"
+systems = ["STRIKE", "INTERDICT", "FIND"]
+status = "active"
+
+[[provision]]
+id = "P041b"
+designation = "Lockheed Martin F-35C Lightning II, US Navy carrier variant, 2026 production configuration (F135-PW-400 engine, AN/APG-81 AESA radar with synthetic-aperture mapping and ground moving-target modes, AN/AAQ-40 Electro-Optical Targeting System, AN/AAQ-37 Distributed Aperture System, AN/ASQ-239 electronic-warfare and electronic-support suite, MADL and Link 16), armed with the AIM-9X Sidewinder, the Small Diameter Bomb (read as the Navy's GBU-53/B StormBreaker, SDB II, integration on the F-35C stipulated) and the GBU-31 JDAM [U], flown primarily as a reconnaissance aircraft [U]: one strike fighter squadron of eight a wing [U]"
+category = "isr"
+quantity = "96 aircraft in 12 squadrons of 8 [U: 8 a wing] [D: 12 × 8]; 32 forward on the four committed decks, about 40 in the Western Pacific [D]; kept at strength from CONUS, a lost F-35C replaced from production in about 3–6 weeks after acceptance and a trans-Pacific ferry [M022: the same reading for P022b's F-35A]"
+ceiling_spaces = "0 in RVN [E: afloat]; about 200–230 men a squadron afloat, about 2,400–2,800 across twelve, including a shipboard imagery exploitation cell of about 20–25 a deck [E: 2026 F-35C VFA squadron of 10–12 aircraft at about 230–250, scaled to eight, plus the cell; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "IOC February 2019 (VFA-147); first deployment 2021–22 aboard Carl Vinson"
+systems = ["FIND", "STRIKE", "INTERDICT"]
+status = "active"
+
+[[provision]]
+id = "P041c"
+designation = "Northrop Grumman E-2D Advanced Hawkeye, 2026 configuration (Lockheed Martin AN/APY-9 UHF electronically and mechanically scanned radar with space-time adaptive processing, Cooperative Engagement Capability, Link 16, aerial-refuelling probe, T56-A-427A engines, NP2000 propellers, tactical cockpit): one airborne command and control squadron (VAW) of four a wing [U]"
+category = "isr"
+quantity = "48 aircraft in 12 squadrons of 4 [U: 4 a wing] [D: 12 × 4]; 16 forward on the four committed decks [D]; kept at strength from CONUS, a lost E-2D replaced from the open production line in about 3–5 months [E: line open for Japanese and US orders; E08's built-to-order rule]"
+ceiling_spaces = "0 in RVN [E: afloat]; about 130–150 men a squadron afloat, about 1,560–1,800 across twelve [E: 2026 VAW squadron of five aircraft at about 160–180, scaled to four; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "IOC October 2014 (VAW-125); aerial refuelling from the 46th aircraft"
+systems = ["FIND", "STRIKE", "INTERDICT"]
+status = "active"
+
+[[provision]]
+id = "P041d"
+designation = "Sikorsky MH-60S Seahawk (Knighthawk), 2026 configuration (T700-GE-401C engines, Block III Armed Helo Kit with the AN/AAS-44C Multi-Spectral Targeting System, eight AGM-114 Hellfire and Hydra 70 or APKWS rockets, GAU-21 .50-calibre and M240D door guns, AN/AAR-47 and AN/ALE-47 self-protection, night-vision cockpit, rescue hoist): one helicopter sea combat squadron (HSC) of ten a wing [U]"
+category = "air"
+quantity = "120 helicopters in 12 squadrons of 10 [U: 10 a wing] [D: 12 × 10]; 40 forward on the four committed decks [D]; kept at strength from CONUS, a lost MH-60S replaced in about 6–10 weeks from the Navy's inventory of 256 by air or deck cargo, production having closed [S10] [E: E08's Little Bird figure for an airframe drawn from stock]"
+ceiling_spaces = "0 in RVN [E: afloat]; about 220–250 men a squadron afloat, about 2,650–3,000 across twelve [E: 2026 expeditionary-capable HSC squadron of eight at about 180–200, scaled to ten; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "IOC August 2002; Armed Helo Kit from 2007"
+systems = ["SUSTAIN", "STRIKE", "INTERDICT", "FIND"]
+status = "active"
+
+[[provision]]
+id = "P041e"
+designation = "Boeing MQ-25A Stingray carrier-based unmanned aerial refuelling aircraft, in the production standard of 2026 (Rolls-Royce AE 3007N turbofan, centreline aerial refuelling store, under-nose electro-optical and infrared sensor turret, controlled from the Unmanned Carrier Aviation Mission Control System, MD-5C, in each Ford), fielded here as an operational system although the Navy's own initial operational capability is set for 2029 [U: provision; S12]: one unmanned squadron (VUQ) of eight a wing [U]"
+category = "air"
+quantity = "96 air vehicles in 12 squadrons of 8 [U: 8 a wing] [D: 12 × 8], more than the Navy's whole programme of record of 76 [S13]; 32 forward on the four committed decks [D]; kept at strength from CONUS, but a lost MQ-25A takes about 6–10 months to replace from a low-rate line [E: three funded in the 2027 budget against S12; the provision's reasonable sustainment read as a priority order on that line; low confidence]"
+ceiling_spaces = "0 in RVN [E: afloat]; about 140–170 men a squadron afloat, including air-vehicle operators in the MD-5C, about 1,700–2,050 across twelve [E: no operational VUQ squadron exists to scale from; a small VFA's maintenance department with a mission-control element; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "first production-representative flight 25 April 2026; Milestone C May 2026; IOC planned 2029 [S12]"
+systems = ["SUSTAIN", "STRIKE", "INTERDICT"]
+status = "active"
+
+[[provision]]
+id = "P041f"
+designation = "Grumman C-2A(R) Greyhound carrier onboard delivery aircraft in its final service configuration of 2026 (service-life-extended reprocured airframe, T56-A-425 engines with NP2000 eight-bladed propellers, rear cargo ramp, litter fit), retired from the US Navy on 28 July 2026 [S15]: a carrier onboard delivery detachment of two a wing [U]"
+category = "air"
+quantity = "24 aircraft in 12 detachments of 2 [U: 2 a wing] [D: 12 × 2], about the whole surviving C-2A(R) fleet, which numbered 27 when the CMV-22B began replacing it in 2020 [S17]; the committed wings' 8 work from Cubi Point and Da Nang, the others from their wings' home fields; a lost C-2A replaced in about 2–4 months by an airframe returned from storage, no production line existing [E: E08's rule; 39 reprocured airframes built 1985–89, S16, S17; low confidence on how many stored airframes can be returned]"
+ceiling_spaces = "about 20–30 in RVN at a Da Nang operating location [E: one aircraft and its crew and line maintainers rotating ashore]; about 45–55 men a detachment, about 540–660 in all [E: 2026 VRC detachment; D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "C-2A 1966; C-2A(R) delivered 1985–90; retired 28 July 2026 [S15]"
+systems = ["SUSTAIN"]
+status = "active"
+
+# ----------------------------------------------------------------- pushes
+
+[[push]]
+provision = "P041a"
+var = "AIR.losses"
+dlow = -24
+dhigh = -19
+at = "P2"
+conf = "low"
+note = "19–24 fewer US aircraft lost over the North and Laos in August 1965–December 1967: two Growlers with every Yankee package blind the Fan Song, Fire Can and Whiff radars that direct the SA-2 and the 85mm and 100mm guns at the Super Hornets' bombing altitudes, and their HARMs kill the battalions that radiate; mostly Navy aircraft, with some Air Force packages from Thailand covered on the coast; compounds with the EA-37B, which jams the North's voice nets, not its fire-control radars, and saturates on the MiG warning other systems already give; low confidence, it could be half or half again"
+
+[[push]]
+provision = "P041a"
+var = "AIR.losses"
+dlow = -4
+dhigh = -3
+at = "P3"
+conf = "low"
+note = "3–4 fewer US aircraft lost over the North and Laos in 1968: the Navy's share of the year's packages above the 19th parallel jammed before the November halt; low confidence"
+
+[[push]]
+provision = "P041a"
+var = "AIR.losses"
+dlow = -9
+dhigh = -7
+at = "P5"
+conf = "low"
+note = "7–9 fewer US aircraft lost over the North and Laos in 1972: Growlers escort Freedom Train, Pocket Money and Linebacker against the densest SA-2 belt of the war, the SA-2's later radars no harder for the ALQ-99 than the early ones; partly saturated by Linebacker II's B-52J and B-1B packages which have their own jamming; low confidence"
+
+[[push]]
+provision = "P041b"
+var = "TRAIL.tonnage_arriving"
+dlow = -260
+dhigh = -200
+at = "P2"
+conf = "low"
+note = "200–260 tons a year less arriving in 1966–67, under one per cent: F-35Cs on night reconnaissance over the coastal routes and the southern Trail segments find moving trucks on the APG-81's moving-target mode and, when armed, kill them through cloud with the StormBreaker's millimetre-wave seeker, which no other weapon in the stack has; the flow's redundancy binds, as for every interdiction push in the record; a measured loss in transit, not a shortage in the South; low confidence"
+
+[[push]]
+provision = "P041b"
+var = "FIND.main_force"
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "low"
+note = "half to seven-tenths of a point more of main-force contacts begun on units already located by the end of 1967: the eight F-35Cs of the Dixie wing map the coastal plains of II, III and IV Corps on the APG-81's synthetic-aperture and moving-target modes, on open ground and at the canopy's edge, adding to the F-35A squadron and the Global Hawks; nothing under triple canopy and nothing on the VCI; saturates on the exploitation the record already holds; low confidence"
+
+[[push]]
+provision = "P041c"
+var = "AIR.losses"
+dlow = -6
+dhigh = -4
+at = "P2"
+conf = "low"
+note = "4–6 fewer US aircraft lost over the North and Laos in 1965–67: an E-2D on station for each Yankee package sees MiGs off Kep and Phuc Yen at low level against the hills, which a 1960s E-1B and the ship's own radar do not, and controls the Super Hornets' AIM-120s onto them; mostly saturated by the Ford's radar fused with the Global Hawk and the EA-37B (F037-1, F038-2); low confidence"
+
+[[push]]
+provision = "P041c"
+var = "INFIL.sea"
+plow = -5
+phigh = -4
+at = "P2"
+conf = "low"
+note = "4–5 per cent less tonnage reaching the enemy by sea in 1965–67: the APY-9 tracks every surface contact out to the coast from the Gulf of Tonkin to the Ca Mau peninsula, and an E-2D on the Dixie deck's daily cycle hands the steel-hulled trawlers' tracks to Market Time; almost all of the seaborne flow after 1966 runs through Sihanoukville, which the radar does not touch; low confidence"
+
+[[push]]
+provision = "P041d"
+var = "US.casualties"
+dlow = -7
+dhigh = -5
+at = "P2"
+conf = "low"
+note = "5–7 fewer US killed by hostile action in 1967: Navy and Air Force aircrew down on the North's coast, in the Gulf's shallows and in Route Package I recovered by armed MH-60S rescue pairs from the Yankee decks with Hellfires against the boats and militia that reach them first; the record's Navy losses are already much lower (POS038-1), and the 160th's NIGHT HOIST covers part of the same coast; low confidence"
+
+[[push]]
+provision = "P041d"
+var = "INFIL.sea"
+plow = -3
+phigh = -2
+at = "P2"
+conf = "low"
+note = "2–3 per cent less tonnage by sea in 1965–67: armed MH-60Ss from the Dixie deck stop and, if they run, kill the trawlers the E-2D hands them before they reach the beach in II Corps and the Ca Mau; inside Market Time's own increment, and the flow through Sihanoukville is untouched; low confidence"
+
+[[push]]
+provision = "P041e"
+var = "AIR.north_effect"
+dlow = 0.3
+dhigh = 0.5
+at = "P2"
+conf = "low"
+note = "three- to five-tenths of a point more of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967: the MQ-25As take over most of the tanking that cost each Super Hornet wing about a fifth of its sorties (F038-10), so about 12–16 more Super Hornet sorties a day a deck go to the restrike of repairs; saturated on an economy HAMMER FALL wrecked in a week (EV013-1); low confidence"
+
+[[push]]
+provision = "P041e"
+var = "STRIKE.responsiveness"
+dlow = -0.6
+dhigh = -0.4
+at = "P2"
+conf = "low"
+note = "four- to six-tenths of a minute off the median from a call by troops in contact in III and IV Corps to ordnance on target by the end of 1967: an MQ-25A on station over the Delta keeps the Dixie deck's alert pairs airborne on a stack rather than on the deck, beyond memoranda 037's and 038's minutes; the controllers still bind (POS019-1); low confidence"
+
+[[push]]
+provision = "P041f"
+var = "STRIKE.responsiveness"
+dlow = -0.2
+dhigh = -0.1
+at = "P2"
+conf = "low"
+note = "one- to two-tenths of a minute off the same median by the end of 1967: a C-2A brings the Dixie deck the 2026 spares that keep one or two more alert aircraft up a day, the part in hours from Cubi Point rather than days by replenishment ship; near the floor of what can be judged, and the C-2A's real effect is on readiness, not on any variable the record carries; low confidence"
+
+# ----------------------------------------------------------------- depends
+
+[[depend]]
+provision = "P041a"
+var = "AIR.north_defences"
+note = "the Growler's value is the North's radar-directed SA-2 and 85mm and 100mm guns; the optically aimed 37mm and 57mm below 10,000 ft do not care about jamming"
+
+[[depend]]
+provision = "P041a"
+var = "INTL.chinese_intervention_risk"
+note = "HARM shots near the 15-mile buffer and communications jamming that reaches Chinese radar and nets in Yunnan, Guangxi and Hainan"
+
+[[depend]]
+provision = "P041a"
+var = "INTEL.penetration"
+note = "a Growler wreck gives Moscow the ALQ-218 and ALQ-99's techniques decades early"
+
+[[depend]]
+provision = "P041b"
+var = "INTEL.penetration"
+note = "the F-35C's sensor take is useful only as fast as the record's exploitation cells read it"
+
+[[depend]]
+provision = "P041b"
+var = "STRIKE.responsiveness"
+note = "a moving target the F-35C finds is struck only if a shooter is near; the F-35C usually carries its own two StormBreakers"
+
+[[depend]]
+provision = "P041b"
+var = "TRAIL.capacity"
+note = "trucks killed on a system with slack, repair crews and alternative routes"
+
+[[depend]]
+provision = "P041c"
+var = "INTL.chinese_intervention_risk"
+note = "an E-2D's orbit sees into Hainan and Guangxi, and a Chinese MiG may contest it"
+
+[[depend]]
+provision = "P041c"
+var = "INFIL.sea"
+note = "the radar finds trawlers only where the trawlers still come; Sihanoukville is beyond it"
+
+[[depend]]
+provision = "P041d"
+var = "MED.survival"
+note = "the HSC's medical evacuation from coastal fights only shortens a path the Army's Dust Off already flies"
+
+[[depend]]
+provision = "P041d"
+var = "LOG.helicopter_hours"
+note = "ten helicopters a deck are a small addition to the South's helicopter hours when the Dixie squadron flies ashore"
+
+[[depend]]
+provision = "P041e"
+var = "LOG.ports"
+note = "JP-5 for the tanking comes to the Fords by underway replenishment from Subic Bay"
+
+[[depend]]
+provision = "P041e"
+var = "AIR.losses"
+note = "the tanker saves aircraft only where fuel, not the enemy, was the limit"
+
+[[depend]]
+provision = "P041f"
+var = "LOG.ports"
+note = "the C-2A's cargo comes from CONUS by air to Cubi Point and Da Nang"
+
+[[depend]]
+provision = "P041f"
+var = "US.political_tolerance"
+note = "every aircraft of the wing leaves with the carriers when American air operations end"
