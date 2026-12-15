@@ -1647,6 +1647,53 @@ def provision_index_lines() -> list[str]:
     return lines
 
 
+DESIG_SEPS = r"( \[| \(|: |; )"
+QTY_SEPS = r"( \[|; )"
+
+
+def short_field(text: str, cap: int, seps: str = DESIG_SEPS, least: int = 24) -> str:
+    """The head of a long manifest field, up to a separator (a bracketed tag, parenthesis, colon or semicolon) once it is at
+    least `least` characters long, capped at a word boundary (R11)."""
+    bits = re.split(seps, str(text or ""))
+    t = bits[0]
+    k = 1
+    while len(t.strip()) < least and k < len(bits):
+        t += bits[k] + (bits[k + 1] if k + 1 < len(bits) else "")
+        k += 2
+    t = t.strip().rstrip(",")
+    return t if len(t) <= cap else t[:cap].rsplit(" ", 1)[0] + " …"
+
+
+def provision_index_short() -> list[str]:
+    """The provision index for the Part 2 pack: ID, short designation, quantity, systems, arrival, status, memo (R11).
+    The full lines stay in build/INDEX.md."""
+    full = provision_index_lines()
+    out = []
+    for t, m in manifests(("part1", "part2", "complete")):
+        for p in m.get("provision", []):
+            line = next((l for l in full if l.startswith(f"- **{p.get('id')}** ·") and l.endswith(f"memo {t}")), "")
+            st = re.search(r" · arrives [^·]+ · ([^·]+) · memo ", line)
+            out.append(f"- **{p.get('id')}** · {short_field(p.get('designation'), 110)} · {short_field(p.get('quantity'), 100, QTY_SEPS, least=4)} · "
+                       f"{', '.join(p.get('systems', []))} · arrives {p.get('arrival')} · "
+                       f"{st.group(1) if st else p.get('status', 'active')} · memo {t}")
+    return out
+
+
+def drop_reversed(lines: list[str]) -> list[str]:
+    """Positions without the originals a loaded reversal replaces (R11). Every REV line restates what of its original stands,
+    so the original is dropped only when a REV line that reverses it is in the same list; the REV lines themselves all stay."""
+    rev = set()
+    for l in lines:
+        if re.match(r"- \*\*REV", l):
+            rev.update(re.findall(r"reverses (POS[A-Z0-9]*-\d+)", l))
+    return [l for l in lines if not ((k := re.match(r"- \*\*([^*]+)\*\*", l)) and k.group(1) in rev)]
+
+
+def persons_short() -> list[str]:
+    """The persons register for the Part 3 pack: name, role and origin, without the one-line history (R11)."""
+    return [" · ".join(l.split(" · ")[:3]) for l in latest_by_key(register_lines("persons.md"))]
+
+
 def chapter_digest(pid: str) -> str:
     """Exact extracts from a chapter: its overview, its event headers, and how the phase ends. No regeneration."""
     fm, _, body = parse_chapter(read(CHAP / f"{pid}.md"))
@@ -1725,8 +1772,11 @@ def cmd_pack(a):
         parts.append("## Cards\n\n" + ("\n\n---\n\n".join(cards) if cards else "None."))
         parts.append("## Variable ledgers\n\n" + "\n\n".join(
             f"### {v}\n" + ("\n".join(ledger_lines(v)) or "No earlier contributions.") for v in sorted(touched)))
-        parts.append("## Settled positions on these variables\n\n" + ("\n".join(positions_for(touched)) or "None."))
-        parts.append("## Provision index (every provision in theater)\n\n" + ("\n".join(provision_index_lines()) or "None yet."))
+        parts.append("## Settled positions on these variables\n\n*A position a reversal (REV) replaces is left out; the reversal states "
+                     "what of it stands. Originals: `history/positions.md`.*\n\n" + ("\n".join(drop_reversed(positions_for(touched))) or "None."))
+        parts.append("## Provision index (every provision in theater)\n\n*Short form: ID, designation, quantity, systems, arrival, status, "
+                     "memo. Full designations and spaces: `build/INDEX.md` — `fie.py grep <ID>` for one.*\n\n" +
+                     ("\n".join(provision_index_short()) or "None yet."))
         parts.append("## Gap register (latest status)\n\n" + ("\n".join(latest_by_key(register_lines("gaps.md"))) or "None."))
         _, st_txt = studies_pack_section(touched, 2)
         if st_txt:
@@ -1761,8 +1811,11 @@ def cmd_pack(a):
         parts.append("## End state now (history/endstate.toml)\n\n```toml\n" + es.strip() + "\n```")
         parts.append("## This memorandum's own card (Parts 1–2 — read this, not the part files)\n\n" + (read(BUILD / "cards" / f"CARD-{tok}.md") or "Not built yet: run fie.py build."))
         parts.append("## Standing directives\n\n" + ("\n".join(register_lines("directives.md")) or "None."))
-        parts.append("## Settled positions on this memorandum's variables\n\n" + ("\n".join(positions_for(touched)) or "None."))
-        parts.append("## Recurring persons\n\n" + ("\n".join(latest_by_key(register_lines("persons.md"))) or "None yet."))
+        parts.append("## Settled positions on this memorandum's variables\n\n*A position a reversal (REV) replaces is left out; the reversal "
+                     "states what of it stands. Originals: `history/positions.md`.*\n\n" + ("\n".join(drop_reversed(positions_for(touched))) or "None."))
+        parts.append("## Recurring persons\n\n*Name, role and origin. Before a recurring person acts in a chapter you change, read their "
+                     "full entry (`fie.py grep \"<name>\"` or `history/persons.md`) for their fate so far.*\n\n" +
+                     ("\n".join(persons_short()) or "None yet."))
         parts.append(f"## Trajectory Log — last {lim['log_entries_in_pack']} entries\n\n" +
                      ("".join(entries[-lim['log_entries_in_pack']:]).strip() or "No entries yet."))
         parts.append(wholewar_pack_section())

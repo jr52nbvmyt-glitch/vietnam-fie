@@ -9,7 +9,7 @@
 ## Steps
 
 1. This is a fresh thread. Do not read the part files: the pack carries this memorandum's own card, with its findings. Read `memos/NNN/manifest.toml`.
-2. The pack (`build/packs/PACK-NNN-part3.md`) was printed by `boot`; it is already read.
+2. The pack (`build/packs/PACK-NNN-part3.md`) was printed by `boot`; it is already read. Its settled positions leave out an original that a reversal in the pack replaces, and its recurring persons give name, role and origin only: before a recurring person acts in a chapter you change, `fie.py grep "<name>"` for their full entry.
 3. **Read the war.** The pack holds exact digests of every chapter — overview, every event's header, how the phase ends, end vector. From them decide which phases this provision materially changes (materiality rule below), then read those chapters in full, and the one before each for its ending. Small histories are read whole; the pack says which mode applies.
 4. **Write the changes to the war** into `memos/NNN/amend.md` in one Write call and apply them with `python3 scripts/fie.py amend NNN memos/NNN/amend.md`, which stages the chapters it touches — see *Changing the war*.
 5. For a small fix afterwards, edit the staged chapter in `memos/NNN/chapters/` directly; for anything larger, a second amend file.
