@@ -238,6 +238,11 @@ Memorandum 038 changed nothing at sea and nothing on the Sihanoukville route. Th
 - value · SANCT.cambodia · P4 · Δ-5.4..-3.5 · low · enemy main-force battalions based in Cambodia at the end of 1971 against history's: the study's −4.7..−3 and about 0.5–0.7 more from MONSOON LAMP's GPS bombs on the Super Hornet's own radar map and the LIDAR's heights, through any cloud
 <!-- /since -->
 
+#### Memo 040 — MACV-JSOC fights the infrastructure and COSVN on McChrystal's model: F3EAD, parallel raids and same-night follow-on raids · 2026-12-15
+<!-- since 040 -->
+Memorandum 040 changed nothing at sea and nothing in the supply through Cambodia: its raids took cadres, not tonnage. It changed when the committees reached the sanctuary. COSVN's order sending the belt's standing committees to Memot came on 27 July 1966 rather than 20 October, and KRATIE LANTERN followed them from 15 September rather than 1 December, flying packages from November and taking 44 listed cadre in 1967 instead of 31. The study's account of the committees' arrival at Memot should read the new dates at the next fold. The sanctuary's value to the enemy's supply is unchanged, and so are the study's values.
+<!-- /since -->
+
 ---
 
 ---

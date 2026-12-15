@@ -4,9 +4,9 @@
 memo = "040"
 title = "MACV-JSOC fights the infrastructure and COSVN on McChrystal's model: F3EAD, parallel raids and same-night follow-on raids"
 received = "2026-12-15"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P2", "P3"]
 links = ["006", "012", "014", "017", "020", "021", "024", "030", "032", "033"]
 
 [deviation]
