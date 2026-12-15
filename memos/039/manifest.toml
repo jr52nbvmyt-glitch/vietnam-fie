@@ -1,0 +1,115 @@
+# Manifest for memorandum 039. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "039"
+title = "M777A2 155mm lightweight towed howitzer in place of every M114, with modern 155mm ammunition less Excalibur"
+received = "2026-12-15"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["005", "008", "011", "012", "018", "021", "023", "035"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P039a"
+designation = "BAE Systems M777A2 155mm/39-calibre lightweight towed howitzer, 2026 configuration (titanium and aluminium structure, Digital Fire Control System with inertial navigation and GPS self-location, gun and section-chief displays, onboard power), replacing every M114 and M114A1 155mm towed howitzer of the US Army, the US Marine Corps, the RVNAF and the allied forces in the war one for one on history's dates [U], with the whole modern 155mm ammunition family except the M982 Excalibur [U]: M795 and M795 (IMX) HE, M549A1 HE rocket-assisted, M1128 HE base-bleed, M1156 Precision Guidance Kit fuzes, M864 base-burner and M483A1 DPICM, M825A1 WP smoke, M485A2 and M1066 illumination, M692/M731 ADAM and M718A1/M741A1 RAAMS, M739A1, M762A1, M767A1 and M782 fuzes and the M231/M232A1 Modular Artillery Charge System"
+category = "ground"
+quantity = "one for every M114 in the war on history's dates [U]: about 70–90 in 1964 (ARVN corps and division 155mm battalions) rising to about 440–500 in theater at the 1968–69 peak (US Army about 160–180, USMC about 40–50, RVNAF about 170–200, ROK about 36–54) and about 290–330 RVNAF in 1972–73, about 620–700 delivered by 1973 with float and replacement [E: D1, from 18-gun battalions and history's order of battle]; kept supplied from CONUS at a reasonable rate (CONFIG provisions_sustained) [U]; RVNAF guns and rounds after 29 March 1973 on the appropriation (CONFIG)"
+ceiling_spaces = "~150–250 [E: D2: the gun sections replace the M114's crews man for man; the increment is digital fire-control maintainers, BAE and Army field service representatives and MACS and PGK handling teams]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "M777: USMC May 2005 (3/11 Marines); M777A2 Excalibur-capable software from 2007; M1156 PGK fielded 2013"
+systems = ["STRIKE", "FIX", "SECURE", "ADVISE", "SUSTAIN"]
+status = "active"
+
+[[push]]
+provision = "P039a"
+var = "ARVN.self_sufficiency.fire_support"
+dlow = 2
+dhigh = 3
+at = "P5"
+conf = "low"
+note = "2–3 points more of the RVNAF's fire support delivered by its own guns by the end of 1972: an ARVN 155mm battalion covers about 2.7 times the ground of the M114's 14.6 km at 24 km, and about 4.2 times at 30 km with RAP, so a division's general-support battalion reaches calls that history sent to US air; bounded by the rounds the ration allows; low confidence"
+
+[[push]]
+provision = "P039a"
+var = "ARVN.effectiveness.fire_coordination"
+dlow = -3
+dhigh = -2
+at = "P5"
+conf = "low"
+note = "2–3 minutes off the median from an ARVN call for fire to 155mm rounds on target by 1972: the gun lays itself by GPS and inertial navigation and computes its own firing data, the battery emplaces in about 2–3 minutes and needs no survey, and the 24–30 km reach means a battery is in range more often without a move; the wait for the call to clear remains; low confidence"
+
+[[push]]
+provision = "P039a"
+var = "ARVN.effectiveness.mobile_defence"
+dlow = 1
+dhigh = 2
+at = "P6"
+conf = "low"
+note = "1–2 points more of the ARVN's withdrawals under pressure completed intact in 1973–74: the 155mm with M549A1 reaches 30 km and outranges the PAVN 130mm M-46's 27.5 km by about 2.5 km, so the gun line can shoot back and cover a column; held down by the 1974 ration and by counter-battery targets found only by drone and observer; low confidence, it could be half or double"
+
+[[push]]
+provision = "P039a"
+var = "US.casualties"
+dlow = -90
+dhigh = -60
+at = "P2"
+conf = "low"
+note = "60–90 fewer US killed by hostile action in 1967: the DMZ firebases at Con Thien, Gio Linh and Camp Carroll answer the 130mm and 152mm guns north of the line from 30 km instead of being outranged, and fewer firebases are needed to cover the same ground; low confidence"
+
+[[push]]
+provision = "P039a"
+var = "POP.civilian_harm"
+dlow = -0.5
+dhigh = -0.3
+at = "P2"
+conf = "low"
+note = "300–500 fewer civilian dead and wounded a year in the South by 1967: PGK-fuzed rounds land within about 10 metres where the unguided M107 from an M114 dispersed by 100–250 metres, and the battery fires fewer rounds per target; offset partly by more harassment-and-interdiction fire reaching further into populated ground and by DPICM duds; low confidence, it could be half or double"
+
+[[push]]
+provision = "P039a"
+var = "LOG.helicopter_hours"
+dlow = 0.3
+dhigh = 0.5
+at = "P2"
+conf = "low"
+note = "300–500 more helicopter hours a month free by 1967: a 4.2-tonne M777 slings under one CH-47B or C where the 5.8-tonne M114 needed a CH-54 or broken-down loads, and fewer lifts move a 155 battery; low confidence"
+
+[[depend]]
+provision = "P039a"
+var = "LOG.distribution"
+note = "155mm rounds at 45–47 kg each move from the ports to the firebases by road and helicopter; the battery's reach is worth what the trucks deliver"
+
+[[depend]]
+provision = "P039a"
+var = "LOG.ports"
+note = "rounds, MACS charges, PGK fuzes and titanium spares arrive from CONUS through Cam Ranh Bay, Qui Nhon, Da Nang and Saigon"
+
+[[depend]]
+provision = "P039a"
+var = "FIND.main_force"
+note = "a 30 km gun with a 10 m round needs a located target: drones, observers, LIDAR and radar, not the gun, find the enemy"
+
+[[depend]]
+provision = "P039a"
+var = "ARVN.self_sufficiency.maintenance"
+note = "the digital fire control, hydraulics and titanium structure are maintained by the RVNAF's ordnance companies trained under P029b with US spares"
+
+[[depend]]
+provision = "P039a"
+var = "US.political_tolerance.congress"
+note = "after March 1973 the RVNAF's 155mm rounds and PGK fuzes are bought with the appropriation; the 1974 ration decides how often the gun fires"
+
+[[depend]]
+provision = "P039a"
+var = "STRIKE.responsiveness"
+note = "the gun's speed only matters once the call for fire is cleared; clearance and observation set the median"
+
+[[depend]]
+provision = "P039a"
+var = "ARVN.effectiveness.anti_armor"
+note = "RAAMS and DPICM against PAVN armour in 1972 and 1975 need observed fire and the rounds the ration allows"
