@@ -7,11 +7,11 @@
 | Phase | Enemy | Allied | Both | Neither | Untagged |
 |---|---|---|---|---|---|
 | P1 | 12 | 20 | 12 | 3 | 44 |
-| P2 | 21 | 36 | 17 | 3 | 37 |
+| P2 | 21 | 36 | 18 | 3 | 37 |
 | P3 | 16 | 10 | 2 | 1 | 3 |
 | P4 | 5 | 17 | 3 | 9 | 6 |
 | P5 | 8 | 5 | 0 | 0 | 3 |
-| P6 | 13 | 5 | 2 | 4 | 4 |
+| P6 | 13 | 6 | 2 | 4 | 4 |
 | P7 | 5 | 2 | 1 | 0 | 0 |
 
 ## The enemy's decisions
@@ -301,6 +301,11 @@ Once the 1st Cavalry's convoys moved with an orbit ahead, the 95B Regiment moved
 
 In the spring of 1967 the North's leadership, through Ho Chi Minh, asked Beijing for help against the drug-resistant malaria costing its forces heavily on the Trail and in the South, and on 23 May Beijing launched Project 523⁶³; the decision was the North's own, on its own timeline. In this war the request carried a captured set of the allies' treated cloth with the Military Medical Department's finding that allied forest patrols lost fewer men to fever, and a vial of the Thu Duc works' antimalarial that had reached Group 559's way-stations through the market⁶⁴
 
+### Operation LONG ANSWER: the counter-battery war below the DMZ
+*1 Mar – 31 Dec 1967 · Gio Linh, Con Thien, Cam Lo, Dong Ha and Camp Carroll, Quang Tri Province; the DMZ and the karst north of the Ben Hai, Vinh Linh District; the fire support coordination centre at Dong Ha · P2 · new · EV039-1*
+
+The B-5 Front's guns opened their war across the demarcation line in the spring of 1967, and in this war they found an answer waiting for them. The 3rd Marine Division's general-support artillery, the 12th Marines' towed 155mm batteries at Gio Linh, Con Thien, Cam Lo and Camp Carroll, had carried M777A2s since their arrival, and the division's fire support coordination centre at Dong Ha had a counter-battery section under Major Thomas R.
+
 ### The night of the relief at My Phuoc Tay
 *9–10 Mar 1967 · Ap My Loi and the canal road to Cai Lay, Dinh Tuong Province · P2 · new · EV008-4*
 
@@ -572,19 +577,19 @@ On 6 January the Politburo met to fix the date. Le Duan wanted the campaign begu
 The offensive opened on the coast, where the Republic was weakest and its families most crowded. On 1 March the 2nd Corps came down Route 1 from the Khanh Hoa border with tanks in front of its infantry, and the 22nd Division's survivors and the 3rd Airborne Brigade, which had held the line north of Nha Trang through the rains, fell back to the city in three days⁹².
 
 ### Xuan Loc and the eastern gate
-*10 Mar – 10 Apr 1976 · Xuan Loc and the Route 1–Route 20 junction, Long Khanh Province; the Catholic settlements of Ho Nai and Gia Kiem on Route 1; the rubber east of Bien Hoa · P7 · new · EVCP06-7*
+*10 Mar – 13 Apr 1976 · Xuan Loc and the Route 1–Route 20 junction, Long Khanh Province; the Catholic settlements of Ho Nai and Gia Kiem on Route 1; the rubber east of Bien Hoa · P7 · new · EVCP06-7*
 
 The eastern gate was Xuan Loc, and in this war it was fought. On 10 March the 4th Corps under Hoang Cam, with three divisions and an armoured regiment, attacked the town from the north and east, and the 1st Corps' leading division came down out of the rubber to cut Route 1 to the west; Le Trong Tan commanded the eastern wing for Dung⁹².
 
 ### The battle for the capital and the fall of Saigon
-*12 Apr – 12 May 1976 · Bien Hoa and Long Binh; Cu Chi, Trang Bang and Hoc Mon; Tan Son Nhut; the camps at Long Binh and Vung Tau; Saigon · P7 · new · EVCP06-8*
+*15 Apr – 15 May 1976 · Bien Hoa and Long Binh; Cu Chi, Trang Bang and Hoc Mon; Tan Son Nhut; the camps at Long Binh and Vung Tau; Saigon · P7 · new · EVCP06-8*
 
 The capital's belt was defended on the plan the staff college had drawn at Dalat in 1975 and Thieu had adopted in May: five sectors round the city, the 18th Division and the Airborne in the east, the 25th Division and the Marines in the west, the 5th Division north on Route 13, the Rangers and the Capital Military District inside, and Ngo Quang Truong, who had brought I Corps out of Da Nang, commanding the general reserve⁹². It held in the field for about twelve days, as long as CP06 had it hold, because the stack made its squads better and did not change what would break it.
 
 ### IV Corps lays down its arms; the files burned at Can Tho
-*23 Apr – 30 Jun 1976 · Can Tho; Route 4 at Ben Luc and Tan An; Long Xuyen, An Giang Province, and Chau Doc; Chuong Thien and the U Minh edge · P7 · new · EVCP06-9*
+*26 Apr – 30 Jun 1976 · Can Tho; Route 4 at Ben Luc and Tan An; Long Xuyen, An Giang Province, and Chau Doc; Chuong Thien and the U Minh edge · P7 · new · EVCP06-9*
 
-The Delta fought the offensive as it had fought the war, as a separate theater. Group 232 and the Military Region 8 and 9 forces cut Route 4 from 23 April, but they did not attack the Delta's divisions, which the campaign meant to take by the capital's fall rather than by battle; the 7th, 9th and 21st Divisions held their provinces, the canal posts of Chuong Thien answered by the 817th's gunships until the first days of May, and IV Corps was intact on 12 May⁹³⁴⁷.
+The Delta fought the offensive as it had fought the war, as a separate theater. Group 232 and the Military Region 8 and 9 forces cut Route 4 from 26 April, but they did not attack the Delta's divisions, which the campaign meant to take by the capital's fall rather than by battle; the 7th, 9th and 21st Divisions held their provinces, the canal posts of Chuong Thien answered by the 817th's gunships until the first days of May, and IV Corps was intact on 15 May⁹³⁴⁷.
 
 ## Settled positions about the enemy
 
@@ -654,6 +659,9 @@ The Delta fought the offensive as it had fought the war, as a separate theater. 
 - **POSCP07-2** · vars: ENEMY.regeneration, ENEMY.engagement_control, SANCT.cambodia, TRAIL.capacity · The enemy's losses taught him, and what he learned compounded in his favour: the dispersed rear after November 1964 and 1965–66, which made the 1970 incursion's haul about half to two-thirds of history's; the sappers' schooling on the armoured post from 1964; orders by courier and pad from 1965–66; the posts beyond the net; Khe Sanh's lesson; and Moscow's radios against the jammer by 1972; every claim of enemy losses states beside it what the loss taught him (CP07 Part 2; EV000-66, C026-3, C028-2, C031-4)
 - **REV035-1** · reverses POSCP06-2 (as REVMT03-1 restated it) · vars: HANOI.will, ARVN.effectiveness.mobile_defence, ARVN.self_sufficiency.replacement · The Republic of Vietnam fell on 12 May 1976, a year and twelve days after history's Republic, not on 7 May, and IV Corps laid down its arms on 14 May, not 9 May; with the Trust Fund's pay and the Directorate's rehousing of 1975 the camps at Long Binh and Bien Hoa held 140,000–170,000 dependants, not 400,000, the line north of Bien Hoa held on 24 April, and the belt broke from behind on 29 April at the junction of the 22nd Division's survivors and the 18th Division, where the families were still behind the PAVN's line (035 §4.P7; EVCP06-8, EVCP06-9)
 - **POS036-1** · vars: FIND.main_force, ENEMY.engagement_control, STRIKE.responsiveness · Foliage-penetrating radar and LIDAR find the enemy's camps, stores and parks under double canopy, never his men; their gain in this war, about seven to ten points of main-force contacts begun on a located unit in 1966 and about four by the end of 1967, came from camps struck by GPS weapons on the LIDAR's ground heights and was halved within eighteen months by smaller camps moved every ten days; they change where the enemy slept, not which fights he accepts (036 F036-9, F036-13; EV036-3, EV000-23)
+- **REV039-1** · reverses POSCP06-2 (as REV035-1 restated it) · vars: HANOI.will, ARVN.effectiveness.mobile_defence, ARVN.self_sufficiency.fire_support · The Republic of Vietnam fell on 15 May 1976, a year and fifteen days after history's Republic, not on 12 May, and IV Corps laid down its arms on 17 May, not 14 May; the 18th Division held Xuan Loc thirty-two days, not twenty-nine, because its M777A2 battalion killed or put out of action nine to twelve of the 4th Corps' guns, the general assault on the belt began on 15 April, the line north of Bien Hoa held on 27 April, and the belt broke from behind on 2 May at the seam where the families were still behind the PAVN's line; REV035-1's account of the camps and the seam stands (039 §4.P7; EVCP06-7, EVMT03-1, EVCP06-8, EVCP06-9)
+- **POS039-1** · vars: STRIKE.responsiveness, ARVN.effectiveness.fire_coordination, ENEMY.engagement_control · In this war the M777A2 with the M549A1 and the PGK ends the 130mm's free stand-off only where an eye locates the gun: the counter-battery war's binding constraint moves from reach to location in the summer of 1967, the enemy answers with caves, decoys, cloud and four rounds and move, and every large effect of the gun stands on a drone or observer over the target and ends when it is shot down (039 F039-4, F039-13; EV039-1, EV000-74, EVCP06-7)
+- **POS039-4** · vars: ENEMY.regeneration, US.casualties · Six M777A2s were captured intact at Camp Carroll on 2 April 1972; four fired captured rounds at the Cua Viet line for about ten days and two went to Moscow, whose advisers taught the PAVN's corps artillery the four-rounds-and-move counter-drill used at Xuan Loc in 1976 (039 F039-14; EV000-74, EVCP06-7)
 
 ## Notes
 

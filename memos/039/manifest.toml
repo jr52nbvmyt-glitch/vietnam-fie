@@ -4,9 +4,9 @@
 memo = "039"
 title = "M777A2 155mm lightweight towed howitzer in place of every M114, with modern 155mm ammunition less Excalibur"
 received = "2026-12-15"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P2", "P3", "P5", "P6", "P7"]
 links = ["005", "008", "011", "012", "018", "021", "023", "035"]
 
 [deviation]
