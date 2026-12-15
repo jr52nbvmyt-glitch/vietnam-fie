@@ -1,0 +1,107 @@
+# Manifest for memorandum 040. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "040"
+title = "MACV-JSOC fights the infrastructure and COSVN on McChrystal's model: F3EAD, parallel raids and same-night follow-on raids"
+received = "2026-12-15"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["006", "012", "014", "017", "020", "021", "024", "030", "032", "033"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P040a"
+designation = "MACV-JSOC counter-network campaign against the Viet Cong infrastructure and COSVN on the model of General Stanley McChrystal's Task Force 714 in Iraq (2003–08) [U]: the F3EAD cycle (find, fix, finish, exploit, analyse, disseminate) run inside the command itself with exploitation as its main effort; parallel operations, several raids on one network in the same hour so that no warning can outrun them; follow-on raids the same night on what a raid's prisoners and papers reveal; a daily operations and intelligence conference over JWICS for every unit, task force and agency in the hunt; liaison officers in every partner headquarters; on-target and rear exploitation teams reading Vietnamese; and delegated launch authority inside pre-cleared conditions. A doctrine and organisation for the units already provided (SFOD-D P014a, MACV-JSOC P014b, the Activity P017a, the 160th SOAR P020a, DEVGRU P024a, the 75th Ranger Regiment P033a); no new raid force, no new aircraft"
+category = "institutional"
+quantity = "one operating concept for MACV-JSOC and its five units [U], from MACV-JSOC's formation; its staff increments about 350–480 people by the end of 1965: an exploitation centre of about 120–160, about 30–40 on-target exploitation teams of 3–4, a screening and tactical-interrogation facility of about 70–90, about 50–70 liaison officers in about 35–45 partner headquarters, and a network-analysis cell of about 30–40 [E: D1, D2, scaled from TF 714's growth of its interrogators from about a dozen to more than a hundred (S3) and from P014b's 15–20 liaison cells (M014)]; kept supplied and its people replaced from CONUS at a reasonable rate [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~350–480 [E: D2: about 280–390 military spaces, about 40–60 civilian analysts and DOMEX contractors, and about 30–40 vetted Vietnamese readers and interrogators on the RVN's payroll who take no US space]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-08-15"
+in_service = "F3EAD and the counter-network practice formed in JSOC's Task Force 714 (also TF 6-26, TF 121, TF 16) in Iraq under McChrystal, October 2003 – June 2008; 18 raids in August 2004, about 300 a month from August 2006 to 2009 (S1, S3); F3EAD written up as the SOF targeting process by 2012 (S2)"
+systems = ["FIND", "FIX", "STRIKE", "SUBVERT"]
+status = "active"
+
+[[push]]
+provision = "P040a"
+var = "FIND.vci"
+dlow = 0.11
+dhigh = 0.15
+at = "P2"
+conf = "low"
+note = "about 110–150 more VCI of district rank or above, already on a target list, taken a year by MACV-JSOC's units in 1966: the same operators and helicopters run about 1.4–1.6 times the cadre raids a month because a third of them are short follow-ons launched off a raid's own papers and prisoners, and the second and third man of a committee are taken before the courier who would warn them reaches his hamlet; falling to about 50–70 more in 1967 as the committees leave for Memot two to four months sooner; low confidence, it could be half or double"
+
+[[push]]
+provision = "P040a"
+var = "VCI.strength"
+dlow = -0.55
+dhigh = -0.4
+at = "P2"
+conf = "low"
+note = "about 400–550 fewer VCI cadre in the South at the end of 1967: the follow-on raids sweep up the village and district cadre beneath each listed man (KRATIE LANTERN's ratio was about four and a half beneath for every listed cadre), against an infrastructure of tens of thousands, and the Front's northern fillers replace part of the loss; a dent, not a break; low confidence"
+
+[[push]]
+provision = "P040a"
+var = "POP.civilian_harm"
+dlow = 0.02
+dhigh = 0.03
+at = "P2"
+conf = "low"
+note = "about 20–30 more civilian dead and wounded a year in the South by 1967 from MACV-JSOC's raids: more raids at night on thinner evidence, the follow-on launched on a prisoner's word inside the hour, a wrong house or a frightened householder at the door; held down by the record's rules against single-source raids and fires into dwellings, which bind the follow-ons hardest; low confidence"
+
+[[push]]
+provision = "P040a"
+var = "US.casualties"
+dlow = 6
+dhigh = 9
+at = "P2"
+conf = "low"
+note = "about 6–9 more Americans killed by hostile action in 1967: about 1.4–1.6 times the raid count with the same operators, a follow-on troop landing on a house whose occupants may have heard the first raid, and more raids in Cambodia under the 96-hour rule; offset slightly by better-briefed raids; low confidence"
+
+[[depend]]
+provision = "P040a"
+var = "LOG.helicopter_hours"
+note = "the follow-on raid needs a 160th SOAR helicopter and crew on strip alert after the first raid; the regiment's demand already fills about two-thirds of its capacity (POS020-1)"
+
+[[depend]]
+provision = "P040a"
+var = "INTEL.penetration"
+note = "every Vietnamese reader and every partner headquarters on the daily conference is a possible leak; parallel raids only work if no one inside warns the network"
+
+[[depend]]
+provision = "P040a"
+var = "GVN.police"
+note = "prisoners pass to the Special Branch under the 1964 statute's 72-hour magistrate review; the cycle's speed is lost if detention and courts cannot hold what the raids take"
+
+[[depend]]
+provision = "P040a"
+var = "FIND.vci"
+note = "the network map starts from the files of the district centres, the combined task force and Palantir; the concept multiplies a file, it does not replace one"
+
+[[depend]]
+provision = "P040a"
+var = "STRIKE.responsiveness"
+note = "a follow-on is worth launching only if it lands inside the 1–3 hours before the courier or the shots of the first raid warn the next house"
+
+[[depend]]
+provision = "P040a"
+var = "SANCT.cambodia"
+note = "the committees and COSVN's sections in Cambodia are reachable under P021b and the 96-hour rule; the President's hold on the boxes within 30 km from March 1967 binds the parallel raid there"
+
+[[depend]]
+provision = "P040a"
+var = "POP.night_control"
+note = "a raid on a hamlet the GVN holds after dark is a police action with a warrant; beyond the held belt the concept raises the tempo of warrantless entries, and its political cost lives there"
+
+[[depend]]
+provision = "P040a"
+var = "US.political_tolerance"
+note = "a scandal of the kind that followed Camp Nama, or a wrongful night raid at the new tempo, reaches the press as the Phoenix story"
+
+[[depend]]
+provision = "P040a"
+var = "SUBVERT.defection"
+note = "the raid and the offer to rally work from one file; a faster raid makes a cadre who expects it run rather than rally (POSCP04-2)"
