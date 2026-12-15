@@ -4,7 +4,7 @@
 memo = "039"
 title = "M777A2 155mm lightweight towed howitzer in place of every M114, with modern 155mm ammunition less Excalibur"
 received = "2026-12-15"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["005", "008", "011", "012", "018", "021", "023", "035"]
@@ -47,10 +47,10 @@ note = "2–3 minutes off the median from an ARVN call for fire to 155mm rounds 
 provision = "P039a"
 var = "ARVN.effectiveness.mobile_defence"
 dlow = 1
-dhigh = 2
+dhigh = 1.5
 at = "P6"
 conf = "low"
-note = "1–2 points more of the ARVN's withdrawals under pressure completed intact in 1973–74: the 155mm with M549A1 reaches 30 km and outranges the PAVN 130mm M-46's 27.5 km by about 2.5 km, so the gun line can shoot back and cover a column; held down by the 1974 ration and by counter-battery targets found only by drone and observer; low confidence, it could be half or double"
+note = "1–1.5 points (narrowed in Part 2 from 1–2 under A12b) more of the ARVN's withdrawals under pressure completed intact in 1973–74: the 155mm with M549A1 reaches 30 km and outranges the PAVN 130mm M-46's 27.5 km by about 2.5 km, so the gun line can shoot back and cover a column; held down by the 1974 ration and by counter-battery targets found only by drone and observer; low confidence, it could be half or double"
 
 [[push]]
 provision = "P039a"
@@ -59,25 +59,25 @@ dlow = -90
 dhigh = -60
 at = "P2"
 conf = "low"
-note = "60–90 fewer US killed by hostile action in 1967: the DMZ firebases at Con Thien, Gio Linh and Camp Carroll answer the 130mm and 152mm guns north of the line from 30 km instead of being outranged, and fewer firebases are needed to cover the same ground; low confidence"
+note = "60–90 fewer US killed by hostile action in 1967, net: about 30–45 at the DMZ firebases of Gio Linh, Con Thien, Cam Lo and Camp Carroll beyond the third that memorandum 005's cells already took off Con Thien's autumn, where the batteries answer the 130mm and 152mm north of the line from 24–30 km, and about 45–65 in contacts across the South that fall inside a 24 km fan the M114 did not reach, less about 15–20 killed by booby traps made from DPICM duds (Part 2 F039-1, F039-18, F039-19); low confidence"
 
 [[push]]
 provision = "P039a"
 var = "POP.civilian_harm"
-dlow = -0.5
-dhigh = -0.3
+dlow = -0.25
+dhigh = -0.18
 at = "P2"
 conf = "low"
-note = "300–500 fewer civilian dead and wounded a year in the South by 1967: PGK-fuzed rounds land within about 10 metres where the unguided M107 from an M114 dispersed by 100–250 metres, and the battery fires fewer rounds per target; offset partly by more harassment-and-interdiction fire reaching further into populated ground and by DPICM duds; low confidence, it could be half or double"
+note = "revised down in Part 2 from 0.3–0.5 against the stack and the air-war study: about 180–250 fewer civilian dead and wounded a year in the South by 1967, net, from about 300–400 fewer killed by gross firing errors (no survey, no hand computation, no misread map) and by the PGK's tenth of a per cent of rounds, less about 50–80 a year from harassing fire reaching further into populated ground and about 60–90 a year from DPICM duds in the fields (Part 2 F039-11, F039-12, F039-18). Part 1's text for this push: 300–500 fewer civilian dead and wounded a year in the South by 1967: PGK-fuzed rounds land within about 10 metres where the unguided M107 from an M114 dispersed by 100–250 metres, and the battery fires fewer rounds per target; offset partly by more harassment-and-interdiction fire reaching further into populated ground and by DPICM duds; low confidence, it could be half or double"
 
 [[push]]
 provision = "P039a"
 var = "LOG.helicopter_hours"
-dlow = 0.3
+dlow = 0.35
 dhigh = 0.5
 at = "P2"
 conf = "low"
-note = "300–500 more helicopter hours a month free by 1967: a 4.2-tonne M777 slings under one CH-47B or C where the 5.8-tonne M114 needed a CH-54 or broken-down loads, and fewer lifts move a 155 battery; low confidence"
+note = "narrowed in Part 2 from 0.3–0.5 under A12b, net of the artillery raids the lighter gun invites (Part 2 F039-7): 350–500 more helicopter hours a month free by 1967: a 4.2-tonne M777 slings under one CH-47B or C where the 5.8-tonne M114 needed a CH-54 or broken-down loads, and fewer lifts move a 155 battery; low confidence"
 
 [[depend]]
 provision = "P039a"
@@ -109,7 +109,47 @@ provision = "P039a"
 var = "STRIKE.responsiveness"
 note = "the gun's speed only matters once the call for fire is cleared; clearance and observation set the median"
 
-[[depend]]
+[[push]]
 provision = "P039a"
 var = "ARVN.effectiveness.anti_armor"
-note = "RAAMS and DPICM against PAVN armour in 1972 and 1975 need observed fire and the rounds the ration allows"
+dlow = 1
+dhigh = 1.5
+at = "P5"
+conf = "low"
+note = "1–1.5 points more of the PAVN's armoured attacks stopped short of their objective without US air in 1972: pre-planned RAAMS and ADAM fields fired across the armour's approach at Kontum, on Route 13 north of An Loc and in front of the My Chanh line, and DPICM on the infantry that rides and follows the tanks, from ARVN 155mm battalions that reach 24 km; the fields need a road the drones have watched, and the tanks that came through cloud and rubber were not stopped by them (Part 2 EC039-4); low confidence"
+
+[[push]]
+provision = "P039a"
+var = "ARVN.effectiveness.anti_armor"
+dlow = 0.5
+dhigh = 0.8
+at = "P6"
+conf = "low"
+note = "0.5–0.8 points more of the PAVN's armoured attacks stopped short without US air in 1974–75: the same fields, but RAAMS and DPICM are American goods under the ration of 1974 and the corps held a few hundred mine rounds each; low confidence"
+
+[[push]]
+provision = "P039a"
+var = "ARVN.effectiveness.fire_coordination"
+dlow = -2
+dhigh = -1.5
+at = "P6"
+conf = "low"
+note = "1.5–2 minutes off the median from an ARVN call for fire to 155mm rounds on target in 1974–75: the gun's own computer, inertial unit and GPS stayed with the battery when the American cell left in 1973 (POSCP05-3), so this part of 1972's speed survives the withdrawal; less than 1972's because the electronics wait on CONUS parts under the ration and about a fifth of the guns lay by hand by the end of 1974 (Part 2 F039-10); low confidence"
+
+[[push]]
+provision = "P039a"
+var = "STRIKE.responsiveness"
+dlow = -1.5
+dhigh = -1
+at = "P2"
+conf = "low"
+note = "1–1.5 minutes off the theater median from a located target to fire on it by the end of 1967, for the target type 'a group or position located by an observer, a drone or a team in the South': about a third more of such targets fall inside a medium battery's 24 km fan, where the call goes to a gun that lays itself in two minutes instead of to an air request that waits for a controller (POS019-1); diluted across the country and bound by clearance; low confidence"
+
+[[push]]
+provision = "P039a"
+var = "US.casualties"
+dlow = -60
+dhigh = -45
+at = "P3"
+conf = "low"
+note = "45–60 fewer US killed by hostile action in 1968: the Khe Sanh garrison's 155mm battery reaches the guns at Co Roc and on the Laotian side of Route 9 with a coordinate from the Global Hawk and the J cell, the firebases below the DMZ answer the 130mm in the summer of 1968, and the airmobile divisions' 155s cover more of Tet's counter-attacks from fewer positions; checked against the B-1Bs and the J cells at Khe Sanh and the signals warning of Tet, which saved men from different fire (Part 2 F039-1, F039-19); low confidence"
