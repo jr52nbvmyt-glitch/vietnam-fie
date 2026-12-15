@@ -4,7 +4,7 @@
 memo = "040"
 title = "MACV-JSOC fights the infrastructure and COSVN on McChrystal's model: F3EAD, parallel raids and same-night follow-on raids"
 received = "2026-12-15"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["006", "012", "014", "017", "020", "021", "024", "030", "032", "033"]
@@ -28,20 +28,20 @@ status = "active"
 [[push]]
 provision = "P040a"
 var = "FIND.vci"
-dlow = 0.11
-dhigh = 0.15
+dlow = 0.045
+dhigh = 0.055
 at = "P2"
 conf = "low"
-note = "about 110–150 more VCI of district rank or above, already on a target list, taken a year by MACV-JSOC's units in 1966: the same operators and helicopters run about 1.4–1.6 times the cadre raids a month because a third of them are short follow-ons launched off a raid's own papers and prisoners, and the second and third man of a committee are taken before the courier who would warn them reaches his hamlet; falling to about 50–70 more in 1967 as the committees leave for Memot two to four months sooner; low confidence, it could be half or double"
+note = "about 45–55 more VCI of district rank or above, already on a target list, taken a year by MACV-JSOC's units by 1967, and about 90–120 in 1966; revised down in Part 2 from Part 1's 110–150 in 1966 and 50–70 in 1967 against the stack and the unit: Part 1 measured its 110–150 in 1966 while the push is read at the end of Phase II, and about a fifth of the second and third men the same-night follow-on takes would have been taken the next night by the combined task force's own follow-on (EC012-7), which the record already counts; the gain that remains is the hours before the warning, and it falls in 1967 because the committees leave for Memot two to four months sooner (F040-1, F040-8); listed cadre only (DIRCP05-1), the men beneath them are on VCI.strength; low confidence, it could be half or double"
 
 [[push]]
 provision = "P040a"
 var = "VCI.strength"
-dlow = -0.55
-dhigh = -0.4
+dlow = -0.42
+dhigh = -0.35
 at = "P2"
 conf = "low"
-note = "about 400–550 fewer VCI cadre in the South at the end of 1967: the follow-on raids sweep up the village and district cadre beneath each listed man (KRATIE LANTERN's ratio was about four and a half beneath for every listed cadre), against an infrastructure of tens of thousands, and the Front's northern fillers replace part of the loss; a dent, not a break; low confidence"
+note = "about 350–420 fewer VCI cadre in the South at the end of 1967, revised down in Part 2 from 400–550 with FIND.vci: the listed men the follow-ons and parallel packages take in 1966–67 (about 140–175) and the village and district cadre taken beneath them at about two to three for each listed man on the same nights, less the Front's northern fillers (POSR09-1) and the southern promotions that replace part of the loss within six to eighteen months (POSCP07-1); a dent in an infrastructure of tens of thousands, not a break; low confidence"
 
 [[push]]
 provision = "P040a"
@@ -60,6 +60,33 @@ dhigh = 9
 at = "P2"
 conf = "low"
 note = "about 6–9 more Americans killed by hostile action in 1967: about 1.4–1.6 times the raid count with the same operators, a follow-on troop landing on a house whose occupants may have heard the first raid, and more raids in Cambodia under the 96-hour rule; offset slightly by better-briefed raids; low confidence"
+
+[[push]]
+provision = "P040a"
+var = "VCI.tax_take"
+plow = -1.5
+phigh = -1.0
+at = "P2"
+conf = "low"
+note = "added in Part 2: about 1–1.5% less of history's revenue collected by the Front in the South in 1967: the finance and economy sections keep the most paper of any part of a committee, and the same-night follow-on takes the collector named in the deputy's ledger before he can carry the month's piastres and rice receipts away; the gain falls almost wholly in the Saigon belt and the upper Delta in 1965–66, where the record already holds the belt's collections at a twelfth to an eighth of 1964's (EVR05-4), so it brings that fall forward by a season rather than deepening it, and by 1967 the committees collect by courier from Memot; low confidence (F040-20)"
+
+[[push]]
+provision = "P040a"
+var = "INTEL.penetration"
+plow = -1.2
+phigh = -0.8
+at = "P2"
+conf = "low"
+note = "added in Part 2: about 0.8–1.2% fewer enemy agents inside the GVN and RVNAF than history's by 1967: the papers of district security sections, read on the objective and matched at the 1600 conference against the station's counterintelligence file, name the section's men inside police posts, RF companies and district offices; the strategic agents who report by courier to the region and above are not in district papers; small beside the station's 7–9% and the decrypts' 4–6% (P032a, P028b), on which it leans; low confidence (F040-4)"
+
+[[push]]
+provision = "P040a"
+var = "SUBVERT.defection"
+dlow = -0.05
+dhigh = -0.035
+at = "P2"
+conf = "low"
+note = "added in Part 2: about 35–50 fewer Chieu Hoi ralliers a year by 1967: the district cadre who used to rally in the days after his chief's arrest, because he knew his name was in the papers, is now taken the same night or warned off to Memot by the parallel package's noise; he is counted taken alive instead of rallied (W02), and the named offer of the district centres keeps its value for the village cadre beneath (POSCP04-2, EC006-2); low confidence (F040-15)"
 
 [[depend]]
 provision = "P040a"
