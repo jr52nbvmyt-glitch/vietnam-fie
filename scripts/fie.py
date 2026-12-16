@@ -2978,12 +2978,12 @@ def cmd_review(a):
         if "<!-- sweep -->" not in texts["part1.md"]:
             warnings.append(f"{tok}/part1.md: no <!-- sweep --> block — META Part 1 item 8 tests the whole-war ledger against every category in rules/WHOLEWAR.toml")
     for n, t in texts.items():
-        if "<!-- sweep -->" in t:
+        if block_bodies(t, "sweep"):
             check_sweep(t, f"{tok}/{n}", errors, warnings)
-        if "<!-- wholewar -->" in t:
+        if block_bodies(t, "wholewar"):
             check_wholewar_block(t, f"{tok}/{n}", errors)
     es = load_toml(HIST / "endstate.toml")
-    ed_texts = {n: t for n, t in texts.items() if "<!-- enddate -->" in t}
+    ed_texts = {n: t for n, t in texts.items() if block_bodies(t, "enddate")}
     for n, t in ed_texts.items():
         check_enddate(t, f"{tok}/{n}", errors, warnings)
     if not ed_texts:
