@@ -17,6 +17,8 @@ Everything `scripts/fie.py` reads is defined here. The script checks these forma
 | `history/endstate.toml` | The end state of the war | You, when a part changes it |
 | `history/WHOLE-WAR.md` | The whole-war ledger as it stands: the latest `<!-- wholewar -->` block, replaced by the next (A9a) | `fie.py` only |
 | `rules/WHOLEWAR.toml` | The effect categories every whole-war sweep covers (A9a) | The user's rulings, by revision |
+| `history/END-DATE.md` | The derivation of the end date as it stands: the latest `<!-- enddate -->` block, replaced by the next (A9b) | `fie.py` only |
+| `rules/ENDDATE.toml` | The stages, lines of effort and thresholds every end-date derivation covers (A9b) | The user's rulings, by revision |
 | `history/TRAJECTORY-LOG.md`, `positions.md`, `persons.md`, `directives.md`, `gaps.md` | Registers | `fie.py` only, from blocks in your text |
 | `reviews/CPnn`, `reviews/MTnn`, `reviews/TNA` | Checkpoints, meta-checkpoints, the Theater Needs Assessment | You |
 | `studies/<slug>.md` | A study: one area of the war, phase by phase, with its tags and its own values (§8) | A study run (`reviews/STnn/`); entries appended by `fie.py` from Part 3 and revision blocks; folded by checkpoints |
@@ -87,6 +89,7 @@ HTML comments are invisible in the reading copies.
 | `<!-- card:stack -->` … | Part 2 §2 Part A, `### Against the stack` | The stack's sums on this provision's variables and the decisive events to test, one line each; carried on the card (A9a) |
 | `<!-- wholewar -->` … `<!-- /wholewar -->` | Part 3 §4.W; checkpoint Part 2; a revision | The whole-war ledger restated in full; the latest becomes `history/WHOLE-WAR.md` |
 | `<!-- sweep -->` … `<!-- /sweep -->` | Part 3 §4.W; checkpoint Part 2; META Part 1 | One line per category in `rules/WHOLEWAR.toml`: `- W03 · CHANGED|NIL · <what, or why not>` |
+| `<!-- enddate -->` … `<!-- /enddate -->` | Part 3 §4.W `### The end date` (from memorandum 045); checkpoint Part 2 (from CP10); META Part 1; a revision that changes the end state | The end-date derivation restated in full (`procedures/ENDDATE.md`): `- S1 · …` to `- S4 · …`; `- L05 · S1|S2|S3|S4|NONE · <effect on the date> · <how>` for every line of effort; `- T1 · CROSSED|NOT CROSSED|OPEN · <distance>` for every threshold; at least three `- WITHOUT · L05 · <date> · <why>`; `- DATE · YYYY-MM-DD · <window>`. The latest becomes `history/END-DATE.md` |
 | `<!-- positions -->` … `<!-- /positions -->` | Any part or review | Lines appended to `history/positions.md` |
 | `<!-- persons -->` … `<!-- /persons -->` | Part 3 or review | Lines appended to `history/persons.md` |
 | `<!-- directives -->` … `<!-- /directives -->` | Reviews | Lines appended to `history/directives.md` |
@@ -107,7 +110,7 @@ Register lines are bullets in the register's own format (see the head of each re
 
 A finding is a paragraph that opens with its bold ID: `**F005-7** (SECURE) …`. The counter-directional finding opens `**F005-12 · Counter-directional** …`; the strongest positive `**F005-13 · Strongest positive** …`.
 
-**Part 3** — `## §4.0 The course of the war` · one `## §4.Pk <phase title>` per phase in `history/phases.toml` · `## §4.H Historical comparison` · `## §4.W The whole war` (from memorandum 031) with `### The stack` · `### Interactions` · `### The ledger` (holding the `wholewar` and `sweep` blocks) · `### The trajectory` · `## §4.N Net assessment and end state` · `## §5 Delta ledger` · `## §6 Changed / not changed` with `### What has changed` and `### What has not changed` as bullet lists.
+**Part 3** — `## §4.0 The course of the war` · one `## §4.Pk <phase title>` per phase in `history/phases.toml` · `## §4.H Historical comparison` · `## §4.W The whole war` (from memorandum 031) with `### The stack` · `### Interactions` · `### The ledger` (holding the `wholewar` and `sweep` blocks) · `### The trajectory` · `### The end date` (from memorandum 045, holding the `enddate` block) · `## §4.N Net assessment and end state` · `## §5 Delta ledger` · `## §6 Changed / not changed` with `### What has changed` and `### What has not changed` as bullet lists.
 
 A revised phase section holds `<!-- chapter Pk -->` and then `### Mechanism` · `### Enemy response and initiative` · `### Causal chains` · `### Downstream` · and, from the phase named by `clock_from_phase` on, `### Clock`. An unrevised phase section holds `<!-- null Pk -->` and the null.
 

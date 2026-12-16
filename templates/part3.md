@@ -23,6 +23,11 @@ PHASE_SECTIONS
 
 ### The trajectory
 
+### The end date
+
+<!-- enddate -->
+<!-- /enddate -->
+
 ## §4.N Net assessment and end state
 
 <!-- rungtest -->
