@@ -4,9 +4,9 @@
 memo = "041"
 title = "The rest of the modern air wing for the Ford-class carriers: Growlers, F-35Cs, E-2Ds, MH-60Ss, MQ-25s and C-2As"
 received = "2026-12-15"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P5"]
 links = ["037", "038", "022", "031", "020", "013", "019", "021", "028", "005"]
 
 [deviation]

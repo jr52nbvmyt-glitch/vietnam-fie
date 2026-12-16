@@ -243,6 +243,11 @@ Memorandum 038 changed nothing at sea and nothing on the Sihanoukville route. Th
 Memorandum 040 changed nothing at sea and nothing in the supply through Cambodia: its raids took cadres, not tonnage. It changed when the committees reached the sanctuary. COSVN's order sending the belt's standing committees to Memot came on 27 July 1966 rather than 20 October, and KRATIE LANTERN followed them from 15 September rather than 1 December, flying packages from November and taking 44 listed cadre in 1967 instead of 31. The study's account of the committees' arrival at Memot should read the new dates at the next fold. The sanctuary's value to the enemy's supply is unchanged, and so are the study's values.
 <!-- /since -->
 
+#### Memo 041 — The rest of the modern air wing for the Ford-class carriers: Growlers, F-35Cs, E-2Ds, MH-60Ss, MQ-25s and C-2As · 2026-12-16
+<!-- since 041 -->
+Memorandum 041 changed the sea war only in its first year. In the spring of 1964 an E-2D sent north from the Dixie Ford for a gap in the Global Hawk's orbit held a trawler off Cape Varella on the night of 11–12 May until a Sea Force junk division and a destroyer boarded it, with about 25–30 tons of arms; by the end of June five trawlers had been intercepted and six turned back, and none landed in the spring. One more beached on the Ca Mau coast in the autumn, seen and not reached. It changed nothing after: the sea route had closed on the Global Hawk's evidence and the southern supply moved to Sihanoukville from June 1965, where no radar touched it. The E-2D tracked every steel hull in the Gulf from 1964 to 1973 and found none after 1965. On the North's own coast the MH-60S pairs' Hellfires struck junks carrying the coastal road's cargo in February and March 1967, about 20–40 junkmen of the Ha Tinh and Quang Binh cooperatives killed, a coastal lighterage that the study's account of the North's coastal traffic should carry at the next fold²². The study's sea-infiltration value for 1965–67 does not move.
+<!-- /since -->
+
 ---
 
 ---
@@ -272,3 +277,4 @@ Memorandum 040 changed nothing at sea and nothing in the supply through Cambodia
 19. The exercise's own judgment (memo 011), not a measured figure.
 20. The exercise's own judgment (CP06), not a measured figure.
 21. The exercise's own judgment (memo 032), not a measured figure.
+22. The exercise's own judgment (memo 041), not a measured figure.

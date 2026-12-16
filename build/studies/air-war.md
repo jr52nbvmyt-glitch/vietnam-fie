@@ -17,15 +17,15 @@ The margin over history is therefore large inside the air war and small outside 
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
-| AIR.north_effect | 73–78 (history 0; medium) | +9.5 to +14 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06, since 038) |
+| AIR.north_effect | 73–78 (history 0; medium) | +9.8 to +14.5 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06, since 041) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
-| AIR.losses | -51 to -40 against history (low) | -305 to -240 against history (low) | +3 to +18 against history (low) | -14 to -11 against history (low) | -65 to -47 against history (low) | 0 against history (medium) | — | | study (CP06, since 038) |
+| AIR.losses | -53 to -41 against history (low) | -327 to -255 against history (low) | -1 to +15 against history (low) | -17 to -13 against history (low) | -73 to -53 against history (low) | 0 against history (medium) | — | | study (CP06, since 041) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | — | — | | study (CP06, since 029) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
-| STRIKE.responsiveness | -13 to -10 against history (low) | -24 to -20 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 039) |
+| STRIKE.responsiveness | -13 to -10 against history (low) | -24.6 to -20.3 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 041) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
 | TRAIL.tonnage_arriving | -5% to +5% against history (low) | -29% to -22.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +10.3 to +14 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 036) |
@@ -33,7 +33,7 @@ The margin over history is therefore large inside the air war and small outside 
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -9.5 to -7 against history (low) | -8 to -5.5 against history (low) | -7.5 to -5.5 against history (low) | -9 to -6.5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | 0 to +1.5 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
 | POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.07 to +0.64 against history (low) | -0.02 to +0.14 against history (low) | -0.46 to -0.24 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 039, since 040) |
-| LOG.helicopter_hours | — | -4.65 to -2.8 against history (low) | — | — | — | — | — | | study (since 039) |
+| LOG.helicopter_hours | — | -4.55 to -2.65 against history (low) | — | — | — | — | — | | study (since 041) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
 
@@ -574,6 +574,19 @@ Memorandum 040 gave MACV-JSOC's units the counter-network method of Task Force 7
 - value · POP.civilian_harm · P3 · Δ-0.02..0.14 · low · about 0.01–0.02 more in 1968 from the follow-ons on the papers of Tet in the Delta's ruined towns
 <!-- /since -->
 
+#### Memo 041 — The rest of the modern air wing for the Ford-class carriers: Growlers, F-35Cs, E-2Ds, MH-60Ss, MQ-25s and C-2As · 2026-12-16
+<!-- since 041 -->
+Memorandum 041 completed the air wing of every Ford from January 1964 to August 1973: eight EA-18G Growlers, eight F-35Cs, four E-2Ds, ten MH-60Ss, eight MQ-25As and two C-2As a wing beside memorandum 038's Super Hornets. Over the North the Growlers blinded the Fan Song, the Fire Can and the Whiff in every Navy package; the 236th Missile Regiment lost about 18–25 guidance cabins in the autumn of 1965 and in January 1966 adopted the Soviet specialists' drill of short emission and the acquisition bearing, after which the Navy's HARM shots fell by two-thirds while its losses stayed low. The E-2D took back the low warning memorandum 038 had lost. The study's account of Rolling Thunder's losses should read about 525–660 rather than 922 at the next fold. The F-35C took back the Navy's damage pictures and, through the monsoon of 1966–67, killed moving trucks on the coastal road under cloud with the StormBreaker in Operation LOW CEILING, until Military Region 4 moved the cargo inland. The MQ-25A gave each Yankee deck 12–16 more strike sorties a day from March 1966, which restruck the coast's rebuilt plants among the houses. The MH-60S took the coastal rescues from NIGHT HOIST. In 1972 the Growlers took about 5–6 more off the Navy's Linebacker losses, which now stand at about 105–115 of history's 134, and settled the direction of the jammers' net over the North. Against the provision, the North's missile drill brought down two VNAF A-29Cs over the My Chanh in May 1972 and about two to four more in each spring of 1975 and 1976⁵³.
+- value · AIR.losses · P1 · Δ-53..-41 · low · US aircraft lost over the North and Laos in the phase against history's: the study's −51..−40 and about 1–2 fewer, the Fire Can jammed over Dong Hoi in HAMMER FALL's week
+- value · AIR.losses · P2 · Δ-327..-255 · low · the study's −305..−240 and about 15–22 fewer Navy aircraft in 1965–67, the Growlers' jamming of the engagement radars and the E-2D's low picture, net of 1–2 F-35Cs lost on the coastal road and 2–4 Air Force aircraft the displaced battalions took
+- value · AIR.losses · P3 · Δ-1..15 · low · the study's +3..+18 and about 3–4 fewer Navy aircraft in the summer of 1968 over Hanoi and the coast
+- value · AIR.losses · P4 · Δ-17..-13 · low · the study's −14..−11 and about 2–3 fewer, Growler pairs over the passes with the Ghostriders in 1969–72
+- value · AIR.losses · P5 · Δ-73..-53 · low · the study's −65..−47 and about 6–8 fewer Navy aircraft in 1972: about 5–6 in Freedom Train, Pocket Money and Linebacker, about one over the DMZ front and none or one in Linebacker II
+- value · AIR.north_effect · P2 · Δ9.8..14.5 · low · points of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967 against history's: the study's +9.5..+14 and about 0.3–0.5 more from the MQ-25A's freed sorties on the coast's restrike list
+- value · STRIKE.responsiveness · P2 · Δ-24.6..-20.3 · low · minutes from a located target to fire on it against history's: the study's −24..−20 and about 0.3–0.6 less on the Dixie deck, alert pairs kept airborne by the MQ-25A and parts by the C-2A, saturating on the controllers
+- value · LOG.helicopter_hours · P2 · Δ-4.55..-2.65 · low · thousands of helicopter flying hours a month in the South against history's: the study's −4.65..−2.8 and about 0.1–0.15 more, four MH-60Ss at Nha Be from 1966
+<!-- /since -->
+
 ---
 
 ---
@@ -634,3 +647,4 @@ Memorandum 040 gave MACV-JSOC's units the counter-network method of Task Force 7
 50. The exercise's own judgment (memo 032), not a measured figure.
 51. From memorandum 034's record.
 52. From memorandum 035's record.
+53. The exercise's own judgment (memo 041), not a measured figure.

@@ -606,3 +606,10 @@ Memorandum 040 added no weapon. Its effect in the area is the operators' fights 
 
 *Chapter values Memo 040 moved on this study's variables: P2 US.casualties 6,922–8,052 (history 9,378; low) → 6,928–8,061 (history 9,378; low); P3 US.casualties 12,373–13,022 (history 14,592; low) → 12,378–13,027 (history 14,592; low).*
 <!-- /since -->
+
+### Memo 041 — The rest of the modern air wing for the Ford-class carriers: Growlers, F-35Cs, E-2Ds, MH-60Ss, MQ-25s and C-2As · 2026-12-16
+<!-- since 041 -->
+Memorandum 041 added no weapon carried by a soldier. Its effect in the area is the aviators: about 11–16 American lives saved by hostile action over 1965–72, Navy aircrew not lost over the North and men lifted from the Gulf's shallows by the MH-60S pairs, net of the four men of the MH-60S shot down by a 14.5mm battery in the hills of Ha Tinh on 19 August 1967 (EVCP02-4, EV020-3, EV000-75). The MH-60S's GAU-21 and M240D door guns fought on the coast and not in the South. The chapters carry the change in 1967's and 1972's American dead; nothing in the study's account of the infantry's weapons, the ARVN's or the territorials' moves.
+
+*Chapter values Memo 041 moved on this study's variables: P2 US.casualties 6,928–8,061 (history 9,378; low) → 6,921–8,056 (history 9,378; low); P5 US.casualties 253–273 (history 300; low) → 251–271 (history 300; low).*
+<!-- /since -->

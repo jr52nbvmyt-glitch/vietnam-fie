@@ -38,7 +38,7 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | +6 to +8 against history (low) | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
 | ENEMY.engagement_control | 0 to +1 against history (low) | 55.5–61 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +11.6 to +14.6 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 033) |
-| US.casualties | 1,298–1,314 (history 1,369; low) | 6,928–8,061 (history 9,378; low) | 12,378–13,027 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 253–273 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| US.casualties | 1,298–1,314 (history 1,369; low) | 6,921–8,056 (history 9,378; low) | 12,378–13,027 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 251–271 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
 | VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
@@ -592,6 +592,13 @@ Memorandum 039 changed nothing in the soldier's weapons; its effect on the infan
 Memorandum 040 added no weapon. Its effect in the area is the operators' fights at the doors of the follow-ons and packages, carried by Delta, DEVGRU and the 75th Rangers with the arms the record already gave them. It cost about 16–21 more American dead in 1965–68: five in CANDLEWICK, six to nine in 1967, and five after Tet in Cholon and the Delta. About 70 of the Front's men were killed at the doors in 1966, each named, and more of the belt's committees met the raids with a platoon or less after Thanh's levy. The chapters carry the American dead, and the script adds the moves.
 
 *Chapter values Memo 040 moved on this study's variables: P2 US.casualties 6,922–8,052 (history 9,378; low) → 6,928–8,061 (history 9,378; low); P3 US.casualties 12,373–13,022 (history 14,592; low) → 12,378–13,027 (history 14,592; low).*
+<!-- /since -->
+
+#### Memo 041 — The rest of the modern air wing for the Ford-class carriers: Growlers, F-35Cs, E-2Ds, MH-60Ss, MQ-25s and C-2As · 2026-12-16
+<!-- since 041 -->
+Memorandum 041 added no weapon carried by a soldier. Its effect in the area is the aviators: about 11–16 American lives saved by hostile action over 1965–72, Navy aircrew not lost over the North and men lifted from the Gulf's shallows by the MH-60S pairs, net of the four men of the MH-60S shot down by a 14.5mm battery in the hills of Ha Tinh on 19 August 1967. The MH-60S's GAU-21 and M240D door guns fought on the coast and not in the South. The chapters carry the change in 1967's and 1972's American dead; nothing in the study's account of the infantry's weapons, the ARVN's or the territorials' moves.
+
+*Chapter values Memo 041 moved on this study's variables: P2 US.casualties 6,928–8,061 (history 9,378; low) → 6,921–8,056 (history 9,378; low); P5 US.casualties 253–273 (history 300; low) → 251–271 (history 300; low).*
 <!-- /since -->
 
 ---
