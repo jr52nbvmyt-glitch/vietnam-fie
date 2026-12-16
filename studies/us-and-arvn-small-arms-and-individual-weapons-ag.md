@@ -636,3 +636,10 @@ CP09 reads the outpost stack of 1966–67 at its lower end. From October 1965 th
 
 *Chapter values CP09 moved on this study's variables: P2 ARVN.effectiveness.fire_coordination -3 to -2 against history (low) → -2.5 to -1.5 against history (low); P2 US.casualties 6,620–7,755 (history 9,378; low) → 6,620–7,755 (history 9,378; low); P5 ARVN.self_sufficiency.fire_support 0 to +1.5 against history (low) → -0.5 to +1 against history (low).*
 <!-- /since -->
+
+### Memo 043 — Maritime interdiction authority, 1965–1976: visit, search and seizure of any vessel bound for Cambodia, the Vietnamese coast or Haiphong suspected of carrying war material or persons for the enemy · 2026-12-16
+<!-- since 043 -->
+Memorandum 043 (16 December 2026) changed no weapon in American or Vietnamese hands. It changed the enemy's: the B-2 Front's main force in III Corps and the upper Delta was short about a third of its Chinese 7.62mm and 12.7mm ammunition, 82mm and 60mm bombs, B40 and B41 rounds and 75mm recoilless rounds in the dry season of 1966–67. That changed what the Americans' and the ARVN's small arms met at Prek Klok, Ap Bau Bang, Suoi Tre and Ap Gu in March 1967 (EV043-5), and what the Popular Forces' posts on the Cai Lon in Long My met that spring. The enemy's engagement control at the end of 1967 is now 53–57.5% against history's 66. The prize court's lot numbers measured the enemy's ammunition pipe at eleven to fourteen months from a Chinese factory to a Front mortar (EV043-3, F043-17).
+
+*Chapter values Memo 043 moved on this study's variables: P2 ENEMY.engagement_control 53.5–58.5 (history 66; low) → 53–57.5 (history 66; low); P7 ARVN.effectiveness -30% to -25% against history (low) → -30% to -25% against history (low); P7 ARVN.effectiveness.mobile_defence +5.5 to +7.5 against history (low) → +5.5 to +7.5 against history (low); P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low); P7 ENEMY.engagement_control -2 to -1 against history (low) → -2 to -1 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
+<!-- /since -->

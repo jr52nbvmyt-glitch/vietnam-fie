@@ -23,9 +23,9 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
-| INFIL.sea | — | -1,850 to -1,230 against history (low) | — | — | — | — | — | | study (since 032) |
+| INFIL.sea | — | -4,900 to -4,100 against history (low) | — | — | — | — | -32,000 to -26,000 against history (low) | | study (since 043) |
 | SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -5.4 to -3.5 against history (low) | — | — | — | | study (CP06, since 038) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -29% to -22.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -19.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
@@ -248,6 +248,15 @@ Memorandum 040 changed nothing at sea and nothing in the supply through Cambodia
 Memorandum 041 changed the sea war only in its first year. In the spring of 1964 an E-2D sent north from the Dixie Ford for a gap in the Global Hawk's orbit held a trawler off Cape Varella on the night of 11–12 May until a Sea Force junk division and a destroyer boarded it, with about 25–30 tons of arms; by the end of June five trawlers had been intercepted and six turned back, and none landed in the spring. One more beached on the Ca Mau coast in the autumn, seen and not reached. It changed nothing after: the sea route had closed on the Global Hawk's evidence and the southern supply moved to Sihanoukville from June 1965, where no radar touched it. The E-2D tracked every steel hull in the Gulf from 1964 to 1973 and found none after 1965. On the North's own coast the MH-60S pairs' Hellfires struck junks carrying the coastal road's cargo in February and March 1967, about 20–40 junkmen of the Ha Tinh and Quang Binh cooperatives killed, a coastal lighterage that the study's account of the North's coastal traffic should carry at the next fold²². The study's sea-infiltration value for 1965–67 does not move.
 <!-- /since -->
 
+#### Memo 043 — Maritime interdiction authority, 1965–1976: visit, search and seizure of any vessel bound for Cambodia, the Vietnamese coast or Haiphong suspected of carrying war material or persons for the enemy · 2026-12-16
+<!-- since 043 -->
+Memorandum 043 (16 December 2026) gave the US Navy and the VNN standing authority from 1 January 1965 to 31 December 1976 to stop, search, divert and seize any ship of any flag bound for either Vietnam's coast, Haiphong or Cambodia suspected of carrying war material for the enemy, on the Cuban model, with disabling fire only to compel²³. It overturns this study's central judgment that the provisions changed the route of the enemy's external supply into the southern half of the country and not its volume. At Kompong Som the harbour-mouth watch and the ship file stopped about two-thirds of the arms from June 1965. The B-2 Front was short a third of its rounds in the dry season of 1966–67, shown at Suoi Tre and Ap Gu. The route changed again only for the third displaced onto Route 110 and Ratanakiri from 1966. The Sihanoukville count of March 1967 is about 4,000–6,000 tons reaching the border, and the Chiefs' quarantine request of April 1967 never arises. Moscow chose not to escort on 4 May 1965 after the first refusal, and the North's Soviet cargo went by the Chinese railway until 1973. The barrier stood down under the Paris Agreement and was re-imposed on 2 September 1975, which sent the 1976 sea-lift round by rail six to ten weeks late and moved the fall of Saigon to 20 May 1976. The coup of 1970 hurt the Front about half as much as history's.
+- value · INFIL.sea · P2 · Δ-4900..-4100 · low · tons a year fewer reaching the enemy by sea and through Cambodian ports by the end of 1967 against history's: the barrier's 3,300–4,000 tons of arms at Kompong Som with the stack's earlier sea and river effects, 500–800 tons of whose share were the same tons
+- value · INFIL.sea · P7 · Δ-32000..-26000 · low · tons of the autumn sea-lift of 1975 to Da Nang and Qui Nhon turned away by the re-imposed barrier and sent by the Chinese railway and the coast road, six to ten weeks late: delayed, not denied
+
+*Chapter values Memo 043 moved on this study's variables: P2 TRAIL.tonnage_arriving -29% to -22.5% against history (low) → -26.5% to -19.5% against history (low); P7 TRAIL.tonnage_arriving +4% to +6% against history (low) → +4% to +6% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -278,3 +287,4 @@ Memorandum 041 changed the sea war only in its first year. In the spring of 1964
 20. The exercise's own judgment (CP06), not a measured figure.
 21. The exercise's own judgment (memo 032), not a measured figure.
 22. The exercise's own judgment (memo 041), not a measured figure.
+23. From memorandum 043's record.

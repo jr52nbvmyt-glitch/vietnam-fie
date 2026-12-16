@@ -4,9 +4,9 @@
 memo = "043"
 title = "Maritime interdiction authority, 1965–1976: visit, search and seizure of any vessel bound for Cambodia, the Vietnamese coast or Haiphong suspected of carrying war material or persons for the enemy"
 received = "2026-12-16"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P4", "P6", "P7"]
 links = ["003", "005", "013", "021", "024", "032", "037", "041"]
 
 [deviation]

@@ -67,6 +67,7 @@
 | EVCP01-1 | P1 | 19 Dec 1964 – 19 Jun 1965 | Saigon's governments and the war in the city | Saigon | HIST-ALT | CP01,CP02,R05,032,CP07,CP08 |
 | EV000-8 | P1 | 19–24 Dec 1964 | The Brink Hotel bombing and the purge of the High National Council | Saigon | CANCELLED | 000,CP01 |
 | EV000-9 | P1 | 28 Dec 1964 – 1 Jan 1965 | The battle of Binh Gia | Binh Gia, Phuoc Tuy Province | HIST-ALT | 018,CP06,029,033,CP07,CP08 |
+| EV043-1 | P1 | 1 Jan – 31 Jul 1965 | Operation SEA GATE: the authority opens and the first barriers | The Gulf of Tonkin from the 17th parallel to the approaches of Haiphong and Hon Gai; the Gulf of Thailand off Kampot and Kompong Som (Sihanoukville), Cambodia; An Thoi, Phu Quoc; Cam Ranh Bay; the NAVFORV and MACV operations centres, Saigon | NEW | 043 |
 | EV012-3 | P1 | 8 Jan – 30 Jul 1965 | The red cards: Seoul, Canberra and the combined command | Seoul; Canberra; Saigon; Bien Hoa air base; Di An, Bien Hoa Province | NEW | 012,R05,CP06,CP07,CP08 |
 | EV033-2 | P1 | 9 Jan – 30 Jun 1965 | Operation LONG REACH: the first Ranger raids in Laos | The Group 559 stations and depots west of Tchepone and at Ban Bak on Route 92, and the trail junctions of what would become Base Areas 604 and 611, Savannakhet and Saravane Provinces, Laos; Da Nang and Khe Sanh; Vientiane; Hanoi | NEW | 033,CP07,CP08 |
 | EV000-10 | P1 | 27 Jan – 25 Feb 1965 | The fall of Khanh | Saigon | CANCELLED | 000,CP01 |
@@ -86,6 +87,7 @@
 | EV000-14 | P1 | 30 Mar 1965 | The bombing of the US embassy | Saigon | CANCELLED | 000,CP01 |
 | EV000-15 | P1 | 3 Apr – 27 Jul 1965 | The Thanh Hoa Bridge and the northern air defences | Thanh Hoa (Ham Rong), Thanh Hoa Province, and the Hanoi region | CANCELLED | 000,003,005,CP02 |
 | EV001-5 | P1 | 6 Apr – 11 May 1965 | The Vinh Long suspension | Vinh Long Province | CANCELLED | 001,CP01,R05 |
+| EV043-2 | P1 | 17–19 Apr 1965 | The first refusal off Haiphong | The Gulf of Tonkin about 45 nautical miles south-east of Hon Dau, on the approach to Haiphong; the task group's flagship; Moscow and Washington | NEW | 043 |
 | EV020-2 | P1 | 20–23 Apr 1965 | The An Lao hunt | The An Lao valley and the ridges west of Bong Son, Binh Dinh Province; Qui Nhon airfield | NEW | 020,CP06,CP07,CP08 |
 | EV000-16 | P1 | 10–12 May 1965 | The battle of Song Be | Song Be (Phuoc Long province capital) and Phuoc Binh, Phuoc Long Province | CANCELLED | 000,CP01 |
 | EV030-2 | P1 | 20 May – 30 Aug 1965 | The Front's road campaign cuts the Highlands: Route 19, Route 1 and the railway | Route 19 from An Khe through the Mang Yang pass to Pleiku; Route 1 and the coastal railway in Binh Dinh and Phu Yen; Duc Co, Pleiku Province; II Corps headquarters, Pleiku | NEW | 030,CP07 |
@@ -93,7 +95,7 @@
 | EV000-18 | P1 | 9–13 Jun 1965 | The battle of Dong Xoai | Dong Xoai district town and CIDG camp, Phuoc Long Province | HIST-ALT | 018,CP06,CP07,CP08 |
 | EV000-19 | P1 | 12–19 Jun 1965 | Quat resigns; the Thieu–Ky government | Saigon | CANCELLED | 000,CP01 |
 | EV000-20 | P1 | 18 Jun 1965 | The first Arc Light strike | Near Ben Cat, Binh Duong Province | CANCELLED | 000,005,CP02 |
-| EV021-3 | P1 | 24 Jun – 31 Jul 1965 | The first convoys on Route 4 | Route 4 from Kompong Speu to Phnom Penh; Route 7 and Route 13 toward Snoul and Memot, Kampong Cham Province; the Mekong crossing at Kompong Cham; Bien Hoa air base | NEW | 021,CP06,CP07,CP08 |
+| EV021-3 | P1 | 24 Jun – 31 Jul 1965 | The first convoys on Route 4 | Route 4 from Kompong Speu to Phnom Penh; Route 7 and Route 13 toward Snoul and Memot, Kampong Cham Province; the Mekong crossing at Kompong Cham; Bien Hoa air base | NEW | 021,CP06,CP07,CP08,043 |
 | EV000-21 | P1 | 28 Jul 1965 | The July decision | Washington | CANCELLED | 000,CP01 |
 | EV002-3 | P2 | Aug 1965 – Jun 1966 | The war on the district chiefs | The Delta, the provinces around Saigon and the coastal Centre | NEW | 002,016,CP05,CP06,CP07 |
 | EV013-3 | P2 | 1 Aug 1965 – 31 Dec 1966 | The restrike watch on the Red River | The Red River crossings at Hanoi | CANCELLED | 013,R05,CP05,022,CP06,CP07,CP09 |
@@ -104,6 +106,7 @@
 | EV037-2 | P2 | 1 Aug 1965 – 31 Dec 1967 | Operation STEADY DECK: the Dixie carrier in III and IV Corps | Dixie Station off the mouths of the Mekong; the Direct Air Support Centre at Bien Hoa; Kien Long District, Chuong Thien Province; the U Minh forest's edge, An Xuyen Province; the Parrot's Beak and the Angel's Wing, Svay Rieng Province, Cambodia | NEW | 037,038,CP09 |
 | EV038-1 | P2 | 1 Aug 1965 – 31 Dec 1967 | Operation SECOND LOOK: the coast's power and fuel restruck | The Ben Thuy power station at Vinh | CANCELLED | 038,041,CP09 |
 | EVCP09-1 | P2 | 1 Aug 1965 – 31 Dec 1967 | The air war over the North and its coast, 1965–67 | Hanoi, Haiphong and the Red River crossings; the coast from Thanh Hoa to Dong Hoi; the northeast railway and Pingxiang; the SA-2 sites round Phu Ly and Thanh Hoa; Yankee Station, Gulf of Tonkin; Nakhon Phanom and Da Nang; Tan Son Nhut and Washington | HIST-ALT | CP09 |
+| EV043-3 | P2 | 1 Aug 1965 – 31 Dec 1967 | The harbour-mouth watch and the ship file, 1965–67 | Kompong Som (Sihanoukville) and the roads of Koh Rong, Cambodia; the Kampot coast; An Thoi, Phu Quoc; the prize court at Saigon; Bangkok and the Thai coastal ports | NEW | 043 |
 | EVR05-4 | P2 | 2 Aug 1965 – 31 Dec 1967 | The committees driven out: FOLLOW THROUGH, NIGHT LANTERN, CANDLEWICK and the empty beds | Hoc Mon | CANCELLED | 040,CP09 |
 | EV031-2 | P2 | 2 Aug 1965 – 31 Dec 1967 | The board at J-2: the nets given up | MACV J-2, Tan Son Nhut; Takhli and Da Nang; the Ia Drang, Pleiku Province; Dak To, Kontum Province | NEW | 031,CP07 |
 | EV012-4 | P2 | 2 Aug 1965 – 30 Jun 1966 | Operation FOLLOW THROUGH | Cu Chi and Trang Bang Districts | CANCELLED | 012,R05,CP09 |
@@ -120,7 +123,7 @@
 | EVCP09-2 | P2 | 1 Oct 1965 – 31 Dec 1967 | The panhandle, 1965–67: the watch, the crossings, the segments, the depots and the guns | The Laotian panhandle from the Mu Gia and Ban Karai passes to Tchepone, the Ban Laboy ford and the Xe Kong; Ubon, Nakhon Phanom, Takhli and Udorn; Da Nang; Tan Son Nhut | NEW | CP09 |
 | EV008-3 | P2 | 3 Oct 1965 – 31 Dec 1967 | The Da Nhim line | The 230 kV Da Nhim line from Tuyen Duc to the Thu Duc and Bien Hoa substations | NEW | 008,R05,CP06,CP07 |
 | EV000-23 | P2 | 19 Oct – 20 Nov 1965 | Plei Me and the Ia Drang | Plei Me and the Ia Drang valley, Pleiku Province; the Chu Pong and the Ia Drang in Ratanakiri Province, Cambodia | HIST-ALT | 018,019,021,CP06,027,033,CP07,036,CP09 |
-| EV021-4 | P2 | 19 Oct 1965 – 31 Dec 1967 | The officers' trucks: the Cambodian army carries the cargo | Route 4 from Sihanoukville; the FARK depots at Kompong Speu and Snoul; Route 13 to the Fishhook; Bien Hoa | NEW | 021,CP06,CP07 |
+| EV021-4 | P2 | 19 Oct 1965 – 31 Dec 1967 | The officers' trucks: the Cambodian army carries the cargo | Route 4 from Sihanoukville; the FARK depots at Kompong Speu and Snoul; Route 13 to the Fishhook; Bien Hoa | NEW | 021,CP06,CP07,043 |
 | EV014-4 | P2 | 20 Oct 1965 – 31 Dec 1967 | The road watch: Delta in Laos | The Laotian panhandle: Routes 9 | CANCELLED | 014,R05,CP09 |
 | EV017-2 | P2 | 12 Nov 1965 – 20 Oct 1966 | The traitor hunt in the Saigon–Gia Dinh Region | The Ho Bo woods and the Filhol rubber | CANCELLED | 017,CP05,CP09 |
 | EVCP05-1 | P2 | 12 Nov 1965 – 27 Oct 1967 | The Activity's war in the Saigon belt: the traitor hunt, Thanh's net, the listeners and the house on the Vam Co Dong | The Ho Bo and Boi Loi woods | CANCELLED | 040,CP09 |
@@ -151,6 +154,7 @@
 | EV017-3 | P2 | 10 Jan 1966 – 6 Jul 1967 | Thanh's net: the COSVN military staff on the air | War Zone C | CANCELLED | 017,CP05,CP09 |
 | EVCP02-3 | P2 | 24 Jan 1966 – 23 Nov 1967 | The frontier battles of 1966–67: Masher/White Wing, the Hill Fights, Con Thien and Dak To | The Bong Son plain, Binh Dinh; Khe Sanh and Con Thien, Quang Tri; Dak To, Kontum | HIST-ALT | CP02,R05,CP05,CP06,027,031,CP07,039 |
 | EV000-24 | P2 | 24 Jan – 6 Mar 1966 | Operation Masher/White Wing | Bong Son plain and the Kim Son and An Lao valleys | CANCELLED | 000,001,CP02,CP09 |
+| EV043-4 | P2 | 1 Feb 1966 – 31 Dec 1967 | Route 110 and the Se Kong: the B-2 Front's line goes round by Ratanakiri | Route 110 and the Se Kong from Attopeu, Laos, south to Siem Pang and Stung Treng, Cambodia; the forest of Ratanakiri and Mondulkiri; the Jarai and Tampuan villages of the Se San; Base Area 609 and the Fishhook; War Zone C, Tay Ninh Province | NEW | 043 |
 | EV009-2 | P2 | 1 Mar 1966 – 31 Dec 1967 | The mines of Dien Ban | Dien Ban, Dai Loc and Duy Xuyen, Quang Nam Province; Son Tinh and Binh Son, Quang Ngai Province | NEW | 009,R05,CP05,CP06,025,CP07,039,CP09 |
 | EV010-2 | P2 | 1 Mar 1966 – 31 Dec 1967 | The academy at Bien Hoa and the staff sergeant's waiver | The MACV NCO Academy, Bien Hoa, Bien Hoa Province; the infantry battalions of II Field Force Vietnam; the Department of the Army, Washington | NEW | 010,R05,CP06,CP07 |
 | EV025-4 | P2 | 1 Mar 1966 – 30 Nov 1967 | The forest issue: the Rangers of Kontum and the camps of the Plei Trap | The CIDG camps of the Plei Trap and Kontum; the Kontum Rangers; Pleiku; the Thu Duc works | NEW | 025,CP07 |
@@ -172,7 +176,7 @@
 | EV009-3 | P2 | 18 Jun – 31 Dec 1966 | The devaluation and the trained deserters | Saigon | CANCELLED | 009,R05,CP09 |
 | EV022-1 | P2 | 23 Jun – 31 Jul 1966 | The wreck at Ham Rong | The Ham Rong bridge | CANCELLED | 022,CP06,CP07,CP09 |
 | EV000-27 | P2 | 29 Jun 1966 | The POL strikes | Hanoi and Haiphong petroleum storage areas | CANCELLED | 000,003,CP02 |
-| EV003-4 | P2 | Jul 1966 – Nov 1967 | The Sihanoukville count | Sihanoukville, Route 4 and the roads to the Fishhook and the Parrot's Beak, Cambodia; Tan Son Nhut and Washington | NEW | 003,CP03,R05,021,CP06,CP07 |
+| EV003-4 | P2 | Jul 1966 – Nov 1967 | The Sihanoukville count | Sihanoukville, Route 4 and the roads to the Fishhook and the Parrot's Beak, Cambodia; Tan Son Nhut and Washington | NEW | 003,CP03,R05,021,CP06,CP07,043 |
 | EV012-6 | P2 | 1 Jul 1966 – 31 Dec 1967 | The Delta corps | Can Tho, Phong Dinh Province; Dinh Tuong and Kien Hoa Provinces; Dong Tam base, Dinh Tuong Province | NEW | 012,R05,CP06,CP07 |
 | EVR05-6 | P2 | 12 Jul 1966 – 20 Dec 1967 | The Commission's cases of 1966–67: the lot numbers, the quartermaster and the Phu Cat lot | Cao Lanh; Sa Dec; Can Tho; Phu Cat; the Bien Hoa arsenal; Cholon; the Special Court, Saigon | NEW | R05,CP05,CP06,CP07 |
 | EV004-3 | P2 | 12 Jul – 19 Dec 1966 | The lot numbers | Cao Lanh and the Plain of Reeds | CANCELLED | 004,R05,CP09 |
@@ -200,6 +204,7 @@
 | EV018-6 | P2 | 14 Feb 1967 | The ambush in the Mang Yang | Route 19 in the Mang Yang pass, on the border of Pleiku and Binh Dinh Provinces, and the An Khe plateau | NEW | 018,CP06,CP07 |
 | EV000-33 | P2 | 22 Feb – 14 May 1967 | Operation Junction City | War Zone C | CANCELLED | 000,CP01,CP09 |
 | EV005-3 | P2 | 26 Feb – 31 Dec 1967 | The estuary field | The mouths of the Song Ca | CANCELLED | 005,R05,CP09 |
+| EV043-5 | P2 | 28 Feb – 1 Apr 1967 | The 82mm ration: the 9th Division's second attacks not made | War Zone C, Tay Ninh Province: Prek Klok on Route 4, Suoi Tre, Ap Gu; Ap Bau Bang on Route 13, Binh Duong Province; COSVN's rear services in the Fishhook, Cambodia; Long My District, Chuong Thien Province | NEW | 043 |
 | EV025-5 | P2 | Mar – 23 May 1967 | Hanoi asks Beijing for a drug: the request of 1967 and Project 523 | Hanoi; Beijing; the way-stations of Group 559 in the Laotian panhandle; the B-3 Front's rear in Ratanakiri Province, Cambodia | HIST-ALT | 025,CP07 |
 | EV039-1 | P2 | 1 Mar – 31 Dec 1967 | Operation LONG ANSWER: the counter-battery war below the DMZ | Gio Linh, Con Thien, Cam Lo, Dong Ha and Camp Carroll, Quang Tri Province; the DMZ and the karst north of the Ben Hai, Vinh Linh District; the fire support coordination centre at Dong Ha | NEW | 039,CP09 |
 | EV007-4 | P2 | 4 Mar – 31 Oct 1967 | The list, the devaluation and the 25th Division | Hau Nghia and Long An; the Officer Selection Board, Saigon | NEW | 007,R05,CP05,CP06,CP07,035 |
@@ -212,6 +217,7 @@
 | EV027-4 | P2 | 1 Jun – 31 Oct 1967 | The long rifles of Con Thien | Con Thien, Gio Linh and Cam Lo, Quang Tri Province, and the ridges of the DMZ | NEW | 027,CP07 |
 | EV000-36 | P2 | 2 Jul – 31 Oct 1967 | Operation Buffalo and the siege of Con Thien | Con Thien and "the Marketplace" | CANCELLED | 000,005,CP02,CP09 |
 | EV000-37 | P2 | 6 Jul 1967 – Jan 1968 | Hanoi decides on a general offensive | Hanoi and COSVN | HIST-ALT | 000,001,004,R05,CP05,CP06,CP07 |
+| EV043-6 | P2 | 27 Jul – 31 Dec 1967 | The arrests in Hanoi and the rail at Pingxiang | Hanoi; Pingxiang and the Friendship Pass; the railway from Nanning through Guangxi; Moscow | NEW | 043 |
 | EV008-5 | P2 | 14 Aug – 20 Dec 1967 | The Phu Cat lot | A firing position of the 22nd Division's artillery on Route 1 south of Phu Cat | CANCELLED | 008,R05,CP09 |
 | EV016-3 | P2 | 14–15 Aug 1967 | The night check at Tan Thoi Nhi | Tan Thoi Nhi village | CANCELLED | 016,CP05,CP09 |
 | EV024-5 | P2 | 25 Aug – 4 Sep 1967 | The election week on the Long Tau | The Rung Sat and the Long Tau channel; Nha Be, Gia Dinh Province | NEW | 024,CP06,CP07 |
@@ -259,6 +265,7 @@
 | EV018-7 | P4 | 1 Jan 1969 – 31 Dec 1971 | The companies change hands | Binh Thuy, Nha Trang, Pleiku, Bien Hoa and Da Nang air bases; the Joint General Staff compound at Tan Son Nhut; the Presidential Palace, Saigon | NEW | 018,CP06 |
 | EV024-8 | P4 | 1 Jan 1969 – 31 Dec 1971 | The last seasons on the river line and the Kep coast | The Mekong and the Bassac at Tan Chau and Chau Doc; the Kampot and Kep coast to Ha Tien, Cambodia; An Thoi, Phu Quoc; Binh Thuy; Nha Be | NEW | 024 |
 | EV042-4 | P4 | 1 Jan 1969 – 31 Dec 1971 | The night path and the night toll, 1969–71 | Long My and Kien Long Districts, Chuong Thien Province; Duc Hue and Trang Bang Districts, Hau Nghia Province; Hoai Nhon and Phu My Districts, Binh Dinh Province; Phu Tan District, An Giang Province | NEW | 042 |
+| EV043-7 | P4 | 1 Jan 1969 – 31 Dec 1971 | The barrier in the drawdown: the cutters pass and the Kampot line stands down | The Gulf of Thailand off Kompong Som and Kampot; An Thoi, Phu Quoc; Cam Ranh Bay; the Gulf of Tonkin off Haiphong; the VNN's coastal zones | NEW | 043 |
 | EV037-4 | P4 | 14 Jan 1969 | The third fire: the Enterprise's accident on a Ford off Oahu | CVN-86 at sea off Oahu, Hawaii, working up for deployment | CANCELLED | 037,038 |
 | EV000-56 | P4 | 20 Jan – Mar 1969 | Nixon takes office; Vietnamization | Washington and Saigon | HIST-ALT | 000,004,CP04,027 |
 | EV000-57 | P4 | 23 Feb – Mar 1969 | The post-Tet offensive | Saigon, Da Nang and installations throughout the South | HIST | 000 |
@@ -277,9 +284,9 @@
 | EV002-6 | P4 | Jan 1970 – Sep 1971 | The Board and the Directorate in the palace | Saigon and the provinces | NEW | 002,006,008,CP06 |
 | EV007-5 | P4 | 12 Jan 1970 – 20 Jan 1971 | The list in the palace and the colonels' petition | The Presidential Palace and the Joint General Staff, Saigon; the corps and division headquarters | NEW | 007,CP06 |
 | EV008-7 | P4 | 1 Feb 1970 – 30 Jun 1971 | The handover of the call at Long My | Long My District, Chuong Thien Province; the Vi Thanh sector operations centre; the district's territorial artillery platoon | NEW | 018,CP06 |
-| EV000-64 | P4 | 18 Mar – Apr 1970 | Sihanouk falls; the officers' trade ends; the PAVN turns on Cambodia | Phnom Penh, Kompong Speu, Snoul and eastern Cambodia | HIST-ALT | 000,021 |
+| EV000-64 | P4 | 18 Mar – Apr 1970 | Sihanouk falls; the officers' trade ends; the PAVN turns on Cambodia | Phnom Penh, Kompong Speu, Snoul and eastern Cambodia | HIST-ALT | 000,021,043 |
 | EV000-65 | P4 | 26 Mar 1970 | Land to the Tiller | Republic of Vietnam | CANCELLED | 000,001 |
-| EV000-66 | P4 | 29 Apr – 30 Jun 1970 | The Cambodian incursion | The Parrot's Beak and the Fishhook, eastern Cambodia | HIST-ALT | 000,003,CP04,017,019,021,CP06,037,038 |
+| EV000-66 | P4 | 29 Apr – 30 Jun 1970 | The Cambodian incursion | The Parrot's Beak and the Fishhook, eastern Cambodia | HIST-ALT | 000,003,CP04,017,019,021,CP06,037,038,043 |
 | EV015-7 | P4 | 10 May – 30 Sep 1970 | Route 7 and the 817th over Cambodia | Route 7 from Krek to Snuol and Route 13 north to Kratie, Kampong Cham and Kratie Provinces, Cambodia; Bien Hoa air base | NEW | 015 |
 | EV000-67 | P4 | 1–23 Jul 1970 | Fire Support Base Ripcord | Fire Support Base Ripcord, near the A Shau valley, Thua Thien Province | HIST | 000 |
 | EV019-4 | P4 | 1 Jul 1970 – 31 Dec 1971 | The partnered flights end at Binh Thuy | Binh Thuy air base, Phong Dinh Province; the Trem Trem canal and the U Minh forest's edge, An Xuyen and Chuong Thien Provinces; Bien Hoa, Pleiku and Da Nang air bases | NEW | 019 |
@@ -311,7 +318,7 @@
 | EV000-80 | P5 | Aug 1972 | The last American ground combat units leave | South Vietnam | HIST | 000 |
 | EV000-81 | P5 | 8 Oct – 13 Dec 1972 | The October agreement and Thieu's refusal | Paris, Saigon and Washington | HIST | 000 |
 | EV000-82 | P5 | 18–29 Dec 1972 | Linebacker II | Hanoi, Haiphong and their surroundings | HIST-ALT | 034,037,038 |
-| EV000-83 | P6 | 27 Jan 1973 | The Paris Agreement | Paris | HIST | 000 |
+| EV000-83 | P6 | 27 Jan 1973 | The Paris Agreement | Paris | HIST-ALT | 000,043 |
 | EV000-84 | P6 | 28 Jan – Dec 1973 | The ceasefire that never held | The countryside of South Vietnam | HIST-ALT | 000,006,015,CP06 |
 | EV000-85 | P6 | 12 Feb – 29 Mar 1973 | Operation Homecoming and the last American troops | Hanoi, Clark Air Base and Saigon | HIST | 000 |
 | EV018-9 | P6 | 29 Mar 1973 – 31 Dec 1975 | The companies after the Americans | Binh Thuy, Bien Hoa, Nha Trang, Pleiku and Da Nang air bases; the Joint General Staff compound and the Defense Attaché Office at Tan Son Nhut; Thuong Duc, Quang Nam Province; Phuoc Long Province; Route 19 from Pleiku through the Mang Yang to An Khe | NEW | 018,019,CP06 |
@@ -335,19 +342,20 @@
 | EV000-94 | P6 | 13 Mar – 18 Apr 1975 | The defence of I Corps | Quang Tri, Hue, Quang Ngai, Quang Tin and Da Nang | HIST-ALT | 000,006,MT01,011,019,CP06,035 |
 | EV000-95 | P6 | 14 Mar – 19 Apr 1975 | The battle for the Highlands | Pleiku and Kontum; Phuoc An on Route 21; Route 19 through the Mang Yang pass to An Khe | HIST-ALT | 000,007,011,015,019,CP06 |
 | EVMT01-4 | P6 | 25 Mar – 14 Apr 1975 | The Politburo's calendar: Saigon after the rains | Hanoi and the roads south | HIST-ALT | MT01,008,011,023,CP06 |
-| EV042-6 | P6 | 1 Apr – 31 Dec 1975 | The tubes of Quang Ngai: the new administration's night | Quang Ngai and Quang Nam Provinces; Mo Duc, Son Tinh and Binh Son Districts; the river mouths of Sa Huynh and Mo Duc; the Military Region 5 Public Security Department | NEW | 042 |
+| EV042-6 | P6 | 1 Apr – 31 Dec 1975 | The tubes of Quang Ngai: the new administration's night | Quang Ngai and Quang Nam Provinces; Mo Duc, Son Tinh and Binh Son Districts; the river mouths of Sa Huynh and Mo Duc; the Military Region 5 Public Security Department | NEW | 042,043 |
 | EV000-96 | P6 | 9–21 Apr 1975 | Xuan Loc | Xuan Loc, Long Khanh Province, northeast of Saigon | CANCELLED | 000,004,007,MT01,011,CP06 |
 | EV000-97 | P6 | 10–30 Apr 1975 | The President's request; Thieu stays | Saigon and Washington | HIST-ALT | 000,011 |
 | EVMT02-2 | P6 | 20 Apr – 31 Dec 1975 | The southern plateau and the coast of Ninh Thuan | Dalat, Tuyen Duc Province; Bao Loc and Di Linh, Lam Dong Province; Gia Nghia, Quang Duc Province; Phan Rang and Ninh Thuan Province; Phan Thiet and Binh Thuan Province; Route 20, Route 11 and Route 1 | NEW | MT02,025 |
 | EV000-98 | P6 | 29–30 Apr 1975 | The fall of Saigon | Saigon | CANCELLED | 000,006,008,011,CP06 |
-| EV011-3 | P6 | 1 May – 31 Dec 1975 | Operation SOUTHERN WALL and the rains | Da Nang, Qui Nhon and the central coast; Saigon; Hanoi and the strategic road | NEW | 011,023,CP06,035 |
+| EV011-3 | P6 | 1 May – 31 Dec 1975 | Operation SOUTHERN WALL and the rains | Da Nang, Qui Nhon and the central coast; Saigon; Hanoi and the strategic road | NEW | 011,023,CP06,035,043 |
+| EV043-8 | P6 | 2 Sep – 31 Dec 1975 | The barrier off the occupied coast | Washington; the Gulf of Tonkin and its entrance between Hainan and Con Co; the approaches to Da Nang and Qui Nhon; the river mouths of Sa Huynh and Mo Duc; Moscow; Pingxiang and the coast road from Vinh | NEW | 043 |
 | EV023-4 | P6 | 3 Sep – 30 Nov 1975 | The General Department of Petroleum and Gas | Hanoi; Loc Ninh and the base areas north of Saigon | NEW | 023,CP06 |
 | EVCP06-3 | P7 | 1 Dec 1975 – 29 Feb 1976 | The occupied provinces and the camps at Tet | Quang Ngai, Quang Nam and Binh Dinh Provinces; the camps at Cam Ranh, Vung Tau and Long Binh; Sa Huynh and the river mouths of Mo Duc | NEW | CP06,032,CP07,035 |
 | EVCP06-4 | P7 | 5 Jan – 22 Apr 1976 | Nixon's request and the House | Washington | NEW | CP06,032 |
 | EV042-7 | P7 | 5 Jan – 13 Apr 1976 | The captured tubes: the night companies of the 1st and 4th Corps | The training grounds north of Loc Ninh; the rubber north and east of Xuan Loc, Long Khanh Province; the Route 1 approaches at Hung Nghia; the wire of the camps at Long Binh | NEW | 042 |
-| EVCP06-5 | P7 | 6 Jan – 20 Feb 1976 | The Politburo's last order | Hanoi; the campaign headquarters north of Loc Ninh; Moscow | NEW | CP06 |
+| EVCP06-5 | P7 | 6 Jan – 20 Feb 1976 | The Politburo's last order | Hanoi; the campaign headquarters north of Loc Ninh; Moscow | NEW | CP06,043 |
 | EVCP06-6 | P7 | 1 – 28 Mar 1976 | The coast and the plateau: Nha Trang, Cam Ranh, Phan Rang and Bao Loc | Nha Trang and Cam Ranh, Khanh Hoa Province; Phan Rang air base and the Cham villages of Ninh Thuan; Phan Thiet, Binh Thuan Province; Di Linh and Bao Loc on Route 20, Lam Dong Province | NEW | CP06 |
-| EVCP06-7 | P7 | 10 Mar – 13 Apr 1976 | Xuan Loc and the eastern gate | Xuan Loc and the Route 1–Route 20 junction, Long Khanh Province; the Catholic settlements of Ho Nai and Gia Kiem on Route 1; the rubber east of Bien Hoa | NEW | CP06,MT03,CP07,039,042 |
-| EVMT03-1 | P7 | 24 Mar – 13 Apr 1976 | The road at Hung Nghia | Route 1 between Hung Nghia and Hung Loc, Long Khanh Province; the Catholic settlements of Ho Nai and Gia Kiem, Bien Hoa Province | NEW | MT03,039,042 |
-| EVCP06-8 | P7 | 15 Apr – 15 May 1976 | The battle for the capital and the fall of Saigon | Bien Hoa and Long Binh; Cu Chi, Trang Bang and Hoc Mon; Tan Son Nhut; the camps at Long Binh and Vung Tau; Saigon | NEW | CP06,MT03,032,035,039 |
-| EVCP06-9 | P7 | 26 Apr – 30 Jun 1976 | IV Corps lays down its arms; the files burned at Can Tho | Can Tho; Route 4 at Ben Luc and Tan An; Long Xuyen, An Giang Province, and Chau Doc; Chuong Thien and the U Minh edge | NEW | CP06,MT03,035,039,CP09 |
+| EVCP06-7 | P7 | 10 Mar – 18 Apr 1976 | Xuan Loc and the eastern gate | Xuan Loc and the Route 1–Route 20 junction, Long Khanh Province; the Catholic settlements of Ho Nai and Gia Kiem on Route 1; the rubber east of Bien Hoa | NEW | CP06,MT03,CP07,039,042,043 |
+| EVMT03-1 | P7 | 24 Mar – 18 Apr 1976 | The road at Hung Nghia | Route 1 between Hung Nghia and Hung Loc, Long Khanh Province; the Catholic settlements of Ho Nai and Gia Kiem, Bien Hoa Province | NEW | MT03,039,042,043 |
+| EVCP06-8 | P7 | 20 Apr – 20 May 1976 | The battle for the capital and the fall of Saigon | Bien Hoa and Long Binh; Cu Chi, Trang Bang and Hoc Mon; Tan Son Nhut; the camps at Long Binh and Vung Tau; Saigon | NEW | CP06,MT03,032,035,039,043 |
+| EVCP06-9 | P7 | 27 Apr – 30 Jun 1976 | IV Corps lays down its arms; the files burned at Can Tho | Can Tho; Route 4 at Ben Luc and Tan An; Long Xuyen, An Giang Province, and Chau Doc; Chuong Thien and the U Minh edge | NEW | CP06,MT03,035,039,CP09,043 |

@@ -36,7 +36,7 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -0.5 to +1 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | +6 to +8 against history (low) | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 53.5–58.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 53–57.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +13 to +15.5 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 042) |
 | US.casualties | 1,280–1,297 (history 1,369; low) | 6,620–7,755 (history 9,378; low) | 12,193–12,842 (history 14,592; low) | 1,228–1,280 (history 1,380; low) | 251–271 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
@@ -622,6 +622,13 @@ CP09 reads the outpost stack of 1966–67 at its lower end. From October 1965 th
 - value · RFPF.effectiveness.outpost_defence · P2 · Δ18.5..21 · low · points of attacked outposts that hold by the end of 1967 against history's: the stack's 19–22.5 read at its lower end, because the Saigon belt's sappers held both the captured plates and the captured tubes and no memorandum discounted for both at once
 
 *Chapter values CP09 moved on this study's variables: P2 ARVN.effectiveness.fire_coordination -3 to -2 against history (low) → -2.5 to -1.5 against history (low); P2 US.casualties 6,620–7,755 (history 9,378; low) → 6,620–7,755 (history 9,378; low); P5 ARVN.self_sufficiency.fire_support 0 to +1.5 against history (low) → -0.5 to +1 against history (low).*
+<!-- /since -->
+
+#### Memo 043 — Maritime interdiction authority, 1965–1976: visit, search and seizure of any vessel bound for Cambodia, the Vietnamese coast or Haiphong suspected of carrying war material or persons for the enemy · 2026-12-16
+<!-- since 043 -->
+Memorandum 043 (16 December 2026) changed no weapon in American or Vietnamese hands. It changed the enemy's: the B-2 Front's main force in III Corps and the upper Delta was short about a third of its Chinese 7.62mm and 12.7mm ammunition, 82mm and 60mm bombs, B40 and B41 rounds and 75mm recoilless rounds in the dry season of 1966–67. That changed what the Americans' and the ARVN's small arms met at Prek Klok, Ap Bau Bang, Suoi Tre and Ap Gu in March 1967, and what the Popular Forces' posts on the Cai Lon in Long My met that spring. The enemy's engagement control at the end of 1967 is now 53–57.5% against history's 66. The prize court's lot numbers measured the enemy's ammunition pipe at eleven to fourteen months from a Chinese factory to a Front mortar.
+
+*Chapter values Memo 043 moved on this study's variables: P2 ENEMY.engagement_control 53.5–58.5 (history 66; low) → 53–57.5 (history 66; low); P7 ARVN.effectiveness -30% to -25% against history (low) → -30% to -25% against history (low); P7 ARVN.effectiveness.mobile_defence +5.5 to +7.5 against history (low) → +5.5 to +7.5 against history (low); P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low); P7 ENEMY.engagement_control -2 to -1 against history (low) → -2 to -1 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
 <!-- /since -->
 
 ---
