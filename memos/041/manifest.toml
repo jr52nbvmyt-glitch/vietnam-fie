@@ -4,7 +4,7 @@
 memo = "041"
 title = "The rest of the modern air wing for the Ford-class carriers: Growlers, F-35Cs, E-2Ds, MH-60Ss, MQ-25s and C-2As"
 received = "2026-12-15"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["037", "038", "022", "031", "020", "013", "019", "021", "028", "005"]
@@ -85,11 +85,20 @@ status = "active"
 [[push]]
 provision = "P041a"
 var = "AIR.losses"
-dlow = -24
-dhigh = -19
+dlow = -2
+dhigh = -1
+at = "P1"
+conf = "low"
+note = "added in Part 2: 1–2 fewer US aircraft lost over the North and Laos in March–July 1965: two Growlers with each Navy wave of HAMMER FALL and the spring's coastal packages jam the Fire Can and Whiff radars of the 85mm and 100mm batteries at the Super Hornets' bombing heights; the North has no SA-2 battalion firing until July, so the gain is small (F041-1); low confidence"
+
+[[push]]
+provision = "P041a"
+var = "AIR.losses"
+dlow = -18
+dhigh = -14
 at = "P2"
 conf = "low"
-note = "19–24 fewer US aircraft lost over the North and Laos in August 1965–December 1967: two Growlers with every Yankee package blind the Fan Song, Fire Can and Whiff radars that direct the SA-2 and the 85mm and 100mm guns at the Super Hornets' bombing altitudes, and their HARMs kill the battalions that radiate; mostly Navy aircraft, with some Air Force packages from Thailand covered on the coast; compounds with the EA-37B, which jams the North's voice nets, not its fire-control radars, and saturates on the MiG warning other systems already give; low confidence, it could be half or half again"
+note = "revised in Part 2 from Part 1's 19–24 against the stack: 14–18 fewer US aircraft lost over the North and Laos in August 1965–December 1967: two Growlers with every Yankee package blind the Fan Song, Fire Can and Whiff radars that direct the SA-2 and the 85mm and 100mm guns at the Super Hornets' bombing heights, and their HARMs make radiating dangerous; the EA-37B jams the acquisition radars and voice nets and does not reliably blind the Fan Song (POS031-2), so the Growler compounds with it, but each Super Hornet already carries its own self-protection jammer and the SAM hunt already strikes battalions that radiate (F038-6, EC038-5), so about a fifth of what escort jamming would save is already saved; about 3–5 of the 14–18 restore what memorandum 038's wing lost for want of the EKA-3B (F038-6); the guns aimed by eye are untouched; low confidence, it could be half or half again (F041-1)"
 
 [[push]]
 provision = "P041a"
@@ -98,70 +107,97 @@ dlow = -4
 dhigh = -3
 at = "P3"
 conf = "low"
-note = "3–4 fewer US aircraft lost over the North and Laos in 1968: the Navy's share of the year's packages above the 19th parallel jammed before the November halt; low confidence"
+note = "3–4 fewer US aircraft lost over the North and Laos in 1968: the Navy's share of the summer's packages above the 19th parallel jammed before the November halt; inside the study's +3 to +18 for the year; low confidence (F041-1)"
 
 [[push]]
 provision = "P041a"
 var = "AIR.losses"
-dlow = -9
-dhigh = -7
+dlow = -3
+dhigh = -2
+at = "P4"
+conf = "low"
+note = "added in Part 2: 2–3 fewer US aircraft lost over Laos in 1969–71: with the North closed to bombing, Growler pairs from the Yankee decks fly over the passes at night with the AC-130J Ghostriders and jam the radar-laid 57mm and, from the winter of 1970–71, the SA-2 battalions Hanoi moves to the passes (EC041-2); the guns aimed by eye and the gunships' low passes are untouched; low confidence (F041-1)"
+
+[[push]]
+provision = "P041a"
+var = "AIR.losses"
+dlow = -8
+dhigh = -6
 at = "P5"
 conf = "low"
-note = "7–9 fewer US aircraft lost over the North and Laos in 1972: Growlers escort Freedom Train, Pocket Money and Linebacker against the densest SA-2 belt of the war, the SA-2's later radars no harder for the ALQ-99 than the early ones; partly saturated by Linebacker II's B-52J and B-1B packages which have their own jamming; low confidence"
+note = "revised in Part 2 from 7–9: 6–8 fewer US aircraft lost over the North and Laos in 1972: Growlers escort Freedom Train, Pocket Money and Linebacker against the densest SA-2 belt of the war, but by 1972 the North fires half its missiles without a lock it holds for long (F041-17) and the Super Hornets' own jammers and the EA-37B's SILENT TOWER take part of the same threat; low confidence (F041-1)"
+
+[[push]]
+provision = "P041a"
+var = "US.casualties"
+dlow = -3
+dhigh = -2
+at = "P2"
+conf = "low"
+note = "added in Part 2: 2–3 fewer Americans killed by hostile action in 1967: the aviators of the about 6–8 aircraft of that year not lost to the radar-directed SA-2 and heavy guns, at about two-fifths killed for each loss (POS038-1's ratio), checked against memorandum 038's 10–14, which were saved from the guns aimed by eye; low confidence"
+
+[[push]]
+provision = "P041a"
+var = "US.casualties"
+dlow = -3
+dhigh = -2
+at = "P5"
+conf = "low"
+note = "added in Part 2: 2–3 fewer Americans killed by hostile action in 1972: the aviators of the 6–8 aircraft not lost in Freedom Train, Pocket Money and Linebacker; low confidence"
 
 [[push]]
 provision = "P041b"
 var = "TRAIL.tonnage_arriving"
-dlow = -260
-dhigh = -200
+dlow = -220
+dhigh = -170
 at = "P2"
 conf = "low"
-note = "200–260 tons a year less arriving in 1966–67, under one per cent: F-35Cs on night reconnaissance over the coastal routes and the southern Trail segments find moving trucks on the APG-81's moving-target mode and, when armed, kill them through cloud with the StormBreaker's millimetre-wave seeker, which no other weapon in the stack has; the flow's redundancy binds, as for every interdiction push in the record; a measured loss in transit, not a shortage in the South; low confidence"
+note = "revised in Part 2 from 200–260: 170–220 tons a year less arriving in 1966–67, under one per cent of the flow: F-35Cs on night reconnaissance over the North's coastal routes and the southern Trail segments find moving trucks on the APG-81's moving-target mode in the northeast monsoon's cloud and kill some of them with the StormBreaker's millimetre-wave seeker, which no other weapon in the stack has; the StormBreaker comes off a line that builds hundreds a year, not thousands, so most sorties carry two and many come home with them; it includes the F-35A sorties memorandum 038 sent to the Navy's film and the Navy now gives back to the panhandle (F038-11); the night road's Super Hornets, the Ghostriders and the Trail's redundancy take most of the rest; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence (F041-3)"
 
 [[push]]
 provision = "P041b"
 var = "FIND.main_force"
-dlow = 0.5
-dhigh = 0.7
+dlow = 0.3
+dhigh = 0.5
 at = "P2"
 conf = "low"
-note = "half to seven-tenths of a point more of main-force contacts begun on units already located by the end of 1967: the eight F-35Cs of the Dixie wing map the coastal plains of II, III and IV Corps on the APG-81's synthetic-aperture and moving-target modes, on open ground and at the canopy's edge, adding to the F-35A squadron and the Global Hawks; nothing under triple canopy and nothing on the VCI; saturates on the exploitation the record already holds; low confidence"
+note = "revised in Part 2 from 0.5–0.7: three- to five-tenths of a point more of main-force contacts begun on units already located by the end of 1967: the eight F-35Cs of the Dixie wing map the coastal plains of II, III and IV Corps on the APG-81's synthetic-aperture and moving-target modes, on open ground and at the canopy's edge; the F-35A squadron, the Global Hawks and the space radar already map the same ground, and the exploitation cells bind (POS030-2); nothing under triple canopy and nothing on the VCI (POS003-1); low confidence (F041-3)"
+
+[[push]]
+provision = "P041b"
+var = "AIR.losses"
+dlow = 1
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "added in Part 2: 1–2 more US aircraft lost over the North and Laos in August 1965–December 1967: the squadron's own F-35Cs, flown alone over the coast for the Navy's post-strike pictures, where a stealthy aircraft is still seen by eye by the 37mm and 57mm gunners on a clear day and by the P-12's metre-wave radar, as the F-35A at Ham Rong was (EV022-1); low confidence"
 
 [[push]]
 provision = "P041c"
 var = "AIR.losses"
-dlow = -6
-dhigh = -4
+dlow = -5
+dhigh = -3
 at = "P2"
 conf = "low"
-note = "4–6 fewer US aircraft lost over the North and Laos in 1965–67: an E-2D on station for each Yankee package sees MiGs off Kep and Phuc Yen at low level against the hills, which a 1960s E-1B and the ship's own radar do not, and controls the Super Hornets' AIM-120s onto them; mostly saturated by the Ford's radar fused with the Global Hawk and the EA-37B (F037-1, F038-2); low confidence"
-
-[[push]]
-provision = "P041c"
-var = "INFIL.sea"
-plow = -5
-phigh = -4
-at = "P2"
-conf = "low"
-note = "4–5 per cent less tonnage reaching the enemy by sea in 1965–67: the APY-9 tracks every surface contact out to the coast from the Gulf of Tonkin to the Ca Mau peninsula, and an E-2D on the Dixie deck's daily cycle hands the steel-hulled trawlers' tracks to Market Time; almost all of the seaborne flow after 1966 runs through Sihanoukville, which the radar does not touch; low confidence"
+note = "revised in Part 2 from 4–6: 3–5 fewer US aircraft lost over the North and Laos in 1965–67: an E-2D on station for each Yankee package sees MiGs off Kep and the Chinese fields at low level against the hills, which the Ford's radar, the Global Hawk and the Rivet Joints see later or not at all, and hands them to the Super Hornets' AIM-120s; almost all of it restores what memorandum 038's wing lost for want of the E-2A (F038-6), because the MiGs had stopped meeting Navy packages by the end of 1967 (F038-2, F038-7); low confidence (F041-2)"
 
 [[push]]
 provision = "P041d"
 var = "US.casualties"
-dlow = -7
-dhigh = -5
+dlow = -5
+dhigh = -3
 at = "P2"
 conf = "low"
-note = "5–7 fewer US killed by hostile action in 1967: Navy and Air Force aircrew down on the North's coast, in the Gulf's shallows and in Route Package I recovered by armed MH-60S rescue pairs from the Yankee decks with Hellfires against the boats and militia that reach them first; the record's Navy losses are already much lower (POS038-1), and the 160th's NIGHT HOIST covers part of the same coast; low confidence"
+note = "revised in Part 2 from 5–7: 3–5 fewer US killed by hostile action in 1967: Navy and Air Force aviators down on the North's coast, in the Gulf's shallows and in Route Package I recovered by armed MH-60S rescue pairs from the Yankee decks, with Hellfires and rockets on the boats and militia that reach them first; the record's Navy losses are already much lower (POS038-1), and NIGHT HOIST's MH-60Ms from the same deck already cover part of the coast (EC037-3); about 2–3 aviators lost in the water at launch and recovery over nine years are saved as well, deaths not by hostile action, on their own line of the ledger; low confidence (F041-5)"
 
 [[push]]
 provision = "P041d"
-var = "INFIL.sea"
-plow = -3
-phigh = -2
+var = "LOG.helicopter_hours"
+dlow = 0.1
+dhigh = 0.15
 at = "P2"
 conf = "low"
-note = "2–3 per cent less tonnage by sea in 1965–67: armed MH-60Ss from the Dixie deck stop and, if they run, kill the trawlers the E-2D hands them before they reach the beach in II Corps and the Ca Mau; inside Market Time's own increment, and the flow through Sihanoukville is untouched; low confidence"
+note = "added in Part 2: 100–150 more helicopter flying hours a month in the South by 1967: four of the Dixie squadron's ten MH-60Ss ashore at Nha Be from the spring of 1966 for the Rung Sat and the Long Tau shipping channel beside the Game Warden boats (EC041-10), flying about 30–40 hours a month each; the deck keeps six for plane guard, logistics and rescue; low confidence"
 
 [[push]]
 provision = "P041e"
@@ -170,16 +206,16 @@ dlow = 0.3
 dhigh = 0.5
 at = "P2"
 conf = "low"
-note = "three- to five-tenths of a point more of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967: the MQ-25As take over most of the tanking that cost each Super Hornet wing about a fifth of its sorties (F038-10), so about 12–16 more Super Hornet sorties a day a deck go to the restrike of repairs; saturated on an economy HAMMER FALL wrecked in a week (EV013-1); low confidence"
+note = "three- to five-tenths of a point more of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967: the MQ-25As take over most of the tanking that cost each Super Hornet wing about a fifth of its sorties on far targets (F038-6, F038-10), so about 12–16 more Super Hornet sorties a day a Yankee deck go to the restrike of repairs; saturated on an economy HAMMER FALL wrecked in a week and moved into diesel sets by 1966 (EV013-1, EV038-1); low confidence (F041-4)"
 
 [[push]]
 provision = "P041e"
 var = "STRIKE.responsiveness"
-dlow = -0.6
-dhigh = -0.4
+dlow = -0.4
+dhigh = -0.2
 at = "P2"
 conf = "low"
-note = "four- to six-tenths of a minute off the median from a call by troops in contact in III and IV Corps to ordnance on target by the end of 1967: an MQ-25A on station over the Delta keeps the Dixie deck's alert pairs airborne on a stack rather than on the deck, beyond memoranda 037's and 038's minutes; the controllers still bind (POS019-1); low confidence"
+note = "revised in Part 2 from 0.4–0.6: two- to four-tenths of a minute off the median from a call by troops in contact in III and IV Corps to ordnance on target by the end of 1967: an MQ-25A on station over the Delta keeps the Dixie stack's pairs airborne an hour longer and frees the Super Hornets that tanked them, beyond memoranda 037's and 038's minutes from the same deck; the controllers still bind (POS019-1); low confidence (F041-4)"
 
 [[push]]
 provision = "P041f"
@@ -188,7 +224,7 @@ dlow = -0.2
 dhigh = -0.1
 at = "P2"
 conf = "low"
-note = "one- to two-tenths of a minute off the same median by the end of 1967: a C-2A brings the Dixie deck the 2026 spares that keep one or two more alert aircraft up a day, the part in hours from Cubi Point rather than days by replenishment ship; near the floor of what can be judged, and the C-2A's real effect is on readiness, not on any variable the record carries; low confidence"
+note = "one- to two-tenths of a minute off the same median by the end of 1967: a C-2A brings the Dixie deck the 2026 spares that keep one or two more alert aircraft up a day, the part in hours from Cubi Point and Da Nang rather than days by replenishment ship; near the floor of what can be judged, and the C-2A's real effect is on readiness, which no variable the record carries measures; low confidence (F041-6)"
 
 # ----------------------------------------------------------------- depends
 
@@ -230,7 +266,12 @@ note = "an E-2D's orbit sees into Hainan and Guangxi, and a Chinese MiG may cont
 [[depend]]
 provision = "P041c"
 var = "INFIL.sea"
-note = "the radar finds trawlers only where the trawlers still come; Sihanoukville is beyond it"
+note = "withdrawn as a push in Part 2 against the maritime study: the radar finds trawlers only where the trawlers still come, and the sea route to the South closed in 1964 (POS003-2, EV003-1); Sihanoukville is beyond it"
+
+[[depend]]
+provision = "P041d"
+var = "INFIL.sea"
+note = "withdrawn as a push in Part 2 against the maritime study: the armed helicopter can stop a trawler only where trawlers still come, and the sea route to the South closed in 1964 (POS003-2, EV003-1)"
 
 [[depend]]
 provision = "P041d"
