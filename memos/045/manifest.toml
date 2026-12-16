@@ -1,0 +1,134 @@
+# Manifest for memorandum 045. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "045"
+title = "Igloo White replaced by 2026 sensors, technology and method"
+received = "2026-12-16"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["003", "005", "015", "018", "021", "030", "032", "034", "036"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P045a"
+designation = "Igloo White in its 2026 form [U: 'Igloo White replaced with 2026 sensors, tech, methodology']: the sensor surveillance system of the Trail and the DMZ rebuilt from 1 January 1964 on 2026 equipment and practice, in place of every part of history's programme, which with its hardware does not exist (the Jason barrier study's sensors, Practice Nine, Dye Marker's and Muscle Shoals' sensor fields, the ADSID, ACOUSID, Acoubuoy and Spikebuoy families, the IBM 360 Infiltration Surveillance Center, the EC-121R relay aircraft of the 553rd Reconnaissance Wing, the QU-22B Pave Eagle and VO-67's sensor drops). It has four parts. (1) A family of 2026 unattended ground sensor nodes on the pattern of the L3Harris BAIS-i, SENTINEL and ISR seismic, acoustic, magnetic and passive-infrared nodes, the MAGID II magnetic detector and the TRSS Imager II and Textron imager nodes of the Marine Corps' Tactical Remote Sensor System, with on-board classification of footsteps, wheeled and tracked vehicles and engines; air-delivered spike nodes on the pattern of the Textron ARGUS/AADS and McQ air-deployed sensors; and expendable acoustic posts on the sub-$500 microphone-and-phone pattern of Ukraine's Sky Fortress network. (2) Gateways that mesh the strings and send their reports by satellite (the space_constellations condition), with the record's MQ-1C and MQ-9A as airborne relays. (3) A 2026 surveillance and targeting centre at Nakhon Phanom in place of Task Force Alpha's, running machine classification and track-building on the record's Palantir and Maven enterprise (P030c), with forward cells at Dong Ha for the DMZ and at Pleiku for the Highlands' border. (4) The 2026 method: sensor fields designed as tripwire and confirmation layers, every activation fused with the radar, imagery and signals take, machine cueing of the Global Hawk, the foliage radar, the Reapers and the gunships, a target-engagement authority inside the Trail segments of P021c, and an honest count of flow at the exits in place of a count of trucks destroyed"
+category = "isr"
+quantity = "one theater system [U]; a standing field of about 2,500–3,000 live nodes in 1964–65, about 9,000–10,500 at the 1967–71 peak in about 1,500–1,750 strings across the Laotian panhandle, the Trail's legs into northeastern Cambodia, the DMZ, and the border approaches of I and II Corps where the Trail's exits enter the South, against history's about 20,000 sensors dropped over five years [S1]; about 18,000–22,000 nodes delivered a year at the peak to replace battery exhaustion, discovery and the monsoon [E: D1]; kept supplied and replaced from CONUS at a reasonable rate, a crated node about 4–8 weeks after the demand [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~300–370 military spaces in RVN (forward cells at Dong Ha and Pleiku, three sensor management platoons for the DMZ, the western approaches of I Corps and the Highlands' border, liaison at MACV and the corps) [E: D2]; ~520–640 in Thailand at Nakhon Phanom with the delivery and node-preparation detachments [E: D2]; about 40–60 contractor field engineers outside the military count; against history's programme, about 400 at Task Force Alpha [S2] and the 553rd Reconnaissance Wing's EC-121R crews and maintainers in Thailand, which do not exist; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "history's Igloo White: first sensors 22 January 1968 at Khe Sanh, operations to February 1973 [S1]; the 2026 equipment: L3Harris BAIS-i and SENTINEL nodes and the Tactical Remote Sensor System in service [S5]; MAGID II fielded June 2016 [S3]; Sky Fortress fielded 2022 [S6]"
+systems = ["FIND", "INTERDICT", "STRIKE", "FIX"]
+status = "active"
+
+[[push]]
+provision = "P045a"
+var = "TRAIL.tonnage_arriving"
+plow = -5.5
+phigh = -4
+at = "P2"
+conf = "low"
+note = "4–5.5% less of history's tonnage reaching the South and the border base areas in 1965–67: the seismic and magnetic strings hear the dispersed lots, porter columns and bicycles under the canopy that the radar and the foliage radar cannot tell from fallen trees, and the centre turns the activations into coordinates without the analysts' hours that bind the record's interdiction; a toll on transit, not a cut below the South's need; low confidence, it could be half or double"
+
+[[push]]
+provision = "P045a"
+var = "TRAIL.tonnage_arriving"
+plow = -4
+phigh = -3
+at = "P4"
+conf = "low"
+note = "3–4% less of history's tonnage arriving in 1969–71: smaller than in 1965–67 because history's Igloo White is now in the counterfactual too and Group 559 has learned the strings; the margin is the canopy, the imaging confirmation and the machine pipeline"
+
+[[push]]
+provision = "P045a"
+var = "INFIL.personnel"
+plow = -3
+phigh = -2
+at = "P2"
+conf = "low"
+note = "2–3% fewer infiltrators arriving in 1965–67: footstep classification counts infiltration groups on the trails beside the roads and puts the Reapers and gunships on some of them at the way-stations; the larger effect is the count itself, which MACV has never had"
+
+[[push]]
+provision = "P045a"
+var = "FIND.main_force"
+dlow = 1.5
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "1.5–2 points more of main-force contacts the allies initiate on units already located, by the end of 1967: the DMZ and western I Corps fields report regiments crossing into Quang Tri and down Route 9 days before they close on a base, as history's sensors did at Khe Sanh from 1968; main force only, nothing on the infrastructure in the hamlets (A6)"
+
+[[push]]
+provision = "P045a"
+var = "ENEMY.engagement_control"
+dlow = -1.5
+dhigh = -1
+at = "P2"
+conf = "low"
+note = "1–1.5 points fewer of the engagements of platoon size or larger begun by the enemy, by the end of 1967: in I Corps' northern and western approaches the fields take away the surprise of the approach march; in the rest of the South, where no field lies, nothing"
+
+[[push]]
+provision = "P045a"
+var = "STRIKE.responsiveness"
+dlow = -5
+dhigh = -4
+at = "P2"
+conf = "low"
+note = "4–5 minutes less from a sensor-located truck or porter column on a segment road at night to fire on it, against the record's radar-and-analyst cycle: classification on the node, a satellite report in seconds and machine cueing of the airborne gunship or Reaper, inside the segments' standing authority"
+
+[[push]]
+provision = "P045a"
+var = "SANCT.laos"
+dlow = 1.5
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "1,500–2,000 more of Group 559's men and women in Laos at the end of 1967, a cost to the enemy: sensor-hunting squads, deception teams, porters on longer canopy routes and the road troops of the bypasses the strings force"
+
+[[depend]]
+provision = "P045a"
+var = "STRIKE.responsiveness"
+note = "a sensor finds and counts; the toll is taken by the gunships, Reapers, Lancers and fighter-bombers already in the record (P015a, P018b, P034a), and without shooters on station the fields only measure"
+
+[[depend]]
+provision = "P045a"
+var = "TRAIL.capacity"
+note = "the size, redundancy and repair tempo of the Trail set the number of strings needed and the share of the flow any field can see"
+
+[[depend]]
+provision = "P045a"
+var = "FIND.main_force"
+note = "the fields cue and are confirmed by the Global Hawk's moving-target radar (P003b), the foliage radar and lidar (P036a, P036b), the Gray Eagles and Reapers (P018a, P018b) and the Palantir and Maven enterprise (P030c)"
+
+[[depend]]
+provision = "P045a"
+var = "AIR.losses"
+note = "air delivery of spike nodes over the passes meets the 37mm and 57mm of the Trail; the delivery aircraft's losses set how often a field can be reseeded"
+
+[[depend]]
+provision = "P045a"
+var = "LOG.helicopter_hours"
+note = "hand emplacement and imaging nodes go in by the teams of MACV-JSOC, SOG and HIGH TIMBER (P014a, P033a, P032b) on the 160th's and the record's helicopter hours (P020a) the record already counts"
+
+[[depend]]
+provision = "P045a"
+var = "SANCT.laos"
+note = "the fields lie in Laos and their worth depends on the segment authority (P021c) and the 96-hour raids that reseed them (CONFIG laos_ground)"
+
+[[depend]]
+provision = "P045a"
+var = "US.political_tolerance"
+note = "the Laos fields end when American air over Laos ends; their survival after 1973 depends on what Congress allows"
+
+[[depend]]
+provision = "P045a"
+var = "ARVN.self_sufficiency.fire_support"
+note = "after 1973 the DMZ and border fields inside the South are worth only the fires the RVNAF can bring on what they report"
+
+[[depend]]
+provision = "P045a"
+var = "VNAF.capability"
+note = "transfer of delivery and relay to the VNAF, and the Republic's own electronics industry (P008b), set what survives of the system after the Americans leave"
