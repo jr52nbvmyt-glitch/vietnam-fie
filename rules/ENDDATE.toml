@@ -12,7 +12,14 @@
 #   - L05 · S1|S2|S3|S4|NONE · <its effect on the date> · <the mechanism; or what absorbed it, at which stage>
 #   - T1 · CROSSED|NOT CROSSED|OPEN · <the stack's distance from the threshold, and the evidence>
 #   - WITHOUT · L05 · <the date without this line> · <why>      (at least three: the lines that carry the most)
+#   - DERIVED · YYYY-MM-DD · <what the stages alone give>       (only where the judgment departs, RULES A9c)
+#   - DEPARTURE · <mechanism> · <evidence> · <the case against> · low|medium|high · <what would confirm or overturn it>
 #   - DATE · YYYY-MM-DD · <the window and the confidence>        (must match history/endstate.toml)
+#
+# The stages are the working; the date is the analyst's judgment shown against it (A9c, R16). Where the
+# judgment departs from what the stages produce, the block shows the DERIVED date and defends each
+# DEPARTURE in five parts. The order of the stages and the rule of campaigning seasons are defaults,
+# departed from only with that defence.
 #
 # The latest block becomes history/END-DATE.md. A line of effort is the war's, not a provision's: the
 # question each time is what everything in theater, along that line, from the year it begins, now does

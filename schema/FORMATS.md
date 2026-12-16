@@ -82,14 +82,14 @@ HTML comments are invisible in the reading copies.
 | `<!-- spe:modest -->` | Part 2 §2 Part C | Searched; the honest assessment is modest |
 | `<!-- chapter P2 -->` | Part 3, a revised phase | The script inlines this memo's edited chapter here in the reading copy |
 | `<!-- null P4 -->` | Part 3, an unrevised phase | The stated null follows |
-| `<!-- rungtest -->` … `<!-- /rungtest -->` | Part 3 §4.N; a review that changes the end state | One line per condition in `rules/RUNGS.toml`: `- c1 · PASS · <evidence>` |
+| `<!-- rungtest -->` … `<!-- /rungtest -->` | Part 3 §4.N; a review that changes the end state | One line per condition in `rules/RUNGS.toml`: `- c1 · PASS · <evidence>`; where the call departs from the test (A9c), one `- JUDGED · <rung> · <mechanism> · <evidence> · <case against> · low|medium|high · <what would settle it>` |
 | `<!-- ripple-addressed -->` | Inside a null | The null addresses the moved end vector of the phase before it |
 | `<!-- initiative -->` | Part 3 | Marks the enemy's unprovoked decision (G3) |
 | `<!-- log -->` … `<!-- /log -->` | Part 3 | This memo's Trajectory Log entry |
 | `<!-- card:stack -->` … | Part 2 §2 Part A, `### Against the stack` | The stack's sums on this provision's variables and the decisive events to test, one line each; carried on the card (A9a) |
 | `<!-- wholewar -->` … `<!-- /wholewar -->` | Part 3 §4.W; checkpoint Part 2; a revision | The whole-war ledger restated in full; the latest becomes `history/WHOLE-WAR.md` |
 | `<!-- sweep -->` … `<!-- /sweep -->` | Part 3 §4.W; checkpoint Part 2; META Part 1 | One line per category in `rules/WHOLEWAR.toml`: `- W03 · CHANGED|NIL · <what, or why not>` |
-| `<!-- enddate -->` … `<!-- /enddate -->` | Part 3 §4.W `### The end date` (from memorandum 045); checkpoint Part 2 (from CP10); META Part 1; a revision that changes the end state | The end-date derivation restated in full (`procedures/ENDDATE.md`): `- S1 · …` to `- S4 · …`; `- L05 · S1|S2|S3|S4|NONE · <effect on the date> · <how>` for every line of effort; `- T1 · CROSSED|NOT CROSSED|OPEN · <distance>` for every threshold; at least three `- WITHOUT · L05 · <date> · <why>`; `- DATE · YYYY-MM-DD · <window>`. The latest becomes `history/END-DATE.md` |
+| `<!-- enddate -->` … `<!-- /enddate -->` | Part 3 §4.W `### The end date` (from memorandum 045); checkpoint Part 2 (from CP10); META Part 1; a revision that changes the end state | The end-date derivation restated in full (`procedures/ENDDATE.md`): `- S1 · …` to `- S4 · …`; `- L05 · S1|S2|S3|S4|NONE · <effect on the date> · <how>` for every line of effort; `- T1 · CROSSED|NOT CROSSED|OPEN · <distance>` for every threshold; at least three `- WITHOUT · L05 · <date> · <why>`; where the judged date departs from the stages (A9c), `- DERIVED · <date> · <what the stages give>` and a `- DEPARTURE · <mechanism> · <evidence> · <case against> · low|medium|high · <what would settle it>` for each departure; `- DATE · YYYY-MM-DD · <window>`. The latest becomes `history/END-DATE.md` |
 | `<!-- positions -->` … `<!-- /positions -->` | Any part or review | Lines appended to `history/positions.md` |
 | `<!-- persons -->` … `<!-- /persons -->` | Part 3 or review | Lines appended to `history/persons.md` |
 | `<!-- directives -->` … `<!-- /directives -->` | Reviews | Lines appended to `history/directives.md` |

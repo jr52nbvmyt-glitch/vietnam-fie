@@ -2575,6 +2575,7 @@ def check_enddate(text: str, label: str, errors: list, warnings: list) -> str:
                       f"restated in full: the stages, every line of effort, every threshold, the date without the main lines, and the DATE (A9b, procedures/ENDDATE.md)")
         return "0/" + str(len(loes))
     seen_s, seen_l, seen_t, without, dates, reach = set(), set(), set(), [], [], 0
+    derived, departures = [], []
     for l in [x.strip() for x in blocks[0].splitlines() if x.strip()]:
         mm = ENDDATE_LINE_RE.match(l)
         if not mm:
@@ -2605,8 +2606,15 @@ def check_enddate(text: str, label: str, errors: list, warnings: list) -> str:
                 without.append(f[0])
         elif key == "DATE":
             dates.append(f[0] if f else "")
+        elif key == "DERIVED":
+            derived.append(f[0] if f else "")
+            if len(f) < 2 or words(" ".join(f[1:])) < 10:
+                errors.append(f"{label}: '- DERIVED · YYYY-MM-DD|none · <what the four stages alone give>' says what the structures produce before the judgment departs from them (A9c)")
+        elif key == "DEPARTURE":
+            departures.append(l)
+            check_departure(f, l, label, errors, warnings)
         else:
-            errors.append(f"{label}: enddate key '{key}' is not a stage, line of effort or threshold in rules/ENDDATE.toml, WITHOUT or DATE")
+            errors.append(f"{label}: enddate key '{key}' is not a stage, line of effort or threshold in rules/ENDDATE.toml, WITHOUT, DERIVED, DEPARTURE or DATE")
     for k in stages:
         if k not in seen_s:
             errors.append(f"{label}: the enddate block has no stage {k} — the stages are taken in order and none is carried (A9b)")
@@ -2628,7 +2636,28 @@ def check_enddate(text: str, label: str, errors: list, warnings: list) -> str:
         if dates[0] != want:
             errors.append(f"{label}: the derivation's DATE ({dates[0]}) is not the end state's ({want}) — move the date in the chapters and "
                           f"history/endstate.toml, or correct the derivation")
+    if len(derived) > 1:
+        errors.append(f"{label}: the enddate block has more than one DERIVED line")
+    if departures and not derived:
+        errors.append(f"{label}: a DEPARTURE needs a '- DERIVED · <date> · <what the four stages alone give>' line, so the reader sees what the judgment departs from (A9c)")
+    if derived and len(dates) == 1 and derived[0] != dates[0] and not departures:
+        errors.append(f"{label}: the DATE ({dates[0]}) differs from the DERIVED date ({derived[0]}) with no DEPARTURE line defending it (A9c)")
     return f"{reach}/{len(loes)}"
+
+
+DEPARTURE_CONF = ("low", "medium", "high")
+
+
+def check_departure(f: list, line: str, label: str, errors: list, warnings: list, lead: int = 0):
+    """A departure from what the structures produce (RULES A9c, R16): after `lead` leading fields (the judged rung in a
+    rung test), '<the mechanism the structures miss> · <the evidence> · <the case against> · <confidence> · <what would confirm or overturn it>'."""
+    g = f[lead:]
+    if len(g) < 5 or g[3].lower() not in DEPARTURE_CONF:
+        errors.append(f"{label}: a DEPARTURE reads '… · <the mechanism the structures miss> · <the evidence> · <the case against, at full weight> · "
+                      f"low|medium|high · <what would confirm or overturn it>' (A9c): “{line[:90]}”")
+        return
+    if words(" ".join(g)) < 60:
+        warnings.append(f"{label}: a DEPARTURE is {words(' '.join(g))} words — a departure is defended in the text, mechanism, evidence and the case against (A9c)")
 
 
 def enddate_pack_section() -> str:
@@ -2673,14 +2702,25 @@ def pack_enddate(tok: str):
 
 def rung_test(text: str, label: str, errors: list) -> str:
     """Read the <!-- rungtest --> block: one line per condition in rules/RUNGS.toml,
-    '- c2 · PASS · <evidence>'. Return the highest rung whose conditions all pass ('a' if none)."""
+    '- c2 · PASS · <evidence>'. Return the highest rung whose conditions all pass ('a' if none), or the rung of a
+    '- JUDGED · <rung> · <mechanism> · <evidence> · <case against> · <confidence> · <test>' line that departs from it (A9c, R16)."""
     conds = rung_conditions()
     blocks = block_bodies(text, "rungtest")
     if not blocks:
         errors.append(f"{label}: the <!-- rungtest --> … <!-- /rungtest --> block is missing (A9, rules/RUNGS.toml)")
         return "?"
     verdict = {}
+    judged = []
     for l in [x.strip() for x in blocks[0].splitlines() if x.strip()]:
+        mj = re.match(r"[-*]\s*\**JUDGED\**\s*·\s*(.*)$", l)
+        if mj:
+            f = [x.strip() for x in mj.group(1).split(" · ")]
+            if not f or f[0] not in list("abcde") + ["off"]:
+                errors.append(f"{label}: '- JUDGED · a|b|c|d|e|off · …' names the rung the analyst judges (A9c): “{l[:80]}”")
+            else:
+                judged.append(f[0])
+                check_departure(f, l, label, errors, [], lead=1)
+            continue
         mm = re.match(r"[-*]\s*\**([b-e]\d)\**\s*·\s*(PASS|FAIL|OPEN)\s*·\s*(\S.*)$", l)
         if not mm:
             errors.append(f"{label}: rung test line does not read '- c2 · PASS|FAIL|OPEN · evidence': “{l[:80]}”")
@@ -2694,6 +2734,10 @@ def rung_test(text: str, label: str, errors: list) -> str:
         ids = [c["id"] for c in conds if c["rung"] == r]
         if ids and all(verdict.get(i) == "PASS" for i in ids):
             supported = r
+    if len(judged) > 1:
+        errors.append(f"{label}: the rung test has more than one JUDGED line")
+    if judged and judged[0] != supported:
+        return judged[0]
     return supported
 
 
@@ -2701,8 +2745,8 @@ def check_rung(text: str, label: str, errors: list) -> str:
     sup = rung_test(text, label, errors)
     es = load_toml(HIST / "endstate.toml")
     if sup != "?" and es.get("rung") not in ("off", sup):
-        errors.append(f"endstate.toml: rung ({es.get('rung')}) is not the rung the test in {label} supports ({sup}) — "
-                      f"change the end state, or the verdicts if the evidence says otherwise")
+        errors.append(f"endstate.toml: rung ({es.get('rung')}) is not the rung the test in {label} supports or judges ({sup}) — "
+                      f"change the end state, or the verdicts if the evidence says otherwise, or defend a departure in a JUDGED line (A9c)")
     return sup
 
 

@@ -10,7 +10,13 @@
 #
 # Verdicts: PASS, FAIL, or OPEN (the record cannot yet say). The rung the test supports is the
 # highest rung whose conditions all PASS; (a) if none does. history/endstate.toml must hold that
-# rung, or "off" with off_ladder naming the outcome (G5). The values named below are guides to the
+# rung, or "off" with off_ladder naming the outcome (G5), or the rung the analyst judges where his
+# honest judgment departs from the test (RULES A9c, R16). A departure is one line in the block:
+#
+#   - JUDGED · <a|b|c|d|e|off> · <the mechanism the conditions miss or mis-weight> · <the evidence> ·
+#     <the case against, at full weight> · low|medium|high · <what would confirm or overturn it>
+#
+# It is re-tested every time the rung is called, and never carried. The values named below are guides to the
 # evidence, not thresholds that decide by themselves: a condition passes on the war, not on a number.
 # Rungs are not cumulative: each rung's conditions describe that rung in full.
 # Changing these conditions is a change to the rules: the user's to make.
