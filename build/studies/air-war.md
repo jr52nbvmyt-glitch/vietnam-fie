@@ -23,7 +23,7 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
-| VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | — | — | | study (CP06, since 029) |
+| VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | +2 to +3 against history (low) | — | | study (CP06, since 029, since 047) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -25.1 to -20.6 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 045) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
@@ -33,7 +33,7 @@ The margin over history is therefore large inside the air war and small outside 
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -2.5 to -1.5 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -9.5 to -7 against history (low) | -8 to -5.5 against history (low) | -7.5 to -5.5 against history (low) | -9 to -6.5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -0.5 to +1 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
 | POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.33 to +0.4 against history (low) | -0.02 to +0.14 against history (low) | -0.64 to -0.42 against history (low) | -0.65 to -0.55 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 040, since 044, since 045) |
-| LOG.helicopter_hours | — | -3.8 to -1.55 against history (low) | — | — | — | — | — | | study (since 046) |
+| LOG.helicopter_hours | — | -3.3 to -0.85 against history (low) | — | — | — | — | — | | study (since 047) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
 
@@ -649,6 +649,15 @@ Memorandum 046 (16 December 2026) changed the air war's logistics rather than it
 - value · LOG.helicopter_hours · P2 · Δ-3.8..-1.55 · low · thousand hours a month against history at the end of 1967: the record's −4.7 to −2.75 with memorandum 046's net +0.9 to +1.2 from parts on the C-5M lane and helicopters flown whole by C-17, net of the C-141's removal
 <!-- /since -->
 
+#### Memo 047 — A logistics, supply-chain, depot and storage overhaul for the US forces and the RVNAF from 1 January 1964, built from its first day for the American departure, with a brigade-sized US Army Corps of Engineers element to build and run it · 2026-12-16
+<!-- since 047 -->
+Memorandum 047 (16 December 2026) changed the air war's logistics on the ground. From 1964 the American theater's single enterprise system found the part a grounded helicopter needed in theater, in about one to three days, where history's depots held it unfound among nearly 200,000 stocked lines; the theater flew about 500–700 more helicopter hours a month in 1967 than the record's war, compounding with memorandum 046's C-5M lane rather than saturating it, together about 1,100–1,800, a sixth to a quarter of what memorandum 019's demands had taken. The hours were availability, and the enemy's choice of fights absorbed them. From 1964 the VNAF's parts ran on the Central Logistics Command's inventory, and under the ration of 1974 the war reserve's parts and the inventory's redistribution kept about 2–3 more points of the VNAF's aircraft operational than the record's at the end of 1974, net of memorandum 046's thin stockage, which the reserve took back; on 3 December 1973 the Nha Be fire burned three cells and the VNAF flew every operational sortie of December, cutting only its training. In April 1976 three VNAF CH-47s flew 150–200 long rounds from Long Binh into Xuan Loc on the nights of 12 and 13 April under the 57mm regiment's reach.
+- value · LOG.helicopter_hours · P2 · Δ-3.3..-0.85 · low · thousand hours a month against history at the end of 1967: the record's −3.8 to −1.55 after memorandum 046 with memorandum 047's +0.5 to +0.7 found in theater by the enterprise system⁶⁰
+- value · VNAF.capability.maintenance · P6 · Δ2..3 · low · points more of the VNAF's aircraft operational at the end of 1974 than the record's: the war reserve's parts and the inventory under the ration, net of the lane's thin stockage
+
+*Chapter values Memo 047 moved on this study's variables: P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -716,3 +725,4 @@ Memorandum 046 (16 December 2026) changed the air war's logistics rather than it
 57. The exercise's own judgment (R15), not a measured figure.
 58. From memorandum 045's record.
 59. From memorandum 046's record.
+60. From memorandum 047's record.

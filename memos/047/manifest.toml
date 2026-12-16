@@ -4,9 +4,9 @@
 memo = "047"
 title = "A logistics, supply-chain, depot and storage overhaul for the US forces and the RVNAF from 1 January 1964, built from its first day for the American departure, with a brigade-sized US Army Corps of Engineers element to build and run it"
 received = "2026-12-16"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P4", "P6", "P7"]
 links = ["008", "023", "029", "035", "046"]
 
 [deviation]
