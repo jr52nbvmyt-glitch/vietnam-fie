@@ -4,7 +4,7 @@
 memo = "042"
 title = "AN/PVS-31A binocular night vision for leaders, machine gunners and special forces, the AN/PVS-14 monocular for every other US and Vietnamese soldier including the RF and PF, and the AN/PEQ-15 aiming laser as standard issue"
 received = "2026-12-16"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["004", "027", "008", "029", "009", "026", "016"]
@@ -51,29 +51,83 @@ status = "active"
 [[push]]
 provision = "P042b"
 var = "RFPF.effectiveness.night_patrol"
-dlow = 4
-dhigh = 5
-at = "P4"
+dlow = 2
+dhigh = 2.5
+at = "P2"
 conf = "low"
-note = "4-5 more night ambushes and patrols a month per PF platoon by the end of 1971: a PF squad that can see 300 m on a starlit night leaves the wire, because the dark that made the ambush the enemy's now makes it the squad's"
+note = "added in Part 2: 2-2.5 more night ambushes and patrols a month per PF platoon by the end of 1967: the squad that can see 300 m on a starlit night goes out to the path, where the record's bites, boots, load and course had taken it only 1.2-1.6 more; held down because the radio and the gunship had already taught many posts to stay inside the wire and call (POS008-4, F008-12; Part 2 F042-9)"
 
 [[push]]
 provision = "P042b"
-var = "RFPF.effectiveness.outpost_defence"
+var = "RFPF.effectiveness.night_patrol"
 dlow = 3
 dhigh = 4
 at = "P4"
 conf = "low"
-note = "3-4 points more of attacked RF and PF outposts hold by the end of 1971: the sapper in the wire is seen at 150-300 m instead of at the last strand, on nights the moon or the stars give the tube light to work with; low confidence, weather and canopy decide many nights"
+note = "3-4 more night ambushes and patrols a month per PF platoon by the end of 1971, revised in Part 2 from 4-5: a PF squad that can see 300 m on a starlit night leaves the wire, because the dark that made the ambush the enemy's now makes it the squad's; about half the platoons keep the habit of calling fire from inside the wire, and the device does not change their leaders (Part 2 F042-9, F042-24)"
+
+[[push]]
+provision = "P042b"
+var = "RFPF.effectiveness.night_patrol"
+dlow = 1.5
+dhigh = 2
+at = "P6"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): 1.5-2 more night ambushes and patrols a month per PF platoon in III and IV Corps at the end of 1975: about 55-70% of the monoculars working under the ration of 1974 and the Republic's own cells, and the habit kept where the leader kept it (Part 2 F042-5, F042-10)"
+
+[[push]]
+provision = "P042b"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 2
+dhigh = 2.5
+at = "P2"
+conf = "low"
+note = "added in Part 2: 2-2.5 points more of attacked RF and PF outposts hold by the end of 1967, on top of a stack of 16.4-20.9: the listening post sees the sappers at 150-300 m on the nights and at the posts the gunship does not cover; on clear nights inside the net the Front already declined the covered post, and that gain is the gunship's, counted once (POS015-3, POSCP08-2; Part 2 F042-6)"
+
+[[push]]
+provision = "P042b"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 2.5
+dhigh = 3
+at = "P4"
+conf = "low"
+note = "2.5-3 points more of attacked RF and PF outposts hold by the end of 1971, narrowed in Part 2 from 3-4 for the overlap with the gunship's clear nights: the sapper in the wire is seen at 100-300 m instead of at the last strand, on overcast nights at about a third of that, which is still more than the eye; low confidence, weather and canopy decide many nights (Part 2 F042-6)"
+
+[[push]]
+provision = "P042b"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 1.5
+dhigh = 2
+at = "P6"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): 1.5-2 points more of attacked outposts hold in III and IV Corps at the end of 1975, with about 55-70% of the monoculars working and the sappers holding captured goggles of their own (Part 2 F042-10, F042-23)"
 
 [[push]]
 provision = "P042c"
 var = "RFPF.effectiveness.outpost_defence"
-dlow = 1.5
-dhigh = 2
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "low"
+note = "added in Part 2: 0.5-0.7 points more outposts hold by the end of 1967: the gunner on the final protective line with the binocular puts his infrared laser and illuminator on the gap in the wire; the rifleman aims through his CompM5 behind the monocular without the laser (Part 2 F042-2)"
+
+[[push]]
+provision = "P042c"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 0.8
+dhigh = 1
 at = "P4"
 conf = "low"
-note = "1.5-2 points more outposts hold: the defender seen through the tube is hit, because the infrared dot puts the round where the tube shows the man without raising the carbine to a sight he cannot use under a goggle"
+note = "0.8-1 point more outposts hold by the end of 1971, revised in Part 2 from 1.5-2: Part 1's verdict that a goggled man cannot use his carbine's sight is wrong against memorandum 004's CompM5, which has night-vision settings and is used behind the monocular, so the laser's own gain is the machine gun's, the binocular wearer's and the illuminator's under canopy (Part 2 F042-2)"
+
+[[push]]
+provision = "P042b"
+var = "ARVN.effectiveness.night_ops"
+dlow = 5
+dhigh = 6
+at = "P2"
+conf = "low"
+note = "added in Part 2: 5-6 points more of ARVN ambushes and patrols conducted at night by the end of 1967, on top of the stack's 1.8-2.4: the 7th, 9th and 21st Divisions' companies put platoons on the canal banks after dark because every man can see; the battalion commander still decides whether they go (Part 2 F042-1, F042-9)"
 
 [[push]]
 provision = "P042b"
@@ -85,6 +139,24 @@ conf = "low"
 note = "7-9 points more of ARVN ambushes and patrols conducted at night by the end of 1971: every man sees, so the battalion that history kept inside its perimeter after dark can put platoons on the trails; the commander's will, not the device, sets the rest"
 
 [[push]]
+provision = "P042b"
+var = "ARVN.effectiveness.night_ops"
+dlow = 4
+dhigh = 5
+at = "P6"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): 4-5 points more of ARVN ambushes and patrols at night at the end of 1975: the habit survives the ration in the divisions that kept it, the 18th, 21st and 25th among them, on 55-70% of the devices (Part 2 F042-10)"
+
+[[push]]
+provision = "P042a"
+var = "ARVN.effectiveness.small_unit"
+dlow = 1.5
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "added in Part 2: 1.5-2 points more of company-and-below contacts initiated by the ARVN by the end of 1967: the night ambush is a contact the ARVN opens, and the squad leader with depth perception places it (Part 2 F042-1)"
+
+[[push]]
 provision = "P042a"
 var = "ARVN.effectiveness.small_unit"
 dlow = 1.5
@@ -94,13 +166,22 @@ conf = "low"
 note = "1.5-2 points more of company-and-below contacts initiated by the ARVN by the end of 1971: the squad and platoon leader with depth perception and both eyes on the ground move the unit at night and place its guns"
 
 [[push]]
+provision = "P042a"
+var = "ARVN.effectiveness.small_unit"
+dlow = 0.6
+dhigh = 0.8
+at = "P7"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): 0.6-0.8 points more of company-and-below contacts the ARVN initiated in 1976: the 18th Division's and the Airborne's leaders' binoculars, about half of them working on cells from Bien Hoa and the last aid deliveries, at Xuan Loc and Hung Nghia (Part 2 F042-10)"
+
+[[push]]
 provision = "P042b"
 var = "ENEMY.engagement_control"
-dlow = -4
-dhigh = -3
+dlow = -2.5
+dhigh = -2
 at = "P2"
 conf = "low"
-note = "3-4 points fewer platoon-or-larger engagements initiated by the enemy by the end of 1967: the night attack and the night approach to an ambush site stop being his alone; he keeps the choice under canopy, in rain and on moonless overcast nights"
+note = "2-2.5 points fewer platoon-or-larger engagements initiated by the enemy by the end of 1967, revised in Part 2 from 3-4: the night attack and the night approach to an ambush site stop being his alone, but the clear nights on which the tube sees farthest are the nights the gunship and the orbits had already taken from him (POS015-3, POS018-1); he keeps the choice under canopy, in rain and on moonless overcast nights (Part 2 F042-6, F042-7)"
 
 [[push]]
 provision = "P042a"
@@ -109,34 +190,61 @@ dlow = 1
 dhigh = 1.5
 at = "P2"
 conf = "low"
-note = "1-1.5 points more of located main-force units engaged before they break contact: the night withdrawal a regiment made at dusk is followed by platoons whose leaders can see, and the machine guns keep firing on what the gunners see"
-
-[[push]]
-provision = "P042b"
-var = "US.casualties"
-dlow = -260
-dhigh = -210
-at = "P2"
-conf = "low"
-note = "210-260 fewer of 1967's Americans killed: the sapper and the night assault on a firebase or a night defensive position are seen and stopped short of the wire; low confidence, it could plausibly be half or double"
-
-[[push]]
-provision = "P042c"
-var = "US.casualties"
-dlow = -140
-dhigh = -110
-at = "P2"
-conf = "low"
-note = "110-140 fewer of 1967's Americans killed: aimed fire at night from the first minute of a contact, and the illuminator for the close fight under canopy where the tube alone shows nothing"
+note = "1-1.5 points more of located main-force units engaged before they break contact: the night withdrawal a regiment made at dusk is followed by platoons whose leaders can see, and the machine guns keep firing on what the gunners see; inside an orbit the aircraft sees the column and the platoon holds it (POS018-1)"
 
 [[push]]
 provision = "P042a"
 var = "US.casualties"
-dlow = -70
-dhigh = -50
+dlow = -55
+dhigh = -45
 at = "P2"
 conf = "low"
-note = "50-70 fewer of 1967's Americans killed: leaders who see the ground at night keep squads off the open paddy dike and put the guns where the enemy will come"
+note = "45-55 fewer of 1967's Americans killed, revised in Part 2 from 50-70: leaders who see the ground at night keep squads off the open paddy dike and put the guns where the enemy will come; checked against the plate, the gunship's night fire and the signals warning, which save men in the same night fights (Part 2 F042-21)"
+
+[[push]]
+provision = "P042b"
+var = "US.casualties"
+dlow = -195
+dhigh = -165
+at = "P2"
+conf = "low"
+note = "165-195 fewer of 1967's Americans killed, revised in Part 2 from 210-260: the sapper and the night assault on a firebase or a night defensive position are seen short of the wire; checked against the gunship's 80-400, the signals warning's 60-80 and the plate, which save men in the same nights; low confidence, it could plausibly be half or double (Part 2 F042-21)"
+
+[[push]]
+provision = "P042b"
+var = "US.casualties"
+dlow = -150
+dhigh = -125
+at = "P3"
+conf = "low"
+note = "added in Part 2: 125-150 fewer of 1968's Americans killed: the first wave of Tet and the sapper attacks of May and August came at night against perimeters whose listening posts and gunners could see; checked against the signals warning of Tet (POS028-2), which put the bases on alert but could not see the wire; low confidence (Part 2 F042-21)"
+
+[[push]]
+provision = "P042c"
+var = "US.casualties"
+dlow = -80
+dhigh = -66
+at = "P2"
+conf = "low"
+note = "66-80 fewer of 1967's Americans killed, revised in Part 2 from 110-140: the machine gunner's laser and illuminator on the final protective line and the close fight under canopy; the rifleman already aims through his CompM5 behind the monocular (Part 2 F042-2, F042-21)"
+
+[[push]]
+provision = "P042c"
+var = "US.casualties"
+dlow = -50
+dhigh = -42
+at = "P3"
+conf = "low"
+note = "added in Part 2: 42-50 fewer of 1968's Americans killed, on the same mechanism in the night fights of Tet and the summer (Part 2 F042-21)"
+
+[[push]]
+provision = "P042b"
+var = "POP.night_control.IV_corps"
+dlow = 1.5
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "added in Part 2: 1.5-2 points more of the Delta's rural population in hamlets the GVN holds after dark by the end of 1967: the PF squad on the canal path at night where the tax collector walked, in Long An, Dinh Tuong and Chuong Thien; much less beyond the posts' reach in An Xuyen (Part 2 F042-4, F042-24)"
 
 [[push]]
 provision = "P042b"
@@ -149,6 +257,24 @@ note = "2-3 points more of the Delta's rural population in hamlets the GVN holds
 
 [[push]]
 provision = "P042b"
+var = "POP.night_control.IV_corps"
+dlow = 1
+dhigh = 1.5
+at = "P6"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): 1-1.5 points more of the Delta's rural population held after dark at the end of 1975, on the devices the ration and the Republic's cells kept working (Part 2 F042-10)"
+
+[[push]]
+provision = "P042b"
+var = "POP.night_control.III_corps"
+dlow = 1
+dhigh = 1.5
+at = "P2"
+conf = "low"
+note = "added in Part 2: 1-1.5 points more of III Corps' rural population held after dark by the end of 1967, in Hau Nghia's and Long An's open paddy more than in the rubber of Binh Duong and the forest of Phuoc Tuy"
+
+[[push]]
+provision = "P042b"
 var = "POP.night_control.III_corps"
 dlow = 1.5
 dhigh = 2
@@ -158,12 +284,21 @@ note = "1.5-2 points more of III Corps' rural population held after dark by the 
 
 [[push]]
 provision = "P042b"
+var = "POP.night_control.II_corps"
+dlow = 0.5
+dhigh = 1
+at = "P4"
+conf = "low"
+note = "added in Part 2 (DIRR01-3, the binding facet): 0.5-1 point more of II Corps' rural population held after dark by the end of 1971: the coast's paddy from Tuy Hoa to Phan Thiet is open ground where the monocular works, but the north-east monsoon's cloud and rain from October to February and the PAVN 3rd Division in northern Binh Dinh hold most of it as history's, and the Highlands' villages lie under canopy and beside the camps (Part 2 F042-7)"
+
+[[push]]
+provision = "P042b"
 var = "VC.local_force"
 plow = -5
 phigh = -4
 at = "P4"
 conf = "low"
-note = "4-5% fewer local-force and guerrilla fighters by the end of 1971: the guerrilla's night movement between hamlets costs him more men to the PF ambush, and the hamlet youth he recruits sees it"
+note = "4-5% fewer local-force and guerrilla fighters by the end of 1971: the guerrilla's night movement between hamlets costs him more men to the PF ambush, and the hamlet youth he recruits sees it; guerrilla squads and district companies, not the main force"
 
 [[push]]
 provision = "P042c"
@@ -178,12 +313,12 @@ note = "a fraction of a point more ghost and ornamental strength: a monocular wo
 [[depend]]
 provision = "P042b"
 var = "LOG.distribution"
-note = "a battery a week or so to each of hundreds of thousands of men in outposts the convoys reach late"
+note = "a cell a week or so to each of hundreds of thousands of men in outposts the convoys reach late"
 
 [[depend]]
 provision = "P042b"
 var = "ARVN.self_sufficiency.logistics"
-note = "AA cells drawn through the RVNAF supply chain; after March 1973 they are aid deliveries"
+note = "AA cells drawn through the RVNAF supply chain; after March 1973 they are aid deliveries, except the share the Republic's battery works can make (P008b)"
 
 [[depend]]
 provision = "P042c"
@@ -219,3 +354,18 @@ note = "the infrared pointer marks targets for gunships and aircraft with goggle
 provision = "P042a"
 var = "INTEL.penetration"
 note = "captured and sold devices and cells give the enemy a view of the infrared beams"
+
+[[depend]]
+provision = "P042b"
+var = "ARVN.self_sufficiency.maintenance"
+note = "added in Part 2: tubes, mounts and switches are repaired at the depot or replaced from CONUS; the Republic cannot make a tube"
+
+[[depend]]
+provision = "P042c"
+var = "STRIKE.responsiveness"
+note = "added in Part 2: the post's infrared mark is worth what the gunship or the guns overhead can do with it in the minutes the attack is forming"
+
+[[depend]]
+provision = "P042b"
+var = "POP.civilian_harm"
+note = "added in Part 2: the man on the path at night is seen and can be identified or shot; which depends on the rules of the ambush and the leader who keeps them"
