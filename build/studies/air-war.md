@@ -17,9 +17,9 @@ The margin over history is therefore large inside the air war and small outside 
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
-| AIR.north_effect | 73–78 (history 0; medium) | +10.4 to +15.3 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06, since R13) |
+| AIR.north_effect | 73–78 (history 0; medium) | +10.4 to +15.3 against history (low) | +15 to +21 against history (low) | +58 to +66 against history (low) | — | 0 against history (low) | — | | study (CP06, since R13, since R15) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
-| AIR.losses | -53 to -41 against history (low) | -327 to -255 against history (low) | -1 to +15 against history (low) | -17 to -13 against history (low) | -73 to -53 against history (low) | 0 against history (medium) | — | | study (CP06, since 041) |
+| AIR.losses | -53 to -41 against history (low) | -327 to -255 against history (low) | +33 to +43 against history (low) | +100 to +121 against history (low) | -32 to -22 against history (low) | 0 against history (medium) | — | | study (CP06, since 041, since R15) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
@@ -27,7 +27,7 @@ The margin over history is therefore large inside the air war and small outside 
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
 | STRIKE.responsiveness | -13 to -10 against history (low) | -24.6 to -20.3 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 041) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -19.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -19.5% against history (low) | -17% to -13% against history (low) | -13% to -9% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | SANCT.laos | 0 against history (medium) | +10.3 to +14 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 036) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -2.5 to -1.5 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -9.5 to -7 against history (low) | -8 to -5.5 against history (low) | -7.5 to -5.5 against history (low) | -9 to -6.5 against history (low) | chapters |
@@ -620,6 +620,17 @@ Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the
 - value · AIR.north_effect · P2 · Δ10.4..15.3 · low · points of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967 against history's: the study's +9.8..+14.5 and about 0.6–0.8 more from the diesel sets struck on the open list through 1967 (EVCP09-1, E11)
 <!-- /since -->
 
+#### R15 — Revision · 2026-12-16
+<!-- since R15 -->
+**Revision R15 (erratum E11, the user's decision of 16 December 2026), no halt.** The bombing of the North did not stop on 1 November 1968 and ran without a pause to 15 January 1973. From 1969 it ran at a falling weight, about 2,000–2,400 attack sorties a month falling to about 1,100–1,400 by 1971, half on the North's panhandle and half on the never-closed list; the North stopped raising its plants after losing two in 1969 and ran on diesel sets and the Chinese grid to 1972. It lost about 128–150 American aircraft from November 1968 to March 1972, killed or wounded about 8,000–10,000 of the North's civilians and raised the Trail's measured loss at the 1971 peak by three to four points. In March 1972 it took about 25–35 of the B-5 Front's 90–120 armoured vehicles in their parks. Linebacker became a surge, not an opening; there was no 20th-parallel limit, no Christmas pause and no halt above the 20th in December⁵⁷.
+- value · AIR.losses · P3 · Δ33..43 · low · aircraft against history's: the study's 30–40 more over Hanoi in the summer of 1968, less about 5–7 reconnaissance Phantoms, plus one F-35A, and about 8–10 more over the North in November–December 1968, when history's halt flew none
+- value · AIR.north_effect · P4 · Δ58..66 · low · points of the North's 1964 power and bulk-fuel capacity out of action at the end of 1971 against history's North, which had rebuilt most of its plants behind its halt: this war's North lost two new halls in 1969 and ran on diesel sets and the Chinese grid to 1972
+- value · AIR.losses · P4 · Δ100..121 · low · aircraft against history's in 1969–71: the study's 11–14 fewer over Laos, and about 114–132 lost over the North in the campaign history's halt did not fly
+- value · AIR.losses · P5 · Δ-32..-22 · low · aircraft in 1972: the study's 30–38 fewer, and about 6–8 more over the North in January–March, two or three of them over the B-5 Front's parks
+
+*Chapter values R15 moved on this study's variables: P3 TRAIL.tonnage_arriving -15% to -11% against history (low) → -17% to -13% against history (low); P4 TRAIL.tonnage_arriving -12% to -4% against history (low) → -13% to -9% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -684,3 +695,4 @@ Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the
 54. The exercise's own judgment (R12), not a measured figure.
 55. From memorandum 044's record.
 56. The exercise's own judgment (R13), not a measured figure.
+57. The exercise's own judgment (R15), not a measured figure.

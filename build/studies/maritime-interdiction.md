@@ -25,7 +25,7 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 |---|---|---|---|---|---|---|---|---|---|
 | INFIL.sea | — | -4,900 to -4,100 against history (low) | — | — | — | — | -32,000 to -26,000 against history (low) | | study (since 043) |
 | SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -5.4 to -3.5 against history (low) | — | — | — | | study (CP06, since 038) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -19.5% against history (low) | -15% to -11% against history (low) | -12% to -4% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -19.5% against history (low) | -17% to -13% against history (low) | -13% to -9% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
