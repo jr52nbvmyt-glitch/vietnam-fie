@@ -20,27 +20,27 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
 | ARVN.effectiveness | -21% to -15% against history (low) | -30% to -22% against history (low) | -28% to -22% against history (low) | -23% to -17% against history (low) | -19% to -13% against history (low) | -29% to -23% against history (low) | -30% to -25% against history (low) | -20% to -15% against history (low) | chapters |
-| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +6 to +8 against history (low) | +6.5 to +8 against history (low) | +3.5 to +4.5 against history (low) | unjudged | unjudged | +3 to +4 against history (low) | unjudged | chapters |
+| ARVN.effectiveness.small_unit | +1 to +5 against history (low) | +7.5 to +9.5 against history (low) | +8 to +10 against history (low) | +5 to +6.5 against history (low) | unjudged | unjudged | +3.6 to +4.8 against history (low) | +4.5 to +6 against history (low) | chapters |
 | ARVN.effectiveness.combined_arms | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.anti_armor | unjudged | unjudged | unjudged | unjudged | +4 to +5.5 against history (low) | +2.5 to +3.8 against history (low) | +3 to +4 against history (low) | +2 to +3.2 against history (low) | chapters |
 | ARVN.effectiveness.urban | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -3 to -2 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -9.5 to -7 against history (low) | -8 to -5.5 against history (low) | -7.5 to -5.5 against history (low) | -9 to -6.5 against history (low) | chapters |
 | ARVN.effectiveness.mobile_defence | unjudged | unjudged | unjudged | +1 to +2 against history (low) | 0 to +1 against history (low) | +11 to +14.5 against history (low) | +5.5 to +7.5 against history (low) | unjudged | chapters |
-| ARVN.effectiveness.night_ops | +1.4 to +1.8 against history (low) | +1.8 to +2.4 against history (low) | unjudged | unjudged | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.effectiveness.night_ops | +4.5 to +5.5 against history (low) | +7 to +8 against history (low) | +7.5 to +9 against history (low) | +8.5 to +10.5 against history (low) | unjudged | +4 to +5 against history (low) | +2.5 to +3.5 against history (low) | +5 to +6.5 against history (low) | chapters |
 | RFPF.effectiveness | +4 to +10 against history (low) | +13.4 to +16.9 against history (low) | +6 to +14 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +4 to +11 against history (low) | — | | study (CP06, since 027, since 029) |
-| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +16.4 to +20.9 against history (low) | +7 to +15 against history (low) | +5.5 to +8 against history (low) | +3 to +9 against history (low) | +7 to +10 against history (low) | — | | study (CP06, since 026, since 027, since CP08) |
-| RFPF.effectiveness.night_patrol | — | +1.2 to +1.6 against history (low) | — | — | — | — | — | | study (since 029) |
+| RFPF.effectiveness.outpost_defence | +4.5 to +10.6 against history (low) | +19 to +22.5 against history (low) | +7 to +15 against history (low) | +9 to +11.5 against history (low) | +3 to +9 against history (low) | +9 to +11.5 against history (low) | — | | study (CP06, since 026, since 042) |
+| RFPF.effectiveness.night_patrol | — | +3.2 to +4.1 against history (low) | — | +3 to +4 against history (low) | — | +1.5 to +2 against history (low) | — | | study (since 042) |
 | RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | — | | study (CP06) |
 | ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | +0.4 to +0.6 against history (low) | +4 to +5.5 against history (low) | 0 to +1.5 against history (low) | +12 to +16 against history (low) | +10 to +13 against history (low) | +11 to +14 against history (low) | chapters |
 | ARVN.self_sufficiency.maintenance | unjudged | +3 to +4.5 against history (low) | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | 0 to +1.5 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | +6 to +8 against history (low) | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 55.5–61 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
-| FIX.capability | — | +11.6 to +14.6 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 033) |
-| US.casualties | 1,298–1,314 (history 1,369; low) | 6,921–8,056 (history 9,378; low) | 12,378–13,027 (history 14,592; low) | 1,245–1,297 (history 1,380; low) | 251–271 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 53.5–58.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
+| FIX.capability | — | +13 to +15.5 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 042) |
+| US.casualties | 1,280–1,297 (history 1,369; low) | 6,620–7,755 (history 9,378; low) | 12,193–12,842 (history 14,592; low) | 1,228–1,280 (history 1,380; low) | 251–271 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
-| VC.local_force | — | — | — | — | — | — | — | | study, not yet judged |
+| VC.local_force | — | — | — | -5 to -4 against history (low) | — | — | — | | study (since 042) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -601,6 +601,21 @@ Memorandum 041 added no weapon carried by a soldier. Its effect in the area is t
 *Chapter values Memo 041 moved on this study's variables: P2 US.casualties 6,928–8,061 (history 9,378; low) → 6,921–8,056 (history 9,378; low); P5 US.casualties 253–273 (history 300; low) → 251–271 (history 300; low).*
 <!-- /since -->
 
+#### Memo 042 — AN/PVS-31A binocular night vision for leaders, machine gunners and special forces, the AN/PVS-14 monocular for every other US and Vietnamese soldier including the RF and PF, and the AN/PEQ-15 aiming laser as standard issue · 2026-12-16
+<!-- since 042 -->
+Memorandum 042 (16 December 2026) gave every US and Vietnamese soldier on the ground an AN/PVS-14 monocular from January 1964, every squad leader, platoon leader, machine gunner and special forces soldier an AN/PVS-31A binocular, and every M4A1, M249, M240L and M110A2 of those men an AN/PEQ-15 laser⁵²⁵²⁵². The rifleman aims passively through the CompM5 behind his monocular; the laser's real place is the machine gun's final protective line, as at Buon Ea Tieu in October 1969. The Popular Forces' path ambush became the Delta's routine from 1966, the posts saw first from Ap Binh Thanh in 1964, and the enemy's sappers held our tubes from 1965. After 1973 the lasers went dark first and the tubes ran on Bien Hoa's AA cells. The night patrol below is the stack's total with this memorandum; the outpost defence saturates with the gunship on clear nights.
+- value · RFPF.effectiveness.night_patrol · P2 · Δ3.2..4.1 · low · night ambushes and patrols a month per PF platoon above history's by the end of 1967: the stack's 1.2–1.6 and the monocular's 2–2.5, in about half the held belt's platoons
+- value · RFPF.effectiveness.night_patrol · P4 · Δ3..4 · low · the path ambush at its peak in the Delta in 1969–71, with about 1.25–1.35 million tubes on hand
+- value · RFPF.effectiveness.night_patrol · P6 · Δ1.5..2 · low · at the end of 1975 in III and IV Corps, the tubes about three in five working on the ration
+- value · RFPF.effectiveness.outpost_defence · P2 · Δ19..22.5 · low · points of attacked outposts that hold: the stack's 16.4–20.9 and the tubes' and lasers' 2.5–3.2, cut by a quarter after 1966 by the captured tubes
+- value · RFPF.effectiveness.outpost_defence · P4 · Δ9..11.5 · low · the stack's 5.5–8 and this memorandum's 3.3–4, the sappers inside before the post fires in about one attack in two rather than three in five
+- value · RFPF.effectiveness.outpost_defence · P6 · Δ9..11.5 · low · the Delta's posts on the ration's listening parties at the end of 1975, the lasers mostly dark
+- value · FIX.capability · P2 · Δ13..15.5 · low · points of located main-force units engaged before they break contact: the study's 11.6–14.6 and the binocular's 1–1.5, in open ground on clear nights only, with the orbits and the pursuit
+- value · VC.local_force · P4 · Δ-5..-4 · low · per cent of history's local force and guerrillas at the end of 1971, the guerrilla squads and district companies of the held belt killed on the night paths and not replaced
+
+*Chapter values Memo 042 moved on this study's variables: P1 ARVN.effectiveness.night_ops +1.4 to +1.8 against history (low) → +4.5 to +5.5 against history (low); P1 US.casualties 1,298–1,314 (history 1,369; low) → 1,280–1,297 (history 1,369; low); P2 ARVN.effectiveness.night_ops +1.8 to +2.4 against history (low) → +7 to +8 against history (low); P2 ARVN.effectiveness.small_unit +6 to +8 against history (low) → +7.5 to +9.5 against history (low); P2 ENEMY.engagement_control 55.5–61 (history 66; low) → 53.5–58.5 (history 66; low); P2 US.casualties 6,921–8,056 (history 9,378; low) → 6,620–7,755 (history 9,378; low); P3 ARVN.effectiveness.night_ops unjudged → +7.5 to +9 against history (low); P3 ARVN.effectiveness.small_unit +6.5 to +8 against history (low) → +8 to +10 against history (low); P3 US.casualties 12,378–13,027 (history 14,592; low) → 12,193–12,842 (history 14,592; low); P4 ARVN.effectiveness.night_ops unjudged → +8.5 to +10.5 against history (low); P4 ARVN.effectiveness.small_unit +3.5 to +4.5 against history (low) → +5 to +6.5 against history (low); P4 US.casualties 1,245–1,297 (history 1,380; low) → 1,228–1,280 (history 1,380; low); P6 ARVN.effectiveness.night_ops unjudged → +4 to +5 against history (low); P6 snapshot ARVN.effectiveness.night_ops unjudged → +5 to +6.5 against history (low); P6 snapshot ARVN.effectiveness.small_unit unjudged → +4.5 to +6 against history (low); P7 ARVN.effectiveness.night_ops unjudged → +2.5 to +3.5 against history (low); P7 ARVN.effectiveness.small_unit +3 to +4 against history (low) → +3.6 to +4.8 against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -660,3 +675,4 @@ Memorandum 041 added no weapon carried by a soldier. Its effect in the area is t
 49. The exercise's own judgment (memo 032), not a measured figure.
 50. From memorandum 033's record.
 51. From memorandum 035's record.
+52. From memorandum 042's record.

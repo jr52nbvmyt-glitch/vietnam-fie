@@ -1,65 +1,64 @@
-# The whole war — the ledger as it stands after memorandum 041
+# The whole war — the ledger as it stands after memorandum 042
 
-*Written by fie.py from the <!-- wholewar --> block of memorandum 041; replaced by the next. Never edit by hand (RULES A9a).*
+*Written by fie.py from the <!-- wholewar --> block of memorandum 042; replaced by the next. Never edit by hand (RULES A9a).*
 
-*Restated by memorandum 041 in full from memorandum 040's ledger. Memorandum 041 completes the air wing of every Ford-class carrier from January 1964 to August 1973: eight EA-18G Growlers, eight F-35Cs, four E-2Ds, ten MH-60Ss, eight MQ-25As and two C-2As a wing, beside memorandum 038's thirty-six Super Hornets. Its effects fall over the North in 1965–68 and 1972, over the passes in 1969–71, on the coastal road in the monsoon of 1966–67 and in the Gulf's shallows, and, through the North's missile drill, on the VNAF in 1972, 1975 and 1976. It adds no ground force and no tonnage to the South.*
+*Restated by memorandum 042 in full from memorandum 041's ledger. Memorandum 042 gives every American and Vietnamese soldier on the ground a monocular, every leader, machine gunner and special forces soldier a binocular, and every weapon they carry an infrared laser, from January 1964 to the end of the war; its effects fall on the posts and paths of 1964–75 in the held belt above all, on Tet's first wave, on the sappers of 1969–70, on the ration of 1974, and on both sides of the night of 1976. It adds no tonnage and moves no date.*
 
-**The North's side.** The ledger after memorandum 040 carries about 69,430–81,190 extra permanent losses. **Memorandum 041 adds about 140–240:**
+**The North's side.** The ledger after memorandum 041 carries about 69,570–81,430 extra permanent losses. **Memorandum 042 adds about 8,350–10,100**, almost all of them the Front's southern couriers, tax collectors, guerrillas and local-force men killed on the paths and at the posts:
 
-- **1964–65:** about 50–70, the officers and operators killed in the 236th Regiment's guidance cabins in the autumn of 1965 (EV041-1).
-- **1966:** about 30–50, the cabins of 1966 and the first LOW CEILING winter's drivers and road troops (EV041-1, EV041-2).
-- **1967:** about 30–60, the drivers, assistant drivers and road troops of the coastal road in January–March and the cabins of the year (EV041-2).
-- **1968:** about 10–20, the summer over Hanoi and the coast.
-- **1969–71:** about 5–10, the gunners and missile crews of the passes under the Growlers' HARMs (EC041-2).
-- **1972:** about 15–30, the missile crews and gun radars of the North and the DMZ front (EV000-75, EV041-3).
-- **1973–75:** no increment.
+- **1964–65:** about 1,000–1,200 (EV042-1, EV026-2, EV031-1).
+- **1966:** about 1,200–1,450, the first year of DARK PATH (EV042-3).
+- **1967:** about 1,350–1,600 (EV042-3).
+- **1968:** about 1,100–1,350, Tet's first wave at the walls and the year's paths (EV000-42).
+- **1969–71:** about 2,800–3,350, the peak (EV042-4, EV027-7).
+- **1972:** about 250–350, the Delta's paths during the offensive.
+- **1973–75:** about 650–800, the posts of Chuong Thien and the belt on the ration (EV015-8, EV042-5).
+- **1976:** carried in the cost of the extra year below.
 
-All [X-041], low confidence. The North could make or ship every one of these losses: the cabins came from Moscow in four to eight weeks, the operators from the school within the year, the drivers from the North's annual class; what the losses taught it was the drill of short emission, which it kept (DIRCP07-1, F041-17). **New total about 69,570–81,430**, low confidence: it could plausibly be two-thirds or half again [D].
+All [X-042], low confidence: it could plausibly be two-thirds or half again. The North could not ship these losses: the Front had to grow them in the hamlets, at a time when the hamlets were giving fewer, and what the losses taught it was to choose its weather, its targets and our beams (DIRCP07-1, F042-20). **New total about 77,920–91,530**, low confidence [D].
 
-**Taken alive.** About 6,500–7,500 kept after the exchanges of 1973 (REVR09-1, memorandum 040's 60–90 among them). **Memorandum 041: no increment**; the Navy took no prisoners on the North's coast.
+**Taken alive.** About 6,500–7,500 kept after the exchanges of 1973. **Memorandum 042 adds about 300–450**, couriers and guerrillas taken on the paths and held. **New total about 6,800–7,950.**
 
-**Tested against the North's classes.** About 120,000 fit young men came of age each year in the North, and it replaced 291,000 losses in 1968 alone [H]. The permanent losses, the replaced recruits and the replacement cadres together are now about **87,880–104,030** men over eleven years, adding this memorandum's 140–240 permanent losses [D]. That is about three-quarters to seven-eighths of one year's class. The test holds: the loss was absorbed within the flows.
+**Tested against the North's classes.** The permanent losses, the replaced recruits and the replacement cadres together are now about **96,230–114,130** men over eleven years, adding this memorandum's 8,350–10,100 [D]. That is about four-fifths of one year's northern class to a little under a year's, but most of this memorandum's share fell on the South's own recruits and not on the North's class. The test holds: the loss was absorbed within the flows.
 
 The draws that were not losses:
 
-- about 17,150–20,300 southern recruits the Front never raised: no increment;
+- about 17,150–20,300 southern recruits the Front never raised: **memorandum 042 adds about 1,200–1,800**, the hamlets of the held belt where the night path closed and recruiting at night became dangerous (F042-4). **New figure about 18,350–22,100**;
 - about 1,660–2,300 northern cadres sent south: no increment;
 - Group 559's people held in Laos at the end of 1967, about 10,300–14,500: no increment;
-- about 250,000–300,000 more labour-years of repair and carrying in 1965–66: **memorandum 041 adds about 800–1,200 more road troops and labourers on Route 15 and the forest roads west of Route 1A in the winters of 1966–68** (EV041-2, F041-8), and the labour of the decoy pits and prepared sites of the silent battalions, inside the labour-years (EV041-1);
-- about 300–800 more gunners for the 40–80 coastal 37mm and 57mm guns Moscow sent against the Gulf picture by 1967 (memorandum 037): no increment;
-- about 3,600–4,400 more men on 180–220 more 85mm and 100mm guns on the coast by 1967, and the labour of about 2,000 diesel sets and their smoke generators, inside the 250,000–300,000 labour-years (memorandum 038): no increment;
-- about 3,000–5,000 labourers on the DMZ's caves and decoy pits in 1967–68, and about 300–500 more gunners for the 40–70 more M-46s Moscow sent in 1968 and 1972 (memorandum 039): no increment;
-- Thanh's levy of March–May 1966 moved about 1,800–2,400 local-force men into the main-force regiments (EV040-2, free play); a transfer inside the Front, not a draw.
+- about 250,000–300,000 more labour-years of repair and carrying in 1965–66, with the road troops of memorandum 041 inside them: no increment;
+- about 300–800 more gunners for the coastal 37mm and 57mm guns (memorandum 037): no increment;
+- about 3,600–4,400 more men on the coast's heavy guns and the diesel sets' labour (memorandum 038): no increment;
+- about 3,000–5,000 labourers on the DMZ's caves and 300–500 more gunners for the M-46s (memorandum 039): no increment;
+- Thanh's levy of March–May 1966, a transfer inside the Front: no increment.
 
 **The allied side.**
 
-- **American lives (killed by hostile action).** About 5,855–7,005 after memorandum 040. **Memorandum 041 saves about 11–16:** about 0–1 in 1965, 4–5 in 1966, 5–7 in 1967 on Phase II's vector, 0–1 in 1968, none in 1969–71 within rounding, and about 2 in 1972 on Phase V's vector; Navy aircrew of the 27–39 aircraft not lost, at about two-fifths killed in each loss, and about 2 men lifted from the shallows who would have drowned, net of the four men of the MH-60S lost in the hills of Ha Tinh on 19 August 1967 and the 2–6 crew of the 1–2 more MH-60Ss lost inland in 1968–72 (EVCP02-4, EV020-3, EV000-75, F041-14, F041-19) [X-041]. Checked against memorandum 038's 37–48 aviators, the signals call and the EA-37B, which saved men from other threats. **New total about 5,866–7,021**, low confidence.
-- **American deaths not by hostile action.** About 189–194 fewer than history's 206 in the three fires. **Memorandum 041 adds about 2–3 fewer**: men in the water at the deck recovered by the plane-guard MH-60S in minutes, where the destroyer took tens of minutes (F041-5). **New total about 191–197 fewer.**
-- **Americans taken prisoner.** About 87–126 fewer. **Memorandum 041 adds about 9–13 fewer**, aviators recovered from the coast or not shot down (F041-19). **New total about 96–139 fewer.**
-- **American aircraft lost.** Rolling Thunder about 525–660 against history's 922 (REV041-1), memorandum 041 taking about 18–26 off REV038-1's 550–680; Linebacker about 105–115 against history's 134, memorandum 041 taking about 5–6 off; and over the passes in 1969–71 about 2–3, over the DMZ front about 1, in Linebacker II none or one. **Memorandum 041 in all: about 27–39 fewer** (F041-19).
-- **American hospitalized wounded and amputees.** About 560–830 fewer after memorandum 040. **Memorandum 041: no increment** beyond rounding; the aviators saved were mostly unhurt or lightly hurt ejections.
-- **South Vietnamese soldiers', territorials' and constables' lives.** About 30,700–37,820 after memorandum 040. **Memorandum 041 costs about 7–14 VNAF airmen**: three over the My Chanh in May 1972 (EV041-3), and about 4–11 in the A-29Cs lost to the missile drill over the springs of 1975 and 1976 (F041-21) [X-041]. **New total about 30,690–37,815**, low confidence.
-- **Strength present for duty** (DIRMT03-8): about seven to ten battalion-equivalents more per hundred manoeuvre battalions at the end of 1967, about six to eight at the end of 1968, about five to seven at the end of 1972 and of 1975. **Memorandum 041: no increment.**
-- **Other allies.** About 110–220 fewer dead. **Memorandum 041: no increment**; no allied force flew with the Navy's wings.
+- **American lives (killed by hostile action).** About 5,866–7,021 after memorandum 041. **Memorandum 042 saves about 865–1,070:** about 5–10 in 1964, 45–60 in 1965 (15–20 to July on Phase I's vector), 190–230 in 1966, 270–330 in 1967 on Phase II's vector, 165–200 in 1968 on Phase III's, 120–150 in 1969, 55–70 in 1970, 15–20 in 1971 on Phase IV's, and none in 1972 within rounding; the perimeters, listening posts and night patrols of the American battalions, net of about 15–25 killed by friendly fire on night patrols before the routes were registered, and checked against the plate, the gunship, the orbits and the signals warning, which saved different men at the same events (F042-15, F042-21) [X-042]. **New total about 6,730–8,090**, low confidence.
+- **American deaths not by hostile action.** About 191–197 fewer than history's 206 in the three fires. **Memorandum 042: no increment.** **Total about 191–197 fewer.**
+- **Americans taken prisoner.** About 96–139 fewer. **Memorandum 042: no increment**; the advisers taken at night posts in 1964–65 were too few to move the line.
+- **American aircraft lost.** **Memorandum 042: no increment**; the flare missions the tubes erased lost few aircraft in history.
+- **American hospitalized wounded and amputees.** About 560–830 fewer after memorandum 041. **Memorandum 042 adds about 2,400–3,000 fewer hospitalized wounded**, at about three wounded for each life on the same rates, low confidence. **New total about 2,960–3,830 fewer.**
+- **South Vietnamese soldiers', territorials' and constables' lives.** About 30,690–37,815 after memorandum 041. **Memorandum 042 saves about 3,600–4,800 net:** about 300–400 in Phase I, 1,000–1,300 in Phase II, 450–600 in 1968, 1,350–1,750 in 1969–71, 150–200 in 1972 and 350–550 in 1973–74, net of the PF killed by mines on the ambushed dikes (about 90–130 killed and wounded in 1967 alone), the patrols ambushed on their own beams (Hiep Hoa's six) and the self-defence members struck after dark (EV042-2, EV042-3, EV009-4) [X-042]. **New total about 34,290–42,615**, low confidence.
+- **Strength present for duty** (DIRMT03-8). **Memorandum 042: no increment** beyond rounding.
+- **Other allies.** About 110–220 fewer dead after memorandum 041. **Memorandum 042 costs about 30–60**: the Korean and other allied contingents were not issued the tubes, and the Front's night attacks moved in part to them (F042-8). **New total about 50–190 fewer.**
 
 **The civilians.**
 
 - **Memorandum 035's cost stands:** about 2,400–2,900 civilians killed and wounded in the cantonments in 1966–71, and about 100–140 dead on Highway 1 on 1 May 1972.
 - **Memorandum 036's cost stands:** about 350–450 killed and wounded by strikes on false returns in 1964–72.
 - **Memorandum 037's cost is mostly taken back** by memorandum 038's credit: about 1,700–2,400 fewer killed and wounded in III and IV Corps in 1965–73.
-- **Memorandum 039's net stands:** about 180–250 fewer a year, about 1,260–1,750 fewer over 1966–72, and about 4,500–9,000 more refugees in 1966–68.
-- **Memorandum 040's cost stands:** about 70–100 more South Vietnamese civilians killed and wounded in 1965–68, and about 5–10 Cambodians in the Mimot rubber.
-- **Memorandum 041's cost:** about 20–40 more North Vietnamese civilians killed and wounded by the freed sorties' restrikes in the towns of the coast in 1966–67 (EV038-1, F041-15), and about 20–40 junkmen of the Ha Tinh and Quang Binh cooperatives killed in the winter of 1966–67 carrying the coastal road's cargo (C041-2). **About 40–80 in all, low confidence [X-041].** No South Vietnamese, Cambodian or Lao civilian; the wing struck nothing in the South that memorandum 038's Super Hornets did not already strike.
-- **Refugees:** memorandum 041 adds none.
-- **Memorandum 038's Lao and Cambodian bomblet dead stand** at about 50–60.
-- **North Vietnamese civilians:** memorandum 039's 30–60 in Vinh Linh stand, and memorandum 041 adds its 40–80.
-- **The Lao line stays about 470–710** (REVR09-2, CP08).
-- **Linebacker II's civilian dead** are unchanged at about 900–1,200 against 1,624 historically.
+- **Memorandum 039's net stands:** about 1,260–1,750 fewer over 1966–72, and about 4,500–9,000 more refugees in 1966–68.
+- **Memorandum 040's cost stands:** about 70–100 more South Vietnamese civilians killed and wounded in 1965–68, and about 5–10 Cambodians.
+- **Memorandum 041's cost stands:** about 40–80 North Vietnamese civilians.
+- **Memorandum 042's cost:** about 1,100–1,600 South Vietnamese farmers, fishermen and travellers killed and wounded on the night paths in 1964–74, about 150–250 a year at the 1969–71 peak, by squads that saw a man and not who he was (F042-17) [X-042]. **Its credit:** about 700–1,100 fewer killed and wounded in the night fights at the posts and hamlets' edges, where defenders saw what they fired on, and under the illumination and harassing fire the tubes replaced (F042-13) [X-042]. Low confidence; the direction is in doubt.
+- **Refugees:** memorandum 042 adds none. In occupied Quang Ngai in the autumn of 1975 about 1,500–2,500 people taken from boats bound south by security sections with our tubes (EV042-6), counted among the governed and not the displaced.
+- **Memorandum 038's Lao and Cambodian bomblet dead stand** at about 50–60; **the North's civilians** at memorandum 039's 30–60 and memorandum 041's 40–80; **the Lao line** at about 470–710; **Linebacker II's civilian dead** at about 900–1,200 against 1,624.
 
 These are stated beside the credit and not netted against it.
 
-**The cost of the extra year.** About 22,900–28,500 South Vietnamese soldiers, 23,300–29,000 PAVN, 8,450–12,900 civilians and 280,000–340,000 more displaced (memorandum 039). **Memorandum 041: no increment**; it moves no date of 1975 or 1976.
+**The cost of the extra year.** About 22,900–28,500 South Vietnamese soldiers, 23,300–29,000 PAVN, 8,450–12,900 civilians and 280,000–340,000 more displaced (memorandum 039). **Memorandum 042 adds about 250–300 PAVN dead** in the night assaults at Xuan Loc, and saves about 100–200 of the 18th Division's men in them (EVCP06-7) [X-042]: **about 22,750–28,350 South Vietnamese soldiers and 23,550–29,300 PAVN**; the civilians and the displaced unchanged; no date moves.
 
-**How the lines combine** (unchanged from CP07). Lives are sub-additive: the same man is saved once, and about a third of the life-saving claims were the same men counted twice. This memorandum's aviators are counted net of memorandum 038's, the signals call's and the EA-37B's, and the MH-60S's rescues net of NIGHT HOIST's coast.
+**How the lines combine** (unchanged from CP07). Lives are sub-additive: the same man is saved once. This memorandum's lives at the posts are counted after the rifle's, the radio's, the gunship's, the sergeant's and the plate's at the same events, on the chapters' rates by year, and the posts held in Chuong Thien in 1974 inside the gunships' share.
 
-**What carries forward.** The provision's effect is the Navy's air war over the North at about a fifth less cost than memorandum 038 left it, and the North's missile drill of short emission, learned against the Growler in 1965–66 and carried south against the VNAF in 1972, 1975 and 1976. The first ends in August 1973; the second runs to the end of the war and is the provision's only effect on the Republic.
+**What carries forward.** The night of the hamlet in the held belt, contested from 1966 to 1975 where leaders took their platoons out; the listening post's habit and the light discipline of 1966; a local force about 4–5% smaller by 1971; and, on the other side, the tubes the enemy took in 1965 and in 1975, which made the Republic's last night his.

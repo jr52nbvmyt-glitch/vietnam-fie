@@ -6,13 +6,13 @@
 
 | Phase | Enemy | Allied | Both | Neither | Untagged |
 |---|---|---|---|---|---|
-| P1 | 12 | 20 | 12 | 3 | 44 |
-| P2 | 24 | 38 | 18 | 3 | 37 |
+| P1 | 12 | 21 | 12 | 3 | 44 |
+| P2 | 25 | 39 | 18 | 3 | 37 |
 | P3 | 16 | 11 | 2 | 1 | 3 |
-| P4 | 5 | 17 | 3 | 9 | 6 |
+| P4 | 5 | 18 | 3 | 9 | 6 |
 | P5 | 9 | 5 | 0 | 0 | 3 |
-| P6 | 13 | 6 | 2 | 4 | 4 |
-| P7 | 5 | 2 | 1 | 0 | 0 |
+| P6 | 14 | 6 | 2 | 5 | 4 |
+| P7 | 6 | 2 | 1 | 0 | 0 |
 
 ## The enemy's decisions
 
@@ -34,7 +34,7 @@ At 0140 on 18 February the Front's Thu Thua district company came for the post a
 ### The forty minutes at Duc Lap
 *19–20 Feb 1964 · The Regional Forces company post at Duc Lap on the Vam Co Dong, Duc Hoa District, Hau Nghia Province; the district town of Duc Hoa; the MACV operations centre and the EA-37B detachment at Tan Son Nhut · P1 · new · EV031-1*
 
-In its first two months the EA-37B detachment jammed every net in the 30–76 MHz band on which a Front voice was heard, because nobody had yet written down which nets were ours⁵. At about 0130 on 20 February the Duc Hoa district company and a sapper section came through the wire at Duc Lap, where Trung uy Le Van Sau had 81 of 104 men present; his operator called at 0134 and heard only a roar, because an EA-37B was jamming both nets⁶.
+In its first two months the EA-37B detachment jammed every net in the 30–76 MHz band on which a Front voice was heard, because nobody had yet written down which nets were ours⁵⁶. At about 0130 on 20 February the Duc Hoa district company and a sapper section came through the wire at Duc Lap, where Trung uy Le Van Sau had 81 of 104 men present; his sentries, with the monoculars issued at Duc Hoa three weeks before, saw the sapper section in the outer wire at 0126, and the company's two M249 gunners, whose binocular g
 
 ### The first posts and the Front's answer
 *1 Mar 1964 – 31 Jul 1965 · The Delta along the Bassac and the Mekong, the provinces around Saigon, and the coastal Centre from Quang Nam to Binh Dinh · P1 · new · EV002-2*
@@ -176,6 +176,11 @@ The big-unit battles of 1965–67 were each won on the ground, each followed by 
 
 The first Popular Forces payday under the new statute in Dinh Tuong was paid by a roving paymaster on a fixed circuit, as the Trust Fund's first design had it, and the Front took the circuit in a month. Lieutenant Do Van Sang of the IV Corps pay centre left Cai Lay district town at 0700 on 19 August with a jeep, a strongbox of about 1.4 million piasters for eleven platoons and an escort of four Popular Forces soldiers in a Dodge three-quarter-ton, and turned off Route 4 onto the canal road toward the posts of My Phuoc Tay⁴⁷.
 
+### The tubes over the wall: the captured monoculars of the Saigon belt
+*1 Oct 1965 – 31 Dec 1966 · Duc Hoa and Duc Hue Districts, Hau Nghia Province; Ben Luc and Thu Thua Districts, Long An Province; the Cholon market; the B-2 Front's sapper and reconnaissance battalions in the Saigon–Gia Dinh Region · P2 · new · EV042-2*
+
+The enemy did not have to make the device; he had to collect it, and by the end of 1965 he had collected a great many. Every post that fell gave him its platoon's monoculars; every dead PF soldier on a path gave him one; every deserter who went home took his, because it was signed on his pay card and not locked in an armoury, and the Cholon market paid about a month of a private's pay for one in 1965⁴⁸.
+
 ### The Da Nhim line
 *3 Oct 1965 – 31 Dec 1967 · The 230 kV Da Nhim line from Tuyen Duc to the Thu Duc and Bien Hoa substations · P2 · new · EV008-3*
 
@@ -184,17 +189,17 @@ From 3 October 1965 Region 6's sappers dropped towers on the 230 kV Da Nhim line
 ### Plei Me and the Ia Drang
 *19 Oct – 20 Nov 1965 · Plei Me and the Ia Drang valley, Pleiku Province; the Chu Pong and the Ia Drang in Ratanakiri Province, Cambodia · P2 · changed from history · EV000-23*
 
-On 19 October 1965 Chu Huy Man's B3 Front attacked Plei Me to ambush its relief, on an order sent by courier and not read. Ghostriders broke the 33rd Regiment's third night assault³, an OA-1K lased for strikes 150–300 metres from the wire (P019a, F019-3, E07)⁴⁸, and a Ranger company held inside the wire beside Major Charles Beckwith's relief force²⁵; the Gray Eagle found the 32nd Regiment waiting short of the camp, and it lost about 150–200 more dead and the relief about a third fewer⁴⁹³².
+On 19 October 1965 Chu Huy Man's B3 Front attacked Plei Me to ambush its relief, on an order sent by courier and not read. Ghostriders broke the 33rd Regiment's third night assault³, an OA-1K lased for strikes 150–300 metres from the wire (P019a, F019-3, E07)⁴⁹, and a Ranger company held inside the wire beside Major Charles Beckwith's relief force²⁵; the Gray Eagle found the 32nd Regiment waiting short of the camp, and it lost about 150–200 more dead and the relief about a third fewer⁵⁰³².
 
 ### The officers' trucks: the Cambodian army carries the cargo
 *19 Oct 1965 – 31 Dec 1967 · Route 4 from Sihanoukville; the FARK depots at Kompong Speu and Snoul; Route 13 to the Fishhook; Bien Hoa · P2 · new · EV021-4*
 
-After a strike near Kompong Speu killed four drivers and 23 bus passengers on 19 October 1965, MACV ended daylight strikes on Route 4. From January 1966 the B-2 Front paid FARK officers through the Hak Ly Trucking Company about 2–4% of the cargo's value to carry it in FARK trucks to Kompong Speu and Snoul⁵⁰¹⁵.
+After a strike near Kompong Speu killed four drivers and 23 bus passengers on 19 October 1965, MACV ended daylight strikes on Route 4. From January 1966 the B-2 Front paid FARK officers through the Hak Ly Trucking Company about 2–4% of the cargo's value to carry it in FARK trucks to Kompong Speu and Snoul⁵¹¹⁵.
 
 ### The Activity's war in the Saigon belt: the traitor hunt, Thanh's net, the listeners and the house on the Vam Co Dong
 *12 Nov 1965 – 27 Oct 1967 · The Ho Bo and Boi Loi woods; Cu Chi and An Ninh Tay, Hau Nghia Province; Hoc Mon and Go Vap; War Zone C; Memot, Cambodia · P2 · new · EVCP05-1*
 
-Raids on houses only the Saigon–Gia Dinh Region's standing committee knew, and the Special Branch's arrest together of five men the platform had joined from their aliases, led its security deputy Tu Lam to hunt a traitor²⁹. The hunt opened in January 1966, about six weeks sooner than it would have, because CANDLEWICK's follow-ons reached before dawn houses that no prisoner of the first raid could have named in time, and Tu Lam could imagine no way to do that but from inside⁵¹: the propaganda chief Hai Tan was shot on 23 March 
+Raids on houses only the Saigon–Gia Dinh Region's standing committee knew, and the Special Branch's arrest together of five men the platform had joined from their aliases, led its security deputy Tu Lam to hunt a traitor²⁹. The hunt opened in January 1966, about six weeks sooner than it would have, because CANDLEWICK's follow-ons reached before dawn houses that no prisoner of the first raid could have named in time, and Tu Lam could imagine no way to do that but from inside⁵²: the propaganda chief Hai Tan was shot on 23 March 
 
 ### The II Corps list and its abandonment
 *15 Nov 1965 – 2 Apr 1966 · Tuy An and Song Cau Districts, Phu Yen Province; Phu My and Phu Cat Districts, Binh Dinh Province; Qui Nhon · P2 · new · EV012-5*
@@ -204,7 +209,7 @@ In December 1965 Lieutenant Colonel Harold J. Beck's task group at Qui Nhon, on 
 ### The segment war: the bypasses, the guns and the day watch
 *6 Dec 1965 – 31 Dec 1967 · The Mu Gia, Ban Karai and Ban Raving passes and the routes south to Tchepone and Ban Laboy, Laos; Ubon, Nakhon Phanom and Takhli · P2 · new · EV021-6*
 
-From December 1965 the segment cell redrew about 900 km of segments every two weeks from an F-35A's dawn radar map, striking without Vientiane's wait⁵²⁵³³⁶. The segments took about 4–6% of the tonnage that would otherwise have reached the South in 1965–67, beyond the gunships and Reapers¹⁵; by the summer of 1967 bypasses carried a third of their traffic, the cell ten days behind the engineers.
+From December 1965 the segment cell redrew about 900 km of segments every two weeks from an F-35A's dawn radar map, striking without Vientiane's wait⁵³⁵⁴³⁶. The segments took about 4–6% of the tonnage that would otherwise have reached the South in 1965–67, beyond the gunships and Reapers¹⁵; by the summer of 1967 bypasses carried a third of their traffic, the cell ten days behind the engineers.
 
 ### Operation STONE GRANARY: the depot raids in the panhandle
 *6 Dec 1965 – 30 Apr 1967 · Base Areas 604 and 611 round Tchepone, Ban Bak and Ban Laboy, and the storage areas west of Route 92, Laos; Khe Sanh · P2 · new · EV033-3*
@@ -214,7 +219,7 @@ STONE GRANARY is the clearest record in the war of an enemy declining what a rai
 ### The binh tram go under the trees
 *6 Dec 1965 – 31 Dec 1967 · The Mu Gia and Ban Karai passes; Routes 911, 912, 23 and 92 south to Tchepone and the Ban Laboy ford; Base Areas 604 and 611, Laos; the Da Nang exploitation station; Nakhon Phanom and Ubon, Thailand · P2 · new · EV036-4*
 
-The radar's war on the Trail moved the enemy's stores out of its sight and moved the bottleneck onto the analysts, and both moves are this memorandum's downstream effects at work. In the dry season of 1965–66 the Da Nang aircraft flew strip maps of the passes and the routes south every night and flagged about 9–12 new truck parks, storage sites and fuel caches under double canopy a night⁵⁴.
+The radar's war on the Trail moved the enemy's stores out of its sight and moved the bottleneck onto the analysts, and both moves are this memorandum's downstream effects at work. In the dry season of 1965–66 the Da Nang aircraft flew strip maps of the passes and the routes south every night and flagged about 9–12 new truck parks, storage sites and fuel caches under double canopy a night⁵⁵.
 
 ### The air war over the North, 1966–67: no pause, no fuel, the buffer's edge, Bolo and Muscle Shoals
 *24 Dec 1965 – Dec 1967 · Hanoi and Haiphong; the northeast railway and Pingxiang; the panhandle; the Gulf of Tonkin; Washington · P2 · changed from history · EVCP02-4*
@@ -224,7 +229,7 @@ There was no Christmas pause and no MAYFLOWER²⁷; the petroleum strikes were n
 ### Operation NIGHT HOIST: the night pickups from Nakhon Phanom
 *1 Jan 1966 – 31 Dec 1967 · Nakhon Phanom and Da Nang; the Laotian panhandle; Route Package 1 · P2 · new · EV020-3*
 
-From January 1966 a rescue package waited every night at Nakhon Phanom and Da Nang: a Reaper held the downed crew on infrared, the package hoisted them out in the dark, and nothing went into the Red River delta³⁸⁵⁵. Over 1966–67 it lifted out about 150 men at night, about 60 American airmen and 90 of SOG's and Delta's teams, about 10–16 of the airmen otherwise captured or killed⁵⁶.
+From January 1966 a rescue package waited every night at Nakhon Phanom and Da Nang: a Reaper held the downed crew on infrared, the package hoisted them out in the dark, and nothing went into the Red River delta³⁸⁵⁶. Over 1966–67 it lifted out about 150 men at night, about 60 American airmen and 90 of SOG's and Delta's teams, about 10–16 of the airmen otherwise captured or killed⁵⁷.
 
 ### The pursuits of 1966: the 9th Division at the line and the Marines north of the Ben Hai
 *1 Jan 1966 – 28 Feb 1967 · The Tay Ninh border and War Zone C; the Long Nguyen secret zone; the Plei Trap and the Chu Pong; the Ben Hai and Vinh Linh · P2 · new · EV021-5*
@@ -234,12 +239,12 @@ MACV had forbidden pursuit sweeps after a brigade burned a Khmer hamlet in March
 ### The frontier battles of 1966–67: Masher/White Wing, the Hill Fights, Con Thien and Dak To
 *24 Jan 1966 – 23 Nov 1967 · The Bong Son plain, Binh Dinh; Khe Sanh and Con Thien, Quang Tri; Dak To, Kontum · P2 · changed from history · EVCP02-3*
 
-Four frontier battles were won on the ground and changed nothing. **Masher/White Wing**, 24 January – 6 March 1966, cost the 1st Cavalry 228 killed and displaced more than 27,000 civilians⁵⁷¹².
+Four frontier battles were won on the ground and changed nothing. **Masher/White Wing**, 24 January – 6 March 1966, cost the 1st Cavalry 228 killed and displaced more than 27,000 civilians⁵⁸¹².
 
 ### The mines of Dien Ban
 *1 Mar 1966 – 31 Dec 1967 · Dien Ban, Dai Loc and Duy Xuyen, Quang Nam Province; Son Tinh and Binh Son, Quang Ngai Province · P2 · new · EV009-2*
 
-The Quang Da Special Zone, losing firefights to units that returned aimed fire, made mines every lowland platoon's principal work by quota⁵⁸. Between September 1966 and August 1967 the 1st Battalion, 26th Marines lost about 38 killed and 290 wounded in Dien Ban, two-thirds of the dead to devices, and Lieutenant Colonel Walter K.
+The Quang Da Special Zone, losing firefights to units that returned aimed fire, made mines every lowland platoon's principal work by quota⁵⁹. Between September 1966 and August 1967 the 1st Battalion, 26th Marines lost about 38 killed and 290 wounded in Dien Ban, two-thirds of the dead to devices, and Lieutenant Colonel Walter K.
 
 ### Thanh's levy: the district companies to the regiments
 *12 Mar – 31 May 1966 · COSVN and the B-2 Front's headquarters, War Zone C, Tay Ninh Province; the districts of the Saigon–Gia Dinh Region and Military Region 2; the 9th Division's regiments in the Long Nguyen secret zone · P2 · free play · EV040-2*
@@ -249,12 +254,12 @@ On 12 March 1966 General Nguyen Chi Thanh, secretary of COSVN and commander of t
 ### Operation OPEN ROAD
 *3–21 May 1966 · Route 13 and the Xa Cam rubber, Binh Long Province; Bau Bang, Binh Duong Province · P2 · new · EV007-3*
 
-On 4 May 1966 Lieutenant Colonel Dang Huu Thoi's 272nd Regiment waited in the Xa Cam rubber for an ARVN convoy, and Major Bui Quang Trieu's 2nd Battalion, 9th Regiment brought 62 trucks up Route 13 with flanking companies 300–400 metres out; at 0910 Thoi withdrew without firing³¹. On 21 May the 272nd ambushed instead an RF convoy near Bau Bang with no one in the trees, which lost about 32 dead rather than 40 because its men were trained⁴⁵⁸.
+On 4 May 1966 Lieutenant Colonel Dang Huu Thoi's 272nd Regiment waited in the Xa Cam rubber for an ARVN convoy, and Major Bui Quang Trieu's 2nd Battalion, 9th Regiment brought 62 trucks up Route 13 with flanking companies 300–400 metres out; at 0910 Thoi withdrew without firing³¹. On 21 May the 272nd ambushed instead an RF convoy near Bau Bang with no one in the trees, which lost about 32 dead rather than 40 because its men were trained⁴⁵⁹.
 
 ### Operation SQUAD LINE
 *1 Jun – 30 Nov 1966 · Binh Son and Son Tinh Districts and the Tra Khuc, Quang Ngai Province · P2 · new · EV029-2*
 
-From 1 June 1966 the 2nd Division's 4th and 5th Regiments put three or four squad ambushes a company out each night between the foothills and the coastal hamlets of Binh Son and Son Tinh, and the enemy walked into them carrying Military Region 5's rice levy to the hills by night after the drought. On 23 July at the Ba Lang ford Sergeant Nguyen Van Be's squad took a carrying party of about thirty in the river⁵⁹.
+From 1 June 1966 the 2nd Division's 4th and 5th Regiments put three or four squad ambushes a company out each night between the foothills and the coastal hamlets of Binh Son and Son Tinh, and the enemy walked into them carrying Military Region 5's rice levy to the hills by night after the drought. On 23 July at the Ba Lang ford Sergeant Nguyen Van Be's squad took a carrying party of about thirty in the river⁶⁰.
 
 ### The guns go to the passes: the coast's light batteries move to Mu Gia and Ban Karai
 *1 Jun 1966 – 30 Apr 1967 · The coast of Thanh Hoa, Nghe An and Quang Binh Provinces; the Mu Gia and Ban Karai passes and Route 912, Laos; Route Package I; Ubon and Nakhon Phanom, Thailand · P2 · new · EV038-2*
@@ -264,22 +269,22 @@ The Super Hornets' survival over the coast was paid for, in part, by the Air For
 ### The directive on paper
 *4 Jun – 31 Dec 1966 · COSVN's security directorate, War Zone C, Tay Ninh Province; the Duc Hoa district committee at Hoa Khanh, Hau Nghia Province; the finance sections of the Saigon–Gia Dinh Region and Military Region 2 · P2 · new · EV040-3*
 
-The Front read the follow-on within a season, and read it half right. On 4 June 1966 COSVN's security directorate sent a directive to every district committee of the Saigon–Gia Dinh Region and Military Region 2: no rolls, no minutes, no ledgers of collection and no notebooks carried at night; a cadre was to know the names of the men he met and no others, and a committee's accounts were to be kept in its finance cadre's head and settled with the region by courier each month⁵¹.
+The Front read the follow-on within a season, and read it half right. On 4 June 1966 COSVN's security directorate sent a directive to every district committee of the Saigon–Gia Dinh Region and Military Region 2: no rolls, no minutes, no ledgers of collection and no notebooks carried at night; a cadre was to know the names of the men he met and no others, and a committee's accounts were to be kept in its finance cadre's head and settled with the region by courier each month⁵².
 
 ### The ambush at the Cu Mong pass
 *14 Jul 1966 · Route 1 at the Cu Mong pass, on the border of Binh Dinh and Phu Yen Provinces, between Song Cau and Qui Nhon · P2 · new · EV019-2*
 
-No light aircraft flew the Cu Mong pass on 14 July 1966 where history's Bird Dog flew most convoy mornings⁶⁰, and the 5th Battalion, 95th Regiment, which had watched the sky for three weeks, burned eleven trucks of a 41st Regiment convoy and killed forty-one soldiers and drivers and nine dependants before the A-29Cs came⁴⁸. Contacts on the coast rose about a tenth that quarter; from 20 July convoys north of Tuy Hoa moved only under an OA-1K, and Song Cau's rice 
+No light aircraft flew the Cu Mong pass on 14 July 1966 where history's Bird Dog flew most convoy mornings⁶¹, and the 5th Battalion, 95th Regiment, which had watched the sky for three weeks, burned eleven trucks of a 41st Regiment convoy and killed forty-one soldiers and drivers and nine dependants before the A-29Cs came⁴⁹. Contacts on the coast rose about a tenth that quarter; from 20 July convoys north of Tuy Hoa moved only under an OA-1K, and Song Cau's rice 
 
 ### The tribunal at An Lao: the purge of the Binh Dinh committees
 *14 Jul 1966 – 30 Jun 1967 · The An Lao valley and the Kim Son, Binh Dinh Province; Phu My, Phu Cat and Hoai Nhon; Qui Nhon · P2 · new · EV032-3*
 
-The service's best penetration on the coast died in a purge that did the Binh Dinh committees more harm than he had. Nguyen Van Hau, deputy secretary of the Phu My committee, recruited in September 1965 through his sister, gave the warrants about a dozen listed cadre in 1966⁶¹.
+The service's best penetration on the coast died in a purge that did the Binh Dinh committees more harm than he had. Nguyen Van Hau, deputy secretary of the Phu My committee, recruited in September 1965 through his sister, gave the warrants about a dozen listed cadre in 1966⁶².
 
 ### The dike paths of Cai Be
 *1 Aug 1966 – 31 Dec 1967 · Cai Be and Cai Lay Districts, Dinh Tuong Province, on the Mekong between My Tho and Vinh Long; the province hospital at My Tho · P2 · new · EV026-6*
 
-From the summer of 1966 the Cai Be district company, having lost about forty men assaulting armoured platoons, made the platoons pay on the paths instead, laying pressure mines on the dikes at dusk and lifting them, mostly, at dawn. Between August 1966 and December 1967 My Tho admitted about 190 civilians from Cai Be and Cai Lay with mine wounds, about 70 more than before, and about 45 died; on 9 March 1967 a mine near Ap Hau My's school killed three children and their teacher⁶².
+From the summer of 1966 the Cai Be district company, having lost about forty men assaulting armoured platoons, made the platoons pay on the paths instead, laying pressure mines on the dikes at dusk and lifting them, mostly, at dawn. Between August 1966 and December 1967 My Tho admitted about 190 civilians from Cai Be and Cai Lay with mine wounds, about 70 more than before, and about 45 died; on 9 March 1967 a mine near Ap Hau My's school killed three children and their teacher⁶³.
 
 ### The relief at Dien Ban
 *8–31 Aug 1966 · Dien Ban and Dai Loc Districts, Quang Nam Province, south of Da Nang between Route 1 and the Song Thu Bon · P2 · new · EV006-3*
@@ -289,7 +294,7 @@ The 1st Battalion, 26th Marines, trained together for nine months under Lieutena
 ### The monsoon nights of Binh Dinh and the first Vietnamese gunships
 *15 Oct 1966 – 31 Dec 1967 · Hoai Nhon, Phu My and Tam Quan, Binh Dinh Province; Bien Hoa and Nha Trang; Duc Hue, Hau Nghia Province · P2 · new · EV015-4*
 
-By October 1966 Military Region 5 attacked the coast's posts on monsoon nights, several at once: in November and December on 18 of 30 low-cloud nights and 2 of 31 clear ones, taking seven posts and about 190 weapons where without the four DAPs it would have taken eleven; the DAPs lost one aircraft and two crewmen on 9 December³⁵⁶. On 1 January 1967 forty-eight AC-130U Spooky IIs went to a VNAF with no one to fly them; Lieutenant Colonel Pham Quang Khiem's 81st Gunship Wing took about forty technicians from the light attack squadr
+By October 1966 Military Region 5 attacked the coast's posts on monsoon nights, several at once: in November and December on 18 of 30 low-cloud nights and 2 of 31 clear ones, taking seven posts and about 190 weapons where without the four DAPs it would have taken eleven; the DAPs lost one aircraft and two crewmen on 9 December³⁵⁷. The tubes changed the clear nights and not these: in the northeast monsoon's rain the posts' monoculars showed a man at 80–150 metres, which bought the parapet a minute and not the gunship's twenty, and Militar
 
 ### Operation STEADY HAND
 *14–19 Nov 1966 · Cai Be District, Dinh Tuong Province, between Route 4 and the Plain of Reeds; the hamlets of Hau My village · P2 · new · EV010-3*
@@ -304,7 +309,7 @@ Short of Cambodian rice and of tax in the titled belt, Military Region 2's commi
 ### The Mo Duc raid and the Phoenix story
 *11 Feb – 30 Jun 1967 · Duc Thanh village, Mo Duc District, Quang Ngai Province; Saigon; Hanoi; Washington · P2 · new · EV006-4*
 
-Where the night was not held the method became something else. Quang Ngai's chief opened centres in four contested districts against Hieu's advice, and at 0200 on 11 February 1967 a PRU team killed a Duc Thanh schoolteacher, his wife, his father and two of his children on two ralliers' word; the propaganda chief they named was another man, and one rallier's family had quarrelled with the teacher's over a well⁶³.
+Where the night was not held the method became something else. Quang Ngai's chief opened centres in four contested districts against Hieu's advice, and at 0200 on 11 February 1967 a PRU team killed a Duc Thanh schoolteacher, his wife, his father and two of his children on two ralliers' word; the propaganda chief they named was another man, and one rallier's family had quarrelled with the teacher's over a well⁶⁴.
 
 ### The ambush in the Mang Yang
 *14 Feb 1967 · Route 19 in the Mang Yang pass, on the border of Pleiku and Binh Dinh Provinces, and the An Khe plateau · P2 · new · EV018-6*
@@ -314,7 +319,7 @@ Once the 1st Cavalry's convoys moved with an orbit ahead, the 95B Regiment moved
 ### Hanoi asks Beijing for a drug: the request of 1967 and Project 523
 *Mar – 23 May 1967 · Hanoi; Beijing; the way-stations of Group 559 in the Laotian panhandle; the B-3 Front's rear in Ratanakiri Province, Cambodia · P2 · changed from history · EV025-5*
 
-In the spring of 1967 the North's leadership, through Ho Chi Minh, asked Beijing for help against the drug-resistant malaria costing its forces heavily on the Trail and in the South, and on 23 May Beijing launched Project 523⁶⁴; the decision was the North's own, on its own timeline. In this war the request carried a captured set of the allies' treated cloth with the Military Medical Department's finding that allied forest patrols lost fewer men to fever, and a vial of the Thu Duc works' antimalarial that had reached Group 559's way-stations through the market⁶⁵
+In the spring of 1967 the North's leadership, through Ho Chi Minh, asked Beijing for help against the drug-resistant malaria costing its forces heavily on the Trail and in the South, and on 23 May Beijing launched Project 523⁶⁵; the decision was the North's own, on its own timeline. In this war the request carried a captured set of the allies' treated cloth with the Military Medical Department's finding that allied forest patrols lost fewer men to fever, and a vial of the Thu Duc works' antimalarial that had reached Group 559's way-stations through the market⁶⁶
 
 ### Operation LONG ANSWER: the counter-battery war below the DMZ
 *1 Mar – 31 Dec 1967 · Gio Linh, Con Thien, Cam Lo, Dong Ha and Camp Carroll, Quang Tri Province; the DMZ and the karst north of the Ben Hai, Vinh Linh District; the fire support coordination centre at Dong Ha · P2 · new · EV039-1*
@@ -329,27 +334,27 @@ By 1967 the Front used the posts' radios against the men they called⁷. On 9 Ma
 ### The sapper arm
 *19 Mar 1967 · Hanoi; the sapper training school at Xuan Mai, Ha Dong Province; the B-2 Front's sapper battalions in the Saigon belt and the Delta · P2 · changed from history · EV026-7*
 
- On 19 March 1967 Hanoi made the sappers a separate arm under Colonel Nguyen Chi Diem, on history's date for history's reasons⁶⁶; nothing this headquarters did shaped the decision. What this war changed was what the arm trained for: its first courses at Xuan Mai taught the armoured post as a standard problem, the sapper through the wire with satchel charge and B40 before the rush, and about 1,500–2,000 captured plates went to the B-2 Front's sapper teams by the end of 1967⁶².
+ On 19 March 1967 Hanoi made the sappers a separate arm under Colonel Nguyen Chi Diem, on history's date for history's reasons⁶⁷; nothing this headquarters did shaped the decision. What this war changed was what the arm trained for: its first courses at Xuan Mai taught the armoured post as a standard problem, the sapper through the wire with satchel charge and B40 before the rush, and about 1,500–2,000 captured plates went to the B-2 Front's sapper teams by the end of 1967⁶³.
 
 ### The long rifles of Con Thien
 *1 Jun – 31 Oct 1967 · Con Thien, Gio Linh and Cam Lo, Quang Tri Province, and the ridges of the DMZ · P2 · new · EV027-4*
 
-The Marine pairs' Mk 13s killed the PAVN's daylight observers at 1,000–1,200 metres, and the B-5 Front kept them behind the crest by day and, wrongly fearing the night sights, by night⁶⁷⁶⁷⁶⁷¹⁹. After Sergeant Dale Pruitt's pair killed two of Captain Ho Van Tuyen's observers on the ridge north-west of Con Thien in June, the guns adjusted by sound and registration; the fire came at the record's weight⁶⁸ but walked across the position rather than into its trenches, and I judge the pairs' part at about 10–15 fewer Marines k
+The Marine pairs' Mk 13s killed the PAVN's daylight observers at 1,000–1,200 metres, and the B-5 Front kept them behind the crest by day and, wrongly fearing the night sights, by night⁶⁸⁶⁸⁶⁸¹⁹. After Sergeant Dale Pruitt's pair killed two of Captain Ho Van Tuyen's observers on the ridge north-west of Con Thien in June, the guns adjusted by sound and registration; the fire came at the record's weight⁶⁹ but walked across the position rather than into its trenches, and I judge the pairs' part at about 10–15 fewer Marines k
 
 ### Hanoi decides on a general offensive
 *6 Jul 1967 – Jan 1968 · Hanoi and COSVN · P2 · changed from history · EV000-37*
 
-In the spring of 1967 COSVN under Nguyen Chi Thanh proposed a decisive general offensive; after his death on 6 July the militants around Le Duan and Le Duc Tho carried it forward, Giap modifying it reluctantly, and from 27 July the "Revisionist Anti-Party Affair" arrested hundreds of moderates and much of Giap's staff; in October the Politburo chose Tet, on the premise that the ARVN was finished and the cities would rise⁶⁹. COSVN's reports of the Delta's falling tax became Thanh's argument not to wait, and its view that the government was not unpopular in Military Region 9 was overruled (F
+In the spring of 1967 COSVN under Nguyen Chi Thanh proposed a decisive general offensive; after his death on 6 July the militants around Le Duan and Le Duc Tho carried it forward, Giap modifying it reluctantly, and from 27 July the "Revisionist Anti-Party Affair" arrested hundreds of moderates and much of Giap's staff; in October the Politburo chose Tet, on the premise that the ARVN was finished and the cities would rise⁷⁰. COSVN's reports of the Delta's falling tax became Thanh's argument not to wait, and its view that the government was not unpopular in Military Region 9 was overruled (F
 
 ### The election week on the Long Tau
 *25 Aug – 4 Sep 1967 · The Rung Sat and the Long Tau channel; Nha Be, Gia Dinh Province · P2 · new · EV024-5*
 
-To break the election of 3 September 1967 the Saigon–Gia Dinh Military Region sent four Group 10 mining teams into the Rung Sat to sink a ship in the Long Tau, history's sinking of 1966 not having happened⁷⁰. From 25 August the Red Squadron and the Little Birds took three teams, eleven sappers killed, four captured and three mines taken, for two operators; the fourth holed a coaster above the waterline and the channel was not closed for an hour⁷¹.
+To break the election of 3 September 1967 the Saigon–Gia Dinh Military Region sent four Group 10 mining teams into the Rung Sat to sink a ship in the Long Tau, history's sinking of 1966 not having happened⁷¹. From 25 August the Red Squadron and the Little Birds took three teams, eleven sappers killed, four captured and three mines taken, for two operators; the fourth holed a coaster above the waterline and the channel was not closed for an hour⁷².
 
 ### The siege of Khe Sanh
 *21 Jan – 15 Apr 1968 · Khe Sanh Combat Base, Lang Vei and the surrounding hills, Quang Tri Province; Route 9 in Laos to Ban Houei Sane · P3 · changed from history · EV000-41*
 
-In January 1968 the PAVN massed the 304th and 325C Divisions around Khe Sanh, with the 320th and 324th in the region, against Colonel David E. Lownds's 26th Marines and from 27 January the ARVN 37th Ranger Battalion⁷².
+In January 1968 the PAVN massed the 304th and 325C Divisions around Khe Sanh, with the 320th and 324th in the region, against Colonel David E. Lownds's 26th Marines and from 27 January the ARVN 37th Ranger Battalion⁷³.
 
 ### The last orders on the air: Tet given a date
 *22–29 Jan 1968 · Fort Meade, Maryland; the forward cryptologic centre and MACV headquarters, Tan Son Nhut, Saigon; Independence Palace, Saigon; the B-3 Front's regiments around Kontum, Pleiku and Ban Me Thuot; Military Region 5's around Qui Nhon, Nha Trang, Tuy Hoa and Hoi An; the Tri-Thien front west of Hue · P3 · new · EV028-5*
@@ -364,7 +369,7 @@ In the ten days before Tet the unit raided eleven addresses in Gia Dinh and Saig
 ### The Tet Offensive: the first wave
 *30–31 Jan 1968 · Saigon, Hue and the provincial and district capitals of South Vietnam · P3 · changed from history · EV000-42*
 
-Shortly after midnight on 30 January, a day early in I and II Corps, and at 0300 on 31 January elsewhere, between 70,000 and 84,000 VC and PAVN struck 36 of 44 provincial capitals, 5 of 6 autonomous cities, 64–72 district towns and the capital; no uprising came, the ARVN fought, and Saigon, Hue, Ban Me Thuot, Kontum and Ben Tre were wrecked; historically, with half the ARVN on Tet leave, the ARVN lost 2,788 killed and the Americans and allies 1,536 in the first phase, and the PAVN's history gives 45,267 communist dead for the year⁶⁹. In this war the attacks came on the date the agency had 
+Shortly after midnight on 30 January, a day early in I and II Corps, and at 0300 on 31 January elsewhere, between 70,000 and 84,000 VC and PAVN struck 36 of 44 provincial capitals, 5 of 6 autonomous cities, 64–72 district towns and the capital; no uprising came, the ARVN fought, and Saigon, Hue, Ban Me Thuot, Kontum and Ben Tre were wrecked; historically, with half the ARVN on Tet leave, the ARVN lost 2,788 killed and the Americans and allies 1,536 in the first phase, and the PAVN's history gives 45,267 communist dead for the year⁷⁰. In this war the attacks came on the date the agency had 
 
 ### The posts of Cai Lay at Tet
 *30 Jan – 2 Feb 1968 · Cai Lay and Cai Be Districts, Dinh Tuong Province; the post at Ap My Loi, My Phuoc Tay; the posts along the canal and Route 4 east to My Tho · P3 · new · EV010-4*
@@ -374,17 +379,17 @@ The Front's battalions came through Cai Lay to attack My Tho and left most of th
 ### Tet without guides in Hoc Mon
 *30 Jan – 4 Feb 1968 · Hoc Mon and Go Vap Districts, Gia Dinh Province; the approaches to Tan Son Nhut from Ba Queo and Vinh Loc · P3 · new · EV012-8*
 
-The battalions that attacked Saigon from the northwest at Tet came down the corridor through Hoc Mon and Go Vap to Ba Queo and the west side of Tan Son Nhut, historically guided by a district infrastructure that hid weapons in the hamlets and quartered the assault troops in the market gardens. Here the Hoc Mon committee had governed from the Ho Bo woods since 1966, and the region gave the guiding to cadres from Cu Chi who knew the roads and not the hamlets, some of them northerners sent to fill the district layer the raids had emptied⁴⁰⁵¹.
+The battalions that attacked Saigon from the northwest at Tet came down the corridor through Hoc Mon and Go Vap to Ba Queo and the west side of Tan Son Nhut, historically guided by a district infrastructure that hid weapons in the hamlets and quartered the assault troops in the market gardens. Here the Hoc Mon committee had governed from the Ho Bo woods since 1966, and the region gave the guiding to cadres from Cu Chi who knew the roads and not the hamlets, some of them northerners sent to fill the district layer the raids had emptied⁴⁰⁵².
 
 ### The battle for Saigon and the attack on the US embassy
 *31 Jan – 7 Mar 1968 · Saigon, Cholon and Tan Son Nhut · P3 · changed from history · EV000-43*
 
-At 02:45 on 31 January a 19-man team of the VC C-10 Sapper Battalion blew a hole in the wall of the new US embassy compound in Saigon and fought inside the grounds without entering the chancery; five Americans were killed, all of them in the first minutes⁶⁹. In this war the compound was secured about three and a half hours earlier than history's 09:20, because MACV-JSOC kept a troop of the Red Squadron on a thirty-minute alert at Tan Son Nhut for exactly this kind of night, a hostage or a seizure in the capital⁷¹.
+At 02:45 on 31 January a 19-man team of the VC C-10 Sapper Battalion blew a hole in the wall of the new US embassy compound in Saigon and fought inside the grounds without entering the chancery; five Americans were killed, all of them in the first minutes⁷⁰. In this war the compound was secured about three and a half hours earlier than history's 09:20, because MACV-JSOC kept a troop of the Red Squadron on a thirty-minute alert at Tan Son Nhut for exactly this kind of night, a hostage or a seizure in the capital⁷².
 
 ### The battle of Hue
 *31 Jan – 27 Feb 1968 · Hue, Thua Thien Province · P3 · changed from history · EV000-44*
 
-In the early hours of 31 January the PAVN 4th, 5th and 6th Regiments and three sapper battalions took almost all of Hue except the 1st Division's headquarters in the Citadel, held by Brigadier General Ngo Quang Truong's staff and the Hac Bao company, and the MACV compound south of the river⁷³. Historically it was three battles under no common commander below Saigon.
+In the early hours of 31 January the PAVN 4th, 5th and 6th Regiments and three sapper battalions took almost all of Hue except the 1st Division's headquarters in the Citadel, held by Brigadier General Ngo Quang Truong's staff and the Hac Bao company, and the MACV compound south of the river⁷⁴. Historically it was three battles under no common commander below Saigon.
 
 ### The attack on the combined headquarters
 *31 Jan – 3 Feb 1968 · The Combined Operations Command compound and the Joint General Staff compound, Tan Son Nhut, Saigon · P3 · new · EV012-7*
@@ -394,7 +399,7 @@ At 0320 on 31 January a sapper company and a local-force battalion of the Saigon
 ### The May fighting: Dai Do, the second wave in Saigon and Kham Duc
 *30 Apr – 15 Jun 1968 · Dai Do and the hamlets north of Dong Ha, Quang Tri Province; Saigon, Cholon and towns throughout the South; Kham Duc and Ngok Tavak, Quang Tin Province · P3 · changed from history · EVCP03-1*
 
-These three battles showed one thing three ways: Hanoi kept the offensive going after February at a price it chose to pay, and none of the provisions reached the places it chose. **Dai Do.** At the end of April battalions of the PAVN 320th Division moved into Dai Do, Dinh To and their neighbours north of Dong Ha, threatening the Marine base and the Cua Viet supply route; two were identified as of the 48th and 52nd Regiments⁷⁴.
+These three battles showed one thing three ways: Hanoi kept the offensive going after February at a price it chose to pay, and none of the provisions reached the places it chose. **Dai Do.** At the end of April battalions of the PAVN 320th Division moved into Dai Do, Dinh To and their neighbours north of Dong Ha, threatening the Marine base and the Cua Viet supply route; two were identified as of the 48th and 52nd Regiments⁷⁵.
 
 ### The firebases below the DMZ
 *1 May – 31 Oct 1968 · Camp Carroll, the Rockpile, Cam Lo and Con Thien, Quang Tri Province; the ridges inside the DMZ north of the Cam Lo river · P3 · new · EV027-6*
@@ -404,22 +409,22 @@ The B-5 Front's answer to the long rifles came in the spring of 1968, a year aft
 ### The ambush at Thanh Phu
 *18 June 1968 · Thanh Phu District, Kien Hoa Province · P3 · new · EV014-10*
 
-The raid forces' worst single hour in the Delta in 1968 was the consequence the dossiers had named, and in this war it fell on the water force, because Thanh Phu's committee lived between the Co Chien and the Ham Luong and its target was reached by water (P024a, the division by medium)⁷⁵. In June 1968, with the Front's Kien Hoa committee reconstituting after its Tet losses, MACV-JSOC accepted a file that had come to the task force through a Vietnamese province intelligence section rather than through the Special Branch.
+The raid forces' worst single hour in the Delta in 1968 was the consequence the dossiers had named, and in this war it fell on the water force, because Thanh Phu's committee lived between the Co Chien and the Ham Luong and its target was reached by water (P024a, the division by medium)⁷⁶. In June 1968, with the Front's Kien Hoa committee reconstituting after its Tet losses, MACV-JSOC accepted a file that had come to the task force through a Vietnamese province intelligence section rather than through the Special Branch.
 
 ### The third offensive
 *17 Aug – 23 Sep 1968 · Provincial towns and bases, especially in III Corps and the Central Highlands · P3 · changed from history · EV000-52*
 
-The third phase of the general offensive began in mid-August with attacks by fire and ground assaults on towns and bases, including attacks around Tay Ninh in III Corps. It was weaker than its predecessors: the local forces that had carried the attacks of February and May were largely gone, and the main forces would not commit themselves against American firepower in the same way again⁶⁹.
+The third phase of the general offensive began in mid-August with attacks by fire and ground assaults on towns and bases, including attacks around Tay Ninh in III Corps. It was weaker than its predecessors: the local forces that had carried the attacks of February and May were largely gone, and the main forces would not commit themselves against American firepower in the same way again⁷⁰.
 
 ### The self-defence hamlets
 *17 Aug – 31 Oct 1968 · Duc Hue and Trang Bang Districts, Hau Nghia Province; Can Duoc and Rach Kien, Long An Province; Cai Be and Cai Lay Districts, Dinh Tuong Province · P3 · new · EV009-4*
 
-The third offensive went for what the course did not reach. COSVN's Military Affairs Committee ordered its subregions to avoid the posts that had held in February and May and strike the new self-defence groups of the mobilization law, townsmen and farmers with a Garand and three days' instruction, whose destruction also told the hamlet that the law armed it without protecting it⁵⁸.
+The third offensive went for what the course did not reach. COSVN's Military Affairs Committee ordered its subregions to avoid the posts that had held in February and May and strike the new self-defence groups of the mobilization law, townsmen and farmers with a Garand and three days' instruction, whose destruction also told the hamlet that the law armed it without protecting it⁵⁹.
 
 ### The bombing halt, the talks and the American election
 *31 Oct – 13 Nov 1968 · Washington, Paris and Saigon · P3 · changed from history · EV000-53*
 
-In October Hanoi signalled that it would accept the Saigon government at the table if the bombing stopped. On 31 October Johnson announced the end of all bombing of North Vietnam from 1 November, ending Rolling Thunder⁷⁶⁷⁷.
+In October Hanoi signalled that it would accept the Saigon government at the table if the bombing stopped. On 31 October Johnson announced the end of all bombing of North Vietnam from 1 November, ending Rolling Thunder⁷⁷⁷⁸.
 
 ### The halt measured
 *1 Nov – 31 Dec 1968 · The coastal road and railway from Thanh Hoa to Vinh and Dong Hoi, Route 15 to the Mu Gia pass, and the ferries at Quang Khe, North Vietnam · P3 · new · EV003-5*
@@ -429,7 +434,7 @@ The bombing of the North stopped on 1 November 1968. The Gulf watch did not.
 ### The pickup on Route 912
 *26–27 Nov 1968 · Route 912 below the Ban Karai pass, the Laotian panhandle; Nakhon Phanom, Thailand · P3 · new · EV020-4*
 
-Commando Hunt opened on 15 November, and the strike sorties over the panhandle roughly doubled within the month; so did the alert's launches. At 1720 on 26 November an F-4D from Ubon was hit by 37mm over Route 912 eight kilometres below the Ban Karai pass, and both crewmen ejected, coming down about three kilometres apart on either side of the road⁵⁶.
+Commando Hunt opened on 15 November, and the strike sorties over the panhandle roughly doubled within the month; so did the alert's launches. At 1720 on 26 November an F-4D from Ubon was hit by 37mm over Route 912 eight kilometres below the Ban Karai pass, and both crewmen ejected, coming down about three kilometres apart on either side of the road⁵⁷.
 
 ### The North rebuilds behind the halt
 *Jan 1969 – Dec 1970 · Hanoi and the Red River delta; Military Regions 3 and 4 of North Vietnam; the training camps of Nghe An and Ha Tinh; the Laotian panhandle · P4 · changed from history · EVCP06-1*
@@ -439,12 +444,12 @@ Commando Hunt opened on 15 November, and the strike sorties over the panhandle r
 ### The last seasons on the river line and the Kep coast
 *1 Jan 1969 – 31 Dec 1971 · The Mekong and the Bassac at Tan Chau and Chau Doc; the Kampot and Kep coast to Ha Tien, Cambodia; An Thoi, Phu Quoc; Binh Thuy; Nha Be · P4 · new · EV024-8*
 
-The Blue Squadron's raids on the Cambodian coast between Kep and Kampot, pooled with Delta's Cambodian work under the authority of 1964⁵², had taken lay-ups and transfer points there since 1965, about 8–12 raids a month, and taxed the coastal leg of the IV Corps cargo about as much as the river line watch taxed the Mekong⁷¹. The one exposure the record had feared came on the night of 9 November 1969, when an operator was swept off a beach near Kep by the surf on an extraction and drowned; the squadron recovered his body at dawn under fire from a Cambodian militia post, and P
+The Blue Squadron's raids on the Cambodian coast between Kep and Kampot, pooled with Delta's Cambodian work under the authority of 1964⁵³, had taken lay-ups and transfer points there since 1965, about 8–12 raids a month, and taxed the coastal leg of the IV Corps cargo about as much as the river line watch taxed the Mekong⁷². The one exposure the record had feared came on the night of 9 November 1969, when an operator was swept off a beach near Kep by the surf on an extraction and drowned; the squadron recovered his body at dawn under fire from a Cambodian militia post, and P
 
 ### The sappers' nights in the lower Delta
 *1 Mar 1969 – 31 Dec 1970 · The posts of Chuong Thien, Kien Giang and An Xuyen Provinces; Long My and Kien Long Districts; the canals of the U Minh's edge · P4 · new · EV026-10*
 
-The Front's Military Region 9 rebuilt its district forces in the lower Delta after the losses of 1968 around sapper teams rather than rifle companies: in Chuong Thien in 1969 the district companies had about half their 1967 strength in infantry and a sapper platoon each, trained at the region's school on the U Minh's edge in the course the new arm had written for the armoured post. The posts of Long My and Kien Long lost about as many men in 1969–70 as history's posts did, but lost them differently: in about three attacks in five the sappers were inside the wire before the post fired
+The Front's Military Region 9 rebuilt its district forces in the lower Delta after the losses of 1968 around sapper teams rather than rifle companies: in Chuong Thien in 1969 the district companies had about half their 1967 strength in infantry and a sapper platoon each, trained at the region's school on the U Minh's edge in the course the new arm had written for the armoured post. The posts of Long My and Kien Long lost about as many men in 1969–70 as history's posts did, but lost them differently: in about one attack in two, rather than three in five, the sappers were inside the wi
 
 ### COSVN Resolution 9 and the death of Ho Chi Minh
 *Jul – 2 Sep 1969 · COSVN headquarters and Hanoi · P4 · changed from history · EV000-61*
@@ -454,12 +459,12 @@ In July 1969 COSVN issued Resolution 9, which accepted that the 1968 offensives 
 ### The final protective line at Buon Ea Tieu
 *1 Jul – 24 Oct 1969 · The Regional Force company post at Buon Ea Tieu, south-east of Ban Me Thuot, Darlac Province; the Darlac sector headquarters, Ban Me Thuot; the Rhade hamlets of the Ea Tieu valley · P4 · new · EV027-7*
 
-The Regional and Popular Forces drew the M240L and the M320A1 on history's dates for the M60 and the M79, from the middle of 1969, the Delta's companies first and the Highlands' in the summer⁶⁷. In Darlac the sector drew 64 M240Ls and about 150 M320A1s in July for its Regional Force companies, most of whose men were Rhade¹⁹.
+The Regional and Popular Forces drew the M240L and the M320A1 on history's dates for the M60 and the M79, from the middle of 1969, the Delta's companies first and the Highlands' in the summer⁶⁸. In Darlac the sector drew 64 M240Ls and about 150 M320A1s in July for its Regional Force companies, most of whose men were Rhade¹⁹.
 
 ### Commando Hunt and the growth of the Trail
 *10 Oct 1970 – Dec 1971 · The Laotian panhandle and northeastern Cambodia · P4 · changed from history · EV000-68*
 
-Commando Hunt Phase V, from 10 October 1970 to 30 April 1971, claimed 16,266 trucks, lowered by Seventh Air Force to 11,000, against a CIA estimate of about 6,000 trucks in the North's whole inventory; over the campaign the Air Force claimed 51,000 trucks. Here the radar's ledger, kept since 1969, counted about 4,500–5,500 destroyed or disabled and a net loss in transit of about 8–10 percent against history's falling estimate of about 2, and the DIA model's zero trucks never reached the Secretary because the radar showed every night the trucks it said did not exist⁷⁸ [X-00
+Commando Hunt Phase V, from 10 October 1970 to 30 April 1971, claimed 16,266 trucks, lowered by Seventh Air Force to 11,000, against a CIA estimate of about 6,000 trucks in the North's whole inventory; over the campaign the Air Force claimed 51,000 trucks. Here the radar's ledger, kept since 1969, counted about 4,500–5,500 destroyed or disabled and a net loss in transit of about 8–10 percent against history's falling estimate of about 2, and the DIA model's zero trucks never reached the Secretary because the radar showed every night the trucks it said did not exist⁷⁹ [X-00
 
 ### Hanoi decides on the offensive of 1972
 *Jan – Dec 1971 · Hanoi; Moscow and Beijing; the B-2 Front's headquarters in Kratie Province, Cambodia · P4 · changed from history · EVCP06-2*
@@ -469,7 +474,7 @@ History's decision for the offensive of 1972 was taken in three steps through 19
 ### Operation MONSOON LAMP: the Super Hornets over the rubber of Kampong Cham
 *1 Jun – 31 Oct 1971 · The Chup and Mimot rubber plantations and the forest west of Krek, Kampong Cham Province, Cambodia; Dixie Station; the Direct Air Support Centre at Bien Hoa; War Zone C, Tay Ninh Province · P4 · new · EV037-5*
 
-After Cooper–Church took the last American ground teams out of Cambodia on 29 December 1970, the only instruments that could reach the B-2 Front's rear by night were aircraft. In April 1971 COSVN and the B-2 Front's command chose, for reasons of their own, to rest the 5th and 9th Divisions' battalions through the rains in the Chup and Mimot rubber rather than in the forest east of the Mekong, and that choice put them inside the Dixie carrier's radius on the nights it could do most⁷⁹.
+After Cooper–Church took the last American ground teams out of Cambodia on 29 December 1970, the only instruments that could reach the B-2 Front's rear by night were aircraft. In April 1971 COSVN and the B-2 Front's command chose, for reasons of their own, to rest the 5th and 9th Divisions' battalions through the rains in the Chup and Mimot rubber rather than in the forest east of the Mekong, and that choice put them inside the Dixie carrier's radius on the nights it could do most⁸⁰.
 
 ### The Easter Offensive opens: the DMZ front
 *30 Mar – 2 Apr 1972 · Quang Tri Province, from the DMZ to the Cua Viet and Camp Carroll · P5 · changed from history · EV000-74*
@@ -499,22 +504,22 @@ When the 21st Division left the Delta in April 1972 to fight its way up Route 13
 ### The missiles on the Cua Viet: the SA-2 comes south
 *2 Apr – 30 Jun 1972 · Vinh Linh District north of the Ben Hai; Gio Linh, Dong Ha and the Cua Viet, Quang Tri Province; the My Chanh line, Thua Thien Province; Yankee Station, Gulf of Tonkin; Da Nang air base · P5 · new · EV041-3*
 
-The General Staff in Hanoi under Van Tien Dung had decided in 1971, in its own plan for the Tri-Thien front, to put missile battalions behind the B-5 Front's armour, so that the B-52s and the low strike aircraft over the DMZ would pay for every crossing of the Ben Hai; history's SA-2s came south of the 17th parallel with the offensive in the spring of 1972⁸⁰. The decision was taken for the offensive's own arithmetic, not in answer to anything this command did, and it brought south the cre
+The General Staff in Hanoi under Van Tien Dung had decided in 1971, in its own plan for the Tri-Thien front, to put missile battalions behind the B-5 Front's armour, so that the B-52s and the low strike aircraft over the DMZ would pay for every crossing of the Ben Hai; history's SA-2s came south of the 17th parallel with the offensive in the spring of 1972⁸¹. The decision was taken for the offensive's own arithmetic, not in answer to anything this command did, and it brought south the cre
 
 ### Loc Ninh and the siege of An Loc
 *7 Apr – 18 Jun 1972 · Loc Ninh and An Loc, Binh Long Province, on Route 13 · P5 · changed from history · EV000-76*
 
-On 5 April the 5th Division of the PAVN B-2 Front attacked Loc Ninh, on Route 13 near the Cambodian border, and overran it on the afternoon of 7 April; the 9th Division took the Quan Loi base camp that evening, and the 7th Division cut Route 13 south of An Loc at the Tau O bridge with its 141st, 165th and 209th Regiments. An Loc, the provincial capital 100 km north of Saigon, was cut off by 8 April⁸¹.
+On 5 April the 5th Division of the PAVN B-2 Front attacked Loc Ninh, on Route 13 near the Cambodian border, and overran it on the afternoon of 7 April; the 9th Division took the Quan Loi base camp that evening, and the 7th Division cut Route 13 south of An Loc at the Tau O bridge with its 141st, 165th and 209th Regiments. An Loc, the provincial capital 100 km north of Saigon, was cut off by 8 April⁸².
 
 ### Tan Canh, Dak To and the battle of Kontum
 *24 Apr – 9 Jun 1972 · Tan Canh, Dak To, Ben Het and Kontum city, Kontum Province · P5 · changed from history · EV000-77*
 
-In the Central Highlands the PAVN 320th Division began pressing the firebases on Rocket Ridge in early April, and on 24 April the 2nd Division's 1st and 66th Regiments, with the D10 Sapper Battalion and tanks, overran the ARVN bases at Tan Canh and Dak To II, held by the 42nd and 47th Regiments of the 22nd Division; the division "ceased to exist as a fighting unit", and its commander, Colonel Le Duc Dat, disappeared⁸². Tan Canh fell in a day, to tanks and infantry already inside the wire before dawn, and nothing in the J reached a fight of that kind⁸³.
+In the Central Highlands the PAVN 320th Division began pressing the firebases on Rocket Ridge in early April, and on 24 April the 2nd Division's 1st and 66th Regiments, with the D10 Sapper Battalion and tanks, overran the ARVN bases at Tan Canh and Dak To II, held by the 42nd and 47th Regiments of the 22nd Division; the division "ceased to exist as a fighting unit", and its commander, Colonel Le Duc Dat, disappeared⁸³. Tan Canh fell in a day, to tanks and infantry already inside the wire before dawn, and nothing in the J reached a fight of that kind⁸⁴.
 
 ### The fall of Quang Tri
 *27 Apr – 2 May 1972 · Quang Tri City and Highway 1 south to the My Chanh River · P5 · changed from history · EV000-78*
 
-On 27 April the PAVN renewed its attack on the 3rd Division's defence of Quang Tri City. Contradictory orders from the I Corps commander, Lieutenant General Hoang Xuan Lam, and from Giai left units moving in opposite directions, and on 1 May Giai ordered the city abandoned⁸⁴.
+On 27 April the PAVN renewed its attack on the 3rd Division's defence of Quang Tri City. Contradictory orders from the I Corps commander, Lieutenant General Hoang Xuan Lam, and from Giai left units moving in opposite directions, and on 1 May Giai ordered the city abandoned⁸⁵.
 
 ### Resolution 21 and the North's rebuilding
 *Oct 1973 – 1974 · Hanoi; the Laotian panhandle and the western Highlands · P6 · changed from history · EV000-87*
@@ -524,7 +529,7 @@ In October 1973 the 21st Plenum of the Party Central Committee in Hanoi resolved
 ### The burning of the Nha Be tank farm
 *3 Dec 1973 · Nha Be, Gia Dinh Province; the Long Tau channel and the Rung Sat · P6 · new · EV023-1*
 
-Historically, in early December 1973, Rung Sat sappers destroyed about half the civilian fuel stores at the oil companies' tank farm at Nha Be, in the weeks the Defense Fuel Supply Center was moving about 400,000 barrels of departing American stocks to the RVNAF⁸⁵. In this war Nha Be was the Republic's refinery: a crude unit of 35,000–40,000 barrels a day, a reformer, a nitrogen complex and a products farm of about 1.0–1.2 million barrels, run on Bach Ho crude⁸⁶.
+Historically, in early December 1973, Rung Sat sappers destroyed about half the civilian fuel stores at the oil companies' tank farm at Nha Be, in the weeks the Defense Fuel Supply Center was moving about 400,000 barrels of departing American stocks to the RVNAF⁸⁶. In this war Nha Be was the Republic's refinery: a crude unit of 35,000–40,000 barrels a day, a reformer, a nitrogen complex and a products farm of about 1.0–1.2 million barrels, run on Bach Ho crude⁸⁷.
 
 ### The oil argument in Moscow
 *Mar – Jun 1974 · Hanoi and Moscow · P6 · new · EV023-3*
@@ -539,77 +544,87 @@ The campaign was the Front's own. In February 1974 the Military Region 9 Party C
 ### The war of attrition of 1974
 *16 May – 10 Dec 1974 · The Iron Triangle; Thuong Duc, Duc Duc and Phu Loc in I Corps · P6 · changed from history · EV000-91*
 
-From May 1974 the PAVN took the initiative with "strategic raids" to grind down the ARVN and test its reserves. The 9th Division attacked Rach Bap in the Iron Triangle from 16 May, retaken in November; in I Corps a regiment overran An Hoa and attacked Thuong Duc from 18 July, and the Airborne held the heights around it in a costly fight that lasted until November; at Duc Duc from 18 July to 4 October the 3rd Division suffered 4,700 casualties; from 28 August to 10 December the PAVN held hills near Phu Loc that closed Phu Bai and cut Highway 1⁸⁷.
+From May 1974 the PAVN took the initiative with "strategic raids" to grind down the ARVN and test its reserves. The 9th Division attacked Rach Bap in the Iron Triangle from 16 May, retaken in November; in I Corps a regiment overran An Hoa and attacked Thuong Duc from 18 July, and the Airborne held the heights around it in a costly fight that lasted until November; at Duc Duc from 18 July to 4 October the 3rd Division suffered 4,700 casualties; from 28 August to 10 December the PAVN held hills near Phu Loc that closed Phu Bai and cut Highway 1⁸⁸.
 
 ### The fall of Phuoc Long
 *12 Dec 1974 – 6 Jan 1975 · Phuoc Long Province (Phuoc Binh and Song Be), III Corps · P6 · changed from history · EV000-92*
 
-On 12 December 1974 the PAVN 4th Corps under Hoang Cam, with the 7th Division, the new 3rd Division, independent regiments including the 141st, 165th, 201st and 271st, and two armoured companies with 14 T-54s, attacked Phuoc Long on the Cambodian border, defended mainly by Regional Force battalions reinforced by two battalions of the 5th Division's 7th Regiment, one of its 9th and the 81st Airborne Ranger Battalion⁸⁸. The province chief's plan, drafted in 1973 by officers who had served at An Loc, was to hold Phuoc Binh for six to eight weeks while the bombers broke the siege, and named th
+On 12 December 1974 the PAVN 4th Corps under Hoang Cam, with the 7th Division, the new 3rd Division, independent regiments including the 141st, 165th, 201st and 271st, and two armoured companies with 14 T-54s, attacked Phuoc Long on the Cambodian border, defended mainly by Regional Force battalions reinforced by two battalions of the 5th Division's 7th Regiment, one of its 9th and the 81st Airborne Ranger Battalion⁸⁹. The province chief's plan, drafted in 1973 by officers who had served at An Loc, was to hold Phuoc Binh for six to eight weeks while the bombers broke the siege, and named th
 
 ### The fall of Ban Me Thuot
 *10–12 Mar 1975 · Ban Me Thuot, Darlac Province · P6 · changed from history · EV000-93*
 
-For Campaign 275 the PAVN Central Highlands Front under Lieutenant General Hoang Minh Thao, directed by the chief of the general staff, General Van Tien Dung, massed the 10th, 316th and 320A Divisions with the 3rd and 968th Divisions, tanks, artillery and anti-aircraft units. Diversionary attacks on Pleiku and Kontum, false radio traffic and local rumours drew the attention of the II Corps commander, Major General Pham Van Phu, who discounted repeated warnings and kept his forces in the north⁸⁹.
+For Campaign 275 the PAVN Central Highlands Front under Lieutenant General Hoang Minh Thao, directed by the chief of the general staff, General Van Tien Dung, massed the 10th, 316th and 320A Divisions with the 3rd and 968th Divisions, tanks, artillery and anti-aircraft units. Diversionary attacks on Pleiku and Kontum, false radio traffic and local rumours drew the attention of the II Corps commander, Major General Pham Van Phu, who discounted repeated warnings and kept his forces in the north⁹⁰.
 
 ### The defence of I Corps
 *13 Mar – 18 Apr 1975 · Quang Tri, Hue, Quang Ngai, Quang Tin and Da Nang · P6 · changed from history · EV000-94*
 
-Historically on 13 March Thieu ordered Truong to give up most of I Corps and withdrew the Airborne toward Saigon; on 20 March he ordered him to hold only Da Nang, and on 29 March to turn back and retake it, which Truong refused⁹⁰. The contradictory orders, given as the 2nd Corps' 304th, 324th and 325th Divisions attacked from the north and west and the 2nd Division and 52nd Brigade in Quang Ngai and Quang Tin, broke I Corps: Hue was abandoned on 25 March, about 6,000 of the 2nd Division deserted on 28 March, and the PAVN entered Da Nang on 29 March.
+Historically on 13 March Thieu ordered Truong to give up most of I Corps and withdrew the Airborne toward Saigon; on 20 March he ordered him to hold only Da Nang, and on 29 March to turn back and retake it, which Truong refused⁹¹. The contradictory orders, given as the 2nd Corps' 304th, 324th and 325th Divisions attacked from the north and west and the 2nd Division and 52nd Brigade in Quang Ngai and Quang Tin, broke I Corps: Hue was abandoned on 25 March, about 6,000 of the 2nd Division deserted on 28 March, and the PAVN entered Da Nang on 29 March.
 
 ### The battle for the Highlands
 *14 Mar – 19 Apr 1975 · Pleiku and Kontum; Phuoc An on Route 21; Route 19 through the Mang Yang pass to An Khe · P6 · changed from history · EV000-95*
 
-Historically on 14 March at Cam Ranh Thieu ordered Phu to abandon Pleiku and Kontum; Vien warned against Route 19 because of the French disaster at the Mang Yang in 1954, and Thieu chose Route 7, a disused road. The retreat was ordered verbally and kept secret, some 400,000 civilians joined the columns, the PAVN ambushed them near Cheo Reo, only the 6th Ranger Battalion and the 19th Armoured Cavalry Squadron arrived in good order, and an estimated 155,000 civilians were killed or abducted on the "convoy of tears"⁸⁹.
+Historically on 14 March at Cam Ranh Thieu ordered Phu to abandon Pleiku and Kontum; Vien warned against Route 19 because of the French disaster at the Mang Yang in 1954, and Thieu chose Route 7, a disused road. The retreat was ordered verbally and kept secret, some 400,000 civilians joined the columns, the PAVN ambushed them near Cheo Reo, only the 6th Ranger Battalion and the 19th Armoured Cavalry Squadron arrived in good order, and an estimated 155,000 civilians were killed or abducted on the "convoy of tears"⁹⁰.
 
 ### The Politburo's calendar: Saigon after the rains
 *25 Mar – 14 Apr 1975 · Hanoi and the roads south · P6 · changed from history · EVMT01-4*
 
 Historically the date of the fall of Saigon was set in Hanoi between 25 March and 14 April by the rains and the road. On 25 March, with Hue abandoned and the Highlands column destroyed, the Politburo resolved to take Saigon before the rainy season, which in the southern provinces begins in May; on 31 March, with Da Nang taken, it decided to do it in April; on 14 April it named the Ho Chi Minh Campaign.
 
+### The tubes of Quang Ngai: the new administration's night
+*1 Apr – 31 Dec 1975 · Quang Ngai and Quang Nam Provinces; Mo Duc, Son Tinh and Binh Son Districts; the river mouths of Sa Huynh and Mo Duc; the Military Region 5 Public Security Department · P6 · new · EV042-6*
+
+The night equipment the Republic lost in the spring became the new administration's. Military Region 5's Public Security Department collected about 30,000–40,000 monoculars from the depots at Quang Ngai and Chu Lai and from the posts of Mo Duc, Son Tinh and Binh Son by June, and gave them to its district security sections and to the reconnaissance companies of the divisions resting on the coast⁴⁸.
+
 ### The southern plateau and the coast of Ninh Thuan
 *20 Apr – 31 Dec 1975 · Dalat, Tuyen Duc Province; Bao Loc and Di Linh, Lam Dong Province; Gia Nghia, Quang Duc Province; Phan Rang and Ninh Thuan Province; Phan Thiet and Binh Thuan Province; Route 20, Route 11 and Route 1 · P6 · new · EVMT02-2*
 
-The Republic's line through the rains of 1975 did not stop at the coast; it crossed the southern plateau, and the record had never drawn it⁹¹. Quang Duc went first.
+The Republic's line through the rains of 1975 did not stop at the coast; it crossed the southern plateau, and the record had never drawn it⁹². Quang Duc went first.
 
 ### Operation SOUTHERN WALL and the rains
 *1 May – 31 Dec 1975 · Da Nang, Qui Nhon and the central coast; Saigon; Hanoi and the strategic road · P6 · new · EV011-3*
 
-The Republic that entered the rains had lost the Highlands, Quang Tri, Thua Thien, Quang Ngai, Quang Tin and Phuoc Long, about a third of its infantry and most of the heavy equipment of II Corps and the 1st and 2nd Divisions; it held III and IV Corps, Da Nang and the Quang Nam lowlands, and the coast from Qui Nhon south, with its general reserve at Da Nang, five hundred kilometres from the capital. On 6 May Vien sent the Dalat study back as a plan for the defence of Saigon, and Thieu took its method⁹².
+The Republic that entered the rains had lost the Highlands, Quang Tri, Thua Thien, Quang Ngai, Quang Tin and Phuoc Long, about a third of its infantry and most of the heavy equipment of II Corps and the 1st and 2nd Divisions; it held III and IV Corps, Da Nang and the Quang Nam lowlands, and the coast from Qui Nhon south, with its general reserve at Da Nang, five hundred kilometres from the capital. On 6 May Vien sent the Dalat study back as a plan for the defence of Saigon, and Thieu took its method⁹³.
 
 ### The General Department of Petroleum and Gas
 *3 Sep – 30 Nov 1975 · Hanoi; Loc Ninh and the base areas north of Saigon · P6 · new · EV023-4*
 
- On 3 September 1975 Hanoi formed the General Department of Petroleum and Gas, on the date history's North formed it four months after the fall of Saigon⁸⁵. History's department was formed to take over a shelf already won; this war's was formed with the shelf still the Republic's, for Hanoi's own reasons.
+ On 3 September 1975 Hanoi formed the General Department of Petroleum and Gas, on the date history's North formed it four months after the fall of Saigon⁸⁶. History's department was formed to take over a shelf already won; this war's was formed with the shelf still the Republic's, for Hanoi's own reasons.
 
 ### The occupied provinces and the camps at Tet
 *1 Dec 1975 – 29 Feb 1976 · Quang Ngai, Quang Nam and Binh Dinh Provinces; the camps at Cam Ranh, Vung Tau and Long Binh; Sa Huynh and the river mouths of Mo Duc · P7 · new · EVCP06-3*
 
  The first battle of 1976 was fought for the soldiers' families, and the PAVN fought it first. In December the Politburo's southern committee, on Le Duan's instruction and with Pham Hung's support, reversed the policy the military management committees had followed in the occupied provinces since the spring: the sons of the Republic's soldiers' families were no longer to be conscripted first, the levy on the tenth-month crop in Quang Ngai and Binh Dinh was eased for families who brought a man home, and every family with a soldier in the Republic's army was to be visited before Tet with a lette
 
+### The captured tubes: the night companies of the 1st and 4th Corps
+*5 Jan – 13 Apr 1976 · The training grounds north of Loc Ninh; the rubber north and east of Xuan Loc, Long Khanh Province; the Route 1 approaches at Hung Nghia; the wire of the camps at Long Binh · P7 · new · EV042-7*
+
+The General Staff had spent a year collecting what the Republic had lost, and in January 1976 it put it to use. Of the 150,000–200,000 monoculars taken in the spring of 1975, about 40,000–50,000 working ones went to the five corps north of Saigon, one to every man in the divisions' reconnaissance and sapper companies and a few to each infantry company, with Chinese AA cells for about two hours a night per tube⁴⁸.
+
 ### The Politburo's last order
 *6 Jan – 20 Feb 1976 · Hanoi; the campaign headquarters north of Loc Ninh; Moscow · P7 · new · EVCP06-5*
 
-On 6 January the Politburo met to fix the date. Le Duan wanted the campaign begun before the Soviet Congress opened on 24 February, so that the Party's delegation could report a general offensive under way and ask for the deliveries of 1977 on its strength; the Soviet ships that had brought the 130mm ammunition and tank replacements of 1976 to Da Nang and Qui Nhon in the autumn had brought, with them, a request that the war be ended before the American election⁹³.
+On 6 January the Politburo met to fix the date. Le Duan wanted the campaign begun before the Soviet Congress opened on 24 February, so that the Party's delegation could report a general offensive under way and ask for the deliveries of 1977 on its strength; the Soviet ships that had brought the 130mm ammunition and tank replacements of 1976 to Da Nang and Qui Nhon in the autumn had brought, with them, a request that the war be ended before the American election⁹⁴.
 
 ### The coast and the plateau: Nha Trang, Cam Ranh, Phan Rang and Bao Loc
 *1 – 28 Mar 1976 · Nha Trang and Cam Ranh, Khanh Hoa Province; Phan Rang air base and the Cham villages of Ninh Thuan; Phan Thiet, Binh Thuan Province; Di Linh and Bao Loc on Route 20, Lam Dong Province · P7 · new · EVCP06-6*
 
-The offensive opened on the coast, where the Republic was weakest and its families most crowded. On 1 March the 2nd Corps came down Route 1 from the Khanh Hoa border with tanks in front of its infantry, and the 22nd Division's survivors and the 3rd Airborne Brigade, which had held the line north of Nha Trang through the rains, fell back to the city in three days⁹³.
+The offensive opened on the coast, where the Republic was weakest and its families most crowded. On 1 March the 2nd Corps came down Route 1 from the Khanh Hoa border with tanks in front of its infantry, and the 22nd Division's survivors and the 3rd Airborne Brigade, which had held the line north of Nha Trang through the rains, fell back to the city in three days⁹⁴.
 
 ### Xuan Loc and the eastern gate
 *10 Mar – 13 Apr 1976 · Xuan Loc and the Route 1–Route 20 junction, Long Khanh Province; the Catholic settlements of Ho Nai and Gia Kiem on Route 1; the rubber east of Bien Hoa · P7 · new · EVCP06-7*
 
-The eastern gate was Xuan Loc, and in this war it was fought. On 10 March the 4th Corps under Hoang Cam, with three divisions and an armoured regiment, attacked the town from the north and east, and the 1st Corps' leading division came down out of the rubber to cut Route 1 to the west; Le Trong Tan commanded the eastern wing for Dung⁹³.
+The eastern gate was Xuan Loc, and in this war it was fought. On 10 March the 4th Corps under Hoang Cam, with three divisions and an armoured regiment, attacked the town from the north and east, and the 1st Corps' leading division came down out of the rubber to cut Route 1 to the west; Le Trong Tan commanded the eastern wing for Dung⁹⁴.
 
 ### The battle for the capital and the fall of Saigon
 *15 Apr – 15 May 1976 · Bien Hoa and Long Binh; Cu Chi, Trang Bang and Hoc Mon; Tan Son Nhut; the camps at Long Binh and Vung Tau; Saigon · P7 · new · EVCP06-8*
 
-The capital's belt was defended on the plan the staff college had drawn at Dalat in 1975 and Thieu had adopted in May: five sectors round the city, the 18th Division and the Airborne in the east, the 25th Division and the Marines in the west, the 5th Division north on Route 13, the Rangers and the Capital Military District inside, and Ngo Quang Truong, who had brought I Corps out of Da Nang, commanding the general reserve⁹³. It held in the field for about twelve days, as long as CP06 had it hold, because the stack made its squads better and did not change what would break it.
+The capital's belt was defended on the plan the staff college had drawn at Dalat in 1975 and Thieu had adopted in May: five sectors round the city, the 18th Division and the Airborne in the east, the 25th Division and the Marines in the west, the 5th Division north on Route 13, the Rangers and the Capital Military District inside, and Ngo Quang Truong, who had brought I Corps out of Da Nang, commanding the general reserve⁹⁴. It held in the field for about twelve days, as long as CP06 had it hold, because the stack made its squads better and did not change what would break it.
 
 ### IV Corps lays down its arms; the files burned at Can Tho
 *26 Apr – 30 Jun 1976 · Can Tho; Route 4 at Ben Luc and Tan An; Long Xuyen, An Giang Province, and Chau Doc; Chuong Thien and the U Minh edge · P7 · new · EVCP06-9*
 
-The Delta fought the offensive as it had fought the war, as a separate theater. Group 232 and the Military Region 8 and 9 forces cut Route 4 from 26 April, but they did not attack the Delta's divisions, which the campaign meant to take by the capital's fall rather than by battle; the 7th, 9th and 21st Divisions held their provinces, the canal posts of Chuong Thien answered by the 817th's gunships until the first days of May, and IV Corps was intact on 15 May⁹⁴⁴⁷.
+The Delta fought the offensive as it had fought the war, as a separate theater. Group 232 and the Military Region 8 and 9 forces cut Route 4 from 26 April, but they did not attack the Delta's divisions, which the campaign meant to take by the capital's fall rather than by battle; the 7th, 9th and 21st Divisions held their provinces, the canal posts of Chuong Thien answered by the 817th's gunships until the first days of May, and IV Corps was intact on 15 May⁹⁵⁴⁷.
 
 ## Settled positions about the enemy
 
@@ -685,6 +700,8 @@ The Delta fought the offensive as it had fought the war, as a separate theater. 
 - **REV040-1** · reverses POS017-1 · vars: FIND.vci, VCI.strength, SANCT.cambodia, SUBVERT.defection · COSVN's order sending the standing committees of the Saigon belt and the upper Delta to Memot is dated 27 July 1966, not 20 October: MACV-JSOC's same-night follow-ons and parallel packages from December 1965, the directive on paper of 4 June and Thanh's levy of their guard companies brought it about three months sooner; what stands of POS017-1 is the Activity's address between the file and the raid, Delta's raids reaching their target rising from about a third to about a half in 1965–66, and the falling yield as the measure of displacement; the Activity's own 160–200 listed cadre in 1966 and 80–100 in 1967 stand, the follow-ons' takes counted separately in memorandum 040's figures (040 F040-8; EVCP05-1, EVR05-4, EV040-1)
 - **POS040-1** · vars: FIND.vci, VCI.strength, VCI.tax_take · The counter-network method of Task Force 714, applied to MACV-JSOC's fixed force from August 1964 and at strength from December 1965 when its 100–140 readers came, took about 140–175 more listed cadre of district rank or above in 1966–67 and 40–60 in 1968, left about 350–420 fewer Front cadres at the end of 1967, and cut the Front's revenue by about 1–1.5% in 1967; it compressed the held belt's war by a season and did not deepen it, and it was absorbed by 1968–69 (040 F040-1, F040-24; EV040-1, EV040-4)
 - **POS040-2** · vars: FIND.vci, INTEL.penetration, VCI.tax_take · From 4 June 1966 COSVN's security directorate forbade the belt's committees to keep rolls, minutes, ledgers or notebooks; the Front governed worse for it, and the district centres, the task force and the platform lost about a tenth of their document leads in 1967–68, about 30–60 listed cadre a year, netted in memorandum 040's figures; after Tet the rule was extended to the towns (040 F040-20, F040-23; EV040-3)
+- **POS042-1** · vars: RFPF.effectiveness, POP.night_control, ENEMY.engagement_control · In this war every American and Vietnamese soldier on the ground has carried a monocular from January 1964, and every leader and gunner a binocular and laser; it changes who sees first in the last 300 metres of open ground on clear nights, and its largest effect is the Popular Forces' path ambush, about 3.2–4.1 more a month per platoon by 1967 in about half the held belt's platoons; it finds no regiment and identifies no cadre, and the enemy answers with the weather, the canopy, the hamlets' centres and the unequipped (042 F042-1, F042-24; EV042-3, EV042-4)
+- **POS042-2** · vars: ENEMY.engagement_control, RFPF.effectiveness, INTEL.penetration · The enemy held about 12,000–15,000 of our monoculars by the end of 1965, used to watch our infrared beams, which cut the outposts' gain by about a quarter after 1966 and made light discipline the condition of the device's value; MACV banned the illuminator outside the wire except in contact from 1 April 1966; the enemy took about 150,000–200,000 more in the spring of 1975 and formed night companies from them for 1976 (042 F042-14, F042-23; EV042-2, EV042-7)
 
 ## Notes
 
@@ -692,8 +709,8 @@ The Delta fought the offensive as it had fought the war, as a separate theater. 
 2. The exercise's own judgment (memo 003), not a measured figure.
 3. The exercise's own judgment (memo 015), not a measured figure.
 4. From memorandum 004's record.
-5. Estimate — the period's VHF-FM tactical radios; Part 1 D11
-6. The exercise's own judgment (memo 031), not a measured figure.
+5. The exercise's own judgment (memo 031), not a measured figure.
+6. Estimate — the period's VHF-FM tactical radios; Part 1 D11
 7. The exercise's own judgment (memo 008), not a measured figure.
 8. From memorandum 002's record.
 9. The exercise's own judgment (memo 016), not a measured figure.
@@ -735,50 +752,51 @@ The Delta fought the offensive as it had fought the war, as a separate theater. 
 45. Source: "Operation Cedar Falls" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Cedar_Falls — Iron Triangle, Ben Suc removal, tunnels, casualties, VC return
 46. Source: "Operation Junction City" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Junction_City — parachute assault, Prek Klok, Ap Bau Bang II, Suoi Tre, Ap Gu, casualties by source, displacement into Cambodia
 47. The exercise's own judgment (memo 035), not a measured figure.
-48. The exercise's own judgment (memo 019), not a measured figure.
-49. Source: "Battle of Ia Drang" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Ia_Drang — Plei Me, LZ X-Ray and LZ Albany, units, B-52 support, casualties by source
-50. Estimate — the Hak Ly ledgers' rates as history reports them, applied to the larger cargo
-51. The exercise's own judgment (memo 040), not a measured figure.
-52. From memorandum 021's record.
-53. From memorandum 022's record.
-54. The exercise's own judgment (memo 036), not a measured figure.
-55. From memorandum 019's record.
-56. The exercise's own judgment (memo 020), not a measured figure.
-57. Source: "Operation Masher" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Masher — dates, units, casualties by source, displacement, renaming, aftermath
-58. The exercise's own judgment (memo 009), not a measured figure.
-59. The exercise's own judgment (memo 029), not a measured figure.
-60. Estimate — the controllers' daily visual reconnaissance of the provinces, F019-1
-61. The exercise's own judgment (memo 032), not a measured figure.
-62. The exercise's own judgment (memo 026), not a measured figure.
-63. The exercise's own judgment (memo 006), not a measured figure.
-64. Source: source 20
-65. The exercise's own judgment (memo 025), not a measured figure.
-66. From memorandum 026's record.
-67. From memorandum 027's record.
-68. From memorandum 005's record.
-69. Source: "Tet Offensive" (planning background) — Wikipedia, https://en.wikipedia.org/wiki/Tet_Offensive — Nguyen Chi Thanh, COSVN proposal, Revisionist Anti-Party Affair, October 1967 decision, Westmoreland's 21 Nov 1967 speech, MACV–CIA order-of-battle dispute
-70. Source: source 7
-71. The exercise's own judgment (memo 024), not a measured figure.
-72. Source: "Battle of Khe Sanh" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Khe_Sanh — siege dates, 26th Marines, PAVN divisions, Operation Niagara, air resupply, Lang Vei, Operation Pegasus, casualties by source, evacuation, the diversion debate
-73. Source: "Battle of Hue" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Hu%E1%BA%BF — dates, PAVN/VC, ARVN and US units, casualties by source, civilian dead and executions
-74. Source: "Battle of Dai Do" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Dai_Do — dates, 2/4 Marines, PAVN 320th Division regiments, casualties
-75. From memorandum 024's record.
-76. Source: "Operation Rolling Thunder" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Rolling_Thunder — first strike, restricted zones and route packages, 1965 sortie and loss figures, first SA-2 loss, VPAF growth, Operation Bolo, cumulative tonnage
-77. Source: "Paris Peace Accords" — Wikipedia, https://en.wikipedia.org/wiki/Paris_Peace_Accords — opening of the Paris talks, 31 Oct 1968 halt, table dispute, Chennault affair, PRG, secret Kissinger talks from 4 Aug 1969
-78. Source: "Operation Commando Hunt" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Commando_Hunt — phases and dates, Igloo White, truck claims and CIA doubts, AC-130, losses, Trail growth, outcome
-79. The exercise's own judgment (memo 037), not a measured figure.
-80. Estimate — two to three battalions of a missile regiment, the period's accounts of SA-2 firings over Quang Tri
-81. Source: "Battle of An Loc" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_An_L%E1%BB%99c — Loc Ninh, PAVN 5th, 7th and 9th Divisions, ARVN 5th and 21st Divisions, air support, anti-tank weapons, casualties by source, end of the siege
-82. Source: "Battle of Kontum" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Kontum — Tan Canh and Dak To, PAVN 2nd and 320th Divisions, 23rd Division, Vann, TOW, B-52s, casualties by source
-83. The exercise's own judgment (memo 005), not a measured figure.
-84. Source: "First Battle of Quang Tri" — Wikipedia, https://en.wikipedia.org/wiki/First_Battle_of_Quang_Tri — PAVN 304th, 308th and 324B Divisions, 3rd Division, Camp Carroll, Dong Ha bridge, fall of Quang Tri, shelling of Highway 1
-85. From memorandum 023's record.
-86. The exercise's own judgment (memo 023), not a measured figure.
-87. Source: "1974 in the Vietnam War" — Wikipedia, https://en.wikipedia.org/wiki/1974_in_the_Vietnam_War — Paracels, ammunition and fuel cuts, Svay Rieng, Iron Triangle, aid levels, Murray's warnings, I Corps battles, Nixon's resignation, Hanoi's strategy conference, 1974 casualties
-88. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
-89. Source: "Battle of Ban Me Thuot" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Ban_Me_Thuot — Campaign 275, PAVN divisions, deception, ARVN defenders, losses, Thieu's decision at Cam Ranh, the Route 7 retreat
-90. Source: "Hue–Da Nang Campaign" — Wikipedia, https://en.wikipedia.org/wiki/Hue%E2%80%93Da_Nang_Campaign — Thieu's orders to Truong, fall of Quang Tri, Hue and Da Nang, PAVN 2nd Corps, ARVN losses
-91. The exercise's own judgment (MT02), not a measured figure.
-92. The exercise's own judgment (memo 011), not a measured figure.
-93. The exercise's own judgment (CP06), not a measured figure.
-94. The exercise's own judgment (MT03), not a measured figure.
+48. The exercise's own judgment (memo 042), not a measured figure.
+49. The exercise's own judgment (memo 019), not a measured figure.
+50. Source: "Battle of Ia Drang" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Ia_Drang — Plei Me, LZ X-Ray and LZ Albany, units, B-52 support, casualties by source
+51. Estimate — the Hak Ly ledgers' rates as history reports them, applied to the larger cargo
+52. The exercise's own judgment (memo 040), not a measured figure.
+53. From memorandum 021's record.
+54. From memorandum 022's record.
+55. The exercise's own judgment (memo 036), not a measured figure.
+56. From memorandum 019's record.
+57. The exercise's own judgment (memo 020), not a measured figure.
+58. Source: "Operation Masher" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Masher — dates, units, casualties by source, displacement, renaming, aftermath
+59. The exercise's own judgment (memo 009), not a measured figure.
+60. The exercise's own judgment (memo 029), not a measured figure.
+61. Estimate — the controllers' daily visual reconnaissance of the provinces, F019-1
+62. The exercise's own judgment (memo 032), not a measured figure.
+63. The exercise's own judgment (memo 026), not a measured figure.
+64. The exercise's own judgment (memo 006), not a measured figure.
+65. Source: source 20
+66. The exercise's own judgment (memo 025), not a measured figure.
+67. From memorandum 026's record.
+68. From memorandum 027's record.
+69. From memorandum 005's record.
+70. Source: "Tet Offensive" (planning background) — Wikipedia, https://en.wikipedia.org/wiki/Tet_Offensive — Nguyen Chi Thanh, COSVN proposal, Revisionist Anti-Party Affair, October 1967 decision, Westmoreland's 21 Nov 1967 speech, MACV–CIA order-of-battle dispute
+71. Source: source 7
+72. The exercise's own judgment (memo 024), not a measured figure.
+73. Source: "Battle of Khe Sanh" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Khe_Sanh — siege dates, 26th Marines, PAVN divisions, Operation Niagara, air resupply, Lang Vei, Operation Pegasus, casualties by source, evacuation, the diversion debate
+74. Source: "Battle of Hue" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Hu%E1%BA%BF — dates, PAVN/VC, ARVN and US units, casualties by source, civilian dead and executions
+75. Source: "Battle of Dai Do" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Dai_Do — dates, 2/4 Marines, PAVN 320th Division regiments, casualties
+76. From memorandum 024's record.
+77. Source: "Operation Rolling Thunder" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Rolling_Thunder — first strike, restricted zones and route packages, 1965 sortie and loss figures, first SA-2 loss, VPAF growth, Operation Bolo, cumulative tonnage
+78. Source: "Paris Peace Accords" — Wikipedia, https://en.wikipedia.org/wiki/Paris_Peace_Accords — opening of the Paris talks, 31 Oct 1968 halt, table dispute, Chennault affair, PRG, secret Kissinger talks from 4 Aug 1969
+79. Source: "Operation Commando Hunt" — Wikipedia, https://en.wikipedia.org/wiki/Operation_Commando_Hunt — phases and dates, Igloo White, truck claims and CIA doubts, AC-130, losses, Trail growth, outcome
+80. The exercise's own judgment (memo 037), not a measured figure.
+81. Estimate — two to three battalions of a missile regiment, the period's accounts of SA-2 firings over Quang Tri
+82. Source: "Battle of An Loc" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_An_L%E1%BB%99c — Loc Ninh, PAVN 5th, 7th and 9th Divisions, ARVN 5th and 21st Divisions, air support, anti-tank weapons, casualties by source, end of the siege
+83. Source: "Battle of Kontum" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Kontum — Tan Canh and Dak To, PAVN 2nd and 320th Divisions, 23rd Division, Vann, TOW, B-52s, casualties by source
+84. The exercise's own judgment (memo 005), not a measured figure.
+85. Source: "First Battle of Quang Tri" — Wikipedia, https://en.wikipedia.org/wiki/First_Battle_of_Quang_Tri — PAVN 304th, 308th and 324B Divisions, 3rd Division, Camp Carroll, Dong Ha bridge, fall of Quang Tri, shelling of Highway 1
+86. From memorandum 023's record.
+87. The exercise's own judgment (memo 023), not a measured figure.
+88. Source: "1974 in the Vietnam War" — Wikipedia, https://en.wikipedia.org/wiki/1974_in_the_Vietnam_War — Paracels, ammunition and fuel cuts, Svay Rieng, Iron Triangle, aid levels, Murray's warnings, I Corps battles, Nixon's resignation, Hanoi's strategy conference, 1974 casualties
+89. Source: "Battle of Phuoc Long" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Phuoc_Long — dates, PAVN 4th Corps, ARVN defenders, losses, absence of US response
+90. Source: "Battle of Ban Me Thuot" — Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Ban_Me_Thuot — Campaign 275, PAVN divisions, deception, ARVN defenders, losses, Thieu's decision at Cam Ranh, the Route 7 retreat
+91. Source: "Hue–Da Nang Campaign" — Wikipedia, https://en.wikipedia.org/wiki/Hue%E2%80%93Da_Nang_Campaign — Thieu's orders to Truong, fall of Quang Tri, Hue and Da Nang, PAVN 2nd Corps, ARVN losses
+92. The exercise's own judgment (MT02), not a measured figure.
+93. The exercise's own judgment (memo 011), not a measured figure.
+94. The exercise's own judgment (CP06), not a measured figure.
+95. The exercise's own judgment (MT03), not a measured figure.

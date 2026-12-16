@@ -4,9 +4,9 @@
 memo = "042"
 title = "AN/PVS-31A binocular night vision for leaders, machine gunners and special forces, the AN/PVS-14 monocular for every other US and Vietnamese soldier including the RF and PF, and the AN/PEQ-15 aiming laser as standard issue"
 received = "2026-12-16"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3", "P4", "P6", "P7"]
 links = ["004", "027", "008", "029", "009", "026", "016"]
 
 [deviation]
