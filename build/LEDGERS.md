@@ -305,6 +305,7 @@
 - P031b (memo 031) pushes -0.6 to -0.4 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 0.4–0.6 (revised in Part 2 from 0.6–0.8: the attacks ordered by radio are the same attacks memorandum 028 reads and pre-empts, 1.5–2 points, so the jammer works on the remainder whose orders were not read in time) points fewer of platoon-and-larger engagements initiated by the enemy by 1967: a regimental attack timed by radio against a firebase or a column now starts late or ragged when its net is jammed at H-hour, and a few are called off; most attacks are set by courier days ahead and start on the clock regardless
 - P036a (memo 036) pushes -5 to -3 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (medium) — the enemy loses 3–5 points of his control of engagements because FOPEN sees his assembly areas and staging under canopy before he moves to contact
 - P042b (memo 042) pushes -2.5 to -2 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 2-2.5 points fewer platoon-or-larger engagements initiated by the enemy by the end of 1967, revised in Part 2 from 3-4: the night attack and the night approach to an ambush site stop being his alone, but the clear nights on which the tube sees farthest are the nights the gunship and the orbits had already taken from him (POS015-3, POS018-1); he keeps the choice under canopy, in rain and on moonless overcast nights (Part 2 F042-6, F042-7)
+- P043a (memo 043) pushes -1 to -0.5 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — half a point to a point fewer of the engagements of platoon size or larger begun by the enemy at the end of 1967: the B-2 Front's main force in III Corps and the upper Delta, short about a third of its external arms and ammunition in the dry season of 1966–67 (F043-21), rations its rounds and declines the second and third attacks of campaigns it would have pressed; Part 3 must show it in a dated event (DIRMT02-2) or withdraw it; low confidence
 
 ## HANOI.will — Hanoi's commitment to armed reunification
 *Higher means more commitment.*
@@ -314,6 +315,7 @@
 - P013a (memo 013) pushes +0..+1 [v1.0.6 scale] (low) — The Politburo mobilises the North against the blow as it did in 1965 historically; commitment to reunification is unchanged (G-14) and its urgency, if anything, rises
 - P013a (memo 013) depends — Whether a blow to capacity reaches the Politburo's will is the provision's whole wager
 - P023b (memo 023) depends — a richer Republic changes Hanoi's arithmetic of time in both directions: the prize grows, and so does the cost of waiting
+- P043a (memo 043) depends — Hanoi's answer to the loss of Haiphong and Sihanoukville is a question of route and cost, not of aim
 
 ## TRAIL.capacity — Trail system capacity
 *Higher means more throughput capacity on the Trail.*
@@ -337,6 +339,7 @@
 - P037a (memo 037) depends — carrier strikes in Steel Tiger and Barrel Roll act on a system with slack
 - P038a (memo 038) depends — precision kills on a system with slack and repair crews
 - P041b (memo 041) depends — trucks killed on a system with slack, repair crews and alternative routes
+- P043a (memo 043) depends — the Trail's spare capacity decides how much of what the sea no longer carries can go south by road
 
 ## TRAIL.tonnage_arriving — Tonnage arriving in the South
 *Higher means more tonnage reaching RVN and the border base areas.*
@@ -363,6 +366,7 @@
 - P037a (memo 037) pushes -300 to -200 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P2 (low) — 200–300 tons a year less arriving in 1966–67, revised down in Part 2 from 250–400 against the stack: the Dixie carrier's A-6As add night and all-weather strikes on the southern legs inside the Trail segments (P021c) at the edge of their radius, but the bottleneck on the passes is coordinates a night (F034-2) and the Trail's redundancy absorbs most of what they kill (POS005-4); a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence
 - P038a (memo 038) pushes -320 to -240 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P2 (low) — 240–320 tons a year less arriving in 1966–67, about one per cent of the flow, revised in Part 2 from 450–600 against the stack: memorandum 037's 200–300 tons were the same deck's Intruders on the southern segments and are now flown by Super Hornets, so this is only the increment that ATFLIR, the APG-79's moving-target mode and the GBU-12 and AGM-65F add over the A-6A's radar bombing; the bottleneck on the passes is coordinates a night (F034-2) and the gunships already work the fords; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence (F038-4)
 - P041b (memo 041) pushes -220 to -170 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P2 (low) — revised in Part 2 from 200–260: 170–220 tons a year less arriving in 1966–67, under one per cent of the flow: F-35Cs on night reconnaissance over the North's coastal routes and the southern Trail segments find moving trucks on the APG-81's moving-target mode in the northeast monsoon's cloud and kill some of them with the StormBreaker's millimetre-wave seeker, which no other weapon in the stack has; the StormBreaker comes off a line that builds hundreds a year, not thousands, so most sorties carry two and many come home with them; it includes the F-35A sorties memorandum 038 sent to the Navy's film and the Navy now gives back to the panhandle (F038-11); the night road's Super Hornets, the Ghostriders and the Trail's redundancy take most of the rest; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence (F041-3)
+- P043a (memo 043) pushes +2.5% to +3.5% of history's figure by the end of P2 (low) — revised in Part 2 from 2–3% less to 2.5–3.5% more arriving by the Trail in 1967: the Trail's need is set in the South, not by the North's imports (POSTNA-4), so the tankers turned back from Haiphong delay the North's fuel by a season and take under a point off the Trail in 1965–66 and nothing by 1967 (F043-3); what the authority adds to the Trail is the Sihanoukville cargo it displaces, about 900–1,300 tons a year of the B-2 Front's arms and ammunition sent down Route 110 and the Se Kong into northeastern Cambodia by the end of 1967, about a third of what the port lost, three years before history sent it that way (F043-5); the same tax in transit falls on it (POS005-4); low confidence
 
 ## INFIL.sea — Seaborne and Sihanoukville infiltration
 *Higher means more supply arriving by sea or through Cambodian ports.*
@@ -377,6 +381,9 @@
 - P038a (memo 038) depends — Quickstrike mines can close the North's coastal lighterage and river mouths, under the mining prohibition (haiphong_mining MODELLED) until May 1972; the sea route to the South closed in 1964 (POS003-2), so the mines act on the North's own coastal freight, not on this variable
 - P041c (memo 041) depends — withdrawn as a push in Part 2 against the maritime study: the radar finds trawlers only where the trawlers still come, and the sea route to the South closed in 1964 (POS003-2, EV003-1); Sihanoukville is beyond it
 - P041d (memo 041) depends — withdrawn as a push in Part 2 against the maritime study: the armed helicopter can stop a trawler only where trawlers still come, and the sea route to the South closed in 1964 (POS003-2, EV003-1)
+- P043a (memo 043) pushes -4,000 to -3,300 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P2 (low) — 3,300–4,000 tons a year less reaching the enemy through Sihanoukville by 1967 than the record's: the Chinese and East European ships carrying the B-2 Front's arms are stopped in the Gulf of Thailand and in Cambodian waters and taken to An Thoi for search, and most arms cargo cannot be hidden from a search in port; about a third still gets through, hidden in general cargo on Cambodian and Free World hulls or moved overland from Laos; low confidence, it could plausibly be half or double
+- P043a (memo 043) pushes -32,000 to -26,000 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P7 (low) — 26,000–32,000 fewer tons of the 130mm ammunition, tank replacements and fuel landed by sea at Da Nang and Qui Nhon in the autumn of 1975 (EV011-3), revised in Part 2 on the reading of Washington: the barrier stood down at Haiphong on 27 January 1973 under the Paris Agreement and is re-imposed in September 1975 by a President with no other instrument (F043-19, EC043-5); Moscow does not escort, and the cargo comes by the Chinese railway and the coast road instead, about six to ten weeks later; the tons are delayed, not denied, and the push measures the sea, not the offensive; low confidence, it could plausibly be half or double, and on the likeliest reading about one chance in three that Washington does not re-impose the barrier at all. The P4 push of Part 1 (2,900–3,600 tons a year in 1969) is withdrawn from the vector: the port was closed at the end of 1971 in both wars, so the difference at the phase's end is nil, and the 1969 effect is carried in the events and the ledger
+- P043a (memo 043) depends — the record's watch on the sea, the RQ-4B orbits, E-2Ds and the Market Time line, tells the boarding ships which hull to stop
 
 ## SANCT.cambodia — Value of the Cambodian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -398,6 +405,7 @@
 - P037a (memo 037) pushes -1 to -0.7 [enemy main-force battalions based in Cambodia] by the end of P4 (low) — 0.7–1 fewer main-force battalions based in Cambodia at the end of 1971, revised down in Part 2 from 1–2 against the stack and the maritime study (P4 −4 to −2): the Dixie carrier's A-6A squadron adds the night and the monsoon to strikes the B-52Js, the B-1Bs, the Ghostriders and the Rangers' boxes already make on a rear that has been dispersed since November 1964 (POS033-1, POSCP07-2), so the carrier mostly saturates; its own share is the camps within about 200 nm of the station on nights of low cloud, which the Intruder alone can bomb (F037-4)
 - P038a (memo 038) pushes -0.7 to -0.5 [enemy main-force battalions based in Cambodia] by the end of P4 (low) — 0.5–0.7 fewer main-force battalions based in Cambodia at the end of 1971, revised down in Part 2 from 1–1.5 against the maritime study (P4 −4.7 to −3) and memorandum 037's 0.7–1, which the same deck's Intruders earned in MONSOON LAMP and which the Super Hornets now fly: the increment is GPS weapons on the LIDAR's and the radar's coordinates through the monsoon cloud in the Chup and Mimot rubber, on a rear dispersed since November 1964 (POS033-1); mostly saturated; low confidence (F038-5)
 - P040a (memo 040) depends — the committees and COSVN's sections in Cambodia are reachable under P021b and the 96-hour rule; the President's hold on the boxes within 30 km from March 1967 binds the parallel raid there
+- P043a (memo 043) depends — withdrawn as a push in Part 2 (Part 1 had 1.5–2 fewer battalions based in Cambodia by 1967): a shortage of rounds changes how hard the B-2 Front's battalions fight, not where they rest, and the maritime study and POS003-2 hold the sanctuary's value in the ground bar; Sihanouk's reaction to boardings in his waters decides whether the overland route through Laos and the Mekong replaces the port
 
 ## SANCT.laos — Value of the Laotian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -1072,6 +1080,7 @@
 - P039a (memo 039) depends — rounds, MACS charges, PGK fuzes and titanium spares arrive from CONUS through Cam Ranh Bay, Qui Nhon, Da Nang and Saigon
 - P041e (memo 041) depends — JP-5 for the tanking comes to the Fords by underway replenishment from Subic Bay
 - P041f (memo 041) depends — the C-2A's cargo comes from CONUS by air to Cubi Point and Da Nang
+- P043a (memo 043) depends — seized ships and cargo are taken to Cam Ranh Bay, Vung Tau and An Thoi, which must have berths and guards to spare
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*
@@ -1200,6 +1209,7 @@
 - P040a (memo 040) depends — a scandal of the kind that followed Camp Nama, or a wrongful night raid at the new tempo, reaches the press as the Phoenix story
 - P041f (memo 041) depends — every aircraft of the wing leaves with the carriers when American air operations end
 - P042c (memo 042) depends on US.political_tolerance.congress — after 29 March 1973 the RVNAF's replacement devices and every lithium cell come from the year's appropriation
+- P043a (memo 043) depends — Washington must hold its nerve when a Soviet master refuses to stop and the first disabling round is fired; every interception of a Soviet ship is a decision the President can be asked to reverse
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
@@ -1223,6 +1233,7 @@
 - P013b (memo 013) depends — The campaign's ceiling is set by how fast Moscow and Beijing replace what is destroyed
 - P021b (memo 021) depends — Sihanouk's and Beijing's answer to the strikes decides how much moves through the port
 - P028b (memo 028) depends — Soviet and Chinese shipments to the North are counted from their own traffic; counting is not stopping
+- P043a (memo 043) depends — what the authority stops is the share of Soviet and Chinese aid that comes by sea; the aid itself is decided in Moscow and Beijing and moves to the rail
 
 ## INTL.chinese_intervention_risk — Risk of Chinese intervention
 *Higher means greater risk.*
@@ -1240,6 +1251,7 @@
 - P038a (memo 038) depends — AIM-120 shots and GPS strikes near the 15-mile buffer and Hainan
 - P041a (memo 041) depends — HARM shots near the 15-mile buffer and communications jamming that reaches Chinese radar and nets in Yunnan, Guangxi and Hainan
 - P041c (memo 041) depends — an E-2D's orbit sees into Hainan and Guangxi, and a Chinese MiG may contest it
+- P043a (memo 043) pushes +15 to +20 [Chinese military personnel in the North, thousands] by the end of P2 (low) — 15,000–20,000 more Chinese military personnel in the North by 1967, railway, engineer and anti-aircraft troops on the Pingxiang–Dong Dang and Lao Cai lines and the coastal lane from Fangcheng, carrying the fuel and vehicles the sea no longer does (F043-6); more men on the ground and more transit leverage for Beijing over Moscow's aid, not a higher will to fight the United States; low confidence
 
 ## INTL.allied_forces — Third-country forces
 *Higher means more and better ROK, Australian, Thai and other contributions.*

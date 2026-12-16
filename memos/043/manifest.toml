@@ -4,7 +4,7 @@
 memo = "043"
 title = "Maritime interdiction authority, 1965–1976: visit, search and seizure of any vessel bound for Cambodia, the Vietnamese coast or Haiphong suspected of carrying war material or persons for the enemy"
 received = "2026-12-16"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["003", "005", "013", "021", "024", "032", "037", "041"]
@@ -34,14 +34,6 @@ at = "P2"
 conf = "low"
 note = "3,300–4,000 tons a year less reaching the enemy through Sihanoukville by 1967 than the record's: the Chinese and East European ships carrying the B-2 Front's arms are stopped in the Gulf of Thailand and in Cambodian waters and taken to An Thoi for search, and most arms cargo cannot be hidden from a search in port; about a third still gets through, hidden in general cargo on Cambodian and Free World hulls or moved overland from Laos; low confidence, it could plausibly be half or double"
 
-[[push]]
-provision = "P043a"
-var = "INFIL.sea"
-dlow = -3600
-dhigh = -2900
-at = "P4"
-conf = "low"
-note = "2,900–3,600 tons a year less through the Cambodian port in 1969 until Lon Nol closed it in March 1970: the same mechanism, slightly less effective as the Hak Ly cover trade learned to hide arms in rice and cement consignments"
 
 [[push]]
 provision = "P043a"
@@ -50,25 +42,25 @@ dlow = -32000
 dhigh = -26000
 at = "P7"
 conf = "low"
-note = "26,000–32,000 fewer tons of the 130mm ammunition, tanks and fuel the record's Soviet ships landed at Da Nang and Qui Nhon in the autumn of 1975 for the 1976 offensive: stopped and turned back at sea by the US Navy under an authority exempt from Case–Church, if Moscow does not escort and Washington holds its nerve; the tonnage is an order-of-magnitude estimate, low confidence, it could plausibly be half or double, and Part 2 must test whether the cargo simply comes south by road instead"
+note = "26,000–32,000 fewer tons of the 130mm ammunition, tank replacements and fuel landed by sea at Da Nang and Qui Nhon in the autumn of 1975 (EV011-3), revised in Part 2 on the reading of Washington: the barrier stood down at Haiphong on 27 January 1973 under the Paris Agreement and is re-imposed in September 1975 by a President with no other instrument (F043-19, EC043-5); Moscow does not escort, and the cargo comes by the Chinese railway and the coast road instead, about six to ten weeks later; the tons are delayed, not denied, and the push measures the sea, not the offensive; low confidence, it could plausibly be half or double, and on the likeliest reading about one chance in three that Washington does not re-impose the barrier at all. The P4 push of Part 1 (2,900–3,600 tons a year in 1969) is withdrawn from the vector: the port was closed at the end of 1971 in both wars, so the difference at the phase's end is nil, and the 1969 effect is carried in the events and the ledger"
 
 [[push]]
 provision = "P043a"
 var = "TRAIL.tonnage_arriving"
-plow = -3
-phigh = -2
+plow = 2.5
+phigh = 3.5
 at = "P2"
 conf = "low"
-note = "2–3% less arriving in the South by 1967: Soviet tankers and freighters bound for Haiphong are turned back or diverted, and fuel, trucks and steel come by the Chinese railway at a higher cost in time and labour; the Trail's need is small against its capacity and the rail takes most of it within months, so the toll falls on the North's economy more than on the South's battlefields"
+note = "revised in Part 2 from 2–3% less to 2.5–3.5% more arriving by the Trail in 1967: the Trail's need is set in the South, not by the North's imports (POSTNA-4), so the tankers turned back from Haiphong delay the North's fuel by a season and take under a point off the Trail in 1965–66 and nothing by 1967 (F043-3); what the authority adds to the Trail is the Sihanoukville cargo it displaces, about 900–1,300 tons a year of the B-2 Front's arms and ammunition sent down Route 110 and the Se Kong into northeastern Cambodia by the end of 1967, about a third of what the port lost, three years before history sent it that way (F043-5); the same tax in transit falls on it (POS005-4); low confidence"
 
 [[push]]
 provision = "P043a"
-var = "SANCT.cambodia"
-dlow = -2
-dhigh = -1.5
+var = "ENEMY.engagement_control"
+dlow = -1
+dhigh = -0.5
 at = "P2"
 conf = "low"
-note = "1.5–2 fewer main-force battalions based in Cambodia by 1967: with the port's arms cut by about two-thirds the base areas behind the Fishhook and the Parrot's Beak can arm fewer battalions, and the B-2 Front keeps more of its units in Tay Ninh's and the Delta's own caches"
+note = "half a point to a point fewer of the engagements of platoon size or larger begun by the enemy at the end of 1967: the B-2 Front's main force in III Corps and the upper Delta, short about a third of its external arms and ammunition in the dry season of 1966–67 (F043-21), rations its rounds and declines the second and third attacks of campaigns it would have pressed; Part 3 must show it in a dated event (DIRMT02-2) or withdraw it; low confidence"
 
 [[push]]
 provision = "P043a"
@@ -77,7 +69,7 @@ dlow = 15
 dhigh = 20
 at = "P2"
 conf = "low"
-note = "15,000–20,000 more Chinese military personnel in the North by 1967, railway, engineer and anti-aircraft troops on the Pingxiang–Dong Dang and Lao Cai lines carrying what the sea no longer does; more men on the ground, not a higher will to fight the United States"
+note = "15,000–20,000 more Chinese military personnel in the North by 1967, railway, engineer and anti-aircraft troops on the Pingxiang–Dong Dang and Lao Cai lines and the coastal lane from Fangcheng, carrying the fuel and vehicles the sea no longer does (F043-6); more men on the ground and more transit leverage for Beijing over Moscow's aid, not a higher will to fight the United States; low confidence"
 
 [[depend]]
 provision = "P043a"
@@ -112,4 +104,4 @@ note = "the Trail's spare capacity decides how much of what the sea no longer ca
 [[depend]]
 provision = "P043a"
 var = "SANCT.cambodia"
-note = "Sihanouk's reaction to boardings in his waters decides whether the overland route through Laos and the Mekong replaces the port"
+note = "withdrawn as a push in Part 2 (Part 1 had 1.5–2 fewer battalions based in Cambodia by 1967): a shortage of rounds changes how hard the B-2 Front's battalions fight, not where they rest, and the maritime study and POS003-2 hold the sanctuary's value in the ground bar; Sihanouk's reaction to boardings in his waters decides whether the overland route through Laos and the Mekong replaces the port"
