@@ -663,3 +663,9 @@ Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the
 
 *Chapter values Memo 044 moved on this study's variables: P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low).*
 <!-- /since -->
+
+### R13 — Revision · 2026-12-16
+<!-- since R13 -->
+**Revision R13 (erratum E11), 16 December 2026.** By the user's clarification, HAMMER FALL's list is continually updated, every target is restruck, and the North's means of rebuilding are targets. From April 1965 about a tenth of the strike sorties went to pontoon parks, drum dumps, repair trains and village diesels, about 100–120 diesels destroyed by July with no change in the capacity out of action (EVCP02-2) [X-R13]. The reserve pontoon sets were struck on the Red River's banks, the crossings out about ten to fifteen more days to December 1966 (EVCP09-1) [X-R13]. SECOND LOOK's list stayed open through 1967: about 250–300 diesel sets destroyed, about 220–260 of the North's civilians killed and wounded beside them, about 1,300–1,500 more sorties and one more Super Hornet lost [X-R13]. In the summer of 1968 about half the bridge brigades' stocked spans burned, and the coastal railway took about five weeks to reopen after the halt rather than three (EV013-6, EV003-5) [X-R13]. The halt stands; the list was kept current through it and opened in 1972 on the rebuilt plants and the repair stocks, down within about a month of 10 May (EVCP06-1, EV000-75) [X-R13].
+- value · AIR.north_effect · P2 · Δ10.4..15.3 · low · points of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967 against history's: the study's +9.8..+14.5 and about 0.6–0.8 more from the diesel sets struck on the open list through 1967 (EVCP09-1, E11)
+<!-- /since -->

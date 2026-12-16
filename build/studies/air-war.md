@@ -17,7 +17,7 @@ The margin over history is therefore large inside the air war and small outside 
 
 | Variable | P1 | P2 | P3 | P4 | P5 | P6 | P7 | 1974 snapshot | Held in |
 |---|---|---|---|---|---|---|---|---|---|
-| AIR.north_effect | 73–78 (history 0; medium) | +9.8 to +14.5 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06, since 041) |
+| AIR.north_effect | 73–78 (history 0; medium) | +10.4 to +15.3 against history (low) | +15 to +21 against history (low) | 0 against history (low) | — | 0 against history (low) | — | | study (CP06, since R13) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
 | AIR.losses | -53 to -41 against history (low) | -327 to -255 against history (low) | -1 to +15 against history (low) | -17 to -13 against history (low) | -73 to -53 against history (low) | 0 against history (medium) | — | | study (CP06, since 041) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
@@ -614,6 +614,12 @@ Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the
 *Chapter values Memo 044 moved on this study's variables: P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low).*
 <!-- /since -->
 
+#### R13 — Revision · 2026-12-16
+<!-- since R13 -->
+**Revision R13 (erratum E11), 16 December 2026.** By the user's clarification, HAMMER FALL's list is continually updated, every target is restruck, and the North's means of rebuilding are targets. From April 1965 about a tenth of the strike sorties went to pontoon parks, drum dumps, repair trains and village diesels, about 100–120 diesels destroyed by July with no change in the capacity out of action. The reserve pontoon sets were struck on the Red River's banks, the crossings out about ten to fifteen more days to December 1966. SECOND LOOK's list stayed open through 1967: about 250–300 diesel sets destroyed, about 220–260 of the North's civilians killed and wounded beside them, about 1,300–1,500 more sorties and one more Super Hornet lost. In the summer of 1968 about half the bridge brigades' stocked spans burned, and the coastal railway took about five weeks to reopen after the halt rather than three. The halt stands; the list was kept current through it and opened in 1972 on the rebuilt plants and the repair stocks, down within about a month of 10 May⁵⁶.
+- value · AIR.north_effect · P2 · Δ10.4..15.3 · low · points of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967 against history's: the study's +9.8..+14.5 and about 0.6–0.8 more from the diesel sets struck on the open list through 1967 (EVCP09-1, E11)
+<!-- /since -->
+
 ---
 
 ---
@@ -677,3 +683,4 @@ Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the
 53. The exercise's own judgment (memo 041), not a measured figure.
 54. The exercise's own judgment (R12), not a measured figure.
 55. From memorandum 044's record.
+56. The exercise's own judgment (R13), not a measured figure.
