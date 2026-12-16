@@ -1,0 +1,115 @@
+# Manifest for memorandum 043. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "043"
+title = "Maritime interdiction authority, 1965–1976: visit, search and seizure of any vessel bound for Cambodia, the Vietnamese coast or Haiphong suspected of carrying war material or persons for the enemy"
+received = "2026-12-16"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["003", "005", "013", "021", "024", "032", "037", "041"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P043a"
+designation = "Standing maritime interdiction authority from 1 January 1965 through 31 December 1976: US and RVN naval and air forces may intercept, direct to identify, stop, visit and search, divert, and take into custody any vessel of any flag, Soviet and Chinese included, bound for Cambodia, the coast of either Vietnam or Haiphong and suspected of carrying materials or persons intended to further the enemy's operations; force only to compel compliance after warning (warning shots, then disabling fire) or in self-defence, on the model of the Cuban quarantine of 1962, never sinking on sight; on the high seas, in the territorial waters of both Vietnams and in Cambodian territorial waters up to Sihanoukville's harbour mouth; exempt from the Case–Church amendment of 1973; no mining (the mining prohibition stands until May 1972), no strike on Sihanoukville's port facilities"
+category = "institutional"
+quantity = "one standing authority [U]: 1 Jan 1965 – 31 Dec 1976 [U]; any vessel, any flag [U]; visit, search, divert or seize, disabling fire only to compel [U: user's ruling of 16 Dec 2026, question 2]; high seas, both Vietnams' waters and Cambodian territorial waters [U: ruling of 16 Dec 2026, question 3]; excluded from Case–Church, US forces through 1976 [U: ruling of 16 Dec 2026, question 1]; executed by forces already in the record, about 14–20 surface ships and 10–14 maritime patrol aircraft committed at the 1966–68 peak [E: D1]"
+ceiling_spaces = "~350–550 in RVN [E: D2: an interdiction operations cell at NAVFORV and MACV, a prize and detention facility at Cam Ranh Bay and a Gulf of Thailand detachment at An Thoi]; ~5,500–8,000 afloat outside RVN [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1965-01-01"
+in_service = "historical precedents: Proclamation 3504, the Cuban quarantine, 24 Oct – 20 Nov 1962 [S3]; Market Time from 11 Mar 1965 inside the Republic's 12-mile zone [S1]; the Joint Chiefs' proposed quarantine of Sihanoukville, refused April 1967 [studies/maritime-interdiction]; Pocket Money, 9 May 1972 [S2]"
+systems = ["INTERDICT", "FIND", "STRIKE"]
+status = "active"
+
+[[push]]
+provision = "P043a"
+var = "INFIL.sea"
+dlow = -4000
+dhigh = -3300
+at = "P2"
+conf = "low"
+note = "3,300–4,000 tons a year less reaching the enemy through Sihanoukville by 1967 than the record's: the Chinese and East European ships carrying the B-2 Front's arms are stopped in the Gulf of Thailand and in Cambodian waters and taken to An Thoi for search, and most arms cargo cannot be hidden from a search in port; about a third still gets through, hidden in general cargo on Cambodian and Free World hulls or moved overland from Laos; low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P043a"
+var = "INFIL.sea"
+dlow = -3600
+dhigh = -2900
+at = "P4"
+conf = "low"
+note = "2,900–3,600 tons a year less through the Cambodian port in 1969 until Lon Nol closed it in March 1970: the same mechanism, slightly less effective as the Hak Ly cover trade learned to hide arms in rice and cement consignments"
+
+[[push]]
+provision = "P043a"
+var = "INFIL.sea"
+dlow = -32000
+dhigh = -26000
+at = "P7"
+conf = "low"
+note = "26,000–32,000 fewer tons of the 130mm ammunition, tanks and fuel the record's Soviet ships landed at Da Nang and Qui Nhon in the autumn of 1975 for the 1976 offensive: stopped and turned back at sea by the US Navy under an authority exempt from Case–Church, if Moscow does not escort and Washington holds its nerve; the tonnage is an order-of-magnitude estimate, low confidence, it could plausibly be half or double, and Part 2 must test whether the cargo simply comes south by road instead"
+
+[[push]]
+provision = "P043a"
+var = "TRAIL.tonnage_arriving"
+plow = -3
+phigh = -2
+at = "P2"
+conf = "low"
+note = "2–3% less arriving in the South by 1967: Soviet tankers and freighters bound for Haiphong are turned back or diverted, and fuel, trucks and steel come by the Chinese railway at a higher cost in time and labour; the Trail's need is small against its capacity and the rail takes most of it within months, so the toll falls on the North's economy more than on the South's battlefields"
+
+[[push]]
+provision = "P043a"
+var = "SANCT.cambodia"
+dlow = -2
+dhigh = -1.5
+at = "P2"
+conf = "low"
+note = "1.5–2 fewer main-force battalions based in Cambodia by 1967: with the port's arms cut by about two-thirds the base areas behind the Fishhook and the Parrot's Beak can arm fewer battalions, and the B-2 Front keeps more of its units in Tay Ninh's and the Delta's own caches"
+
+[[push]]
+provision = "P043a"
+var = "INTL.chinese_intervention_risk"
+dlow = 15
+dhigh = 20
+at = "P2"
+conf = "low"
+note = "15,000–20,000 more Chinese military personnel in the North by 1967, railway, engineer and anti-aircraft troops on the Pingxiang–Dong Dang and Lao Cai lines carrying what the sea no longer does; more men on the ground, not a higher will to fight the United States"
+
+[[depend]]
+provision = "P043a"
+var = "US.political_tolerance"
+note = "Washington must hold its nerve when a Soviet master refuses to stop and the first disabling round is fired; every interception of a Soviet ship is a decision the President can be asked to reverse"
+
+[[depend]]
+provision = "P043a"
+var = "INTL.communist_aid"
+note = "what the authority stops is the share of Soviet and Chinese aid that comes by sea; the aid itself is decided in Moscow and Beijing and moves to the rail"
+
+[[depend]]
+provision = "P043a"
+var = "INFIL.sea"
+note = "the record's watch on the sea, the RQ-4B orbits, E-2Ds and the Market Time line, tells the boarding ships which hull to stop"
+
+[[depend]]
+provision = "P043a"
+var = "HANOI.will"
+note = "Hanoi's answer to the loss of Haiphong and Sihanoukville is a question of route and cost, not of aim"
+
+[[depend]]
+provision = "P043a"
+var = "LOG.ports"
+note = "seized ships and cargo are taken to Cam Ranh Bay, Vung Tau and An Thoi, which must have berths and guards to spare"
+
+[[depend]]
+provision = "P043a"
+var = "TRAIL.capacity"
+note = "the Trail's spare capacity decides how much of what the sea no longer carries can go south by road"
+
+[[depend]]
+provision = "P043a"
+var = "SANCT.cambodia"
+note = "Sihanouk's reaction to boardings in his waters decides whether the overland route through Laos and the Mekong replaces the port"
