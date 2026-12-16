@@ -42,6 +42,13 @@
 - P042b (memo 042) pushes +1 to +1.5 [% of III Corps' rural population in hamlets the GVN holds after dark] by the end of P2 (low) on POP.night_control.III_corps — added in Part 2: 1-1.5 points more of III Corps' rural population held after dark by the end of 1967, in Hau Nghia's and Long An's open paddy more than in the rubber of Binh Duong and the forest of Phuoc Tuy
 - P042b (memo 042) pushes +1.5 to +2 [% of III Corps' rural population in hamlets the GVN holds after dark] by the end of P4 (low) on POP.night_control.III_corps — 1.5-2 points more of III Corps' rural population held after dark by the end of 1971, on the same mechanism as the Delta, smaller where the rubber and the forest give the guerrilla canopy
 - P042b (memo 042) pushes +0.5 to +1 [% of II Corps' rural population in hamlets the GVN holds after dark] by the end of P4 (low) on POP.night_control.II_corps — added in Part 2 (DIRR01-3, the binding facet): 0.5-1 point more of II Corps' rural population held after dark by the end of 1971: the coast's paddy from Tuy Hoa to Phan Thiet is open ground where the monocular works, but the north-east monsoon's cloud and rain from October to February and the PAVN 3rd Division in northern Binh Dinh hold most of it as history's, and the Highlands' villages lie under canopy and beside the camps (Part 2 F042-7)
+- P044a (memo 044) pushes +2 to +3 [% of IV Corps' rural population in hamlets the GVN holds after dark] by the end of P2 (low) on POP.night_control.IV_corps — 2–3 points more of the Delta's rural population in hamlets the government holds after dark by the end of 1967, the provision's own effect other things equal, revised in Part 2 from 3–4: Mobile Advisory Teams with the Delta's PF platoons from mid-1965, one province plan in place of four agencies' and the RD cadre held to hamlets the posts already hold; most of what history's CORDS brought to the Delta (police posts, titles, the district centres, the radio and the gunship) is already in the record, so the margin is the knitting and the teams at the posts (F044-1, F044-2); in Long An, Dinh Tuong and Phong Dinh more than in An Xuyen; low confidence, it could be half or double
+- P044a (memo 044) pushes +1.5 to +2 [% of III Corps' rural population in hamlets the GVN holds after dark] by the end of P2 (low) on POP.night_control.III_corps — 1.5–2 points more of III Corps' rural population held after dark by the end of 1967, revised in Part 2 from 2–3: the Saigon belt's held hamlets already had their posts, files and committees driven to Memot, and the main-force war of Binh Duong, Tay Ninh and Phuoc Tuy takes the battalions the hold depends on; the gain is in Hau Nghia's and Long An's contested edge, where the teams and the province plan reach posts the earlier provisions left thin (F044-2, F044-9)
+- P044a (memo 044) pushes +1 to +1.5 [% of I Corps' rural population in hamlets the GVN holds after dark] by the end of P2 (low) on POP.night_control.I_corps — 1–1.5 points more of I Corps' rural population held after dark by the end of 1967, revised in Part 2 from 2–3, which equalled the whole stack's range in I Corps: in Quang Nam and Quang Ngai the Marines' Combined Action and the province teams work to one plan from 1965, but the Quang Da Special Zone's mines and the 2nd PAVN Division in the lowlands hold most of the coast as history's (EV009-2); low confidence
+- P044a (memo 044) pushes +0.7 to +1 [% of II Corps' rural population in hamlets the GVN holds after dark] by the end of P2 (low) on POP.night_control.II_corps — 0.7–1 point more of II Corps' rural population held after dark by the end of 1967, revised in Part 2 from 1–2: II Corps is the parent's binding facet (DIRR01-3) and the provision moves it least, because the coast of Binh Dinh and Phu Yen is held by Military Region 5's regiments and the task group's credibility there was lost at Hoa Thanh (EV012-5); the gain is along Route 1 from Tuy Hoa to Phan Thiet and in the Highland villages beside Ban Me Thuot where the province team works with the Rhade's own hamlet guards
+- P044a (memo 044) pushes +0.7 to +1 [% of IV Corps' rural population in hamlets the GVN holds after dark] by the end of P4 (low) on POP.night_control.IV_corps — added in Part 2: 0.7–1 point more of the Delta's rural population held after dark at the end of 1971: from May 1967 history's CORDS holds the same posts, so what remains is the head start (posts taught two years earlier, teams on their second and third tours) and the honest survey's allocation of the Accelerated Pacification Campaign's effort to the hamlets that needed it; history's HES stood near its ceiling and the difference shows on the ground, not in the count
+- P044a (memo 044) pushes +0.7 to +1 [% of III Corps' rural population in hamlets the GVN holds after dark] by the end of P4 (low) on POP.night_control.III_corps — added in Part 2: 0.7–1 point more of III Corps' rural population held after dark at the end of 1971, the head start and the honest survey's allocation, as in the Delta
+- P044a (memo 044) depends — everything CORDS does in a hamlet needs the hamlet held at night first; in hamlets the Front holds after dark the teams can fund, count and advise but not build
 
 ## POP.displacement — Displacement and forced urbanisation
 *Higher means more refugees and more rural depopulation.*
@@ -85,6 +92,7 @@
 - P039a (memo 039) pushes -0.25 to -0.18 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — revised down in Part 2 from 0.3–0.5 against the stack and the air-war study: about 180–250 fewer civilian dead and wounded a year in the South by 1967, net, from about 300–400 fewer killed by gross firing errors (no survey, no hand computation, no misread map) and by the PGK's tenth of a per cent of rounds, less about 50–80 a year from harassing fire reaching further into populated ground and about 60–90 a year from DPICM duds in the fields (Part 2 F039-11, F039-12, F039-18). Part 1's text for this push: 300–500 fewer civilian dead and wounded a year in the South by 1967: PGK-fuzed rounds land within about 10 metres where the unguided M107 from an M114 dispersed by 100–250 metres, and the battery fires fewer rounds per target; offset partly by more harassment-and-interdiction fire reaching further into populated ground and by DPICM duds; low confidence, it could be half or double
 - P040a (memo 040) pushes +0.02 to +0.03 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — about 20–30 more civilian dead and wounded a year in the South by 1967 from MACV-JSOC's raids: more raids at night on thinner evidence, the follow-on launched on a prisoner's word inside the hour, a wrong house or a frightened householder at the door; held down by the record's rules against single-source raids and fires into dwellings, which bind the follow-ons hardest; low confidence
 - P042b (memo 042) depends — added in Part 2: the man on the path at night is seen and can be identified or shot; which depends on the rules of the ambush and the leader who keeps them
+- P044a (memo 044) pushes -0.32 to -0.24 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 0.24–0.32 thousand fewer civilian dead and wounded a year in the South by 1967, net, revised in Part 2 from 3–4% of history's figure, which against a war of roughly 140,000 civilian casualties a year [S11] would have been several times any provision's effect: the harm cell and the district teams' fire-clearance check take about 0.35–0.45 thousand a year off allied artillery and air in populated ground, mostly harassing fire, against which the RD cadre and village officials sent into hamlets a year early draw about 0.1–0.15 thousand a year more of the Front's assassinations and mines (F044-6); overlaps the record's dwelling and single-source rules (POS018-3, POS036-3, POS040-3), counted after them; low confidence
 
 ## POP.gvn_legitimacy — Legitimacy of the Saigon government in the countryside
 *Higher means more rural acceptance of the GVN.*
@@ -96,12 +104,14 @@
 - P011c (memo 011) pushes +0..+1 [v1.0.6 scale] (low) on POP.gvn_legitimacy.I_corps — One village in Quang Ngai not emptied by its allies; a trace in a province the Front had held for a generation
 - P012a (memo 012) pushes -3..+0 [v1.0.6 scale] (low) — an American general commanding Vietnamese divisions hands the Front its 'puppet army' line and wounds nationalist officers; it acts on all facets equally because the charge is national, not local to one corps
 - P032e (memo 032) pushes +1.5 to +2 [% of IV Corps' rural population preferring the GVN] by the end of P2 (low) on POP.gvn_legitimacy.IV_corps — 1.5–2 more points of the Delta's rural population preferring the government by 1967, where the Hoa Hao and the Cao Dai live and the group's money goes furthest; I–III Corps about half that through the Catholic and Buddhist lay bodies: covert support to the Hoa Hao, the Cao Dai, the Catholic and Buddhist lay bodies, the tenant unions and the province press that carry the government's case in their own voice; a puppet's money discovered undoes it; low confidence
+- P044a (memo 044) pushes +0.7 to +1 [% of the rural population that prefers the GVN to the Front (survey from 1970; estimated before)] by the end of P2 (low) — added in Part 2: 0.7–1 point more of the rural population preferring the government by the end of 1967, in the held belt: allied harm counted, answered and paid for within days, ralliers seen to be resettled, and money that arrives through the chief; offset in part by the visibly American hand in the province (POSTNA-6; F044-12); pushed on the whole variable because the corps facets of the belt are already carried by the night-control pushes and the four corps move inside the same 0.7–1 band, so the provision acts on all of them equally
 
 ## POP.land_tenure — Land tenure
 *Higher means more owner-cultivators with secure title.*
 
 - P001a (memo 001) pushes +3 [old band ≈ +8..+10] — Zero retention of tenanted land and free title to the present tiller end tenancy on most tenanted rice land where the state can reach it
 - P002a (memo 002) depends — A titled peasant has a reason to tell the constable who threatens his title (P001a)
+- P044a (memo 044) depends — the land programme of P001a is the political content the teams carry into the hamlet
 
 ## POP.rural_economy — Rural economy
 *Higher means more rice production and market access.*
@@ -127,6 +137,7 @@
 - P035a (memo 035) pushes -5 to -3 [rise in the Saigon retail price index, % a year] by the end of P2 (low) — points less on the Saigon retail price index a year in 1965–67: the pay bill, the largest item the GVN financed by printing piasters, is paid from dollars the National Bank sells to importers, which soaks up the piasters it pays out; the soldiers' families spend more, which takes part of the gain back; low confidence, it could be half or double
 - P035a (memo 035) pushes -9 to -6 [rise in the Saigon retail price index, % a year] by the end of P6 (low) — points less a year in 1973–74, when the deficit and the oil shock drove history's 65%: the pay bill no longer prints money, though the oil price and the rice harvest still drive most of it
 - P035a (memo 035) depends — indexation keeps the pay's value only if the soldier's price index is surveyed honestly and paid on time each quarter
+- P044a (memo 044) depends — piaster spending on development and pay adds to the inflation of 1965–67
 
 ## ECON.rice_denial — Rice denial to the enemy
 *Higher means less rice reaching the VC and PAVN in the South.*
@@ -149,6 +160,7 @@
 - P023b (memo 023) depends — the revenue does the war good only through ministries that can spend it on fuel, ammunition and pay rather than on patronage
 - P029c (memo 029) depends — the district chief controls the PF's recruiting and release to the centre
 - P035a (memo 035) depends — province pay offices and post offices must exist and be open for family pay to reach the hamlet
+- P044a (memo 044) pushes +3.5 to +5 [% of villages with an elected council resident in the village] by the end of P2 (low) — 3.5–5 points more of villages with an elected council resident in the village by the end of 1967: the province teams fund and protect the village councils elected in the spring of 1967 on Saigon's decree, and the councils sit in villages the posts already hold; the decree and the elections are Saigon's, not the provision's
 
 ## GVN.corruption — Corruption and diversion
 *Higher means more corruption.*
@@ -183,6 +195,7 @@
 - P035b (memo 035) depends — construction contracts were the classic site of diversion
 - P042c (memo 042) pushes +0.2 to +0.3 [% of the RVNAF's paid strength that is ghost or ornamental soldiers] by the end of P3 (low) — a fraction of a point more ghost and ornamental strength: a monocular worth a year of a PF private's pay in a Cholon market adds one more thing worth carrying a ghost soldier's equipment card for
 - P042b (memo 042) depends — devices and cells sold out of the supply chain reach the enemy
+- P044a (memo 044) depends — the discretionary funds and the commodity programme are a target for diversion; the Commission of P001b and the audit hold the line or the money feeds the problem it was meant to cure
 
 ## GVN.political_stability — Political stability in Saigon
 *Higher means more stable government and junta cohesion.*
@@ -211,6 +224,7 @@
 - P032e (memo 032) pushes -0.4 to -0.3 [changes of government in the phase: coups, coup attempts and forced resignations of the head of government] by the end of P1 (low) — the group's share, about 0.3–0.4, of the change of government fewer in 1964–mid-1965 it claims with the station (P032a), split in Part 2 so the effect is counted once: covert money and counsel bind the junta's factions to one civilian-military arrangement and buy the Buddhist moderates a stake in it; the effect needs P032a's warning and the ambassador's will, and it overlaps them; low confidence
 - P032e (memo 032) depends — covert political action works on generals who command troops; it cannot replace the embassy's policy
 - P035a (memo 035) depends — a coup that seizes the Finance Directorate cannot seize the trust fund's dollars, but can stall the pay points
+- P044a (memo 044) depends — the province chiefs the teams advise are appointed by Saigon; a coup that sweeps the chiefs (history's 1964–65) sweeps the counterparts
 
 ## GVN.police — National Police in the countryside
 *Higher means more capable and present rural police.*
@@ -229,6 +243,7 @@
 - P030c (memo 030) depends — VCI targets the platform names are arrested by Special Branch and the police field force under the 1964 statute; without them a name is only a name
 - P032a (memo 032) depends — arrests on the service's reporting are made by the Special Branch and the record's police (M002)
 - P040a (memo 040) depends — prisoners pass to the Special Branch under the 1964 statute's 72-hour magistrate review; the cycle's speed is lost if detention and courts cannot hold what the raids take
+- P044a (memo 044) depends — the police of P002a are the hold force in the village; CORDS advises and pays for them, it does not replace them
 
 ## VCI.strength — The VC infrastructure
 *Higher means a stronger, better-functioning VCI.*
@@ -502,6 +517,7 @@
 - P033a (memo 033) depends — its cadre raids are the secondary targets of the combined task force's files (P012b), the Activity (P017a) and the Tier 1 units
 - P040a (memo 040) pushes +0.045 to +0.055 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — about 45–55 more VCI of district rank or above, already on a target list, taken a year by MACV-JSOC's units by 1967, and about 90–120 in 1966; revised down in Part 2 from Part 1's 110–150 in 1966 and 50–70 in 1967 against the stack and the unit: Part 1 measured its 110–150 in 1966 while the push is read at the end of Phase II, and about a fifth of the second and third men the same-night follow-on takes would have been taken the next night by the combined task force's own follow-on (EC012-7), which the record already counts; the gain that remains is the hours before the warning, and it falls in 1967 because the committees leave for Memot two to four months sooner (F040-1, F040-8); listed cadre only (DIRCP05-1), the men beneath them are on VCI.strength; low confidence, it could be half or double
 - P040a (memo 040) depends — the network map starts from the files of the district centres, the combined task force and Palantir; the concept multiplies a file, it does not replace one
+- P044a (memo 044) depends — CORDS houses the American advisers to Phung Hoang (P006a); its own information inputs are the hamlet files and the survey, not intelligence collection
 
 ## INTEL.penetration — Enemy penetration of the GVN and RVNAF
 *Higher means more enemy agents inside the GVN and RVNAF.*
@@ -883,6 +899,9 @@
 - P042c (memo 042) pushes +0.5 to +0.7 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — added in Part 2: 0.5-0.7 points more outposts hold by the end of 1967: the gunner on the final protective line with the binocular puts his infrared laser and illuminator on the gap in the wire; the rifleman aims through his CompM5 behind the monocular without the laser (Part 2 F042-2)
 - P042c (memo 042) pushes +0.8 to +1 [% of attacked outposts that hold] by the end of P4 (low) on RFPF.effectiveness.outpost_defence — 0.8-1 point more outposts hold by the end of 1971, revised in Part 2 from 1.5-2: Part 1's verdict that a goggled man cannot use his carbine's sight is wrong against memorandum 004's CompM5, which has night-vision settings and is used behind the monocular, so the laser's own gain is the machine gun's, the binocular wearer's and the illuminator's under canopy (Part 2 F042-2)
 - P042b (memo 042) depends on RFPF.effectiveness.reaction — a post that sees the attack coming still needs relief to reach it
+- P044a (memo 044) pushes +1.5 to +2 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — 1.5–2 points more of attacked RF and PF outposts hold by the end of 1967, revised in Part 2 from 3–4 against the stack: the record's posts already have radios (P008b), trained men (P009c, P029c), a selected subsector adviser (P006c), the gunship net (P015a) and the listening post's monocular (P042b); the Mobile Advisory Team's own margin is the post laid out to a plan, wire and mines sited, defensive fires registered with the district guns and rehearsed at night, two years before history's teams; the 1965 teams fewer than planned (F044-8); low confidence
+- P044a (memo 044) pushes +0.4 to +0.6 [night ambushes and patrols a month per PF platoon] by the end of P2 (low) on RFPF.effectiveness.night_patrol — added in Part 2: 0.4–0.6 more night ambushes and patrols a month per PF platoon by the end of 1967 where a team has lived with the platoon: the team walks the first ambushes with it; small beside the monocular's 2–2.5 (P042b), and the platoon leader still decides (F044-2)
+- P044a (memo 044) depends — the Mobile Advisory Teams multiply what the territorial companies and platoons already are
 
 ## VNAF.capability — South Vietnamese Air Force
 *Higher means more capable VNAF.*
@@ -938,6 +957,7 @@
 - P032a (memo 032) depends — what the station learns of a general's plot is worth what the ambassador can do with it
 - P035a (memo 035) depends — the donor's power to withhold disbursement is the lever that keeps the payroll honest
 - P042b (memo 042) depends — advisers and the trainers of night fighting make the device a habit and not a souvenir
+- P044a (memo 044) pushes +5 to +7 [% of advisers' recommendations their counterparts adopt] by the end of P2 (low) — 5–7 points more of advisers' recommendations adopted by province and district counterparts by the end of 1967: one American voice in each province holding the money, the commodities and the report to Saigon, instead of four agencies a chief could play against one another, and behind it the Aid Compliance Board's suspension (P001b); confidence lowered in Part 2 to low because no measured series exists for either war
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -979,6 +999,8 @@
 - P030b (memo 030) pushes -1.2 to -0.9 [US military personnel in Vietnam, thousands] by the end of P3 (low) — 0.9–1.2 thousand fewer US military in Vietnam at the peak, net: the fibre's 1,300–1,600 operators and repairers against the 2,000–2,600 troposcatter and microwave signalmen history's long-haul system needed
 - P030c (memo 030) pushes +0.6 to +0.8 [US military personnel in Vietnam, thousands] by the end of P3 (medium) — 600–800 more US military at the peak, about 250–350 in 1964: platform administrators, data stewards and operator cells; the Palantir engineers are civilians outside the count
 - P033a (memo 033) pushes +3.35 to +3.45 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 3,350–3,450 more US military personnel in Vietnam from January 1964, the whole regiment less the RASP pipeline at Fort Benning
+- P044a (memo 044) pushes +1 to +1.4 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — split in Part 2 by the phase it is measured at: about 1,000–1,400 more US military in Vietnam at the end of July 1965, the province and district teams and the first Mobile Advisory Teams; the margin rises to about 2,000–2,600 through 1966 and falls after May 1967, when history's CORDS holds the same posts
+- P044a (memo 044) pushes +0.35 to +0.5 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — split in Part 2: about 350–500 more US military at the end of 1967, the assessment directorate and the harm cell, once history's CORDS of May 1967 holds the teams; Part 1's 2,000–2,600 was the 1966 margin, not the end-1967 one (DIRCP08-3)
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -1107,6 +1129,7 @@
 - P035b (memo 035) depends — cement, roofing and pipe move to the cantonments on the same interdicted roads as the war
 - P039a (memo 039) depends — 155mm rounds at 45–47 kg each move from the ports to the firebases by road and helicopter; the battery's reach is worth what the trucks deliver
 - P042b (memo 042) depends — a cell a week or so to each of hundreds of thousands of men in outposts the convoys reach late
+- P044a (memo 044) depends — cement, roofing, rice, fertiliser and pay reach the provinces on the interdicted road net
 
 ## LOG.helicopter_hours — Helicopter hours available
 *Higher means more lift hours available.*
@@ -1210,6 +1233,7 @@
 - P041f (memo 041) depends — every aircraft of the wing leaves with the carriers when American air operations end
 - P042c (memo 042) depends on US.political_tolerance.congress — after 29 March 1973 the RVNAF's replacement devices and every lithium cell come from the year's appropriation
 - P043a (memo 043) depends — Washington must hold its nerve when a Soviet master refuses to stop and the first disabling round is fired; every interception of a Soviet ship is a decision the President can be asked to reverse
+- P044a (memo 044) depends — the teams are long-term; their gains accrue over years and depend on the American presence lasting long enough to see them
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
@@ -1223,6 +1247,7 @@
 - P012b (memo 012) pushes +0..+3 [v1.0.6 scale] (low) — an American-led killing-and-capture campaign inside the population is the story the press will tell about it, as it told it about Phoenix
 - P021b (memo 021) pushes -2 to -1 [% of Americans who believe the administration is not telling the truth about the war] by the end of P4 (low) — 1–2 points fewer Americans by 1971 who believe the administration is not telling the truth about the war: the strikes in Cambodia are an acknowledged authority from 1964, so there is no falsified dual reporting of MENU, no leak of May 1969 and no wiretaps, and the incursion of 1970 is not the first the public hears of Cambodia (F021-9)
 - P032e (memo 032) pushes +1 to +2 [% of Americans who believe the administration is not telling the truth about the war] by the end of P3 (low) — 1–2 more points of Americans who believe the administration is not telling the truth about the war by 1968: covert funding of a foreign government's politics is the story the press and Congress will find, and the Agency's covert war in Laos is half-known already; low confidence
+- P044a (memo 044) pushes -1 to -0.7 [% of Americans who believe the administration is not telling the truth about the war] by the end of P3 (low) — added in Part 2: 0.7–1 point fewer Americans believing the administration was not telling the truth about the war at the end of 1968: there is no self-graded HES for the progress campaign of November 1967 to quote, and the survey's figures, which showed I and II Corps no better held than history's, are what Tet confirmed rather than refuted; the gap narrows mostly in Washington's offices, as POS028-4 found for the order of battle
 
 ## INTL.communist_aid — Soviet and Chinese aid to the North
 *Higher means more aid.*
@@ -1276,6 +1301,7 @@
 - P032a (memo 032) pushes +1 to +1.4 [Chieu Hoi ralliers, thousands a year] by the end of P2 (low) — 1–1.4 thousand more Chieu Hoi ralliers a year by 1967, revised down in Part 2 from 1.5–2 because the named offer of the district centres and the task force (EC006-2, EC012-10) already reaches many of the same men and the raids drive senior cadre to Memot rather than to the offer (POSCP04-2); most of them the cadre and men who bring names: defection offered privately to named men, through families and go-betweens, with resettlement and money the officer can actually deliver; the count stays an A13 count, and the gain is in who comes, not how many; low confidence
 - P040a (memo 040) pushes -0.05 to -0.035 [Chieu Hoi ralliers, thousands a year] by the end of P2 (low) — added in Part 2: about 35–50 fewer Chieu Hoi ralliers a year by 1967: the district cadre who used to rally in the days after his chief's arrest, because he knew his name was in the papers, is now taken the same night or warned off to Memot by the parallel package's noise; he is counted taken alive instead of rallied (W02), and the named offer of the district centres keeps its value for the village cadre beneath (POSCP04-2, EC006-2); low confidence (F040-15)
 - P040a (memo 040) depends — the raid and the offer to rally work from one file; a faster raid makes a cadre who expects it run rather than rally (POSCP04-2)
+- P044a (memo 044) pushes +2 to +2.5 [Chieu Hoi ralliers, thousands a year] by the end of P2 (low) — 2–2.5 thousand more genuine ralliers a year by 1967, against history's 27,178 recorded in 1967 [S9], revised in Part 2 from 3–4: the reintegration standard (vetting, a trade, land or a job, and the family protected) keeps the men who come and makes the next man come, but the named offer of the district centres and the task force (EC006-2, EC012-10) and the station's private offers (P032a) already reach many of the same men, and the senior cadre run to Memot rather than rally (POSCP04-2); the vetting also strikes repeat and false ralliers from the count, so the recorded figure rises less than the genuine one (A13; F044-3)
 
 ## NEGOT.position — US and GVN negotiating position
 *Higher means stronger position against Hanoi.*

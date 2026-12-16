@@ -4,7 +4,7 @@
 memo = "044"
 title = "Modernized CORDS from 1965"
 received = "2026-12-16"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["001", "002", "006", "012", "035", "040"]
@@ -28,56 +28,83 @@ status = "active"
 [[push]]
 provision = "P044a"
 var = "POP.night_control.IV_corps"
-dlow = 3
-dhigh = 4
+dlow = 2
+dhigh = 3
 at = "P2"
 conf = "low"
-note = "3–4 points more of the Delta's rural population in hamlets the government holds after dark by the end of 1967: Mobile Advisory Teams with the Delta's PF platoons from 1965, one province plan instead of four agencies' plans, and the money for the posts' wire, radios and pay arriving through one chain; the Delta gains most because its war is the territorial war; low confidence, it could be half or double"
+note = "2–3 points more of the Delta's rural population in hamlets the government holds after dark by the end of 1967, the provision's own effect other things equal, revised in Part 2 from 3–4: Mobile Advisory Teams with the Delta's PF platoons from mid-1965, one province plan in place of four agencies' and the RD cadre held to hamlets the posts already hold; most of what history's CORDS brought to the Delta (police posts, titles, the district centres, the radio and the gunship) is already in the record, so the margin is the knitting and the teams at the posts (F044-1, F044-2); in Long An, Dinh Tuong and Phong Dinh more than in An Xuyen; low confidence, it could be half or double"
 
 [[push]]
 provision = "P044a"
 var = "POP.night_control.III_corps"
-dlow = 2
-dhigh = 3
+dlow = 1.5
+dhigh = 2
 at = "P2"
 conf = "low"
-note = "2–3 points more of III Corps' rural population held after dark by the end of 1967: the Saigon belt's provinces get the teams and the RD cadre two years early, but the main-force war around them takes the ARVN battalions the hold depends on"
+note = "1.5–2 points more of III Corps' rural population held after dark by the end of 1967, revised in Part 2 from 2–3: the Saigon belt's held hamlets already had their posts, files and committees driven to Memot, and the main-force war of Binh Duong, Tay Ninh and Phuoc Tuy takes the battalions the hold depends on; the gain is in Hau Nghia's and Long An's contested edge, where the teams and the province plan reach posts the earlier provisions left thin (F044-2, F044-9)"
 
 [[push]]
 provision = "P044a"
 var = "POP.night_control.I_corps"
-dlow = 2
-dhigh = 3
+dlow = 1
+dhigh = 1.5
 at = "P2"
 conf = "low"
-note = "2–3 points more of I Corps' rural population held after dark by the end of 1967: the coastal lowlands of Quang Nam and Quang Ngai, where the Marines' Combined Action and the province teams pull together under one plan instead of against each other"
+note = "1–1.5 points more of I Corps' rural population held after dark by the end of 1967, revised in Part 2 from 2–3, which equalled the whole stack's range in I Corps: in Quang Nam and Quang Ngai the Marines' Combined Action and the province teams work to one plan from 1965, but the Quang Da Special Zone's mines and the 2nd PAVN Division in the lowlands hold most of the coast as history's (EV009-2); low confidence"
 
 [[push]]
 provision = "P044a"
 var = "POP.night_control.II_corps"
-dlow = 1
-dhigh = 2
+dlow = 0.7
+dhigh = 1
 at = "P2"
 conf = "low"
-note = "1–2 points more of II Corps' rural population held after dark by the end of 1967: the Binh Dinh and Phu Yen coast is held by main-force regiments the teams cannot touch; the gain is along Route 1 and in the posted villages"
+note = "0.7–1 point more of II Corps' rural population held after dark by the end of 1967, revised in Part 2 from 1–2: II Corps is the parent's binding facet (DIRR01-3) and the provision moves it least, because the coast of Binh Dinh and Phu Yen is held by Military Region 5's regiments and the task group's credibility there was lost at Hoa Thanh (EV012-5); the gain is along Route 1 from Tuy Hoa to Phan Thiet and in the Highland villages beside Ban Me Thuot where the province team works with the Rhade's own hamlet guards"
+
+[[push]]
+provision = "P044a"
+var = "POP.night_control.IV_corps"
+dlow = 0.7
+dhigh = 1
+at = "P4"
+conf = "low"
+note = "added in Part 2: 0.7–1 point more of the Delta's rural population held after dark at the end of 1971: from May 1967 history's CORDS holds the same posts, so what remains is the head start (posts taught two years earlier, teams on their second and third tours) and the honest survey's allocation of the Accelerated Pacification Campaign's effort to the hamlets that needed it; history's HES stood near its ceiling and the difference shows on the ground, not in the count"
+
+[[push]]
+provision = "P044a"
+var = "POP.night_control.III_corps"
+dlow = 0.7
+dhigh = 1
+at = "P4"
+conf = "low"
+note = "added in Part 2: 0.7–1 point more of III Corps' rural population held after dark at the end of 1971, the head start and the honest survey's allocation, as in the Delta"
 
 [[push]]
 provision = "P044a"
 var = "RFPF.effectiveness.outpost_defence"
-dlow = 3
-dhigh = 4
+dlow = 1.5
+dhigh = 2
 at = "P2"
 conf = "low"
-note = "3–4 points more of attacked RF and PF outposts hold by the end of 1967: about 400 Mobile Advisory Teams reach the territorial companies and platoons in 1965–66 instead of 1968, with registered defensive fires, wire, mines laid to a plan and a man who can call the artillery; the men already hold 2026 basic and infantry training (P009c, P029c), so the teams teach the post, not the rifle"
+note = "1.5–2 points more of attacked RF and PF outposts hold by the end of 1967, revised in Part 2 from 3–4 against the stack: the record's posts already have radios (P008b), trained men (P009c, P029c), a selected subsector adviser (P006c), the gunship net (P015a) and the listening post's monocular (P042b); the Mobile Advisory Team's own margin is the post laid out to a plan, wire and mines sited, defensive fires registered with the district guns and rehearsed at night, two years before history's teams; the 1965 teams fewer than planned (F044-8); low confidence"
+
+[[push]]
+provision = "P044a"
+var = "RFPF.effectiveness.night_patrol"
+dlow = 0.4
+dhigh = 0.6
+at = "P2"
+conf = "low"
+note = "added in Part 2: 0.4–0.6 more night ambushes and patrols a month per PF platoon by the end of 1967 where a team has lived with the platoon: the team walks the first ambushes with it; small beside the monocular's 2–2.5 (P042b), and the platoon leader still decides (F044-2)"
 
 [[push]]
 provision = "P044a"
 var = "SUBVERT.defection"
-dlow = 3
-dhigh = 4
+dlow = 2
+dhigh = 2.5
 at = "P2"
 conf = "low"
-note = "3–4 thousand more Chieu Hoi ralliers a year by 1967: a reintegration programme with vetting, job placement and protection for the rallier's family, run through the province teams two years before history's CORDS took Chieu Hoi in hand; the additional ralliers are mostly guerrillas and village cadre, few of district rank"
+note = "2–2.5 thousand more genuine ralliers a year by 1967, against history's 27,178 recorded in 1967 [S9], revised in Part 2 from 3–4: the reintegration standard (vetting, a trade, land or a job, and the family protected) keeps the men who come and makes the next man come, but the named offer of the district centres and the task force (EC006-2, EC012-10) and the station's private offers (P032a) already reach many of the same men, and the senior cadre run to Memot rather than rally (POSCP04-2); the vetting also strikes repeat and false ralliers from the count, so the recorded figure rises less than the genuine one (A13; F044-3)"
 
 [[push]]
 provision = "P044a"
@@ -85,35 +112,62 @@ var = "ADVISE.leverage"
 dlow = 5
 dhigh = 7
 at = "P2"
-conf = "medium"
-note = "5–7 points more of advisers' recommendations adopted by their province and district counterparts by the end of 1967: one American voice in each province, with the money, the commodities and the report to Saigon in one hand, instead of four agencies a chief could play against one another"
+conf = "low"
+note = "5–7 points more of advisers' recommendations adopted by province and district counterparts by the end of 1967: one American voice in each province holding the money, the commodities and the report to Saigon, instead of four agencies a chief could play against one another, and behind it the Aid Compliance Board's suspension (P001b); confidence lowered in Part 2 to low because no measured series exists for either war"
 
 [[push]]
 provision = "P044a"
 var = "GVN.admin_capacity"
-dlow = 3
+dlow = 3.5
 dhigh = 5
 at = "P2"
 conf = "low"
-note = "3–5 points more of villages with an elected council resident in the village by the end of 1967: the province teams fund and protect village self-development and the village elections history held in spring 1967, in the villages the posts already hold"
+note = "3.5–5 points more of villages with an elected council resident in the village by the end of 1967: the province teams fund and protect the village councils elected in the spring of 1967 on Saigon's decree, and the councils sit in villages the posts already hold; the decree and the elections are Saigon's, not the provision's"
 
 [[push]]
 provision = "P044a"
 var = "POP.civilian_harm"
-plow = -4
-phigh = -3
+dlow = -0.32
+dhigh = -0.24
 at = "P2"
 conf = "low"
-note = "3–4% fewer civilian dead and wounded from all sides' operations a year by 1967: the harm cell counts allied-caused civilian casualties by province, reports them to the commanders who caused them and to COMUSMACV, and the province teams vet fire in populated areas against their hamlet files; the enemy's share of the harm is untouched; low confidence"
+note = "0.24–0.32 thousand fewer civilian dead and wounded a year in the South by 1967, net, revised in Part 2 from 3–4% of history's figure, which against a war of roughly 140,000 civilian casualties a year [S11] would have been several times any provision's effect: the harm cell and the district teams' fire-clearance check take about 0.35–0.45 thousand a year off allied artillery and air in populated ground, mostly harassing fire, against which the RD cadre and village officials sent into hamlets a year early draw about 0.1–0.15 thousand a year more of the Front's assassinations and mines (F044-6); overlaps the record's dwelling and single-source rules (POS018-3, POS036-3, POS040-3), counted after them; low confidence"
+
+[[push]]
+provision = "P044a"
+var = "POP.gvn_legitimacy"
+dlow = 0.7
+dhigh = 1
+at = "P2"
+conf = "low"
+note = "added in Part 2: 0.7–1 point more of the rural population preferring the government by the end of 1967, in the held belt: allied harm counted, answered and paid for within days, ralliers seen to be resettled, and money that arrives through the chief; offset in part by the visibly American hand in the province (POSTNA-6; F044-12); pushed on the whole variable because the corps facets of the belt are already carried by the night-control pushes and the four corps move inside the same 0.7–1 band, so the provision acts on all of them equally"
 
 [[push]]
 provision = "P044a"
 var = "US.personnel_demand"
-dlow = 2.0
-dhigh = 2.6
+dlow = 1.0
+dhigh = 1.4
+at = "P1"
+conf = "medium"
+note = "split in Part 2 by the phase it is measured at: about 1,000–1,400 more US military in Vietnam at the end of July 1965, the province and district teams and the first Mobile Advisory Teams; the margin rises to about 2,000–2,600 through 1966 and falls after May 1967, when history's CORDS holds the same posts"
+
+[[push]]
+provision = "P044a"
+var = "US.personnel_demand"
+dlow = 0.35
+dhigh = 0.5
 at = "P2"
 conf = "medium"
-note = "about 2,000–2,600 more US military in Vietnam in 1965–67, nearly all advisers in the Mobile Advisory Teams and the province and district teams two years before history put them there; after May 1967 the posts are history's and the net falls to the assessment directorate and the harm cell"
+note = "split in Part 2: about 350–500 more US military at the end of 1967, the assessment directorate and the harm cell, once history's CORDS of May 1967 holds the teams; Part 1's 2,000–2,600 was the 1966 margin, not the end-1967 one (DIRCP08-3)"
+
+[[push]]
+provision = "P044a"
+var = "US.credibility_gap"
+dlow = -1
+dhigh = -0.7
+at = "P3"
+conf = "low"
+note = "added in Part 2: 0.7–1 point fewer Americans believing the administration was not telling the truth about the war at the end of 1968: there is no self-graded HES for the progress campaign of November 1967 to quote, and the survey's figures, which showed I and II Corps no better held than history's, are what Tet confirmed rather than refuted; the gap narrows mostly in Washington's offices, as POS028-4 found for the order of battle"
 
 [[depend]]
 provision = "P044a"
