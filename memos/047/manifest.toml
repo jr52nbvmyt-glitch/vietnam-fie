@@ -4,7 +4,7 @@
 memo = "047"
 title = "A logistics, supply-chain, depot and storage overhaul for the US forces and the RVNAF from 1 January 1964, built from its first day for the American departure, with a brigade-sized US Army Corps of Engineers element to build and run it"
 received = "2026-12-16"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["008", "023", "029", "035", "046"]
@@ -124,11 +124,11 @@ note = "about 3–4 more days of supply held at division level at the end of 197
 [[push]]
 provision = "P047b"
 var = "ARVN.self_sufficiency.logistics"
-dlow = 5
-dhigh = 7
+dlow = 3
+dhigh = 4.5
 at = "P6"
 conf = "low"
-note = "about 5–7 more days of supply at division level at the end of 1974, under the same 1974 appropriation: the war reserve built through 1972 sits dispersed in corps magazines, and the inventory system sends the ration where it will be fired rather than where it was stored; the money is unchanged and the gain is in placement and in waste not made; low confidence"
+note = "refined in Part 2 from 5–7 against the stack: about 3–4.5 more days of supply at division level at the end of 1974, under the same 1974 appropriation; the record already disperses the fuel to the corps depots after the Nha Be fire of December 1973 (C023-2) and fills the rounds at home, so this provision's own margin is the ammunition war reserve laid down before the cease-fire in hardened corps magazines and the inventory that sends the ration where it will be fired; the money is unchanged; low confidence"
 
 [[push]]
 provision = "P047b"
@@ -143,19 +143,69 @@ note = "about 2–3 points more of the RVNAF's major equipment operational at th
 provision = "P047b"
 var = "ARVN.self_sufficiency.maintenance"
 dlow = 3
-dhigh = 4.5
+dhigh = 4
 at = "P6"
 conf = "low"
-note = "about 3–4.5 points more operational at the end of 1974: the parts reserve laid down before 1973 and the rebuild lines that return core assemblies hold up the fleet when the ration falls; the gain decays through 1975 as the reserve is drawn down"
+note = "narrowed in Part 2 from 3–4.5: about 3–4 points more operational at the end of 1974: the parts reserve laid down before 1973 and the rebuild lines that return core assemblies hold up the fleet when the ration falls; the gain decays through 1975 as the reserve is drawn down"
 
 [[push]]
 provision = "P047b"
 var = "RFPF.effectiveness.outpost_defence"
 dlow = 1
-dhigh = 2
+dhigh = 1.5
 at = "P4"
 conf = "low"
-note = "about 1–2 points more of attacked RF and PF outposts hold at the end of 1971: the district depots keep each outpost's basic load of rounds, mortar bombs and wire full, so the post that is attacked on the twentieth night has not fired its stock on the tenth"
+note = "narrowed in Part 2 from 1–2 under A12b and for the overlap with the radio, the gunship and the monocular, which already decide most nights: about 1–1.5 points more of attacked RF and PF outposts hold at the end of 1971: the district depots keep each outpost's basic load of rounds, mortar bombs and wire full, so the post that is attacked on the twentieth night has not fired its stock on the tenth"
+
+[[push]]
+provision = "P047b"
+var = "ARVN.self_sufficiency.logistics"
+dlow = 2
+dhigh = 3
+at = "P7"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): about 2–3 more days of supply at division level in III and IV Corps in March 1976: the corps magazines at Long Binh, Bien Hoa and Can Tho kept their share of the reserve through 1975, while II Corps' share was lost with Pleiku and Qui Nhon and I Corps' shipped south with SOUTHERN WALL; the long rounds the 130mm duel needs are not in it beyond the few hundred laid down before 1973; low confidence"
+
+[[push]]
+provision = "P047b"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 1
+dhigh = 1.5
+at = "P6"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): about 1–1.5 points more of attacked RF and PF outposts hold at the end of 1974: under the ration of 1974 the district depot can see what each post holds and refills the post under attack first, so the posts of Chuong Thien and the Plain of Reeds do not run out of mortar bombs in the third week of a siege; low confidence"
+
+[[push]]
+provision = "P047b"
+var = "VNAF.capability.maintenance"
+dlow = 2
+dhigh = 3
+at = "P6"
+conf = "low"
+note = "added in Part 2: about 2–3 points more of the VNAF's aircraft operational at the end of 1974: the parts reserve for the A-29Cs, the UH-1s and the C-130s laid down before the cease-fire and found across the air bases by the national inventory, which history's VNAF of 1974 cannibalised blind; the A-29Cs' guided kits are not parts and are unchanged; low confidence"
+
+[[push]]
+provision = "P047b"
+var = "US.personnel_demand"
+dlow = 0.4
+dhigh = 0.6
+at = "P2"
+conf = "medium"
+note = "added in Part 2: about 400–600 American logistics advisers and systems specialists with the Central Logistics Command, the corps sustainment commands and the depots at the end of 1967"
+
+[[push]]
+provision = "P047c"
+var = "ECON.inflation"
+dlow = -1.5
+dhigh = -1
+at = "P2"
+conf = "low"
+note = "added in Part 2: about 1–1.5 points less a year on the Saigon retail price index in 1965–67: the commercial import cargo that sat at anchor in history's congested Saigon port of 1965–66 is landed and sold, and the construction programme's piasters are spread over four years instead of spent in two; the element's own wage bill takes part of it back; low confidence, it could be half or double"
+
+[[depend]]
+provision = "P047b"
+var = "INTEL.penetration"
+note = "added in Part 2: an inventory that shows the whole reserve on one screen shows it to every enemy agent inside the Central Logistics Command; the counter-intelligence of memorandum 032 and the need-to-know rules decide how much he reads"
 
 # ------------------------------------------------------------------ depends
 [[depend]]

@@ -139,6 +139,8 @@
 - P035a (memo 035) pushes -9 to -6 [rise in the Saigon retail price index, % a year] by the end of P6 (low) — points less a year in 1973–74, when the deficit and the oil shock drove history's 65%: the pay bill no longer prints money, though the oil price and the rice harvest still drive most of it
 - P035a (memo 035) depends — indexation keeps the pay's value only if the soldier's price index is surveyed honestly and paid on time each quarter
 - P044a (memo 044) depends — piaster spending on development and pay adds to the inflation of 1965–67
+- P047c (memo 047) pushes -1.5 to -1 [rise in the Saigon retail price index, % a year] by the end of P2 (low) — added in Part 2: about 1–1.5 points less a year on the Saigon retail price index in 1965–67: the commercial import cargo that sat at anchor in history's congested Saigon port of 1965–66 is landed and sold, and the construction programme's piasters are spread over four years instead of spent in two; the element's own wage bill takes part of it back; low confidence, it could be half or double
+- P047c (memo 047) depends — construction wages and piastre spending; spreading the programme over 1964–67 eases history's 1966 spike, and a bigger programme feeds it
 
 ## ECON.rice_denial — Rice denial to the enemy
 *Higher means less rice reaching the VC and PAVN in the South.*
@@ -197,6 +199,7 @@
 - P042c (memo 042) pushes +0.2 to +0.3 [% of the RVNAF's paid strength that is ghost or ornamental soldiers] by the end of P3 (low) — a fraction of a point more ghost and ornamental strength: a monocular worth a year of a PF private's pay in a Cholon market adds one more thing worth carrying a ghost soldier's equipment card for
 - P042b (memo 042) depends — devices and cells sold out of the supply chain reach the enemy
 - P044a (memo 044) depends — the discretionary funds and the commodity programme are a target for diversion; the Commission of P001b and the audit hold the line or the money feeds the problem it was meant to cure
+- P047b (memo 047) depends — an inventory system makes theft visible; whether it is punished depends on the anti-corruption commission of memorandum 001 and the province chiefs
 
 ## GVN.political_stability — Political stability in Saigon
 *Higher means more stable government and junta cohesion.*
@@ -323,6 +326,7 @@
 - P042b (memo 042) pushes -2.5 to -2 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 2-2.5 points fewer platoon-or-larger engagements initiated by the enemy by the end of 1967, revised in Part 2 from 3-4: the night attack and the night approach to an ambush site stop being his alone, but the clear nights on which the tube sees farthest are the nights the gunship and the orbits had already taken from him (POS015-3, POS018-1); he keeps the choice under canopy, in rain and on moonless overcast nights (Part 2 F042-6, F042-7)
 - P043a (memo 043) pushes -1 to -0.5 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — half a point to a point fewer of the engagements of platoon size or larger begun by the enemy at the end of 1967: the B-2 Front's main force in III Corps and the upper Delta, short about a third of its external arms and ammunition in the dry season of 1966–67 (F043-21), rations its rounds and declines the second and third attacks of campaigns it would have pressed; Part 3 must show it in a dated event (DIRMT02-2) or withdraw it; low confidence
 - P045a (memo 045) pushes -1.5 to -1 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 1–1.5 points fewer of the engagements of platoon size or larger begun by the enemy, by the end of 1967: in I Corps' northern and western approaches and on the Highland border the fields take away the surprise of the approach march; in the rest of the South, where no field lies, nothing
+- P047b (memo 047) depends — the depots are targets: sappers chose Long Binh's ammunition point in February 1967
 
 ## HANOI.will — Hanoi's commitment to armed reunification
 *Higher means more commitment.*
@@ -574,6 +578,7 @@
 - P041a (memo 041) depends — a Growler wreck gives Moscow the ALQ-218 and ALQ-99's techniques decades early
 - P041b (memo 041) depends — the F-35C's sensor take is useful only as fast as the record's exploitation cells read it
 - P042a (memo 042) depends — captured and sold devices and cells give the enemy a view of the infrared beams
+- P047b (memo 047) depends — added in Part 2: an inventory that shows the whole reserve on one screen shows it to every enemy agent inside the Central Logistics Command; the counter-intelligence of memorandum 032 and the need-to-know rules decide how much he reads
 
 ## FIX.capability — Fixing an enemy who chooses whether to fight
 *Higher means better ability to hold an enemy in place once found.*
@@ -876,6 +881,12 @@
 - P045a (memo 045) depends on ARVN.self_sufficiency.fire_support — after 1973 the DMZ and border fields inside the South are worth only the fires the RVNAF can bring on what they report
 - P046c (memo 046) pushes +0.3 to +0.5 [% of the RVNAF's major equipment operational] by the end of P2 (low) on ARVN.self_sufficiency.maintenance — added in Part 2: 0.3–0.5 points more of the RVNAF's major equipment operational at the end of 1967: the channel flies from January 1964, and the RVNAF's deadlined M113s, M41s, UH-1s of the VNAF and radars wait on fewer imported parts when the corps advisers get them ranked; smaller than the P4 figure because MACV's J-4 ranks American items first in the build-up (F046-3); it compounds with the trained mechanics of P029b, whose chapter note says parts still bind
 - P046c (memo 046) pushes +0.5 to +0.8 [% of the RVNAF's major equipment operational] by the end of P4 (low) on ARVN.self_sufficiency.maintenance — 0.5–0.8 points more of the RVNAF's major equipment operational at the end of 1971: before March 1973 the RVNAF's assistance programme parts for tanks, guns and helicopters ride the same time-sensitive channel when an ARVN unit's deadline is a corps priority; after the cease-fire its deliveries are aid voted with the year's appropriation (CONFIG provisions_sustained), which the aircraft can carry but cannot enlarge
+- P047b (memo 047) pushes +3 to +4 [days of supply held at division level] by the end of P4 (low) on ARVN.self_sufficiency.logistics — about 3–4 more days of supply held at division level at the end of 1971: forward support depots in each division area stocked on demand from the national inventory control point, so a division carries its own rounds and fuel instead of waiting on Saigon
+- P047b (memo 047) pushes +3 to +4.5 [days of supply held at division level] by the end of P6 (low) on ARVN.self_sufficiency.logistics — refined in Part 2 from 5–7 against the stack: about 3–4.5 more days of supply at division level at the end of 1974, under the same 1974 appropriation; the record already disperses the fuel to the corps depots after the Nha Be fire of December 1973 (C023-2) and fills the rounds at home, so this provision's own margin is the ammunition war reserve laid down before the cease-fire in hardened corps magazines and the inventory that sends the ration where it will be fired; the money is unchanged; low confidence
+- P047b (memo 047) pushes +2 to +3 [% of the RVNAF's major equipment operational] by the end of P4 (low) on ARVN.self_sufficiency.maintenance — about 2–3 points more of the RVNAF's major equipment operational at the end of 1971: parts visible across depots, controlled cannibalisation and a rebuild programme run on the national system; compounds with the trained mechanics of memorandum 029 and the Bien Hoa works of memorandum 008
+- P047b (memo 047) pushes +3 to +4 [% of the RVNAF's major equipment operational] by the end of P6 (low) on ARVN.self_sufficiency.maintenance — narrowed in Part 2 from 3–4.5: about 3–4 points more operational at the end of 1974: the parts reserve laid down before 1973 and the rebuild lines that return core assemblies hold up the fleet when the ration falls; the gain decays through 1975 as the reserve is drawn down
+- P047b (memo 047) pushes +2 to +3 [days of supply held at division level] by the end of P7 (low) on ARVN.self_sufficiency.logistics — added in Part 2 (DIRMT03-2): about 2–3 more days of supply at division level in III and IV Corps in March 1976: the corps magazines at Long Binh, Bien Hoa and Can Tho kept their share of the reserve through 1975, while II Corps' share was lost with Pleiku and Qui Nhon and I Corps' shipped south with SOUTHERN WALL; the long rounds the 130mm duel needs are not in it beyond the few hundred laid down before 1973; low confidence
+- P047b (memo 047) depends on ARVN.self_sufficiency.replacement — the logistics corps draws literate men the manoeuvre battalions also want
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -926,6 +937,8 @@
 - P044a (memo 044) pushes +1.5 to +2 [% of attacked outposts that hold] by the end of P2 (low) on RFPF.effectiveness.outpost_defence — 1.5–2 points more of attacked RF and PF outposts hold by the end of 1967, revised in Part 2 from 3–4 against the stack: the record's posts already have radios (P008b), trained men (P009c, P029c), a selected subsector adviser (P006c), the gunship net (P015a) and the listening post's monocular (P042b); the Mobile Advisory Team's own margin is the post laid out to a plan, wire and mines sited, defensive fires registered with the district guns and rehearsed at night, two years before history's teams; the 1965 teams fewer than planned (F044-8); low confidence
 - P044a (memo 044) pushes +0.4 to +0.6 [night ambushes and patrols a month per PF platoon] by the end of P2 (low) on RFPF.effectiveness.night_patrol — added in Part 2: 0.4–0.6 more night ambushes and patrols a month per PF platoon by the end of 1967 where a team has lived with the platoon: the team walks the first ambushes with it; small beside the monocular's 2–2.5 (P042b), and the platoon leader still decides (F044-2)
 - P044a (memo 044) depends — the Mobile Advisory Teams multiply what the territorial companies and platoons already are
+- P047b (memo 047) pushes +1 to +1.5 [% of attacked outposts that hold] by the end of P4 (low) on RFPF.effectiveness.outpost_defence — narrowed in Part 2 from 1–2 under A12b and for the overlap with the radio, the gunship and the monocular, which already decide most nights: about 1–1.5 points more of attacked RF and PF outposts hold at the end of 1971: the district depots keep each outpost's basic load of rounds, mortar bombs and wire full, so the post that is attacked on the twentieth night has not fired its stock on the tenth
+- P047b (memo 047) pushes +1 to +1.5 [% of attacked outposts that hold] by the end of P6 (low) on RFPF.effectiveness.outpost_defence — added in Part 2 (DIRMT03-2): about 1–1.5 points more of attacked RF and PF outposts hold at the end of 1974: under the ration of 1974 the district depot can see what each post holds and refills the post under attack first, so the posts of Chuong Thien and the Plain of Reeds do not run out of mortar bombs in the third week of a siege; low confidence
 
 ## VNAF.capability — South Vietnamese Air Force
 *Higher means more capable VNAF.*
@@ -947,6 +960,8 @@
 - P037a (memo 037) depends — the Dixie carrier covers in-country close support where the VNAF and USAF are thin after the A-1, A-37 and FAC removals of memorandum 019
 - P038a (memo 038) depends — the Dixie wing covers close support where the VNAF and USAF are thin after memorandum 019
 - P045a (memo 045) depends — transfer of delivery and relay to the VNAF, and the Republic's own electronics industry (P008b), set what survives of the system after the Americans leave
+- P047b (memo 047) pushes +2 to +3 [% of VNAF aircraft operational] by the end of P6 (low) on VNAF.capability.maintenance — added in Part 2: about 2–3 points more of the VNAF's aircraft operational at the end of 1974: the parts reserve for the A-29Cs, the UH-1s and the C-130s laid down before the cease-fire and found across the air bases by the national inventory, which history's VNAF of 1974 cannibalised blind; the A-29Cs' guided kits are not parts and are unchanged; low confidence
+- P047b (memo 047) depends — the VNAF's lift moves the reserve to cut-off garrisons once the Americans leave
 
 ## ADVISE.leverage — Advisory leverage
 *Higher means advisors can change more RVNAF decisions.*
@@ -1028,6 +1043,9 @@
 - P044a (memo 044) pushes +0.35 to +0.5 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — split in Part 2: about 350–500 more US military at the end of 1967, the assessment directorate and the harm cell, once history's CORDS of May 1967 holds the teams; Part 1's 2,000–2,600 was the 1966 margin, not the end-1967 one (DIRCP08-3)
 - P045a (memo 045) pushes +0.3 to +0.37 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — added in Part 2: 300–370 US military spaces in the Republic from 1964, the forward cells at Dong Ha and Pleiku, three sensor platoons and liaison; the 520–640 at Nakhon Phanom are outside the count
 - P046b (memo 046) pushes -1.5 to -1 [US military personnel in Vietnam, thousands] by the end of P2 (low) — 1,000–1,500 fewer US military personnel needed in Vietnam at the end of 1967: brigades deploying with their equipment by air arrive and fight in days, so fewer men are in transit, in reception and holding companies and in the port units that unload and marry up vehicles with crews; the aircraft's own crews live in CONUS; small, and low confidence
+- P047a (memo 047) pushes -5 to -3.5 [US military personnel in Vietnam, thousands] by the end of P2 (low) — about 3,500–5,000 fewer Americans in the logistics tail at the end of 1967: a theater stock list capped near a quarter of history's 200,000 lines needs fewer depot and stock-control troops, containers need fewer port handlers; partly offset by the systems and movement-control staff
+- P047c (memo 047) pushes +3.8 to +4.2 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — the element's own 3,800–4,200 soldiers and civilians in the Republic from 1964 to 1972
+- P047b (memo 047) pushes +0.4 to +0.6 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — added in Part 2: about 400–600 American logistics advisers and systems specialists with the Central Logistics Command, the corps sustainment commands and the depots at the end of 1967
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -1134,6 +1152,9 @@
 - P043a (memo 043) depends — seized ships and cargo are taken to Cam Ranh Bay, Vung Tau and An Thoi, which must have berths and guards to spare
 - P046b (memo 046) depends — the aerial ports at Tan Son Nhut and Cam Ranh must clear what the C-17s bring; air cargo frees sealift for bulk and is itself held by the aerial ports' handlers and ramp space
 - P046c (memo 046) depends — the C-5M uses only the long paved runways and strong ramps of Tan Son Nhut, Cam Ranh Bay, Da Nang, Bien Hoa and a few others; its cargo is cleared there and moves on by C-130, C-17 and road
+- P047c (memo 047) pushes +30% to +40% of history's figure by the end of P1 (low) — about 30–40% more port clearance in the South in July 1965 than history's: Cam Ranh's second and third berths, Qui Nhon's first deep-draft pier and the Newport container berths begun in 1964 instead of 1965–66, so the build-up's ships meet working berths; low confidence, it could be half again either way
+- P047a (memo 047) pushes +6% to +8% of history's figure by the end of P2 (low) — about 6–8% more port clearance at the end of 1967: container berths discharge seven to ten times faster than break-bulk, cargo input is regulated to reception, and the 20-day berth waits of 1965 do not form; by 1967 history's ports had caught up, so the gain is small
+- P047a (memo 047) depends — containers and movement control need berths and cranes the element builds
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*
@@ -1164,6 +1185,8 @@
 - P046b (memo 046) pushes +0.15 to +0.2 [tons a day moved inland by road, rail and coastal shipping, thousands] by the end of P2 (low) — 150–200 tons a day more moved inland by 1967: C-17s flying from the Pacific straight into Pleiku, Phu Cat, Chu Lai, Qui Nhon, Phan Rang and Bien Hoa deliver priority cargo to the forward fields without the transshipment at Tan Son Nhut and Cam Ranh to C-130s and C-123s, and those tactical airlifters fly more of the inland work; matting and laterite fields take few C-17 landings before the surface fails, so direct delivery is to paved and concrete runways; small against the roads and coastal shipping
 - P046b (memo 046) depends — what the C-17 brings to Tan Son Nhut and Cam Ranh still moves inland by road, rail, coastal shipping and C-130
 - P046c (memo 046) depends — time-sensitive cargo arriving at the aerial port still has to reach the unit; the last hundred miles and the requisition system decide how much of the 7–12 days is real
+- P047a (memo 047) pushes +6% to +8% of history's figure by the end of P2 (low) — about 6–8% more tonnage moved inland a day at the end of 1967: containers ride trucks from the berth to the forward depot without rehandling, joint movement control and in-transit visibility cut the lost and frustrated cargo, and the depots ship what is asked for rather than what is on hand
+- P047c (memo 047) depends — the depots are only as useful as Route 1, Route 19 and the coastal shipping that feed them
 
 ## LOG.helicopter_hours — Helicopter hours available
 *Higher means more lift hours available.*
@@ -1200,6 +1223,7 @@
 - P046b (memo 046) pushes +1 to +1.3 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 1.0–1.3 thousand more helicopter flying hours a month in the South in 1967 on the C-17's account: it restores the jet parts channel the removal takes, and carries a whole CH-47 or two UH-1s without disassembly and engines in bulk, so replacement airframes and outsize assemblies come by air in two days rather than by sea in four to six weeks; the in-country supply system, not the lift, remains the bigger cause of aircraft waiting for parts; low confidence
 - P046c (memo 046) pushes +0.8 to +1.1 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 0.8–1.1 thousand more helicopter flying hours a month in the South in 1967: a dedicated channel for aircraft grounded for parts carries rotor blades, engines, transmissions and whole replacement UH-1s and CH-47s from Travis to Tan Son Nhut and Cam Ranh in about 26–32 hours, and an item in depot stock reaches its unit about 7–12 days after the demand rather than three to five weeks, so fewer helicopters stand down waiting; the in-country distribution and the requisition system remain the larger delay; low confidence, it could be half or half again
 - P046c (memo 046) depends — the channel's largest customer is the helicopter fleet, whose grounded aircraft wait on engines, blades and transmissions
+- P047a (memo 047) pushes +0.5 to +0.7 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — about 500–700 more helicopter flying hours a month in 1967: the part that is in theater is found in hours instead of reordered from CONUS, and the deadline for parts shortens; counted net of the C-5M lane of memorandum 046, which carries parts not in theater
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
@@ -1209,6 +1233,7 @@
 - P035b (memo 035) pushes -1.2 to -0.8 [engineer battalions in the theater] by the end of P2 (low) — engineer battalions' worth of effort fewer for the war in 1966–67: the ARVN engineers and US construction advisers who site, inspect and build the cantonments' water, roads and perimeters are not building roads and bases
 - P035b (memo 035) depends — siting, water and perimeters need engineers
 - P046b (memo 046) depends — direct delivery to forward fields needs paved or concrete runways of 3,500 ft and more and ramps that take the C-17's wheel loads; matting fields fail under repeated landings
+- P047c (memo 047) pushes +3 to +4 [engineer battalions in the theater] by the end of P1 (medium) — about 3–4 battalion equivalents more engineer capacity in theater from 1964, as contract management and design rather than troop battalions: the element designs, lets and inspects work that Vietnamese and American firms build
 
 ## US.political_tolerance — American political tolerance
 *Higher means more time and money Washington will grant.*
@@ -1277,6 +1302,7 @@
 - P044a (memo 044) depends — the teams are long-term; their gains accrue over years and depend on the American presence lasting long enough to see them
 - P045a (memo 045) depends — the Laos fields end when American air over Laos ends; their survival after 1973 depends on what Congress allows
 - P046b (memo 046) depends — air deployment shortens the time between a decision in Washington and a brigade in the field, and so the time in which the decision can be argued
+- P047b (memo 047) depends on US.political_tolerance.congress — the war reserve is built from the aid of 1964–72 and the ration of 1974 is the appropriation's; the overhaul spends the money better and cannot raise it
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
