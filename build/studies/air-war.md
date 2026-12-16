@@ -599,6 +599,11 @@ Memorandum 043 (16 December 2026) changed the air war in two places, both by mov
 *Chapter values Memo 043 moved on this study's variables: P2 TRAIL.tonnage_arriving -29% to -22.5% against history (low) → -26.5% to -19.5% against history (low); P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low); P7 TRAIL.tonnage_arriving +4% to +6% against history (low) → +4% to +6% against history (low).*
 <!-- /since -->
 
+#### R12 — Revision · 2026-12-16
+<!-- since R12 -->
+**Revision R12 (erratum E10), 16 December 2026.** Memorandum 041's MQ-25As carry the Fords' tanking from the first strikes of March 1965, not from March 1966. SECOND LOOK flies six aircraft a day from August 1965, about 3,400–3,950 sorties over 1965–67, and kills and wounds about 30–55 of the North's civilians and plant workmen with the freed sorties rather than 20–40, low confidence. The MH-60S pairs work the coast's pickups from March 1965, about 26–34 aircrew lifted in 1965–67 and about 5–8 of them otherwise lost⁵⁴. The study's values do not move: the end-1967 figure for the North's capacity out of action is unchanged, because the restrikes were saturated and the North's dispersal into diesel sets was its own timing.
+<!-- /since -->
+
 ---
 
 ---
@@ -660,3 +665,4 @@ Memorandum 043 (16 December 2026) changed the air war in two places, both by mov
 51. From memorandum 034's record.
 52. From memorandum 035's record.
 53. The exercise's own judgment (memo 041), not a measured figure.
+54. The exercise's own judgment (R12), not a measured figure.
