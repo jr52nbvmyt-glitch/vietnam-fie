@@ -4,7 +4,7 @@
 memo = "045"
 title = "Igloo White replaced by 2026 sensors, technology and method"
 received = "2026-12-16"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []
 links = ["003", "005", "015", "018", "021", "030", "032", "034", "036"]
@@ -28,29 +28,38 @@ status = "active"
 [[push]]
 provision = "P045a"
 var = "TRAIL.tonnage_arriving"
-plow = -5.5
-phigh = -4
+plow = -4.5
+phigh = -3.5
 at = "P2"
 conf = "low"
-note = "4–5.5% less of history's tonnage reaching the South and the border base areas in 1965–67: the seismic and magnetic strings hear the dispersed lots, porter columns and bicycles under the canopy that the radar and the foliage radar cannot tell from fallen trees, and the centre turns the activations into coordinates without the analysts' hours that bind the record's interdiction; a toll on transit, not a cut below the South's need; low confidence, it could be half or double"
+note = "3.5–4.5% less of history's tonnage reaching the South and the border base areas in 1965–67, revised in Part 2 from Part 1's 4–5.5% against the stack: the strings hear the porter columns, bicycles and small lots under the canopy that the radar and the foliage radar cannot, and the machine centre turns activations into coordinates without the analysts' hours that bound the B-1B, the J and the Ghostriders (F034-2, F036-6), which compounds; but HIGH TIMBER's road-watch battalions already work the southern legs under canopy (P032b, POS032-3) and the foliage radar's stores are the same lots the strings hear filling, so about a fifth of Part 1's figure was already taken (F045-2, F045-7); a measured loss in transit and never a shortage in the South (POSMT02-2); low confidence, it could be half or half again"
 
 [[push]]
 provision = "P045a"
 var = "TRAIL.tonnage_arriving"
-plow = -4
-phigh = -3
+plow = -3
+phigh = -2
 at = "P4"
 conf = "low"
-note = "3–4% less of history's tonnage arriving in 1969–71: smaller than in 1965–67 because history's Igloo White is now in the counterfactual too and Group 559 has learned the strings; the margin is the canopy, the imaging confirmation and the machine pipeline"
+note = "2–3% less of history's tonnage arriving in 1969–71, revised in Part 2 from 3–4%: history's Igloo White is in the counterfactual for these years, and the northern campaign of R15 already raised the measured loss at the 1971 peak by three to four points with the same shooters on the same passes (POSR15-1); the margin is the canopy, the imaging confirmation, the eight-month node and the machine pipeline; low confidence"
 
 [[push]]
 provision = "P045a"
 var = "INFIL.personnel"
-plow = -3
+plow = -1.5
+phigh = -1
+at = "P1"
+conf = "low"
+note = "added in Part 2: 1–1.5% fewer infiltrators arriving in 1964 and the first half of 1965, of a flow history estimated at about 12,000 for 1964, actually about 9,000 [S9]: the foot trail was the strings' best ground and the North's least careful, but until the segments' authority of August 1964 and the Ghostriders' first Laotian nights there was little to strike them with; the count, not the toll, is the gain of these months"
+
+[[push]]
+provision = "P045a"
+var = "INFIL.personnel"
+plow = -2.5
 phigh = -2
 at = "P2"
 conf = "low"
-note = "2–3% fewer infiltrators arriving in 1965–67: footstep classification counts infiltration groups on the trails beside the roads and puts the Reapers and gunships on some of them at the way-stations; the larger effect is the count itself, which MACV has never had"
+note = "2–2.5% fewer infiltrators arriving in 1965–67, narrowed in Part 2 from 2–3%: on history's estimate of 58,000–90,000 for 1966 alone [S9], about 1,500–2,000 men a year in 1966–67 killed, crippled or turned back sick on the march, over history's loss en route of up to a fifth in 1966 (DIRMT03-7), when strings at the infiltration corridors' way-stations and river crossings put the Reapers and Ghostriders on groups of 30–60 at their halts (EC045-1, F045-16); the infantry trails run beside the truck roads and are the same choke points; the larger effect is the first honest count of men leaving the Trail; low confidence, it could be half or double"
 
 [[push]]
 provision = "P045a"
@@ -59,7 +68,25 @@ dlow = 1.5
 dhigh = 2
 at = "P2"
 conf = "low"
-note = "1.5–2 points more of main-force contacts the allies initiate on units already located, by the end of 1967: the DMZ and western I Corps fields report regiments crossing into Quang Tri and down Route 9 days before they close on a base, as history's sensors did at Khe Sanh from 1968; main force only, nothing on the infrastructure in the hamlets (A6)"
+note = "1.5–2 points more of main-force contacts the allies initiate on units already located, by the end of 1967: the DMZ, western Quang Tri and Highland border fields hear regiments crossing on foot in radio silence days before they close on a base; confirmed in Part 2 against the stack because it substitutes for the reading of the fronts' orders lost to one-time pads and couriers from October 1966 (POS028-1) rather than adding to it at its 1965 height; main force only, nothing on the infrastructure in the hamlets (A6)"
+
+[[push]]
+provision = "P045a"
+var = "FIND.main_force"
+dlow = 0.3
+dhigh = 0.5
+at = "P6"
+conf = "low"
+note = "added in Part 2 under DIRMT03-2: 0.3–0.5 points more of main-force contacts begun on located units in the last campaign of 1975: the ARVN's I and II Corps sensor companies, alone from 1971, seed the approaches to Pleiku, Kontum and the My Chanh on aid nodes in the autumn of 1974 that are still listening in March 1975, and from late 1974 on Bien Hoa's AA cells in nodes the Republic builds that live weeks, not months (F045-8); bounded by the lithium cells of the ration and by commanders who read the warning (POSMT02-5)"
+
+[[push]]
+provision = "P045a"
+var = "FIND.main_force"
+dlow = 0.3
+dhigh = 0.5
+at = "P7"
+conf = "low"
+note = "added in Part 2 under DIRMT03-2: 0.3–0.5 points in the campaign of 1976: the II Corps company, withdrawn to Phan Rang and Long Khanh with the southern plateau, seeds the rubber and the Route 1–Route 20 approaches to Xuan Loc, and its acoustic posts give bearings on the 130mm batteries for the drones and the M777A2s (F045-3, POS039-1); low confidence"
 
 [[push]]
 provision = "P045a"
@@ -68,7 +95,7 @@ dlow = -1.5
 dhigh = -1
 at = "P2"
 conf = "low"
-note = "1–1.5 points fewer of the engagements of platoon size or larger begun by the enemy, by the end of 1967: in I Corps' northern and western approaches the fields take away the surprise of the approach march; in the rest of the South, where no field lies, nothing"
+note = "1–1.5 points fewer of the engagements of platoon size or larger begun by the enemy, by the end of 1967: in I Corps' northern and western approaches and on the Highland border the fields take away the surprise of the approach march; in the rest of the South, where no field lies, nothing"
 
 [[push]]
 provision = "P045a"
@@ -77,16 +104,52 @@ dlow = -5
 dhigh = -4
 at = "P2"
 conf = "low"
-note = "4–5 minutes less from a sensor-located truck or porter column on a segment road at night to fire on it, against the record's radar-and-analyst cycle: classification on the node, a satellite report in seconds and machine cueing of the airborne gunship or Reaper, inside the segments' standing authority"
+note = "4–5 minutes less, for the narrow target type 'a truck or porter column located by a sensor string on a segment road or trail at night', from location to fire on it, against the record's radar-and-analyst cycle: classification on the node, a satellite report in seconds and machine cueing of the airborne gunship or Reaper, inside the segments' standing authority; diluted across the theater it moves the air-war study's national median by about 0.3–0.5 minutes"
 
 [[push]]
 provision = "P045a"
 var = "SANCT.laos"
-dlow = 1.5
+dlow = 1
+dhigh = 1.5
+at = "P2"
+conf = "low"
+note = "1,000–1,500 more of Group 559's men and women in Laos at the end of 1967, a cost to the enemy, revised in Part 2 from 1,500–2,000 against the stack: sensor-hunting squads and the road troops of the bypasses round the strings, less the bypass crews the free-fire segments already drew (P021c) and the dispersal the foliage radar already forced (POS036-2)"
+
+[[push]]
+provision = "P045a"
+var = "LOG.helicopter_hours"
+dlow = -0.15
+dhigh = -0.1
+at = "P2"
+conf = "low"
+note = "added in Part 2: 100–150 helicopter flying hours a month in the South taken from theater lift by 1967 for the three sensor platoons' emplacement and reseeding along the DMZ, western Quang Tri and the Highland border; the Laotian insertions fly on SOG's and the Air Department's aircraft, not on theater lift (F045-9)"
+
+[[push]]
+provision = "P045a"
+var = "AIR.losses"
+dlow = 1
 dhigh = 2
 at = "P2"
 conf = "low"
-note = "1,500–2,000 more of Group 559's men and women in Laos at the end of 1967, a cost to the enemy: sensor-hunting squads, deception teams, porters on longer canopy routes and the road troops of the bypasses the strings force"
+note = "added in Part 2: 1–2 more US aircraft lost over Laos in 1965–67 delivering spike nodes low where accuracy mattered, A-29Cs and fighter-bombers over the passes' 37mm and 57mm; the Reapers that sow from 18,000–22,000 feet are not counted here; the saving from strike aircraft sent to confirmed targets instead of trolling the roads is real and too small to judge against it (F045-9)"
+
+[[push]]
+provision = "P045a"
+var = "US.personnel_demand"
+dlow = 0.3
+dhigh = 0.37
+at = "P1"
+conf = "medium"
+note = "added in Part 2: 300–370 US military spaces in the Republic from 1964, the forward cells at Dong Ha and Pleiku, three sensor platoons and liaison; the 520–640 at Nakhon Phanom are outside the count"
+
+[[push]]
+provision = "P045a"
+var = "POP.civilian_harm"
+dlow = 0.02
+dhigh = 0.04
+at = "P2"
+conf = "low"
+note = "added in Part 2: 20–40 more civilian dead and wounded a year in the South by 1967 from fire on activations in the Highland border fields that were Jarai, Bahnar and Sedang hunters, woodcutters and swidden families moving at night, held down by the two-source rule (F045-13); the Lao and Cambodian dead beside the Trail's strings go on the whole-war ledger, not on this variable"
 
 [[depend]]
 provision = "P045a"
