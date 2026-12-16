@@ -1,0 +1,199 @@
+# Manifest for memorandum 047. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "047"
+title = "A logistics, supply-chain, depot and storage overhaul for the US forces and the RVNAF from 1 January 1964, built from its first day for the American departure, with a brigade-sized US Army Corps of Engineers element to build and run it"
+received = "2026-12-16"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["008", "023", "029", "035", "046"]
+
+[deviation]
+part1 = "The user's grant is one provision message naming two things: an overhaul of the logistics, supply-chain, depot and storage systems of the US forces and of the RVNAF, prepared from 1964 for the American departure, and a brigade-sized US Army Corps of Engineers element to build it. The overhaul is filed as two provisions because it has two owners who part company in 1973: P047a is the American theater's own sustainment system, which serves the American force and leaves with it, and P047b is the Republic's, which is the point of the whole provision and must outlive the Americans. P047c is the Engineer element. P047a and P047b are institutional provisions and their fields D3–D7 are read as PART1.md directs for institutional and programme provisions; P047c is an infrastructure and construction organisation and its fields are read the same way, with D3 as its authorities, contracts and funds and D5 as its construction throughput."
+part2 = "none"
+part3 = "none"
+
+# ------------------------------------------------------------------ provisions
+[[provision]]
+id = "P047a"
+designation = "US theater sustainment overhaul for Vietnam on 2026 practice, from 1 January 1964: a Theater Sustainment Command under COMUSMACV with a general-officer MACV J-4 from the first day; a single enterprise resource planning system for supply, maintenance and property (GCSS-Army class) with RFID and satellite in-transit visibility over the CONUS-to-unit pipeline; demand-supported stockage lists and a capped theater line-item count; ISO-container shipment through container berths at Cam Ranh Bay, Saigon (Newport), Qui Nhon and Da Nang; joint movement control; ammunition, fuel, cold-chain and depot-maintenance standards of 2026; and every American depot, port and storage site designed, sited and staffed from 1964 to be signed over to the RVNAF"
+category = "institutional"
+quantity = "one theater sustainment system for the whole American force from 1 January 1964 [U: 'logistics, supply chain, depot, and storage systems overhaul for US ... forces'; E: the shape, D1]; the American logistics units the war raised historically keep their numbers and serve inside it [E: D1]"
+ceiling_spaces = "about +900 to +1,200 in 1964–65 for the command, the systems and the movement-control and container teams, then about −3,500 to −5,000 net at the 1968–69 peak against history's logistics strength [E: D2, smaller stockage and container handling against history's break-bulk depots]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Information only: GCSS-Army Wave 1 fully fielded 2015 and Wave 2 by December 2017; the theater and expeditionary sustainment commands are the Army's present structure"
+systems = ["SUSTAIN"]
+status = "active"
+
+[[provision]]
+id = "P047b"
+designation = "RVNAF logistics, supply-chain, depot and storage overhaul from 1 January 1964, built for the American departure: a Central Logistics Command under the Joint General Staff with a national inventory control point running a Vietnamese-language enterprise system on the 2026 model; five Area Logistics Commands rebuilt as corps sustainment commands with forward support depots; earth-covered ammunition magazines and dispersed fuel storage in every corps; a war reserve of munitions, fuel and parts held in Vietnamese depots and built through 1964–72; depot maintenance at the Bien Hoa works of memorandum 008; a Vietnamese logistics officer and NCO corps trained to 2026 standards; and a written plan, revised yearly, for running the whole system without American hands"
+category = "institutional"
+quantity = "the whole RVNAF logistics system from 1 January 1964, ARVN, VNAF, VNN, VNMC and the Regional and Popular Forces [U]; about 400–600 American logistics advisers and systems specialists at its peak in 1966–71, falling to about 120–180 under the Defense Attaché Office in 1973 [E: D1, D2]"
+ceiling_spaces = "about 400–600 American advisers and specialists at the 1968–71 peak, about 120–180 after March 1973 [E: D2]; the Vietnamese logisticians are RVNAF spaces and civilians, not American; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Information only: a programme provision; its models are the US Army's 2026 sustainment system and the RVNAF's own Central Logistics Command and Area Logistics Commands of history"
+systems = ["SUSTAIN", "ADVISE"]
+status = "active"
+
+[[provision]]
+id = "P047c"
+designation = "US Army Corps of Engineers Vietnam Division, a brigade-sized USACE element in theater from 1 January 1964 on the 2026 model of the Gulf Region Division (Iraq, 2004–09): a division headquarters at Saigon, three districts (North at Da Nang, Central at Qui Nhon, South at Long Binh), two Forward Engineer Support Teams–Main and four Forward Engineer Support Teams–Advance, a prime power company of the 249th Engineer Battalion, geospatial and reachback cells, and contracting and quality-assurance staff for construction let to American, third-country and Vietnamese firms, charged with the ports, depots, magazines, fuel storage, maintenance plants and lines of communication of the overhaul and with training a Vietnamese engineer corps and construction industry to keep them"
+category = "infrastructure"
+quantity = "one brigade-sized element [U: '1 brigade sized USACE element from 1964']: about 3,800–4,200 people, of whom about 1,300–1,500 soldiers and about 2,500–2,700 Department of the Army civilians [E: D1, a brigade of 3,500–5,000 read at its middle and USACE's deployed mix of mostly civilians]"
+ceiling_spaces = "about 3,800–4,200 [E: D2]; contractors' American and third-country employees outside it, as RMK-BRJ's were; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Information only: Gulf Region Division activated 25 January 2004; FEST teams under the Field Force Engineering programme; 249th Engineer Battalion (Prime Power)"
+systems = ["SUSTAIN"]
+status = "active"
+
+# ------------------------------------------------------------------ pushes
+[[push]]
+provision = "P047c"
+var = "LOG.ports"
+plow = 30
+phigh = 40
+at = "P1"
+conf = "low"
+note = "about 30–40% more port clearance in the South in July 1965 than history's: Cam Ranh's second and third berths, Qui Nhon's first deep-draft pier and the Newport container berths begun in 1964 instead of 1965–66, so the build-up's ships meet working berths; low confidence, it could be half again either way"
+
+[[push]]
+provision = "P047a"
+var = "LOG.ports"
+plow = 6
+phigh = 8
+at = "P2"
+conf = "low"
+note = "about 6–8% more port clearance at the end of 1967: container berths discharge seven to ten times faster than break-bulk, cargo input is regulated to reception, and the 20-day berth waits of 1965 do not form; by 1967 history's ports had caught up, so the gain is small"
+
+[[push]]
+provision = "P047a"
+var = "LOG.distribution"
+plow = 6
+phigh = 8
+at = "P2"
+conf = "low"
+note = "about 6–8% more tonnage moved inland a day at the end of 1967: containers ride trucks from the berth to the forward depot without rehandling, joint movement control and in-transit visibility cut the lost and frustrated cargo, and the depots ship what is asked for rather than what is on hand"
+
+[[push]]
+provision = "P047c"
+var = "LOG.engineers"
+dlow = 3
+dhigh = 4
+at = "P1"
+conf = "medium"
+note = "about 3–4 battalion equivalents more engineer capacity in theater from 1964, as contract management and design rather than troop battalions: the element designs, lets and inspects work that Vietnamese and American firms build"
+
+[[push]]
+provision = "P047a"
+var = "US.personnel_demand"
+dlow = -5
+dhigh = -3.5
+at = "P2"
+conf = "low"
+note = "about 3,500–5,000 fewer Americans in the logistics tail at the end of 1967: a theater stock list capped near a quarter of history's 200,000 lines needs fewer depot and stock-control troops, containers need fewer port handlers; partly offset by the systems and movement-control staff"
+
+[[push]]
+provision = "P047c"
+var = "US.personnel_demand"
+dlow = 3.8
+dhigh = 4.2
+at = "P2"
+conf = "medium"
+note = "the element's own 3,800–4,200 soldiers and civilians in the Republic from 1964 to 1972"
+
+[[push]]
+provision = "P047a"
+var = "LOG.helicopter_hours"
+dlow = 0.5
+dhigh = 0.7
+at = "P2"
+conf = "low"
+note = "about 500–700 more helicopter flying hours a month in 1967: the part that is in theater is found in hours instead of reordered from CONUS, and the deadline for parts shortens; counted net of the C-5M lane of memorandum 046, which carries parts not in theater"
+
+[[push]]
+provision = "P047b"
+var = "ARVN.self_sufficiency.logistics"
+dlow = 3
+dhigh = 4
+at = "P4"
+conf = "low"
+note = "about 3–4 more days of supply held at division level at the end of 1971: forward support depots in each division area stocked on demand from the national inventory control point, so a division carries its own rounds and fuel instead of waiting on Saigon"
+
+[[push]]
+provision = "P047b"
+var = "ARVN.self_sufficiency.logistics"
+dlow = 5
+dhigh = 7
+at = "P6"
+conf = "low"
+note = "about 5–7 more days of supply at division level at the end of 1974, under the same 1974 appropriation: the war reserve built through 1972 sits dispersed in corps magazines, and the inventory system sends the ration where it will be fired rather than where it was stored; the money is unchanged and the gain is in placement and in waste not made; low confidence"
+
+[[push]]
+provision = "P047b"
+var = "ARVN.self_sufficiency.maintenance"
+dlow = 2
+dhigh = 3
+at = "P4"
+conf = "low"
+note = "about 2–3 points more of the RVNAF's major equipment operational at the end of 1971: parts visible across depots, controlled cannibalisation and a rebuild programme run on the national system; compounds with the trained mechanics of memorandum 029 and the Bien Hoa works of memorandum 008"
+
+[[push]]
+provision = "P047b"
+var = "ARVN.self_sufficiency.maintenance"
+dlow = 3
+dhigh = 4.5
+at = "P6"
+conf = "low"
+note = "about 3–4.5 points more operational at the end of 1974: the parts reserve laid down before 1973 and the rebuild lines that return core assemblies hold up the fleet when the ration falls; the gain decays through 1975 as the reserve is drawn down"
+
+[[push]]
+provision = "P047b"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 1
+dhigh = 2
+at = "P4"
+conf = "low"
+note = "about 1–2 points more of attacked RF and PF outposts hold at the end of 1971: the district depots keep each outpost's basic load of rounds, mortar bombs and wire full, so the post that is attacked on the twentieth night has not fired its stock on the tenth"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P047b"
+var = "US.political_tolerance.congress"
+note = "the war reserve is built from the aid of 1964–72 and the ration of 1974 is the appropriation's; the overhaul spends the money better and cannot raise it"
+
+[[depend]]
+provision = "P047b"
+var = "GVN.corruption"
+note = "an inventory system makes theft visible; whether it is punished depends on the anti-corruption commission of memorandum 001 and the province chiefs"
+
+[[depend]]
+provision = "P047b"
+var = "ARVN.self_sufficiency.replacement"
+note = "the logistics corps draws literate men the manoeuvre battalions also want"
+
+[[depend]]
+provision = "P047c"
+var = "ECON.inflation"
+note = "construction wages and piastre spending; spreading the programme over 1964–67 eases history's 1966 spike, and a bigger programme feeds it"
+
+[[depend]]
+provision = "P047c"
+var = "LOG.distribution"
+note = "the depots are only as useful as Route 1, Route 19 and the coastal shipping that feed them"
+
+[[depend]]
+provision = "P047a"
+var = "LOG.ports"
+note = "containers and movement control need berths and cranes the element builds"
+
+[[depend]]
+provision = "P047b"
+var = "ENEMY.engagement_control"
+note = "the depots are targets: sappers chose Long Binh's ammunition point in February 1967"
+
+[[depend]]
+provision = "P047b"
+var = "VNAF.capability"
+note = "the VNAF's lift moves the reserve to cut-off garrisons once the Americans leave"
