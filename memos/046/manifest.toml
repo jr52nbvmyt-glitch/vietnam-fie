@@ -4,7 +4,7 @@
 memo = "046"
 title = "Every C-141 Starlifter replaced one for one by the C-17A Globemaster III, held at one fleet of 284, and sixteen C-5M Super Galaxies dedicated to time-sensitive cargo from CONUS to the theater"
 received = "2026-12-16"
-status = "part1"
+status = "part2"
 version = "1.0.6"
 phases_changed = []              # set by `fie.py chapters 046 P2 P3 …`
 links = ["006", "022", "045"]
@@ -113,6 +113,15 @@ dhigh = 1.1
 at = "P2"
 conf = "low"
 note = "0.8–1.1 thousand more helicopter flying hours a month in the South in 1967: a dedicated channel for aircraft grounded for parts carries rotor blades, engines, transmissions and whole replacement UH-1s and CH-47s from Travis to Tan Son Nhut and Cam Ranh in about 26–32 hours, and an item in depot stock reaches its unit about 7–12 days after the demand rather than three to five weeks, so fewer helicopters stand down waiting; the in-country distribution and the requisition system remain the larger delay; low confidence, it could be half or half again"
+
+[[push]]
+provision = "P046c"
+var = "ARVN.self_sufficiency.maintenance"
+dlow = 0.3
+dhigh = 0.5
+at = "P2"
+conf = "low"
+note = "added in Part 2: 0.3–0.5 points more of the RVNAF's major equipment operational at the end of 1967: the channel flies from January 1964, and the RVNAF's deadlined M113s, M41s, UH-1s of the VNAF and radars wait on fewer imported parts when the corps advisers get them ranked; smaller than the P4 figure because MACV's J-4 ranks American items first in the build-up (F046-3); it compounds with the trained mechanics of P029b, whose chapter note says parts still bind"
 
 [[push]]
 provision = "P046c"

@@ -874,6 +874,8 @@
 - P042b (memo 042) depends on ARVN.self_sufficiency.logistics — AA cells drawn through the RVNAF supply chain; after March 1973 they are aid deliveries, except the share the Republic's battery works can make (P008b)
 - P042b (memo 042) depends on ARVN.self_sufficiency.maintenance — added in Part 2: tubes, mounts and switches are repaired at the depot or replaced from CONUS; the Republic cannot make a tube
 - P045a (memo 045) depends on ARVN.self_sufficiency.fire_support — after 1973 the DMZ and border fields inside the South are worth only the fires the RVNAF can bring on what they report
+- P046c (memo 046) pushes +0.3 to +0.5 [% of the RVNAF's major equipment operational] by the end of P2 (low) on ARVN.self_sufficiency.maintenance — added in Part 2: 0.3–0.5 points more of the RVNAF's major equipment operational at the end of 1967: the channel flies from January 1964, and the RVNAF's deadlined M113s, M41s, UH-1s of the VNAF and radars wait on fewer imported parts when the corps advisers get them ranked; smaller than the P4 figure because MACV's J-4 ranks American items first in the build-up (F046-3); it compounds with the trained mechanics of P029b, whose chapter note says parts still bind
+- P046c (memo 046) pushes +0.5 to +0.8 [% of the RVNAF's major equipment operational] by the end of P4 (low) on ARVN.self_sufficiency.maintenance — 0.5–0.8 points more of the RVNAF's major equipment operational at the end of 1971: before March 1973 the RVNAF's assistance programme parts for tanks, guns and helicopters ride the same time-sensitive channel when an ARVN unit's deadline is a corps priority; after the cease-fire its deliveries are aid voted with the year's appropriation (CONFIG provisions_sustained), which the aircraft can carry but cannot enlarge
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -1025,6 +1027,7 @@
 - P044a (memo 044) pushes +1 to +1.4 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — split in Part 2 by the phase it is measured at: about 1,000–1,400 more US military in Vietnam at the end of July 1965, the province and district teams and the first Mobile Advisory Teams; the margin rises to about 2,000–2,600 through 1966 and falls after May 1967, when history's CORDS holds the same posts
 - P044a (memo 044) pushes +0.35 to +0.5 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — split in Part 2: about 350–500 more US military at the end of 1967, the assessment directorate and the harm cell, once history's CORDS of May 1967 holds the teams; Part 1's 2,000–2,600 was the 1966 margin, not the end-1967 one (DIRCP08-3)
 - P045a (memo 045) pushes +0.3 to +0.37 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — added in Part 2: 300–370 US military spaces in the Republic from 1964, the forward cells at Dong Ha and Pleiku, three sensor platoons and liaison; the 520–640 at Nakhon Phanom are outside the count
+- P046b (memo 046) pushes -1.5 to -1 [US military personnel in Vietnam, thousands] by the end of P2 (low) — 1,000–1,500 fewer US military personnel needed in Vietnam at the end of 1967: brigades deploying with their equipment by air arrive and fight in days, so fewer men are in transit, in reception and holding companies and in the port units that unload and marry up vehicles with crews; the aircraft's own crews live in CONUS; small, and low confidence
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -1104,6 +1107,8 @@
 - P026a (memo 026) depends — the plate changes the wounds that reach the aid station: fewer chest wounds, a larger share of limb, pelvis and head wounds and blast injuries
 - P029a (memo 029) depends — the combat lifesaver brings more of the gravely wounded to the aid station alive, so the share who survive after reaching care can fall while more men live (Part 2 F029-15)
 - P041d (memo 041) depends — the HSC's medical evacuation from coastal fights only shortens a path the Army's Dust Off already flies
+- P046a (memo 046) pushes -0.15 to -0.1 [% of wounded reaching medical care who survive] by the end of P2 (low) — 0.1–0.15 points fewer of the wounded reaching care survive with the removal alone: the C-141's litter flights to Japan, the Philippines and CONUS moved the stabilised and freed the hospitals in country for the newly wounded; without them the evacuation hospitals hold patients longer and the surgeons' beds fill in the surges; the effect is on bed space, not on the first hour, and it is small
+- P046b (memo 046) pushes +0.1 to +0.15 [% of wounded reaching medical care who survive] by the end of P2 (low) — 0.1–0.15 points more of the wounded reaching care survive by 1967, which only restores what the removal of the C-141 takes: the C-17 carries 36 litters and 54 sitting patients a flight against the C-141A's 80 or more litters, so moving the same stretcher cases out of the evacuation hospitals takes about twice the sorties, which a fleet of 284 can fly; the net of P046a and P046b is about nil, and the first hour is untouched
 
 ## LOG.ports — Port throughput
 *Higher means more port capacity and clearance.*
@@ -1127,6 +1132,8 @@
 - P041e (memo 041) depends — JP-5 for the tanking comes to the Fords by underway replenishment from Subic Bay
 - P041f (memo 041) depends — the C-2A's cargo comes from CONUS by air to Cubi Point and Da Nang
 - P043a (memo 043) depends — seized ships and cargo are taken to Cam Ranh Bay, Vung Tau and An Thoi, which must have berths and guards to spare
+- P046b (memo 046) depends — the aerial ports at Tan Son Nhut and Cam Ranh must clear what the C-17s bring; air cargo frees sealift for bulk and is itself held by the aerial ports' handlers and ramp space
+- P046c (memo 046) depends — the C-5M uses only the long paved runways and strong ramps of Tan Son Nhut, Cam Ranh Bay, Da Nang, Bien Hoa and a few others; its cargo is cleared there and moves on by C-130, C-17 and road
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*
@@ -1154,6 +1161,9 @@
 - P039a (memo 039) depends — 155mm rounds at 45–47 kg each move from the ports to the firebases by road and helicopter; the battery's reach is worth what the trucks deliver
 - P042b (memo 042) depends — a cell a week or so to each of hundreds of thousands of men in outposts the convoys reach late
 - P044a (memo 044) depends — cement, roofing, rice, fertiliser and pay reach the provinces on the interdicted road net
+- P046b (memo 046) pushes +0.15 to +0.2 [tons a day moved inland by road, rail and coastal shipping, thousands] by the end of P2 (low) — 150–200 tons a day more moved inland by 1967: C-17s flying from the Pacific straight into Pleiku, Phu Cat, Chu Lai, Qui Nhon, Phan Rang and Bien Hoa deliver priority cargo to the forward fields without the transshipment at Tan Son Nhut and Cam Ranh to C-130s and C-123s, and those tactical airlifters fly more of the inland work; matting and laterite fields take few C-17 landings before the surface fails, so direct delivery is to paved and concrete runways; small against the roads and coastal shipping
+- P046b (memo 046) depends — what the C-17 brings to Tan Son Nhut and Cam Ranh still moves inland by road, rail, coastal shipping and C-130
+- P046c (memo 046) depends — time-sensitive cargo arriving at the aerial port still has to reach the unit; the last hundred miles and the requisition system decide how much of the 7–12 days is real
 
 ## LOG.helicopter_hours — Helicopter hours available
 *Higher means more lift hours available.*
@@ -1186,6 +1196,10 @@
 - P041d (memo 041) depends — ten helicopters a deck are a small addition to the South's helicopter hours when the Dixie squadron flies ashore
 - P045a (memo 045) pushes -0.15 to -0.1 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — added in Part 2: 100–150 helicopter flying hours a month in the South taken from theater lift by 1967 for the three sensor platoons' emplacement and reseeding along the DMZ, western Quang Tri and the Highland border; the Laotian insertions fly on SOG's and the Air Department's aircraft, not on theater lift (F045-9)
 - P045a (memo 045) depends — hand emplacement and imaging nodes go in by the teams of MACV-JSOC, SOG and HIGH TIMBER (P014a, P033a, P032b) on the 160th's and the record's helicopter hours (P020a) the record already counts
+- P046a (memo 046) pushes -1.2 to -0.9 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 0.9–1.2 thousand fewer helicopter flying hours a month in the South in 1967 with the removal alone: the jet channel that flew engines, rotor heads, transmissions and gearboxes across the Pacific in two days is gone and the priority parts ride the C-124s, C-133s and contract airliners, which add two to four days and refuse the bulky items, so more aircraft wait on the ramp for a part; low confidence, it could be half or double
+- P046b (memo 046) pushes +1 to +1.3 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 1.0–1.3 thousand more helicopter flying hours a month in the South in 1967 on the C-17's account: it restores the jet parts channel the removal takes, and carries a whole CH-47 or two UH-1s without disassembly and engines in bulk, so replacement airframes and outsize assemblies come by air in two days rather than by sea in four to six weeks; the in-country supply system, not the lift, remains the bigger cause of aircraft waiting for parts; low confidence
+- P046c (memo 046) pushes +0.8 to +1.1 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 0.8–1.1 thousand more helicopter flying hours a month in the South in 1967: a dedicated channel for aircraft grounded for parts carries rotor blades, engines, transmissions and whole replacement UH-1s and CH-47s from Travis to Tan Son Nhut and Cam Ranh in about 26–32 hours, and an item in depot stock reaches its unit about 7–12 days after the demand rather than three to five weeks, so fewer helicopters stand down waiting; the in-country distribution and the requisition system remain the larger delay; low confidence, it could be half or half again
+- P046c (memo 046) depends — the channel's largest customer is the helicopter fleet, whose grounded aircraft wait on engines, blades and transmissions
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
@@ -1194,6 +1208,7 @@
 - P030b (memo 030) depends — cable repair, duct protection and the amplifier huts' power and fences fall partly to engineer units
 - P035b (memo 035) pushes -1.2 to -0.8 [engineer battalions in the theater] by the end of P2 (low) — engineer battalions' worth of effort fewer for the war in 1966–67: the ARVN engineers and US construction advisers who site, inspect and build the cantonments' water, roads and perimeters are not building roads and bases
 - P035b (memo 035) depends — siting, water and perimeters need engineers
+- P046b (memo 046) depends — direct delivery to forward fields needs paved or concrete runways of 3,500 ft and more and ramps that take the C-17's wheel loads; matting fields fail under repeated landings
 
 ## US.political_tolerance — American political tolerance
 *Higher means more time and money Washington will grant.*
@@ -1261,6 +1276,7 @@
 - P043a (memo 043) depends — Washington must hold its nerve when a Soviet master refuses to stop and the first disabling round is fired; every interception of a Soviet ship is a decision the President can be asked to reverse
 - P044a (memo 044) depends — the teams are long-term; their gains accrue over years and depend on the American presence lasting long enough to see them
 - P045a (memo 045) depends — the Laos fields end when American air over Laos ends; their survival after 1973 depends on what Congress allows
+- P046b (memo 046) depends — air deployment shortens the time between a decision in Washington and a brigade in the field, and so the time in which the decision can be argued
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
