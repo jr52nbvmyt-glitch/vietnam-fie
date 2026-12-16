@@ -25,7 +25,7 @@ Memoranda 014 and 015, folded at CP04, add counting and no closing, which is thi
 |---|---|---|---|---|---|---|---|---|---|
 | INFIL.sea | — | -4,900 to -4,100 against history (low) | — | — | — | — | -32,000 to -26,000 against history (low) | | study (since 043) |
 | SANCT.cambodia | +0.5 to +1 against history (low) | -5.5 to -4 against history (low) | — | -5.4 to -3.5 against history (low) | — | — | — | | study (CP06, since 038) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -19.5% against history (low) | -17% to -13% against history (low) | -13% to -9% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -29.5% to -24.5% against history (low) | -20% to -16% against history (low) | -15.5% to -11.5% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
 | ENEMY.regeneration | — | 0 against history (low) | — | — | — | — | — | | study (CP06) |
 | INTL.communist_aid | — | — | — | — | — | — | — | | study, not yet judged |
 
@@ -257,6 +257,13 @@ Memorandum 043 (16 December 2026) gave the US Navy and the VNN standing authorit
 *Chapter values Memo 043 moved on this study's variables: P2 TRAIL.tonnage_arriving -29% to -22.5% against history (low) → -26.5% to -19.5% against history (low); P7 TRAIL.tonnage_arriving +4% to +6% against history (low) → +4% to +6% against history (low).*
 <!-- /since -->
 
+#### Memo 045 — Igloo White replaced by 2026 sensors, technology and method · 2026-12-16
+<!-- since 045 -->
+Memorandum 045 (16 December 2026) touched the maritime area at one point. From 1966 the panhandle's strings on the Se Kong's banks and Route 110 counted the third of the Sihanoukville cargo that memorandum 043's barrier had pushed onto the Ratanakiri branch, and the Cambodian air authority let the surveillance centre strike what they counted; the two compound on that branch in 1966–69 and are counted once in the Trail's measured loss²⁴. No sensor measured the North's sea imports or the cargo of a single ship: the barrier's two-thirds of the Sihanoukville arms and the 130mm's rounds by the Chinese railway in 1975–76 stand as memorandum 043 fought them. The strings did not reach the coast, the harbours or the Gulf; the river strings were abandoned for flood noise. No study-held value moves.
+
+*Chapter values Memo 045 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -19.5% against history (low) → -29.5% to -24.5% against history (low); P3 TRAIL.tonnage_arriving -17% to -13% against history (low) → -20% to -16% against history (low); P4 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15.5% to -11.5% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -288,3 +295,4 @@ Memorandum 043 (16 December 2026) gave the US Navy and the VNN standing authorit
 21. The exercise's own judgment (memo 032), not a measured figure.
 22. The exercise's own judgment (memo 041), not a measured figure.
 23. From memorandum 043's record.
+24. From memorandum 045's record.

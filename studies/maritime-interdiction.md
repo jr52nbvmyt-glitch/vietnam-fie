@@ -271,3 +271,10 @@ Memorandum 043 (16 December 2026) gave the US Navy and the VNN standing authorit
 
 *Chapter values Memo 043 moved on this study's variables: P2 TRAIL.tonnage_arriving -29% to -22.5% against history (low) → -26.5% to -19.5% against history (low); P7 TRAIL.tonnage_arriving +4% to +6% against history (low) → +4% to +6% against history (low).*
 <!-- /since -->
+
+### Memo 045 — Igloo White replaced by 2026 sensors, technology and method · 2026-12-16
+<!-- since 045 -->
+Memorandum 045 (16 December 2026) touched the maritime area at one point. From 1966 the panhandle's strings on the Se Kong's banks and Route 110 counted the third of the Sihanoukville cargo that memorandum 043's barrier had pushed onto the Ratanakiri branch, and the Cambodian air authority let the surveillance centre strike what they counted; the two compound on that branch in 1966–69 and are counted once in the Trail's measured loss (EVCP09-2, EV043-4) [M045·S1]. No sensor measured the North's sea imports or the cargo of a single ship: the barrier's two-thirds of the Sihanoukville arms (POS043-1) and the 130mm's rounds by the Chinese railway in 1975–76 (EV043-8) stand as memorandum 043 fought them. The strings did not reach the coast, the harbours or the Gulf; the river strings were abandoned for flood noise (EC045-8). No study-held value moves.
+
+*Chapter values Memo 045 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -19.5% against history (low) → -29.5% to -24.5% against history (low); P3 TRAIL.tonnage_arriving -17% to -13% against history (low) → -20% to -16% against history (low); P4 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15.5% to -11.5% against history (low).*
+<!-- /since -->

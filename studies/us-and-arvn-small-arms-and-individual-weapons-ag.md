@@ -655,3 +655,10 @@ Memorandum 044 (16 December 2026) changed how the territorials' weapons were use
 
 *Chapter values Memo 044 moved on this study's variables: P7 ARVN.effectiveness.mobile_defence +5.5 to +7.5 against history (low) → +5.5 to +7.5 against history (low); P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
 <!-- /since -->
+
+### Memo 045 — Igloo White replaced by 2026 sensors, technology and method · 2026-12-16
+<!-- since 045 -->
+Memorandum 045 (16 December 2026) changed nothing in the small arms and individual weapons area; its effect on the study's variables comes through warning. The DMZ field and the Highland fence took about a point of engagement control from the enemy at the borders in 1966–67, approaches warned or not made (EVCP02-3, F045-14), and the chapter's Phase II value moves from 53–57.5% to 52–56.5% of engagements the enemy initiated against history's 66%. The rifleman's war at Con Thien, Dak To, Dai Do and Tan Canh was fought with the weapons the record had given him, and the warning did not change who fired first once the fight began. No study-held value moves.
+
+*Chapter values Memo 045 moved on this study's variables: P2 ENEMY.engagement_control 53–57.5 (history 66; low) → 52–56.5 (history 66; low).*
+<!-- /since -->

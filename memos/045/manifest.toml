@@ -4,9 +4,9 @@
 memo = "045"
 title = "Igloo White replaced by 2026 sensors, technology and method"
 received = "2026-12-16"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P2", "P3", "P4", "P5", "P6", "P7"]
 links = ["003", "005", "015", "018", "021", "030", "032", "034", "036"]
 
 [deviation]

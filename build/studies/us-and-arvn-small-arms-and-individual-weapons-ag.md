@@ -36,7 +36,7 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -0.5 to +1 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | +6 to +8 against history (low) | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
-| ENEMY.engagement_control | 0 to +1 against history (low) | 53–57.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
+| ENEMY.engagement_control | 0 to +1 against history (low) | 52–56.5 (history 66; low) | 62–67 (history 68; low) | -4 to +1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | -2 to -1 against history (low) | +1 to +2 against history (low) | chapters |
 | FIX.capability | — | +13 to +15.5 against history (low) | — | +3.5 to +4.5 against history (low) | — | — | — | | study (CP06, since 042) |
 | US.casualties | 1,279–1,297 (history 1,369; low) | 6,620–7,755 (history 9,378; low) | 12,197–12,847 (history 14,592; low) | 1,242–1,297 (history 1,380; low) | 255–276 (history 300; low) | 0 (history 2; high) | 0 (history 0; high) | 0 (history 0; high) | chapters |
 | VC.main_force | — | — | — | — | — | — | — | | study, not yet judged |
@@ -641,6 +641,13 @@ Memorandum 044 (16 December 2026) changed how the territorials' weapons were use
 - value · RFPF.effectiveness.night_patrol · P2 · Δ+3.5..+4.5 · low · night ambushes and patrols a month per PF platoon against history, end of 1967: about 0.4–0.6 more where a team lived, beside the monocular's
 
 *Chapter values Memo 044 moved on this study's variables: P7 ARVN.effectiveness.mobile_defence +5.5 to +7.5 against history (low) → +5.5 to +7.5 against history (low); P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
+<!-- /since -->
+
+#### Memo 045 — Igloo White replaced by 2026 sensors, technology and method · 2026-12-16
+<!-- since 045 -->
+Memorandum 045 (16 December 2026) changed nothing in the small arms and individual weapons area; its effect on the study's variables comes through warning. The DMZ field and the Highland fence took about a point of engagement control from the enemy at the borders in 1966–67, approaches warned or not made, and the chapter's Phase II value moves from 53–57.5% to 52–56.5% of engagements the enemy initiated against history's 66%. The rifleman's war at Con Thien, Dak To, Dai Do and Tan Canh was fought with the weapons the record had given him, and the warning did not change who fired first once the fight began. No study-held value moves.
+
+*Chapter values Memo 045 moved on this study's variables: P2 ENEMY.engagement_control 53–57.5 (history 66; low) → 52–56.5 (history 66; low).*
 <!-- /since -->
 
 ---

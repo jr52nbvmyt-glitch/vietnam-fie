@@ -7,9 +7,9 @@
 | Phase | Enemy | Allied | Both | Neither | Untagged |
 |---|---|---|---|---|---|
 | P1 | 13 | 23 | 12 | 3 | 44 |
-| P2 | 25 | 30 | 13 | 3 | 59 |
+| P2 | 25 | 33 | 13 | 3 | 57 |
 | P3 | 16 | 11 | 2 | 1 | 3 |
-| P4 | 6 | 22 | 3 | 9 | 4 |
+| P4 | 6 | 23 | 3 | 9 | 4 |
 | P5 | 10 | 6 | 1 | 0 | 2 |
 | P6 | 15 | 8 | 3 | 6 | 2 |
 | P7 | 6 | 2 | 1 | 0 | 0 |
@@ -716,6 +716,7 @@ The Delta fought the offensive as it had fought the war, as a separate theater. 
 - **REV044-1** · reverses POSCP06-2 (as REV043-1 restated it) · vars: HANOI.will, ARVN.effectiveness.mobile_defence, POP.night_control · The Republic of Vietnam fell on 22 May 1976, low confidence, between about the 17th and the 27th, a year and twenty-two days after history's Republic, not on 20 May, and IV Corps laid down its arms on 24 May: the 7th Division's 11th Regiment, which Nguyen Khoa Nam sent to the general reserve on 28 April because the Delta's taught Regional Force groups could hold the cantonments' outer ring, closed the belt's breach of 7 May until the 9th. What stands of REV043-1: Xuan Loc's thirty-seven days, the assault on the belt from 20 April, the break from behind at the 22nd Division's seam, and rung (b) on b2 alone (044 §4.W; EVCP06-8, EVCP06-9)
 - **POSR15-1** · vars: TRAIL.tonnage_arriving, HANOI.will, ENEMY.engagement_control · The northern campaign of 1969–72 raised the Trail's measured loss at the 1971 peak by about three to four points and took about a quarter of the B-5 Front's armour in its parks in March 1972; it changed neither the year, the fronts nor the result of the Easter Offensive, and its effects on the North's economy reached Hanoi's decisions of 1973–75 as an argument for the offensive, not against it (R15; EVR15-1, EVR15-2, EVCP06-2, EV000-87)
 - **POSR15-2** · vars: HANOI.will, ARVN.effectiveness, US.political_tolerance · The year of reprieve is made at Hanoi's decision of 25 March 1975 by three lines of effort together: Washington's message and money, the Republic's own fuel, and an army schooled since 1957 whose garrisons held when Thieu ordered them to stand; without any one of them the collapse of 1975 runs less than three weeks late and Saigon falls in the spring of 1975. The end-date ablation is taken on the whole line of effort, not on the increments since CP06 (R15; EV000-95, EVMT01-4)
+- **POS045-2** · vars: FIND.main_force, ARVN.effectiveness, ENEMY.engagement_control · In this war the II Corps sensor company's fields did not merely fail to warn of Ban Me Thuot: Hoang Minh Thao's staff, who had mapped the Highland fence since 1966, drove the 968th Division's trucks and a tank company along the Pleiku strings in February 1975 while three divisions came south off them, the Darlac string heard armour two hours before the assault, and the fields confirmed Phu's wrong reading; Ban Me Thuot falls on history's date; extends POSMT02-5 (045 F045-19; EV000-93, C045-1)
 
 ## Notes
 

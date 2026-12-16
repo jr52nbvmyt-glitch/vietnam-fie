@@ -19,21 +19,21 @@ The margin over history is therefore large inside the air war and small outside 
 |---|---|---|---|---|---|---|---|---|---|
 | AIR.north_effect | 73–78 (history 0; medium) | +10.4 to +15.3 against history (low) | +15 to +21 against history (low) | +58 to +66 against history (low) | — | 0 against history (low) | — | | study (CP06, since R13, since R15) |
 | AIR.north_defences | 2.5–3 (history 3.2; low) | 6.8–7 (history 7.1; low) | — | — | — | — | — | | study (CP06) |
-| AIR.losses | -53 to -41 against history (low) | -327 to -255 against history (low) | +33 to +43 against history (low) | +100 to +121 against history (low) | -32 to -22 against history (low) | 0 against history (medium) | — | | study (CP06, since 041, since R15) |
+| AIR.losses | -53 to -41 against history (low) | -326 to -253 against history (low) | +33 to +43 against history (low) | +100 to +121 against history (low) | -32 to -22 against history (low) | 0 against history (medium) | — | | study (CP06, since 041, since 045, since R15) |
 | VNAF.capability | 0 against history (medium) | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.close_support | — | +2.4 to +2.9 against history (low) | — | +2.3 to +2.8 against history (low) | +1.9 to +2.4 against history (low) | — | — | | study (CP06) |
 | VNAF.capability.lift | — | — | — | — | — | +2.5 to +3.5 against history (low) | — | | study (CP06) |
 | VNAF.capability.maintenance | — | -3 to -2 against history (low) | — | -1 to +2 against history (low) | — | — | — | | study (CP06, since 029) |
 | VNAF.capability.survivability | — | — | — | — | -20 to -15 against history (low) | — | — | | study (CP06) |
-| STRIKE.responsiveness | -13 to -10 against history (low) | -24.6 to -20.3 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 041) |
+| STRIKE.responsiveness | -13 to -10 against history (low) | -25.1 to -20.6 against history (low) | -16 to -13 against history (low) | -14 to -11 against history (low) | -11 to -8 against history (low) | -12 to -9 against history (low) | — | | study (CP06, since 045) |
 | TRAIL.capacity | 0% against history (low) | +4% to +6% against history (low) | +4% to +6% against history (low) | +5% to +7% against history (low) | +4% to +6% against history (low) | +3% to +5% against history (low) | — | | study (CP06) |
-| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -26.5% to -19.5% against history (low) | -17% to -13% against history (low) | -13% to -9% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
-| SANCT.laos | 0 against history (medium) | +10.3 to +14 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 036) |
+| TRAIL.tonnage_arriving | -5% to +5% against history (low) | -29.5% to -24.5% against history (low) | -20% to -16% against history (low) | -15.5% to -11.5% against history (low) | -6% to -4% against history (low) | +6% to +9% against history (low) | +4% to +6% against history (low) | -2% to -1% against history (low) | chapters |
+| SANCT.laos | 0 against history (medium) | +11.3 to +15.5 against history (low) | — | +1 to +2 against history (low) | — | — | — | | study (CP06, since 045) |
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -2.5 to -1.5 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -9.5 to -7 against history (low) | -8 to -5.5 against history (low) | -7.5 to -5.5 against history (low) | -9 to -6.5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -0.5 to +1 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.35 to +0.36 against history (low) | -0.02 to +0.14 against history (low) | -0.64 to -0.42 against history (low) | -0.65 to -0.55 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 040, since 044) |
-| LOG.helicopter_hours | — | -4.55 to -2.65 against history (low) | — | — | — | — | — | | study (since 041) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.33 to +0.4 against history (low) | -0.02 to +0.14 against history (low) | -0.64 to -0.42 against history (low) | -0.65 to -0.55 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 040, since 044, since 045) |
+| LOG.helicopter_hours | — | -4.7 to -2.75 against history (low) | — | — | — | — | — | | study (since 045) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
 
@@ -631,6 +631,18 @@ Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the
 *Chapter values R15 moved on this study's variables: P3 TRAIL.tonnage_arriving -15% to -11% against history (low) → -17% to -13% against history (low); P4 TRAIL.tonnage_arriving -12% to -4% against history (low) → -13% to -9% against history (low).*
 <!-- /since -->
 
+#### Memo 045 — Igloo White replaced by 2026 sensors, technology and method · 2026-12-16
+<!-- since 045 -->
+Memorandum 045 (16 December 2026) changed the air war over Laos from the targeting end. From 1964 the surveillance centre at Nakhon Phanom ran 2026 sensor strings at the passes, fords and junctions and nominated about 150–250 targets a night by machine in the dry season of 1965–66, where the analysts had made 20–40 coordinates by hand; from a string's second activation to a Ghostrider's or a J's fire took about 8–12 minutes within 30 kilometres⁵⁸. The nominations eased the coordinates bottleneck for the J, the Lancers and the gunships and moved it to the shooters within thirty kilometres and then to the Trail's redundancy. The measured loss in transit rose by about 3.5–4.5 points in 1965–67, about three in 1968 and two to three at the 1971 peak over history's own Igloo White; from 1966 it is measured at the exits within about a fifth. The strings drew about 1–2 more aircraft losses over Laos in 1965–67 and the extra sensor hunters and bypass crews drew about 1,000–1,500 more of Group 559's people into Laos. The barrier and Muscle Shoals do not happen; there was no EC-121R wing. After Cooper–Church the Laotian fields were reseeded only by the Reapers and thinned by a third by 1971, and fell silent through 1973. The study's reading that interdiction takes a toll on movements and not a shortfall against need stands, now measured.
+- value · SANCT.laos · P2 · Δ11.3..15.5 · low · thousands more of Group 559's people held in Laos at the end of 1967: memorandum 045's 1,000–1,500 sensor hunters, detour cutters and bypass crews added to the record's 10.3–14
+- value · STRIKE.responsiveness · P2 · Δ-25.1..-20.6 · low · minutes faster than history's national median: memorandum 045's 4–5 minutes on sensor-located columns on segment roads is about 0.3–0.5 on the national median
+- value · AIR.losses · P2 · Δ-326..-253 · low · aircraft against history's 1965–67: memorandum 045 adds about 1–2 lost over Laos on the strings' extra nominations
+- value · LOG.helicopter_hours · P2 · Δ-4.7..-2.75 · low · thousand hours a month: memorandum 045's string emplacement and reseeding by the 160th's and the corps' helicopters, about 100–150 hours a month, taken from the record's figure
+- value · POP.civilian_harm · P2 · Δ-0.33..0.4 · low · memorandum 045's strikes on strings near the Brou and Ta Oi villages and the Highland fence's fire on Jarai hunters add a few hundredths; the direction of the phase's net stays in doubt
+
+*Chapter values Memo 045 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -19.5% against history (low) → -29.5% to -24.5% against history (low); P3 TRAIL.tonnage_arriving -17% to -13% against history (low) → -20% to -16% against history (low); P4 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15.5% to -11.5% against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -696,3 +708,4 @@ Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the
 55. From memorandum 044's record.
 56. The exercise's own judgment (R13), not a measured figure.
 57. The exercise's own judgment (R15), not a measured figure.
+58. From memorandum 045's record.
