@@ -1,0 +1,160 @@
+# Manifest for memorandum 046. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "046"
+title = "Every C-141 Starlifter replaced one for one by the C-17A Globemaster III, held at one fleet of 284, and sixteen C-5M Super Galaxies dedicated to time-sensitive cargo from CONUS to the theater"
+received = "2026-12-16"
+status = "part1"
+version = "1.0.6"
+phases_changed = []              # set by `fie.py chapters 046 P2 P3 …`
+links = ["006", "022", "045"]
+
+[deviation]
+part1 = "P046a is a removal, not an injection. By the user's grant of 16 December 2026 every C-141 is replaced one for one by a C-17, so the Lockheed C-141A Starlifter leaves the war from 1 January 1964 and the C-17A takes its place. As with the EB-66 of memorandum 031, the procedures cover adding forces, not removing historical ones, so P046a's sixteen fields are read as what the war loses: D1 what is removed, from whom and in what numbers; D2 the spaces released; D3 the payload that leaves with it; D4 the navigation and weather equipment that leaves; D9 what the RVNAF loses; D13 the margin by which the replacement covers it; D14 what the removal does not take away; D15 what the removal gives back to the enemy; D16 the honest verdict on the loss."
+part2 = "none"
+part3 = "none"
+
+# ------------------------------------------------------------------ provisions
+[[provision]]
+id = "P046a"
+designation = "Removal from the war of every Lockheed C-141A Starlifter (and of the C-141B stretch that followed it), the Military Air Transport Service's and from 1966 the Military Airlift Command's jet strategic transport, deleted from 1 January 1964 and replaced one for one by the C-17A of P046b [U]"
+category = "air"
+quantity = "every C-141 [U]: 284 C-141A built for the Air Force of Lockheed's 285 airframes, the other going to NASA [S1] [S3]; the first to the training wing at Tinker on 19 October 1964 and the first operational aircraft to the 44th Air Transport Squadron at Travis on 23 April 1965 [S3]; the last A rolled out on 27 February 1968 [S2]; 276 in Air Force service in early 1970 [S2]; two lost in South Vietnam, at Da Nang in March 1967 and Cam Ranh Bay in April 1967 [S1]"
+ceiling_spaces = "about −250 to −350 in the Republic at the 1968 peak [E: the C-141's share of the aerial-port, en-route maintenance and aeromedical staging detachments at Tan Son Nhut, Cam Ranh Bay, Da Nang and Bien Hoa]; about −17,000 to −19,000 across the Air Force, almost all in CONUS and at Pacific en-route bases [E: D2, 284 aircraft at about 3.5 crews of six and about 40 maintainers and support an aircraft]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "1965-04 (first operational C-141A, 44th Air Transport Squadron, Travis AFB); the type flew until May 2006"
+systems = ["SUSTAIN"]
+status = "active"
+
+[[provision]]
+id = "P046b"
+designation = "Boeing C-17A Globemaster III strategic and tactical airlifter, USAF, 2026 configuration: four Pratt & Whitney F117-PW-100 turbofans of 40,440 lb thrust, three-man crew, 170,900 lb maximum cargo on 18 463L pallet positions, short-field operation from 3,500 x 90 ft runways, 102 troops or paratroopers or 36 litter and 54 ambulatory patients, air-refuelable; one for one in place of every C-141, held at one fleet of 284 aircraft"
+category = "air"
+quantity = "284 aircraft, the C-141A's built strength for the Air Force [U: 'All C-141 replaced 1:1 with C-17. Settle on one number of these'; E: the number settled, D1]; held at that strength from 1 January 1964 to the end of the war, losses replaced under CONFIG provisions_sustained, a new C-17 built to order and delivered about 14–20 months after a loss [E: the Long Beach line closed in November 2015 (S6) and is read as reopened to order; low confidence]; spares in the 4–8 weeks E08 sets for crated items"
+ceiling_spaces = "about 300–450 in the Republic at the 1968 peak [E: aerial-port, en-route maintenance and aeromedical staging detachments at Tan Son Nhut, Cam Ranh Bay, Da Nang and Bien Hoa, and direct-delivery teams at the forward fields]; about 12,500–14,000 across the Air Force, almost all in CONUS and at Pacific en-route bases [E: D2, 284 aircraft at about 3.5 crews of three, five-person aeromedical crews drawn from the aeromedical squadrons, and about 30–35 maintainers and support an aircraft]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "1995-01 (17th Airlift Squadron declared operationally ready 17 January 1995; first flight 15 September 1991)"
+systems = ["SUSTAIN"]
+status = "active"
+
+[[provision]]
+id = "P046c"
+designation = "Lockheed Martin C-5M Super Galaxy strategic airlifter, USAF, 2026 configuration (C-5A/B airframes rebuilt under the Avionics Modernization and Reliability Enhancement and Re-engining Programs): four General Electric F138-GE-100 turbofans of 51,250 lb thrust, crew of seven, 281,001 lb maximum payload on 36 pallet positions, nose and aft drive-through loading; sixteen dedicated to the rapid transport of time-sensitive cargo from CONUS to the theater"
+category = "air"
+quantity = "16 aircraft [U]; held at strength, losses replaced under CONFIG provisions_sustained, a replacement rebuilt to order from a stored C-5 airframe about 18–24 months after a loss [E: no new C-5 airframe since 1989 (S5); RERP and AMP on a stored airframe; low confidence]; spares in the 4–8 weeks E08 sets for crated items"
+ceiling_spaces = "about 40–70 in the Republic [E: a C-5M handling and en-route maintenance detachment at Tan Son Nhut and Cam Ranh Bay, with a smaller team at Da Nang]; about 1,000–1,200 across the Air Force [E: D2, 16 aircraft at about 3.5 crews of seven and about 45–50 maintainers and support an aircraft]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "2010-11 (C-5M entered the USAF inventory; the C-5A first flew in 1968 and reached the first operational wing on 6 June 1970)"
+systems = ["SUSTAIN"]
+status = "active"
+
+# ------------------------------------------------------------------ P046a pushes (removal alone, other things equal)
+[[push]]
+provision = "P046a"
+var = "LOG.helicopter_hours"
+dlow = -1.2
+dhigh = -0.9
+at = "P2"
+conf = "low"
+note = "0.9–1.2 thousand fewer helicopter flying hours a month in the South in 1967 with the removal alone: the jet channel that flew engines, rotor heads, transmissions and gearboxes across the Pacific in two days is gone and the priority parts ride the C-124s, C-133s and contract airliners, which add two to four days and refuse the bulky items, so more aircraft wait on the ramp for a part; low confidence, it could be half or double"
+
+[[push]]
+provision = "P046a"
+var = "MED.survival"
+dlow = -0.15
+dhigh = -0.1
+at = "P2"
+conf = "low"
+note = "0.1–0.15 points fewer of the wounded reaching care survive with the removal alone: the C-141's litter flights to Japan, the Philippines and CONUS moved the stabilised and freed the hospitals in country for the newly wounded; without them the evacuation hospitals hold patients longer and the surgeons' beds fill in the surges; the effect is on bed space, not on the first hour, and it is small"
+
+# ------------------------------------------------------------------ P046b pushes (284 C-17A, other things equal)
+[[push]]
+provision = "P046b"
+var = "LOG.helicopter_hours"
+dlow = 1.0
+dhigh = 1.3
+at = "P2"
+conf = "low"
+note = "1.0–1.3 thousand more helicopter flying hours a month in the South in 1967 on the C-17's account: it restores the jet parts channel the removal takes, and carries a whole CH-47 or two UH-1s without disassembly and engines in bulk, so replacement airframes and outsize assemblies come by air in two days rather than by sea in four to six weeks; the in-country supply system, not the lift, remains the bigger cause of aircraft waiting for parts; low confidence"
+
+[[push]]
+provision = "P046b"
+var = "LOG.distribution"
+dlow = 0.15
+dhigh = 0.2
+at = "P2"
+conf = "low"
+note = "150–200 tons a day more moved inland by 1967: C-17s flying from the Pacific straight into Pleiku, Phu Cat, Chu Lai, Qui Nhon, Phan Rang and Bien Hoa deliver priority cargo to the forward fields without the transshipment at Tan Son Nhut and Cam Ranh to C-130s and C-123s, and those tactical airlifters fly more of the inland work; matting and laterite fields take few C-17 landings before the surface fails, so direct delivery is to paved and concrete runways; small against the roads and coastal shipping"
+
+[[push]]
+provision = "P046b"
+var = "MED.survival"
+dlow = 0.1
+dhigh = 0.15
+at = "P2"
+conf = "low"
+note = "0.1–0.15 points more of the wounded reaching care survive by 1967, which only restores what the removal of the C-141 takes: the C-17 carries 36 litters and 54 sitting patients a flight against the C-141A's 80 or more litters, so moving the same stretcher cases out of the evacuation hospitals takes about twice the sorties, which a fleet of 284 can fly; the net of P046a and P046b is about nil, and the first hour is untouched"
+
+[[push]]
+provision = "P046b"
+var = "US.personnel_demand"
+dlow = -1.5
+dhigh = -1.0
+at = "P2"
+conf = "low"
+note = "1,000–1,500 fewer US military personnel needed in Vietnam at the end of 1967: brigades deploying with their equipment by air arrive and fight in days, so fewer men are in transit, in reception and holding companies and in the port units that unload and marry up vehicles with crews; the aircraft's own crews live in CONUS; small, and low confidence"
+
+# ------------------------------------------------------------------ P046c pushes (16 C-5M, other things equal)
+[[push]]
+provision = "P046c"
+var = "LOG.helicopter_hours"
+dlow = 0.8
+dhigh = 1.1
+at = "P2"
+conf = "low"
+note = "0.8–1.1 thousand more helicopter flying hours a month in the South in 1967: a dedicated channel for aircraft grounded for parts carries rotor blades, engines, transmissions and whole replacement UH-1s and CH-47s from Travis to Tan Son Nhut and Cam Ranh in about 26–32 hours, and an item in depot stock reaches its unit about 7–12 days after the demand rather than three to five weeks, so fewer helicopters stand down waiting; the in-country distribution and the requisition system remain the larger delay; low confidence, it could be half or half again"
+
+[[push]]
+provision = "P046c"
+var = "ARVN.self_sufficiency.maintenance"
+dlow = 0.5
+dhigh = 0.8
+at = "P4"
+conf = "low"
+note = "0.5–0.8 points more of the RVNAF's major equipment operational at the end of 1971: before March 1973 the RVNAF's assistance programme parts for tanks, guns and helicopters ride the same time-sensitive channel when an ARVN unit's deadline is a corps priority; after the cease-fire its deliveries are aid voted with the year's appropriation (CONFIG provisions_sustained), which the aircraft can carry but cannot enlarge"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P046b"
+var = "LOG.ports"
+note = "the aerial ports at Tan Son Nhut and Cam Ranh must clear what the C-17s bring; air cargo frees sealift for bulk and is itself held by the aerial ports' handlers and ramp space"
+
+[[depend]]
+provision = "P046b"
+var = "LOG.engineers"
+note = "direct delivery to forward fields needs paved or concrete runways of 3,500 ft and more and ramps that take the C-17's wheel loads; matting fields fail under repeated landings"
+
+[[depend]]
+provision = "P046b"
+var = "LOG.distribution"
+note = "what the C-17 brings to Tan Son Nhut and Cam Ranh still moves inland by road, rail, coastal shipping and C-130"
+
+[[depend]]
+provision = "P046c"
+var = "LOG.ports"
+note = "the C-5M uses only the long paved runways and strong ramps of Tan Son Nhut, Cam Ranh Bay, Da Nang, Bien Hoa and a few others; its cargo is cleared there and moves on by C-130, C-17 and road"
+
+[[depend]]
+provision = "P046c"
+var = "LOG.distribution"
+note = "time-sensitive cargo arriving at the aerial port still has to reach the unit; the last hundred miles and the requisition system decide how much of the 7–12 days is real"
+
+[[depend]]
+provision = "P046c"
+var = "LOG.helicopter_hours"
+note = "the channel's largest customer is the helicopter fleet, whose grounded aircraft wait on engines, blades and transmissions"
+
+[[depend]]
+provision = "P046b"
+var = "US.political_tolerance"
+note = "air deployment shortens the time between a decision in Washington and a brigade in the field, and so the time in which the decision can be argued"
