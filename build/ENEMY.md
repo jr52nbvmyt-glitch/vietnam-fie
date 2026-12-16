@@ -10,7 +10,7 @@
 | P2 | 25 | 29 | 13 | 3 | 59 |
 | P3 | 16 | 11 | 2 | 1 | 3 |
 | P4 | 5 | 19 | 3 | 9 | 6 |
-| P5 | 9 | 5 | 0 | 0 | 3 |
+| P5 | 10 | 5 | 0 | 0 | 3 |
 | P6 | 14 | 7 | 3 | 5 | 3 |
 | P7 | 6 | 2 | 1 | 0 | 0 |
 
@@ -491,6 +491,11 @@ The General Staff in Hanoi under Van Tien Dung had decided in 1971, in its own p
 
 On 5 April the 5th Division of the PAVN B-2 Front attacked Loc Ninh, on Route 13 near the Cambodian border, and overran it on the afternoon of 7 April; the 9th Division took the Quan Loi base camp that evening, and the 7th Division cut Route 13 south of An Loc at the Tau O bridge with its 141st, 165th and 209th Regiments. An Loc, the provincial capital 100 km north of Saigon, was cut off by 8 April⁸⁰.
 
+### The walls of 1972: the infantry the record armed, at An Loc, Kontum and Quang Tri
+*7 Apr – 9 Jun 1972 · An Loc, Binh Long Province; Kontum city and its northern perimeter, Kontum Province; Tan Canh and Dak To; Quang Tri City and Highway 1 to the My Chanh · P5 · new · EVMT04-1*
+
+The sieges of 1972 were decided where this chapter says they were, by the bomber cells, the gunships, the Republic's own aircraft and its guns, and Quang Tri was lost by orders. But the men on the walls were not history's men, and until this audit the chapter fought them as if they were.
+
 ### Tan Canh, Dak To and the battle of Kontum
 *24 Apr – 9 Jun 1972 · Tan Canh, Dak To, Ben Het and Kontum city, Kontum Province · P5 · changed from history · EV000-77*
 
@@ -691,6 +696,8 @@ The Delta fought the offensive as it had fought the war, as a separate theater. 
 - **POS043-1** · vars: INFIL.sea, ENEMY.engagement_control, SANCT.cambodia · In this war from June 1965 the harbour-mouth watch off Kompong Som stopped about two-thirds of the arms bound for the B-2 Front through Sihanoukville; the Front's main force in III Corps and the upper Delta was short about a third of its external rounds in the dry season of 1966–67, shown at Prek Klok, Ap Bau Bang, Suoi Tre and Ap Gu, and the shortage ended with that dry season as the Ratanakiri road and the Trail refilled the caches; it replaces memorandum 021's unshown "sixth less ammunition" (043 F043-1, F043-21; EV043-3, EV043-5)
 - **POS043-3** · vars: INTL.communist_aid, INTL.chinese_intervention_risk, HANOI.will · In this war Moscow chose on 4 May 1965 not to escort its ships against the barrier, and every Soviet gun for the North went by the Chinese railway until 1973, with about 15,000–20,000 more Chinese troops in the North; the barrier changed the route and the cost of the North's imports and never what reached the South; Moscow chose again not to escort in September 1975 (043 F043-2, F043-15; EV043-2, EV043-6, EV043-8)
 - **REV043-1** · reverses POSCP06-2 (as REV039-1 restated it) · vars: HANOI.will, ARVN.effectiveness.mobile_defence, ARVN.self_sufficiency.fire_support · The Republic of Vietnam fell on 20 May 1976, a year and twenty days after history's Republic, not on 15 May, and IV Corps laid down its arms on 22 May, not 17 May; the barrier re-imposed on 2 September 1975 sent the 130mm ammunition and tank replacements of 1976 round by the Chinese railway six to ten weeks late, the 4th Corps opened Xuan Loc on 10 March with about three-fifths of its planned shell, the 18th Division held thirty-seven days and came out on 16–18 April, the general assault on the belt began on 20 April, the line north of Bien Hoa held on 2 May and the belt broke from behind on 7 May at the seam where the families were still behind the PAVN's line; the rest of REV039-1 stands (043 §4.P7; EVCP06-5, EVCP06-7, EVCP06-8, EV043-8)
+- **POSMT04-2** · vars: ARVN.effectiveness, HANOI.will · POSMT03-1 is affirmed with the stack of memoranda 031–043 added: no date of the spring of 1975 moves for the infantry the record armed, because the Highlands' siege was decided by the supply through Cu Hanh and the guns in the forest, Phuoc Long by the decision of 18 December not to send the reserve, and the palace's and the Politburo's decisions of March by men no squad reached; the small-unit facet at the end of 1975 is 4–5 points (MT04 M-4; EV000-92, EV000-95, EVMT01-4)
+- **POSMT04-3** · vars: ENEMY.engagement_control, FIND.main_force · The PAVN's command after 1966 ran its strategic and operational traffic on one-time pads and by courier (memorandum 028) and its combined-arms assaults in contact by radio, which a courier cannot run; the 9th Division at An Loc and the 320th at Kontum in 1972 are the first assaults of that kind, which is why the agency read their nets and the EA-37B could jam them, and the two positions do not conflict (MT04 M-7; EV000-76, EV000-77)
 
 ## Notes
 

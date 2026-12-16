@@ -254,7 +254,7 @@
 | EV014-10 | P3 | 18 June 1968 | The ambush at Thanh Phu | Thanh Phu District, Kien Hoa Province | NEW | 024 |
 | EV000-52 | P3 | 17 Aug – 23 Sep 1968 | The third offensive | Provincial towns and bases, especially in III Corps and the Central Highlands | HIST-ALT | 000,001,007 |
 | EV009-4 | P3 | 17 Aug – 31 Oct 1968 | The self-defence hamlets | Duc Hue and Trang Bang Districts, Hau Nghia Province; Can Duoc and Rach Kien, Long An Province; Cai Be and Cai Lay Districts, Dinh Tuong Province | NEW | 009,010,029,CP07,042 |
-| EV000-53 | P3 | 31 Oct – 13 Nov 1968 | The bombing halt, the talks and the American election | Washington, Paris and Saigon | HIST-ALT | 000,013,022,028,031 |
+| EV000-53 | P3 | 31 Oct – 13 Nov 1968 | The bombing halt, the talks and the American election | Washington, Paris and Saigon | HIST-ALT | 000,013,022,028,031,MT04 |
 | EV000-54 | P3 | 1 Nov 1968 – Jan 1969 | The Accelerated Pacification Campaign and Phoenix | The countryside of South Vietnam | HIST-ALT | 000,001,002,006,CP07 |
 | EV003-5 | P3 | 1 Nov – 31 Dec 1968 | The halt measured | The coastal road and railway from Thanh Hoa to Vinh and Dong Hoi, Route 15 to the Mu Gia pass, and the ferries at Quang Khe, North Vietnam | NEW | 003,022,CP08 |
 | EV000-55 | P3 | 15 Nov 1968 | Commando Hunt begins | The Laotian panhandle | HIST-ALT | 034,CP08 |
@@ -309,6 +309,7 @@
 | EV041-3 | P5 | 2 Apr – 30 Jun 1972 | The missiles on the Cua Viet: the SA-2 comes south | Vinh Linh District north of the Ben Hai; Gio Linh, Dong Ha and the Cua Viet, Quang Tri Province; the My Chanh line, Thua Thien Province; Yankee Station, Gulf of Tonkin; Da Nang air base | NEW | 041 |
 | EV000-75 | P5 | 5 Apr – 23 Oct 1972 | Freedom Train, Pocket Money and Linebacker | North Vietnam, Haiphong harbour and the approaches to the DMZ | HIST-ALT | 000,003,005,CP05,031,037,038,041 |
 | EV000-76 | P5 | 7 Apr – 18 Jun 1972 | Loc Ninh and the siege of An Loc | Loc Ninh and An Loc, Binh Long Province, on Route 13 | HIST-ALT | 034,037,038,039 |
+| EVMT04-1 | P5 | 7 Apr – 9 Jun 1972 | The walls of 1972: the infantry the record armed, at An Loc, Kontum and Quang Tri | An Loc, Binh Long Province; Kontum city and its northern perimeter, Kontum Province; Tan Canh and Dak To; Quang Tri City and Highway 1 to the My Chanh | NEW | MT04 |
 | EV000-77 | P5 | 24 Apr – 9 Jun 1972 | Tan Canh, Dak To and the battle of Kontum | Tan Canh, Dak To, Ben Het and Kontum city, Kontum Province | HIST-ALT | 018,019,031,039 |
 | EV000-78 | P5 | 27 Apr – 2 May 1972 | The fall of Quang Tri | Quang Tri City and Highway 1 south to the My Chanh River | HIST-ALT | 000,007,019,035 |
 | EV031-3 | P5 | 10 May – 23 Oct 1972 | Operation SILENT TOWER: the MiG-21's controllers jammed | The VPAF's ground-control centres at Bach Mai and Phuc Yen and its radar companies of the Red River delta; the 921st and 927th Fighter Regiments at Phuc Yen, Kep and Yen Bai; orbits over Sam Neua, Laos, and the Gulf of Tonkin; Korat and Takhli, Thailand | NEW | 031,041 |
