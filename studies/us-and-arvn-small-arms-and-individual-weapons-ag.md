@@ -662,3 +662,10 @@ Memorandum 045 (16 December 2026) changed nothing in the small arms and individu
 
 *Chapter values Memo 045 moved on this study's variables: P2 ENEMY.engagement_control 53–57.5 (history 66; low) → 52–56.5 (history 66; low).*
 <!-- /since -->
+
+### Memo 046 — Every C-141 Starlifter replaced one for one by the C-17A Globemaster III, held at one fleet of 284, and sixteen C-5M Super Galaxies dedicated to time-sensitive cargo from CONUS to the theater · 2026-12-16
+<!-- since 046 -->
+Memorandum 046 (16 December 2026) reaches this area only through the RVNAF's maintenance, which the chapters hold. From 1965 to the cease-fire the C-5M lane carried the RVNAF's priority parts, the armourers' and mechanics' among them, in about ten days, adding about 0.3–0.5 points to the RVNAF's major equipment operational by 1967 and 0.5–0.8 by 1971 inside the end vectors' low-confidence ranges (F046-3), compounding with the trades' course of memorandum 029. At the cease-fire the routine parts went back to the sea under the ration, and the depots, stocked thin against the lane, entered 1974 a tenth to a fifth short of high-value parts (F046-21). The snapshot's maintenance facet is now judged at about 2.5–3.5 points above history's at the end of 1974, low confidence, the lane's net share about nil. No individual or crew-served weapon changed, and no small-arms figure moved; the facet is a chapter value and has no value line here.
+
+*Chapter values Memo 046 moved on this study's variables: P6 snapshot ARVN.self_sufficiency.maintenance unjudged → +2.5 to +3.5 against history (low).*
+<!-- /since -->

@@ -562,7 +562,7 @@ For Campaign 275 the PAVN Central Highlands Front under Lieutenant General Hoang
 Historically on 13 March Thieu ordered Truong to give up most of I Corps and withdrew the Airborne toward Saigon; on 20 March he ordered him to hold only Da Nang, and on 29 March to turn back and retake it, which Truong refused⁹⁰. The contradictory orders, given as the 2nd Corps' 304th, 324th and 325th Divisions attacked from the north and west and the 2nd Division and 52nd Brigade in Quang Ngai and Quang Tin, broke I Corps: Hue was abandoned on 25 March, about 6,000 of the 2nd Division deserted on 28 March, and the PAVN entered Da Nang on 29 March.
 
 ### The battle for the Highlands
-*14 Mar – 19 Apr 1975 · Pleiku and Kontum; Phuoc An on Route 21; Route 19 through the Mang Yang pass to An Khe · P6 · changed from history · EV000-95*
+*14 Mar – 21 Apr 1975 · Pleiku and Kontum; Phuoc An on Route 21; Route 19 through the Mang Yang pass to An Khe · P6 · changed from history · EV000-95*
 
 Historically on 14 March at Cam Ranh Thieu ordered Phu to abandon Pleiku and Kontum; Vien warned against Route 19 because of the French disaster at the Mang Yang in 1954, and Thieu chose Route 7, a disused road. The retreat was ordered verbally and kept secret, some 400,000 civilians joined the columns, the PAVN ambushed them near Cheo Reo, only the 6th Ranger Battalion and the 19th Armoured Cavalry Squadron arrived in good order, and an estimated 155,000 civilians were killed or abducted on the "convoy of tears"⁸⁹.
 

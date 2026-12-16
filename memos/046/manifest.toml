@@ -4,9 +4,9 @@
 memo = "046"
 title = "Every C-141 Starlifter replaced one for one by the C-17A Globemaster III, held at one fleet of 284, and sixteen C-5M Super Galaxies dedicated to time-sensitive cargo from CONUS to the theater"
 received = "2026-12-16"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []              # set by `fie.py chapters 046 P2 P3 …`
+phases_changed = ["P6", "P7"]
 links = ["006", "022", "045"]
 
 [deviation]

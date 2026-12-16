@@ -33,7 +33,7 @@ The margin over history is therefore large inside the air war and small outside 
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -2.5 to -1.5 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -9.5 to -7 against history (low) | -8 to -5.5 against history (low) | -7.5 to -5.5 against history (low) | -9 to -6.5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -0.5 to +1 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
 | POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.33 to +0.4 against history (low) | -0.02 to +0.14 against history (low) | -0.64 to -0.42 against history (low) | -0.65 to -0.55 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 040, since 044, since 045) |
-| LOG.helicopter_hours | — | -4.7 to -2.75 against history (low) | — | — | — | — | — | | study (since 045) |
+| LOG.helicopter_hours | — | -3.8 to -1.55 against history (low) | — | — | — | — | — | | study (since 046) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
 
@@ -643,6 +643,12 @@ Memorandum 045 (16 December 2026) changed the air war over Laos from the targeti
 *Chapter values Memo 045 moved on this study's variables: P2 TRAIL.tonnage_arriving -26.5% to -19.5% against history (low) → -29.5% to -24.5% against history (low); P3 TRAIL.tonnage_arriving -17% to -13% against history (low) → -20% to -16% against history (low); P4 TRAIL.tonnage_arriving -13% to -9% against history (low) → -15.5% to -11.5% against history (low).*
 <!-- /since -->
 
+#### Memo 046 — Every C-141 Starlifter replaced one for one by the C-17A Globemaster III, held at one fleet of 284, and sixteen C-5M Super Galaxies dedicated to time-sensitive cargo from CONUS to the theater · 2026-12-16
+<!-- since 046 -->
+Memorandum 046 (16 December 2026) changed the air war's logistics rather than its strikes. From 1 January 1964 every C-141 is a C-17A, held at 284, and sixteen C-5Ms fly only the urgent cargo from CONUS to the theater⁵⁹⁵⁹⁵⁹. In 1965–67 the lane put a grounded helicopter's or aircraft's part in the hangar in about ten days rather than three to six weeks, and the theater flew about 900–1,200 more helicopter hours a month in 1967 than the record's war, a seventh of what memorandum 019's demands had taken and compounding with memorandum 039's forward fields; the hours were availability, not tasking, and the enemy's choice of fights absorbed them. The modern aircraft's spares rode the lane inside the user's 4–8 weeks, nearer the lower end for items in stock. No C-17 flew into Khe Sanh or over An Loc. On the ground, about 1–3 C-17s were damaged and 0–1 destroyed by rockets and sappers in 1965–72. In March–April 1975 the lane brought the long rounds and about 10–15 guided kits that II Corps' A-29Cs used at Pleiku, and the A-29Cs still did not go back over the 57mm belt. From 28 April 1976 the A-29Cs flew their last fortnight from Tan Son Nhut, where the C-5Ms and C-17s landed the flown rounds and then carried about 32,000–38,000 Vietnamese out on 8–15 May until the 3rd Corps shelled the VNAF's side of the field.
+- value · LOG.helicopter_hours · P2 · Δ-3.8..-1.55 · low · thousand hours a month against history at the end of 1967: the record's −4.7 to −2.75 with memorandum 046's net +0.9 to +1.2 from parts on the C-5M lane and helicopters flown whole by C-17, net of the C-141's removal
+<!-- /since -->
+
 ---
 
 ---
@@ -709,3 +715,4 @@ Memorandum 045 (16 December 2026) changed the air war over Laos from the targeti
 56. The exercise's own judgment (R13), not a measured figure.
 57. The exercise's own judgment (R15), not a measured figure.
 58. From memorandum 045's record.
+59. From memorandum 046's record.

@@ -32,7 +32,7 @@ The enemy answered the rifle within a season. He stopped assaulting rearmed post
 | RFPF.effectiveness.night_patrol | — | +3.5 to +4.5 against history (low) | — | +3 to +4 against history (low) | — | +1.5 to +2 against history (low) | — | | study (since 042, since 044) |
 | RFPF.effectiveness.reaction | — | -0.4 to -0.3 against history (low) | — | — | — | — | — | | study (CP06) |
 | ARVN.self_sufficiency | 0 to +1 against history (low) | -0.5 to +0.5 against history (low) | +0.4 to +0.6 against history (low) | +4 to +5.5 against history (low) | 0 to +1.5 against history (low) | +12 to +16 against history (low) | +10 to +13 against history (low) | +11 to +14 against history (low) | chapters |
-| ARVN.self_sufficiency.maintenance | unjudged | +3 to +4.5 against history (low) | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | unjudged | chapters |
+| ARVN.self_sufficiency.maintenance | unjudged | +3 to +4.5 against history (low) | unjudged | -2 to +3 against history (low) | unjudged | unjudged | unjudged | +2.5 to +3.5 against history (low) | chapters |
 | ARVN.self_sufficiency.logistics | unjudged | unjudged | unjudged | unjudged | unjudged | +8 to +11 against history (low) | +6 to +9 against history (low) | +8 to +11 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -0.5 to +1 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
 | ARVN.self_sufficiency.replacement | +0.5 to +0.9 against history (low) | +7 to +10 against history (low) | +6 to +8 against history (low) | 0 to +3 against history (low) | +5 to +7 against history (low) | +5.5 to +7.5 against history (low) | +5 to +7 against history (low) | +6 to +8 against history (low) | chapters |
@@ -648,6 +648,13 @@ Memorandum 044 (16 December 2026) changed how the territorials' weapons were use
 Memorandum 045 (16 December 2026) changed nothing in the small arms and individual weapons area; its effect on the study's variables comes through warning. The DMZ field and the Highland fence took about a point of engagement control from the enemy at the borders in 1966–67, approaches warned or not made, and the chapter's Phase II value moves from 53–57.5% to 52–56.5% of engagements the enemy initiated against history's 66%. The rifleman's war at Con Thien, Dak To, Dai Do and Tan Canh was fought with the weapons the record had given him, and the warning did not change who fired first once the fight began. No study-held value moves.
 
 *Chapter values Memo 045 moved on this study's variables: P2 ENEMY.engagement_control 53–57.5 (history 66; low) → 52–56.5 (history 66; low).*
+<!-- /since -->
+
+#### Memo 046 — Every C-141 Starlifter replaced one for one by the C-17A Globemaster III, held at one fleet of 284, and sixteen C-5M Super Galaxies dedicated to time-sensitive cargo from CONUS to the theater · 2026-12-16
+<!-- since 046 -->
+Memorandum 046 (16 December 2026) reaches this area only through the RVNAF's maintenance, which the chapters hold. From 1965 to the cease-fire the C-5M lane carried the RVNAF's priority parts, the armourers' and mechanics' among them, in about ten days, adding about 0.3–0.5 points to the RVNAF's major equipment operational by 1967 and 0.5–0.8 by 1971 inside the end vectors' low-confidence ranges, compounding with the trades' course of memorandum 029. At the cease-fire the routine parts went back to the sea under the ration, and the depots, stocked thin against the lane, entered 1974 a tenth to a fifth short of high-value parts. The snapshot's maintenance facet is now judged at about 2.5–3.5 points above history's at the end of 1974, low confidence, the lane's net share about nil. No individual or crew-served weapon changed, and no small-arms figure moved; the facet is a chapter value and has no value line here.
+
+*Chapter values Memo 046 moved on this study's variables: P6 snapshot ARVN.self_sufficiency.maintenance unjudged → +2.5 to +3.5 against history (low).*
 <!-- /since -->
 
 ---
