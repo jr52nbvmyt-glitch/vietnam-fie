@@ -1,0 +1,166 @@
+# Manifest for memorandum 044. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "044"
+title = "Modernized CORDS from 1965"
+received = "2026-12-16"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["001", "002", "006", "012", "035", "040"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P044a"
+designation = "Civil Operations and Revolutionary Development Support (CORDS), stood up on 1 January 1965 in place of history's 9 May 1967 and built to 2026 practice [U: 'Modernized CORDS from 1965']: a single manager for all American support to pacification under COMUSMACV, with a civilian Deputy to COMUSMACV for CORDS (DEPCORDS) of ambassadorial rank and an Assistant Chief of Staff for CORDS in the MACV staff; a CORDS deputy at each of the four corps; an integrated civil-military Province Advisory Team in each of the 44 provinces and a District Advisory Team in each of about 240 districts on the 2026 model of the Provincial Reconstruction Team and District Support Team, the senior adviser civilian or military by merit with a deputy of the other kind; Mobile Advisory Teams for the Regional and Popular Forces from 1965; American support to the Revolutionary Development cadre, Chieu Hoi to the 2026 reintegration standard, refugee relief, and a civilian harm mitigation and response cell on the 2022 Department of Defense model; an independent assessment directorate in place of the self-graded Hamlet Evaluation System; capped discretionary development funds at province and district with audit; and a pacification data system on 2026 hardware. It houses the American advisers of programmes the record already holds (the police of P002a, Phung Hoang of P006a, the land programme of P001a) and adds no targeting, raid or intelligence-collection capacity of its own"
+category = "institutional"
+quantity = "one national organisation [U]: about 2,800–3,200 Americans by the end of 1965, about 5,600–6,200 by the end of 1966 and about 7,800–8,600 at the 1968–69 peak, about 85% of them military, against history's 4,980 on formation in May 1967 and 8,327 six months later (S1); about 140 Mobile Advisory Teams by the end of 1965 and about 380–420 by the end of 1966, against history's first teams of late 1967 and its 487 of 1971 (S2) [E: D1, D2, built up at about two-thirds of history's 1967 rate in a year with no headquarters to merge]; kept supplied and its people replaced from CONUS at a reasonable rate [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~2,000–2,600 military spaces added in 1965–67 over history's advisory strength [E: D2: the Mobile Advisory Teams two years early, the province and district teams' civil-affairs, engineer and medical officers, the assessment directorate and the headquarters; after May 1967 history's CORDS holds the same posts and the net falls to about 300–500, the assessment directorate and the harm cell]; about 600–1,000 American civilians of USAID, State, USIA and the Agency's support staff outside the military count; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1965-01-01"
+in_service = "CORDS existed 9 May 1967 – February 1973 (S1); its 2026 practice draws on the Provincial Reconstruction Teams of Afghanistan (2002–14) and Iraq (2005–11), FM 3-24/MCWP 3-33.5 Insurgencies and Countering Insurgencies of 13 May 2014 (S5), and the Department of Defense Civilian Harm Mitigation and Response Action Plan of August 2022"
+systems = ["SECURE", "ADVISE", "SUBVERT", "SUSTAIN"]
+status = "active"
+
+[[push]]
+provision = "P044a"
+var = "POP.night_control.IV_corps"
+dlow = 3
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "3–4 points more of the Delta's rural population in hamlets the government holds after dark by the end of 1967: Mobile Advisory Teams with the Delta's PF platoons from 1965, one province plan instead of four agencies' plans, and the money for the posts' wire, radios and pay arriving through one chain; the Delta gains most because its war is the territorial war; low confidence, it could be half or double"
+
+[[push]]
+provision = "P044a"
+var = "POP.night_control.III_corps"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "2–3 points more of III Corps' rural population held after dark by the end of 1967: the Saigon belt's provinces get the teams and the RD cadre two years early, but the main-force war around them takes the ARVN battalions the hold depends on"
+
+[[push]]
+provision = "P044a"
+var = "POP.night_control.I_corps"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "2–3 points more of I Corps' rural population held after dark by the end of 1967: the coastal lowlands of Quang Nam and Quang Ngai, where the Marines' Combined Action and the province teams pull together under one plan instead of against each other"
+
+[[push]]
+provision = "P044a"
+var = "POP.night_control.II_corps"
+dlow = 1
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "1–2 points more of II Corps' rural population held after dark by the end of 1967: the Binh Dinh and Phu Yen coast is held by main-force regiments the teams cannot touch; the gain is along Route 1 and in the posted villages"
+
+[[push]]
+provision = "P044a"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 3
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "3–4 points more of attacked RF and PF outposts hold by the end of 1967: about 400 Mobile Advisory Teams reach the territorial companies and platoons in 1965–66 instead of 1968, with registered defensive fires, wire, mines laid to a plan and a man who can call the artillery; the men already hold 2026 basic and infantry training (P009c, P029c), so the teams teach the post, not the rifle"
+
+[[push]]
+provision = "P044a"
+var = "SUBVERT.defection"
+dlow = 3
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "3–4 thousand more Chieu Hoi ralliers a year by 1967: a reintegration programme with vetting, job placement and protection for the rallier's family, run through the province teams two years before history's CORDS took Chieu Hoi in hand; the additional ralliers are mostly guerrillas and village cadre, few of district rank"
+
+[[push]]
+provision = "P044a"
+var = "ADVISE.leverage"
+dlow = 5
+dhigh = 7
+at = "P2"
+conf = "medium"
+note = "5–7 points more of advisers' recommendations adopted by their province and district counterparts by the end of 1967: one American voice in each province, with the money, the commodities and the report to Saigon in one hand, instead of four agencies a chief could play against one another"
+
+[[push]]
+provision = "P044a"
+var = "GVN.admin_capacity"
+dlow = 3
+dhigh = 5
+at = "P2"
+conf = "low"
+note = "3–5 points more of villages with an elected council resident in the village by the end of 1967: the province teams fund and protect village self-development and the village elections history held in spring 1967, in the villages the posts already hold"
+
+[[push]]
+provision = "P044a"
+var = "POP.civilian_harm"
+plow = -4
+phigh = -3
+at = "P2"
+conf = "low"
+note = "3–4% fewer civilian dead and wounded from all sides' operations a year by 1967: the harm cell counts allied-caused civilian casualties by province, reports them to the commanders who caused them and to COMUSMACV, and the province teams vet fire in populated areas against their hamlet files; the enemy's share of the harm is untouched; low confidence"
+
+[[push]]
+provision = "P044a"
+var = "US.personnel_demand"
+dlow = 2.0
+dhigh = 2.6
+at = "P2"
+conf = "medium"
+note = "about 2,000–2,600 more US military in Vietnam in 1965–67, nearly all advisers in the Mobile Advisory Teams and the province and district teams two years before history put them there; after May 1967 the posts are history's and the net falls to the assessment directorate and the harm cell"
+
+[[depend]]
+provision = "P044a"
+var = "POP.night_control"
+note = "everything CORDS does in a hamlet needs the hamlet held at night first; in hamlets the Front holds after dark the teams can fund, count and advise but not build"
+
+[[depend]]
+provision = "P044a"
+var = "GVN.political_stability"
+note = "the province chiefs the teams advise are appointed by Saigon; a coup that sweeps the chiefs (history's 1964–65) sweeps the counterparts"
+
+[[depend]]
+provision = "P044a"
+var = "GVN.corruption"
+note = "the discretionary funds and the commodity programme are a target for diversion; the Commission of P001b and the audit hold the line or the money feeds the problem it was meant to cure"
+
+[[depend]]
+provision = "P044a"
+var = "GVN.police"
+note = "the police of P002a are the hold force in the village; CORDS advises and pays for them, it does not replace them"
+
+[[depend]]
+provision = "P044a"
+var = "RFPF.effectiveness"
+note = "the Mobile Advisory Teams multiply what the territorial companies and platoons already are"
+
+[[depend]]
+provision = "P044a"
+var = "FIND.vci"
+note = "CORDS houses the American advisers to Phung Hoang (P006a); its own information inputs are the hamlet files and the survey, not intelligence collection"
+
+[[depend]]
+provision = "P044a"
+var = "POP.land_tenure"
+note = "the land programme of P001a is the political content the teams carry into the hamlet"
+
+[[depend]]
+provision = "P044a"
+var = "US.political_tolerance"
+note = "the teams are long-term; their gains accrue over years and depend on the American presence lasting long enough to see them"
+
+[[depend]]
+provision = "P044a"
+var = "LOG.distribution"
+note = "cement, roofing, rice, fertiliser and pay reach the provinces on the interdicted road net"
+
+[[depend]]
+provision = "P044a"
+var = "ECON.inflation"
+note = "piaster spending on development and pay adds to the inflation of 1965–67"
