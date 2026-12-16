@@ -1,0 +1,221 @@
+# Manifest for memorandum 042. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "042"
+title = "AN/PVS-31A binocular night vision for leaders, machine gunners and special forces, the AN/PVS-14 monocular for every other US and Vietnamese soldier including the RF and PF, and the AN/PEQ-15 aiming laser as standard issue"
+received = "2026-12-16"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["004", "027", "008", "029", "009", "026", "016"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P042a"
+designation = "L3Harris AN/PVS-31A Binocular Night Vision Device (BNVD), 2026 configuration: two US-made Gen III MX-11769-class auto-gated variable-gain image-intensifier tubes with unfilmed white phosphor (FOM 1,600 to more than 2,376), 40-degree field of view, articulating pods usable as a monocular, auto-off when stowed, one AA lithium cell on board or four in a rear battery pack, with a dovetail helmet mount, a head-mount assembly and an M1-helmet bracket, for every squad leader, platoon leader, machine gunner and special forces soldier of US forces and every Vietnamese force"
+category = "ground"
+quantity = "one per squad leader, platoon leader, machine gunner and special forces soldier, US and Vietnamese, the RF and PF included [U: 'AN/PVS-31 for all squad leaders, platoon leaders, machine gunners, and special forces']; about 50,000-56,000 in 1964 rising to about 150,000-160,000 on hand at the 1969-71 peak and about 190,000-210,000 bought by the end of 1972 [E: D1, squad and platoon counts of the ARVN, RF, PF and US forces, the M249 and M240L gun counts of M004 and M027, the 5th Special Forces Group, MACV-SOG, the LLDB, the SEAL platoons and Force Recon, plus a 10% float and losses replaced]; the provided units of memoranda 014, 017, 020, 024 and 033 keep their own night vision [U: standing rule]; kept supplied from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~250 [E: D2, the binocular share of about 700 new-equipment trainers, night-vision repairers and RF/PF night-fighting instructors across the three provisions]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "BNVD to US special operations forces from about 2013-15 under NSWC Crane contracts (follow-on award November 2016) [S6]; AN/PVS-31A the current production standard [S1]"
+systems = ["FIX", "SECURE", "FIND", "ADVISE"]
+status = "active"
+
+[[provision]]
+id = "P042b"
+designation = "AN/PVS-14 Monocular Night Vision Device, 2026 configuration (L3Harris and Elbit Systems of America): one US-made Gen III MX-11769 image-intensifier tube with white phosphor, 1x, 40-degree field of view, more than 64 lp/mm, gain adjustable from about 25 to more than 3,000, one AA cell for about 48 hours, with a head-mount assembly, an M1-helmet bracket and a Picatinny weapon-mount adapter, for every other US and Vietnamese soldier: the US Army and Marine Corps in Vietnam, the ARVN, the Vietnamese Marines, the Airborne and Rangers, the Regional and Popular Forces and the CIDG"
+category = "ground"
+quantity = "one per soldier not issued the AN/PVS-31A, US and Vietnamese, the RF and PF included [U: 'AN/PVS-14 for all other US and Vietnamese soldiers including RF/PF']; about 510,000-550,000 in 1964 rising to about 1.25-1.35 million on hand at the 1969-71 peak and about 1.6-1.75 million bought by the end of 1972 [E: D1, the RVNAF ground strength of M004 (about 514,000 in 1964 and 1,048,000 in 1971-72, less the VNAF and VNN), the US Army and Marine strength in Vietnam, the CIDG, less the AN/PVS-31A holders, plus a 10% float and losses replaced]; theater property handed from man to man at rotation, as history's Starlight scopes were [E: D1]; kept supplied from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~350 [E: D2, the monocular share of about 700 trainers, repairers and RF/PF instructors]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "Designed 2000 and in US service since; more than 500,000 built by L3Harris and Elbit Systems of America (formerly ITT and Harris) [S2]"
+systems = ["SECURE", "FIX", "ADVISE", "SUSTAIN"]
+status = "active"
+
+[[provision]]
+id = "P042c"
+designation = "L3Harris (Insight Technology) AN/PEQ-15 Advanced Target Pointer/Illuminator/Aiming Laser (ATPIAL), standard-power 2026 configuration: Class IIIb visible red aiming laser (635 nm, 5 mW), infrared aiming laser (835 nm, 0.7 mW low and 27.5 mW high) and adjustable-focus infrared illuminator (835 nm, 3.5 mW low and 45 mW high), one DL123A cell, rail mount and remote pressure switch, as standard issue on every US and Vietnamese individual weapon of the soldiers equipped with night vision: the M4A1, the M249, the M240L and the M110A2"
+category = "ground"
+quantity = "one per individual and crew-served weapon of the soldiers this memorandum equips [U: 'AN/PEQ-15 standard issue']; about 560,000-600,000 in 1964 rising to about 1.45-1.55 million on hand at the 1969-71 peak and about 1.8-2.0 million bought by the end of 1972 [E: D1, the M4A1, M249, M240L and M110A2 counts of memoranda 004 and 027 in the hands of the soldiers of P042a and P042b, plus a 10% float and losses replaced]; kept supplied from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~100 [E: D2, armourers and laser boresight teams]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "In US service from 2003; hundreds of thousands in the Department of Defense inventory; designed by Insight Technology, made by L3Harris since 2010 [S3]"
+systems = ["FIX", "SECURE", "STRIKE"]
+status = "active"
+
+# ----------------------------------------------------------- pushes
+[[push]]
+provision = "P042b"
+var = "RFPF.effectiveness.night_patrol"
+dlow = 4
+dhigh = 5
+at = "P4"
+conf = "low"
+note = "4-5 more night ambushes and patrols a month per PF platoon by the end of 1971: a PF squad that can see 300 m on a starlit night leaves the wire, because the dark that made the ambush the enemy's now makes it the squad's"
+
+[[push]]
+provision = "P042b"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 3
+dhigh = 4
+at = "P4"
+conf = "low"
+note = "3-4 points more of attacked RF and PF outposts hold by the end of 1971: the sapper in the wire is seen at 150-300 m instead of at the last strand, on nights the moon or the stars give the tube light to work with; low confidence, weather and canopy decide many nights"
+
+[[push]]
+provision = "P042c"
+var = "RFPF.effectiveness.outpost_defence"
+dlow = 1.5
+dhigh = 2
+at = "P4"
+conf = "low"
+note = "1.5-2 points more outposts hold: the defender seen through the tube is hit, because the infrared dot puts the round where the tube shows the man without raising the carbine to a sight he cannot use under a goggle"
+
+[[push]]
+provision = "P042b"
+var = "ARVN.effectiveness.night_ops"
+dlow = 7
+dhigh = 9
+at = "P4"
+conf = "low"
+note = "7-9 points more of ARVN ambushes and patrols conducted at night by the end of 1971: every man sees, so the battalion that history kept inside its perimeter after dark can put platoons on the trails; the commander's will, not the device, sets the rest"
+
+[[push]]
+provision = "P042a"
+var = "ARVN.effectiveness.small_unit"
+dlow = 1.5
+dhigh = 2
+at = "P4"
+conf = "low"
+note = "1.5-2 points more of company-and-below contacts initiated by the ARVN by the end of 1971: the squad and platoon leader with depth perception and both eyes on the ground move the unit at night and place its guns"
+
+[[push]]
+provision = "P042b"
+var = "ENEMY.engagement_control"
+dlow = -4
+dhigh = -3
+at = "P2"
+conf = "low"
+note = "3-4 points fewer platoon-or-larger engagements initiated by the enemy by the end of 1967: the night attack and the night approach to an ambush site stop being his alone; he keeps the choice under canopy, in rain and on moonless overcast nights"
+
+[[push]]
+provision = "P042a"
+var = "FIX.capability"
+dlow = 1
+dhigh = 1.5
+at = "P2"
+conf = "low"
+note = "1-1.5 points more of located main-force units engaged before they break contact: the night withdrawal a regiment made at dusk is followed by platoons whose leaders can see, and the machine guns keep firing on what the gunners see"
+
+[[push]]
+provision = "P042b"
+var = "US.casualties"
+dlow = -260
+dhigh = -210
+at = "P2"
+conf = "low"
+note = "210-260 fewer of 1967's Americans killed: the sapper and the night assault on a firebase or a night defensive position are seen and stopped short of the wire; low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P042c"
+var = "US.casualties"
+dlow = -140
+dhigh = -110
+at = "P2"
+conf = "low"
+note = "110-140 fewer of 1967's Americans killed: aimed fire at night from the first minute of a contact, and the illuminator for the close fight under canopy where the tube alone shows nothing"
+
+[[push]]
+provision = "P042a"
+var = "US.casualties"
+dlow = -70
+dhigh = -50
+at = "P2"
+conf = "low"
+note = "50-70 fewer of 1967's Americans killed: leaders who see the ground at night keep squads off the open paddy dike and put the guns where the enemy will come"
+
+[[push]]
+provision = "P042b"
+var = "POP.night_control.IV_corps"
+dlow = 2
+dhigh = 3
+at = "P4"
+conf = "low"
+note = "2-3 points more of the Delta's rural population in hamlets the GVN holds after dark by the end of 1971: the PF platoon that ambushes the tax collector's path at night is the hamlet's government after dark; the device does nothing for a platoon that will not leave its post"
+
+[[push]]
+provision = "P042b"
+var = "POP.night_control.III_corps"
+dlow = 1.5
+dhigh = 2
+at = "P4"
+conf = "low"
+note = "1.5-2 points more of III Corps' rural population held after dark by the end of 1971, on the same mechanism as the Delta, smaller where the rubber and the forest give the guerrilla canopy"
+
+[[push]]
+provision = "P042b"
+var = "VC.local_force"
+plow = -5
+phigh = -4
+at = "P4"
+conf = "low"
+note = "4-5% fewer local-force and guerrilla fighters by the end of 1971: the guerrilla's night movement between hamlets costs him more men to the PF ambush, and the hamlet youth he recruits sees it"
+
+[[push]]
+provision = "P042c"
+var = "GVN.corruption"
+dlow = 0.2
+dhigh = 0.3
+at = "P3"
+conf = "low"
+note = "a fraction of a point more ghost and ornamental strength: a monocular worth a year of a PF private's pay in a Cholon market adds one more thing worth carrying a ghost soldier's equipment card for"
+
+# ----------------------------------------------------------- depends
+[[depend]]
+provision = "P042b"
+var = "LOG.distribution"
+note = "a battery a week or so to each of hundreds of thousands of men in outposts the convoys reach late"
+
+[[depend]]
+provision = "P042b"
+var = "ARVN.self_sufficiency.logistics"
+note = "AA cells drawn through the RVNAF supply chain; after March 1973 they are aid deliveries"
+
+[[depend]]
+provision = "P042c"
+var = "US.political_tolerance.congress"
+note = "after 29 March 1973 the RVNAF's replacement devices and every lithium cell come from the year's appropriation"
+
+[[depend]]
+provision = "P042a"
+var = "ARVN.leadership"
+note = "the binocular buys nothing for a platoon leader who does not leave the perimeter at night"
+
+[[depend]]
+provision = "P042b"
+var = "ADVISE.leverage"
+note = "advisers and the trainers of night fighting make the device a habit and not a souvenir"
+
+[[depend]]
+provision = "P042b"
+var = "GVN.corruption"
+note = "devices and cells sold out of the supply chain reach the enemy"
+
+[[depend]]
+provision = "P042b"
+var = "RFPF.effectiveness.reaction"
+note = "a post that sees the attack coming still needs relief to reach it"
+
+[[depend]]
+provision = "P042c"
+var = "ARVN.effectiveness.fire_coordination"
+note = "the infrared pointer marks targets for gunships and aircraft with goggles"
+
+[[depend]]
+provision = "P042a"
+var = "INTEL.penetration"
+note = "captured and sold devices and cells give the enemy a view of the infrared beams"
