@@ -4,9 +4,9 @@
 memo = "044"
 title = "Modernized CORDS from 1965"
 received = "2026-12-16"
-status = "part2"
+status = "complete"
 version = "1.0.6"
-phases_changed = []
+phases_changed = ["P1", "P2", "P3", "P4", "P6", "P7"]
 links = ["001", "002", "006", "012", "035", "040"]
 
 [deviation]

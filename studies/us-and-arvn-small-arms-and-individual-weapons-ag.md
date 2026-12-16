@@ -643,3 +643,15 @@ Memorandum 043 (16 December 2026) changed no weapon in American or Vietnamese ha
 
 *Chapter values Memo 043 moved on this study's variables: P2 ENEMY.engagement_control 53.5–58.5 (history 66; low) → 53–57.5 (history 66; low); P7 ARVN.effectiveness -30% to -25% against history (low) → -30% to -25% against history (low); P7 ARVN.effectiveness.mobile_defence +5.5 to +7.5 against history (low) → +5.5 to +7.5 against history (low); P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low); P7 ENEMY.engagement_control -2 to -1 against history (low) → -2 to -1 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
 <!-- /since -->
+
+### Memo 044 — Modernized CORDS from 1965 · 2026-12-16
+<!-- since 044 -->
+Memorandum 044 (16 December 2026) changed how the territorials' weapons were used, not what they were. From September 1965 Mobile Advisory Teams lived in the Regional Force posts of the Delta and the belt, about 380–420 of them by the end of 1966; Team 14 with the 311th RF Company north of My Phuoc Tay re-sited the wire, laid the M18A1 claymores to the sappers' dikes and registered the post's fires with the district's 105mm battery, and the 514th Local Force Battalion attacked none of its five posts for nine months (EV044-2, F044-2, F044-15). About 1–1.5 points more of attacked posts held beyond the stack by 1967, and the PF platoons a team lived with went out about half a night a month more. In April 1966 fourteen RF companies stayed with their provinces instead of going to the U Minh, and about twelve fewer posts and 160 fewer weapons were lost that summer (EV004-2, F044-5). The taught companies, formed into three groups in Dinh Tuong and Kien Hoa in 1974, held the 7th Division's cantonments' ring in April 1976 and freed its 11th Regiment (EVCP06-9).
+- value · RFPF.effectiveness · P2 · Δ+14..+17.5 · low · points against history at the end of 1967: the teams' layout and drill added to the record's arms, radios, training and night devices
+- value · RFPF.effectiveness.outpost_defence · P2 · Δ+19.5..+22.5 · low · per cent of attacked outposts that hold, against history, end of 1967: about 1–1.5 points beyond the stack from the Mobile Advisory Teams
+- value · RFPF.effectiveness.outpost_defence · P4 · Δ+9.5..+12 · low · end of 1971: the taught posts' head start, mostly caught up by history's teams
+- value · RFPF.effectiveness.outpost_defence · P6 · Δ+9.5..+12 · low · end of 1975: the layout, wire and registered fires kept by the Delta's posts after the Americans left
+- value · RFPF.effectiveness.night_patrol · P2 · Δ+3.5..+4.5 · low · night ambushes and patrols a month per PF platoon against history, end of 1967: about 0.4–0.6 more where a team lived, beside the monocular's
+
+*Chapter values Memo 044 moved on this study's variables: P7 ARVN.effectiveness.mobile_defence +5.5 to +7.5 against history (low) → +5.5 to +7.5 against history (low); P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low); P7 US.casualties 0 (history 0; high) → 0 (history 0; high).*
+<!-- /since -->

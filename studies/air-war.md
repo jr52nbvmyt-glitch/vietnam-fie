@@ -653,3 +653,13 @@ Memorandum 043 (16 December 2026) changed the air war in two places, both by mov
 <!-- since R12 -->
 **Revision R12 (erratum E10), 16 December 2026.** Memorandum 041's MQ-25As carry the Fords' tanking from the first strikes of March 1965, not from March 1966. SECOND LOOK flies six aircraft a day from August 1965, about 3,400–3,950 sorties over 1965–67, and kills and wounds about 30–55 of the North's civilians and plant workmen with the freed sorties rather than 20–40, low confidence (EVCP09-1, F041-4) [X-R12]. The MH-60S pairs work the coast's pickups from March 1965, about 26–34 aircrew lifted in 1965–67 and about 5–8 of them otherwise lost (F041-5) [X-R12]. The study's values do not move: the end-1967 figure for the North's capacity out of action is unchanged, because the restrikes were saturated and the North's dispersal into diesel sets was its own timing.
 <!-- /since -->
+
+### Memo 044 — Modernized CORDS from 1965 · 2026-12-16
+<!-- since 044 -->
+Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the South and nothing else in it. From 1 March 1966, after harassing fire from Cai Be killed four people in a held hamlet of Hau My on 2 February, no unobserved artillery or air fire went into a hamlet on a province plan's held list in IV Corps without the district team's clearance, and the rule spread to the other corps by the summer (EV044-2, F044-6). It took about 0.35–0.45 thousand killed and wounded a year off allied fire in populated ground by 1967, counted after the dwelling, single-source and radar rules of memoranda 018, 036 and 040, against about 0.1–0.15 thousand a year more cadre and officials killed by the Front; the net is about 1,500–1,900 fewer over 1966–72, low confidence [M044·S7]. The harm cell's reviews ended with CORDS in February 1973 (EV044-4). No strike, sortie or loss over the North, Laos or Cambodia changed.
+- value · POP.civilian_harm · P2 · Δ-0.35..+0.36 · low · thousand civilian dead and wounded a year against history at the end of 1967: memorandum 044's net 0.24–0.32 fewer, the district teams' clearance and the harm cell, set against the record's earlier range
+- value · POP.civilian_harm · P4 · Δ-0.64..-0.42 · low · at the end of 1971: the clearance rule and the harm cell kept on through the drawdown, about 0.15–0.2 thousand a year fewer than the record's
+- value · POP.civilian_harm · P5 · Δ-0.65..-0.55 · low · in 1972: the rule kept by CORDS's last teams, about 0.1–0.15 thousand fewer; the offensive's own harm unchanged
+
+*Chapter values Memo 044 moved on this study's variables: P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low).*
+<!-- /since -->

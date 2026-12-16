@@ -5,12 +5,12 @@
 rung = "b"
 rung_label = "Dependent survival"
 off_ladder = ""
-summary = "A delayed collapse: a reprieve of a year and twenty days. The Republic of Vietnam loses the Highlands, northern I Corps and the central coast in the spring offensive of 1975, three to five weeks later than history's collapse, keeps two-fifths of the 2nd Division, is not attacked at Saigon, and holds III and IV Corps, the coast from Nha Trang south and the southern plateau through the rains under Thieu, refining its own fuel, filling its own rounds, forging its own 155mm shells and paying its army through a United Nations trust fund. In the dry season of 1976 five PAVN corps take the coast and the plateau in March; the 18th Division holds Xuan Loc for thirty-seven days while the Airborne reopens its road at Hung Nghia, the division's own M777A2s answer the 130mm guns and the 130mm's rounds, turned away from Da Nang and Qui Nhon by the American barrier, come by the Chinese railway six to ten weeks late; the capital's belt holds in the field for about twelve days, its camps three-fifths emptied of the northern units' families, and breaks from behind on 7 May at one seam where the families were still behind the PAVN's line. Saigon falls on 20 May 1976 and IV Corps lays down its arms on 22 May, with no American air power, which the House refused on 15 April."
+summary = "A delayed collapse: a reprieve of a year and twenty-two days. The Republic of Vietnam loses the Highlands, northern I Corps and the central coast in the spring offensive of 1975, three to five weeks later than history's collapse, keeps two-fifths of the 2nd Division, is not attacked at Saigon, and holds III and IV Corps, the coast from Nha Trang south and the southern plateau through the rains under Thieu, refining its own fuel, filling its own rounds, forging its own 155mm shells and paying its army through a United Nations trust fund. In the dry season of 1976 five PAVN corps take the coast and the plateau in March; the 18th Division holds Xuan Loc for thirty-seven days while the Airborne reopens its road at Hung Nghia, the division's own M777A2s answer the 130mm guns and the 130mm's rounds, turned away from Da Nang and Qui Nhon by the American barrier, come by the Chinese railway six to ten weeks late; the capital's belt holds in the field for about twelve days, its camps three-fifths emptied of the northern units' families, and breaks from behind on 7 May at one seam where the families were still behind the PAVN's line; a regiment of the 7th Division, which IV Corps could spare because the Delta's territorials, taught and supported by a CORDS stood up in 1965, held its outposts, closes the seam for two days. Saigon falls on 22 May 1976 and IV Corps lays down its arms on 24 May, with no American air power, which the House refused on 15 April."
 saigon_falls = "yes"             # yes | no | open
-saigon_falls_date = "1976-05-20"
+saigon_falls_date = "1976-05-22"
 us_combat_forces = "Withdrawn by March 1973 under the Paris Peace Accords; American combat in Indochina ended by law on 15 August 1973"
-hanoi_posture = "Committed to armed reunification throughout; in March 1975 it put the offensive on Saigon back to the dry season of 1975–76, and took Saigon on 20 May 1976 in the Ho Chi Minh Campaign"
-last_changed = "043"
+hanoi_posture = "Committed to armed reunification throughout; in March 1975 it put the offensive on Saigon back to the dry season of 1975–76, and took Saigon on 22 May 1976 in the Ho Chi Minh Campaign"
+last_changed = "044"
 
 [[history]]
 by = "000"
@@ -51,3 +51,8 @@ reason = "M777A2s in place of every M114, with the modern 155mm family less Exca
 by = "043"
 rung = "b"
 reason = "Maritime interdiction authority from 1965, re-imposed on the occupied coast on 2 September 1975: Moscow does not escort, and the 130mm ammunition and tank replacements of 1976 come by the Chinese railway and the coast road six to ten weeks late; the 4th Corps opens Xuan Loc with about three-fifths of its March shell and masses its guns in the first week of April, the town holds thirty-seven days, the assault on the belt opens on 20 April, the belt breaks from behind on 7 May and Saigon falls on 20 May 1976, five days later, inside REV023-2's window of March to May 1976 and short of the threshold of about three weeks that would have put the assault into the rains. Rung (b) stands on condition b2 alone (REV043-1)."
+
+[[history]]
+by = "044"
+rung = "b"
+reason = "A modernized CORDS from 1965: the Delta's Regional Force companies, taught by mobile advisory teams and chosen from a hamlet survey, hold their outposts through 1966 and again in the dry season of 1976, so IV Corps can send the capital the 7th Division's 11th Regiment on 28 April; it reaches Long Binh on 30 April and closes the seam that breaks on 7 May for two days, and Saigon falls on 22 May 1976, two days later, inside REV023-2's window of March to May 1976. The first date the record has moved through the Delta rather than through Xuan Loc; the belt still breaks from behind. Rung (b) stands on condition b2 alone (REV044-1)."

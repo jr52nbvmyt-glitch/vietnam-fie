@@ -32,7 +32,7 @@ The margin over history is therefore large inside the air war and small outside 
 | SANCT.cambodia | — | — | — | — | — | — | — | | study, not yet judged |
 | ARVN.effectiveness.fire_coordination | -4 to -3 against history (low) | -2.5 to -1.5 against history (low) | -6 to -4 against history (low) | -11 to -9 against history (low) | -9.5 to -7 against history (low) | -8 to -5.5 against history (low) | -7.5 to -5.5 against history (low) | -9 to -6.5 against history (low) | chapters |
 | ARVN.self_sufficiency.fire_support | 0 to +2 against history (low) | 0 to +1 against history (low) | -2 to -1 against history (low) | +4 to +5.5 against history (low) | -0.5 to +1 against history (low) | +14.5 to +18.5 against history (low) | +11 to +14 against history (low) | +13 to +16.5 against history (low) | chapters |
-| POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.07 to +0.64 against history (low) | -0.02 to +0.14 against history (low) | -0.46 to -0.24 against history (low) | -0.52 to -0.42 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 039, since 040) |
+| POP.civilian_harm | +0.5 to +0.6 against history (low) | -0.35 to +0.36 against history (low) | -0.02 to +0.14 against history (low) | -0.64 to -0.42 against history (low) | -0.65 to -0.55 against history (low) | +1 to +1.2 against history (low) | — | | study (CP06, since 040, since 044) |
 | LOG.helicopter_hours | — | -4.55 to -2.65 against history (low) | — | — | — | — | — | | study (since 041) |
 
 *Values in each variable's natural unit (schema/VARIABLES.toml): this war's figure with history's beside it, or the difference from history's figure; low, medium, high = confidence; unjudged = not yet judged. Headline variables and their facets live in the chapters' end vectors; the rest in the study. A study value set before R03 is on the retired −10..+10 scale until the study is next folded.*
@@ -604,6 +604,16 @@ Memorandum 043 (16 December 2026) changed the air war in two places, both by mov
 **Revision R12 (erratum E10), 16 December 2026.** Memorandum 041's MQ-25As carry the Fords' tanking from the first strikes of March 1965, not from March 1966. SECOND LOOK flies six aircraft a day from August 1965, about 3,400–3,950 sorties over 1965–67, and kills and wounds about 30–55 of the North's civilians and plant workmen with the freed sorties rather than 20–40, low confidence. The MH-60S pairs work the coast's pickups from March 1965, about 26–34 aircrew lifted in 1965–67 and about 5–8 of them otherwise lost⁵⁴. The study's values do not move: the end-1967 figure for the North's capacity out of action is unchanged, because the restrikes were saturated and the North's dispersal into diesel sets was its own timing.
 <!-- /since -->
 
+#### Memo 044 — Modernized CORDS from 1965 · 2026-12-16
+<!-- since 044 -->
+Memorandum 044 (16 December 2026) changed the air war's cost to civilians in the South and nothing else in it. From 1 March 1966, after harassing fire from Cai Be killed four people in a held hamlet of Hau My on 2 February, no unobserved artillery or air fire went into a hamlet on a province plan's held list in IV Corps without the district team's clearance, and the rule spread to the other corps by the summer. It took about 0.35–0.45 thousand killed and wounded a year off allied fire in populated ground by 1967, counted after the dwelling, single-source and radar rules of memoranda 018, 036 and 040, against about 0.1–0.15 thousand a year more cadre and officials killed by the Front; the net is about 1,500–1,900 fewer over 1966–72, low confidence⁵⁵. The harm cell's reviews ended with CORDS in February 1973. No strike, sortie or loss over the North, Laos or Cambodia changed.
+- value · POP.civilian_harm · P2 · Δ-0.35..+0.36 · low · thousand civilian dead and wounded a year against history at the end of 1967: memorandum 044's net 0.24–0.32 fewer, the district teams' clearance and the harm cell, set against the record's earlier range
+- value · POP.civilian_harm · P4 · Δ-0.64..-0.42 · low · at the end of 1971: the clearance rule and the harm cell kept on through the drawdown, about 0.15–0.2 thousand a year fewer than the record's
+- value · POP.civilian_harm · P5 · Δ-0.65..-0.55 · low · in 1972: the rule kept by CORDS's last teams, about 0.1–0.15 thousand fewer; the offensive's own harm unchanged
+
+*Chapter values Memo 044 moved on this study's variables: P7 ARVN.self_sufficiency.fire_support +11 to +14 against history (low) → +11 to +14 against history (low).*
+<!-- /since -->
+
 ---
 
 ---
@@ -666,3 +676,4 @@ Memorandum 043 (16 December 2026) changed the air war in two places, both by mov
 52. From memorandum 035's record.
 53. The exercise's own judgment (memo 041), not a measured figure.
 54. The exercise's own judgment (R12), not a measured figure.
+55. From memorandum 044's record.

@@ -6,12 +6,12 @@
 
 | Phase | Enemy | Allied | Both | Neither | Untagged |
 |---|---|---|---|---|---|
-| P1 | 13 | 22 | 12 | 3 | 44 |
-| P2 | 25 | 29 | 13 | 3 | 59 |
+| P1 | 13 | 23 | 12 | 3 | 44 |
+| P2 | 25 | 30 | 13 | 3 | 59 |
 | P3 | 16 | 11 | 2 | 1 | 3 |
-| P4 | 5 | 19 | 3 | 9 | 6 |
+| P4 | 5 | 20 | 3 | 9 | 6 |
 | P5 | 10 | 5 | 0 | 0 | 3 |
-| P6 | 14 | 7 | 3 | 5 | 3 |
+| P6 | 15 | 8 | 3 | 5 | 3 |
 | P7 | 6 | 2 | 1 | 0 | 0 |
 
 ## The enemy's decisions
@@ -576,6 +576,11 @@ The Republic's line through the rains of 1975 did not stop at the coast; it cros
 
 The Republic that entered the rains had lost the Highlands, Quang Tri, Thua Thien, Quang Ngai, Quang Tin and Phuoc Long, about a third of its infantry and most of the heavy equipment of II Corps and the 1st and 2nd Divisions; it held III and IV Corps, Da Nang and the Quang Nam lowlands, and the coast from Qui Nhon south, with its general reserve at Da Nang, five hundred kilometres from the capital. On 6 May Vien sent the Dalat study back as a plan for the defence of Saigon, and Thieu took its method⁹¹.
 
+### The household lists of Quang Ngai and Binh Dinh
+*1 Sep – 31 Dec 1975 · Quang Ngai and Binh Dinh Provinces; Mo Duc, Son Tinh, Phu My and Hoai Nhon Districts; the Military Region 5 Public Security Department; the Ministry of Public Security, Hanoi · P6 · new · EV044-5*
+
+ In August 1975 the Ministry of Public Security in Hanoi ordered household registration extended to every occupied province by the end of the year, on its own calendar and for its own doctrine: the North had governed by the household register since 1955, the Ministry wanted the South's population counted before the offensive of 1976 drew off the army that held it, and the order would have been given whatever the Republic had left behind⁹². Military Region 5's Public Security Department began in Quang Ngai and Binh Dinh in September.
+
 ### The General Department of Petroleum and Gas
 *3 Sep – 30 Nov 1975 · Hanoi; Loc Ninh and the base areas north of Saigon · P6 · new · EV023-4*
 
@@ -594,27 +599,27 @@ The General Staff had spent a year collecting what the Republic had lost, and in
 ### The Politburo's last order
 *6 Jan – 20 Feb 1976 · Hanoi; the campaign headquarters north of Loc Ninh; Moscow · P7 · new · EVCP06-5*
 
-On 6 January the Politburo met to fix the date. Le Duan wanted the campaign begun before the Soviet Congress opened on 24 February, so that the Party's delegation could report a general offensive under way and ask for the deliveries of 1977 on its strength; the 130mm ammunition and tank replacements of 1976, which Moscow had loaded for Da Nang and Qui Nhon in the autumn and the American barrier had sent round by the Chinese railway and the coast road, had come with a request that the war be ended before the American election⁹²²⁹.
+On 6 January the Politburo met to fix the date. Le Duan wanted the campaign begun before the Soviet Congress opened on 24 February, so that the Party's delegation could report a general offensive under way and ask for the deliveries of 1977 on its strength; the 130mm ammunition and tank replacements of 1976, which Moscow had loaded for Da Nang and Qui Nhon in the autumn and the American barrier had sent round by the Chinese railway and the coast road, had come with a request that the war be ended before the American election⁹³²⁹.
 
 ### The coast and the plateau: Nha Trang, Cam Ranh, Phan Rang and Bao Loc
 *1 – 28 Mar 1976 · Nha Trang and Cam Ranh, Khanh Hoa Province; Phan Rang air base and the Cham villages of Ninh Thuan; Phan Thiet, Binh Thuan Province; Di Linh and Bao Loc on Route 20, Lam Dong Province · P7 · new · EVCP06-6*
 
-The offensive opened on the coast, where the Republic was weakest and its families most crowded. On 1 March the 2nd Corps came down Route 1 from the Khanh Hoa border with tanks in front of its infantry, and the 22nd Division's survivors and the 3rd Airborne Brigade, which had held the line north of Nha Trang through the rains, fell back to the city in three days⁹².
+The offensive opened on the coast, where the Republic was weakest and its families most crowded. On 1 March the 2nd Corps came down Route 1 from the Khanh Hoa border with tanks in front of its infantry, and the 22nd Division's survivors and the 3rd Airborne Brigade, which had held the line north of Nha Trang through the rains, fell back to the city in three days⁹³.
 
 ### Xuan Loc and the eastern gate
 *10 Mar – 18 Apr 1976 · Xuan Loc and the Route 1–Route 20 junction, Long Khanh Province; the Catholic settlements of Ho Nai and Gia Kiem on Route 1; the rubber east of Bien Hoa · P7 · new · EVCP06-7*
 
-The eastern gate was Xuan Loc, and in this war it was fought. On 10 March the 4th Corps under Hoang Cam, with three divisions and an armoured regiment, attacked the town from the north and east, and the 1st Corps' leading division came down out of the rubber to cut Route 1 to the west; Le Trong Tan commanded the eastern wing for Dung⁹².
+The eastern gate was Xuan Loc, and in this war it was fought. On 10 March the 4th Corps under Hoang Cam, with three divisions and an armoured regiment, attacked the town from the north and east, and the 1st Corps' leading division came down out of the rubber to cut Route 1 to the west; Le Trong Tan commanded the eastern wing for Dung⁹³.
 
 ### The battle for the capital and the fall of Saigon
-*20 Apr – 20 May 1976 · Bien Hoa and Long Binh; Cu Chi, Trang Bang and Hoc Mon; Tan Son Nhut; the camps at Long Binh and Vung Tau; Saigon · P7 · new · EVCP06-8*
+*20 Apr – 22 May 1976 · Bien Hoa and Long Binh; Cu Chi, Trang Bang and Hoc Mon; Tan Son Nhut; the camps at Long Binh and Vung Tau; Saigon · P7 · new · EVCP06-8*
 
-The capital's belt was defended on the plan the staff college had drawn at Dalat in 1975 and Thieu had adopted in May: five sectors round the city, the 18th Division and the Airborne in the east, the 25th Division and the Marines in the west, the 5th Division north on Route 13, the Rangers and the Capital Military District inside, and Ngo Quang Truong, who had brought I Corps out of Da Nang, commanding the general reserve⁹². It held in the field for about twelve days, as long as CP06 had it hold, because the stack made its squads better and did not change what would break it.
+The capital's belt was defended on the plan the staff college had drawn at Dalat in 1975 and Thieu had adopted in May: five sectors round the city, the 18th Division and the Airborne in the east, the 25th Division and the Marines in the west, the 5th Division north on Route 13, the Rangers and the Capital Military District inside, and Ngo Quang Truong, who had brought I Corps out of Da Nang, commanding the general reserve⁹³. It held in the field for about twelve days, as long as CP06 had it hold, because the stack made its squads better and did not change what would break it.
 
 ### IV Corps lays down its arms; the files burned at Can Tho
-*27 Apr – 30 Jun 1976 · Can Tho; Route 4 at Ben Luc and Tan An; Long Xuyen, An Giang Province, and Chau Doc; Chuong Thien and the U Minh edge · P7 · new · EVCP06-9*
+*27 Apr – 30 Jun 1976 · Can Tho; Route 4 at Ben Luc and Tan An; My Tho and the cantonments of Dinh Tuong; Long Xuyen, An Giang Province, and Chau Doc; Chuong Thien and the U Minh edge · P7 · new · EVCP06-9*
 
-The Delta fought the offensive as it had fought the war, as a separate theater. Group 232 and the Military Region 8 and 9 forces cut Route 4 from 1 May, but they did not attack the Delta's divisions, which the campaign meant to take by the capital's fall rather than by battle; the 7th, 9th and 21st Divisions held their provinces, the canal posts of Chuong Thien answered by the 817th's gunships until the middle of May, and IV Corps was intact on 20 May⁹³⁴⁷.
+The Delta fought the offensive as it had fought the war, as a separate theater. Group 232 and the Military Region 8 and 9 forces cut Route 4 from 1 May, but they did not attack the Delta's divisions, which the campaign meant to take by the capital's fall rather than by battle; the 7th, 9th and 21st Divisions held their provinces, the canal posts of Chuong Thien answered by the 817th's gunships until the middle of May, and IV Corps was intact on 22 May⁹⁴⁴⁷.
 
 ## Settled positions about the enemy
 
@@ -698,6 +703,7 @@ The Delta fought the offensive as it had fought the war, as a separate theater. 
 - **REV043-1** · reverses POSCP06-2 (as REV039-1 restated it) · vars: HANOI.will, ARVN.effectiveness.mobile_defence, ARVN.self_sufficiency.fire_support · The Republic of Vietnam fell on 20 May 1976, a year and twenty days after history's Republic, not on 15 May, and IV Corps laid down its arms on 22 May, not 17 May; the barrier re-imposed on 2 September 1975 sent the 130mm ammunition and tank replacements of 1976 round by the Chinese railway six to ten weeks late, the 4th Corps opened Xuan Loc on 10 March with about three-fifths of its planned shell, the 18th Division held thirty-seven days and came out on 16–18 April, the general assault on the belt began on 20 April, the line north of Bien Hoa held on 2 May and the belt broke from behind on 7 May at the seam where the families were still behind the PAVN's line; the rest of REV039-1 stands (043 §4.P7; EVCP06-5, EVCP06-7, EVCP06-8, EV043-8)
 - **POSMT04-2** · vars: ARVN.effectiveness, HANOI.will · POSMT03-1 is affirmed with the stack of memoranda 031–043 added: no date of the spring of 1975 moves for the infantry the record armed, because the Highlands' siege was decided by the supply through Cu Hanh and the guns in the forest, Phuoc Long by the decision of 18 December not to send the reserve, and the palace's and the Politburo's decisions of March by men no squad reached; the small-unit facet at the end of 1975 is 4–5 points (MT04 M-4; EV000-92, EV000-95, EVMT01-4)
 - **POSMT04-3** · vars: ENEMY.engagement_control, FIND.main_force · The PAVN's command after 1966 ran its strategic and operational traffic on one-time pads and by courier (memorandum 028) and its combined-arms assaults in contact by radio, which a courier cannot run; the 9th Division at An Loc and the 320th at Kontum in 1972 are the first assaults of that kind, which is why the agency read their nets and the EA-37B could jam them, and the two positions do not conflict (MT04 M-7; EV000-76, EV000-77)
+- **REV044-1** · reverses POSCP06-2 (as REV043-1 restated it) · vars: HANOI.will, ARVN.effectiveness.mobile_defence, POP.night_control · The Republic of Vietnam fell on 22 May 1976, low confidence, between about the 17th and the 27th, a year and twenty-two days after history's Republic, not on 20 May, and IV Corps laid down its arms on 24 May: the 7th Division's 11th Regiment, which Nguyen Khoa Nam sent to the general reserve on 28 April because the Delta's taught Regional Force groups could hold the cantonments' outer ring, closed the belt's breach of 7 May until the 9th. What stands of REV043-1: Xuan Loc's thirty-seven days, the assault on the belt from 20 April, the break from behind at the 22nd Division's seam, and rung (b) on b2 alone (044 §4.W; EVCP06-8, EVCP06-9)
 
 ## Notes
 
@@ -792,5 +798,6 @@ The Delta fought the offensive as it had fought the war, as a separate theater. 
 89. Source: "Hue–Da Nang Campaign" — Wikipedia, https://en.wikipedia.org/wiki/Hue%E2%80%93Da_Nang_Campaign — Thieu's orders to Truong, fall of Quang Tri, Hue and Da Nang, PAVN 2nd Corps, ARVN losses
 90. The exercise's own judgment (MT02), not a measured figure.
 91. The exercise's own judgment (memo 011), not a measured figure.
-92. The exercise's own judgment (CP06), not a measured figure.
-93. The exercise's own judgment (MT03), not a measured figure.
+92. The exercise's own judgment (memo 044), not a measured figure.
+93. The exercise's own judgment (CP06), not a measured figure.
+94. The exercise's own judgment (MT03), not a measured figure.
