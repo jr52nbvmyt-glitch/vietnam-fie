@@ -1523,8 +1523,7 @@ def cmd_status(_):
     print(f"End state: rung ({es.get('rung')}) {es.get('rung_label')} — {es.get('summary')}")
     ed_ = read(HIST / "END-DATE.md")
     m_ed = re.search(r"as it stands after (.+)$", ed_.splitlines()[0]) if ed_ else None
-    print("End-date derivation (A9b): " + (f"history/END-DATE.md, written by {m_ed.group(1)}" if m_ed else
-          "NOT YET DERIVED — the date was set at the gates endstate.toml's [[history]] names; revision R14 Part 2 makes the first derivation"))
+    print("End trajectory (A9b): " + (f"history/END-DATE.md, written by {m_ed.group(1)}" if m_ed else "not yet written"))
     branch = git("rev-parse", "--abbrev-ref", "HEAD")
     if branch and branch != "main":
         print(f"Git: ON BRANCH '{branch}' — switch to main and pull before writing anything (procedures/BOOTSTRAP.md step 2)")
@@ -2440,8 +2439,8 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
         if tok.isdigit() and int(tok) >= ENDDATE_FROM_MEMO:
             ww_ = section(text, 2, "§4.W") or ""
             if "The end date" not in [h for h, _ in sections(ww_, 3)]:
-                errors.append("part3 §4.W: '### The end date' is missing — the date derived from the whole war in four stages (A9b, procedures/ENDDATE.md)")
-            enddate = check_enddate(ww_, "part3 §4.W", errors, warnings)
+                errors.append("part3 §4.W: '### The end date' is missing — the trajectory judged whole and in time (A9b, procedures/ENDDATE.md)")
+            enddate = check_enddate(ww_, "part3 §4.W", errors, warnings, legacy=enddate_legacy(tok))
         s6 = section(text, 2, "§6") or ""
         ch = sum(1 for l in (section(s6, 3, "What has changed") or "").splitlines() if re.match(r"\s*[-*] ", l))
         nch = sum(1 for l in (section(s6, 3, "What has not changed") or "").splitlines() if re.match(r"\s*[-*] ", l))
@@ -2487,7 +2486,7 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
                  f"clock stated: {clocks} phase(s) · enemy initiative: {init} · free play: {free} · ripple flags: {len(ripple)}"
                  f"{' (' + ', '.join(ripple) + ')' if ripple else ''} · end state: {'CHANGED' if es_changed else 'unchanged'} "
                  f"(rung {es.get('rung')}; rung test supports {sup}) · studies updated: {', '.join(s_ for s_, _ in STUDY_BLOCK.findall(text)) or 'none'} · "
-                 f"whole-war sweep: {sweep} categories changed · end date: {enddate} lines of effort reach it · structural deviation: {dev}")
+                 f"whole-war sweep: {sweep} categories changed · end date: {enddate} · structural deviation: {dev}")
     else:
         die("--part must be 1, 2 or 3")
     return errors, warnings, audit, info
@@ -2548,11 +2547,16 @@ def wholewar_pack_section() -> str:
             + "\n\n## The whole war: effect categories to sweep (rules/WHOLEWAR.toml)\n\n" + (cats or "None."))
 
 
-# ----------------------------------------------------------------------------- the end date (RULES A9b, R14)
+# ----------------------------------------------------------------------------- the end (RULES A9b; R14, R17)
 
 ENDDATE_FROM_MEMO = 45         # memoranda from 045 on carry '### The end date' with its enddate block in §4.W
-ENDDATE_FROM_CP = 10           # checkpoints from CP10 on restate the derivation in Part 2
+ENDDATE_FROM_CP = 10           # checkpoints from CP10 on restate the trajectory in Part 2
 ENDDATE_FROM_MT = 5            # meta-checkpoints from MT05 on audit it in Part 1
+TRAJ_FROM_MEMO = 48            # R17: memoranda from 048 write the judged trajectory (ARC … DATE); 045–047 stand in R14's form
+TRAJ_FROM_CP = 10              # R17: every checkpoint that writes the block (from CP10) uses the new form
+TRAJ_FROM_MT = 6               # R17: MT05 stands in R14's form
+TRAJ_FROM_R = 17               # R17 and later revisions use the new form; R14 and R16 stand
+TRAJ_KEYS = ("ARC", "CARRIES", "HOLDS", "RANGE", "DATE")
 ENDDATE_LINE_RE = re.compile(r"^[-*]\s*\**([A-Z]+\d*)\**\s*·\s*(.*)$")
 
 
@@ -2561,11 +2565,86 @@ def enddate_rules() -> dict:
     return load_toml(p) if p.exists() else {}
 
 
-def check_enddate(text: str, label: str, errors: list, warnings: list) -> str:
-    """Read the <!-- enddate --> block (procedures/ENDDATE.md): the four stages, a line for every line of effort,
+R14_KEYS = re.compile(r"^(S[1-4]|L\d{2}|T\d|WITHOUT|DERIVED|DEPARTURE)$")
+
+
+def enddate_legacy(tok: str) -> bool:
+    """Work finished before R17 keeps the end-date block it was written with (R14's four stages)."""
+    if re.fullmatch(r"\d{3}", tok):
+        return int(tok) < TRAJ_FROM_MEMO
+    m = re.fullmatch(r"(CP|MT|R)(\d+)", tok)
+    if not m:
+        return False
+    return int(m.group(2)) < {"CP": TRAJ_FROM_CP, "MT": TRAJ_FROM_MT, "R": TRAJ_FROM_R}[m.group(1)]
+
+
+def check_enddate(text: str, label: str, errors: list, warnings: list, legacy: bool = False) -> str:
+    """Read the <!-- enddate --> block (procedures/ENDDATE.md, R17): the trajectory judged whole and in time.
+    At least three ARC lines in time order, at least one CARRIES and one HOLDS, one RANGE and one DATE matching
+    history/endstate.toml. A block written before R17 is read with R14's rules (legacy=True). Return 'n arcs'."""
+    if legacy:
+        return check_enddate_r14(text, label, errors, warnings) + " lines of effort reach it (R14 form)"
+    blocks = block_bodies(text, "enddate")
+    if len(blocks) != 1 or not blocks[0]:
+        errors.append(f"{label}: exactly one non-empty <!-- enddate --> … <!-- /enddate --> block is required — the trajectory "
+                      f"written in full: the arc in time, what carries and what holds, the range and the DATE (A9b, procedures/ENDDATE.md)")
+        return "0 arcs"
+    seen = {k: [] for k in TRAJ_KEYS}
+    for l in [x.strip() for x in blocks[0].splitlines() if x.strip()]:
+        mm = ENDDATE_LINE_RE.match(l)
+        if not mm:
+            if re.match(r"[-*]\s", l):
+                errors.append(f"{label}: enddate line does not read '- KEY · …': “{l[:80]}”")
+            continue
+        key, body = mm.group(1), mm.group(2)
+        f = [x.strip() for x in body.split(" · ")]
+        if key in seen:
+            seen[key].append(f)
+        elif R14_KEYS.match(key):
+            errors.append(f"{label}: enddate key '{key}' belongs to R14's derivation, which R17 retired — write the trajectory: "
+                          f"ARC, CARRIES, HOLDS, RANGE and DATE (A9b, procedures/ENDDATE.md)")
+        else:
+            errors.append(f"{label}: enddate key '{key}' is not ARC, CARRIES, HOLDS, RANGE or DATE")
+    arcs = seen["ARC"]
+    if len(arcs) < 3:
+        errors.append(f"{label}: the trajectory needs at least three '- ARC · <span> · <the war in that span>' lines, in time order, "
+                      f"from where the provisions begin to the end (A9b)")
+    for f in arcs:
+        if len(f) < 2:
+            errors.append(f"{label}: an ARC line reads '- ARC · <span of time> · <the war in that span>': “{' · '.join(f)[:80]}”")
+        elif words(" ".join(f[1:])) < 40:
+            warnings.append(f"{label}: ARC '{f[0]}' is {words(' '.join(f[1:]))} words — the arc is the trajectory, written, not asserted")
+    for k, what in (("CARRIES", "what carries the war away from history"), ("HOLDS", "what holds it to history, at full weight")):
+        if not seen[k]:
+            errors.append(f"{label}: the trajectory needs at least one '- {k} · <{what}>' line (A9b, A9c)")
+        for f in seen[k]:
+            if words(" ".join(f)) < 25:
+                warnings.append(f"{label}: a {k} line is {words(' '.join(f))} words — say what it is and how it works in the war")
+    if len(seen["RANGE"]) != 1:
+        errors.append(f"{label}: the trajectory needs exactly one '- RANGE · <the plausible ends and what would move the war toward each>' line")
+    elif words(" ".join(seen["RANGE"][0])) < 25:
+        warnings.append(f"{label}: the RANGE line is {words(' '.join(seen['RANGE'][0]))} words — give the ends from earliest to latest, and what moves them")
+    dates = [f[0] if f else "" for f in seen["DATE"]]
+    if len(dates) != 1:
+        errors.append(f"{label}: the trajectory needs exactly one '- DATE · YYYY-MM-DD|none · <window and confidence>' line")
+    else:
+        if dates[0] != "none" and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", dates[0]):
+            errors.append(f"{label}: the DATE reads YYYY-MM-DD or none: “{dates[0]}”")
+        if len(seen["DATE"][0]) < 2:
+            errors.append(f"{label}: the DATE line gives the window and the confidence after the date")
+        es = load_toml(HIST / "endstate.toml")
+        want = es.get("saigon_falls_date", "") if es.get("saigon_falls") == "yes" else "none"
+        if dates[0] != want:
+            errors.append(f"{label}: the trajectory's DATE ({dates[0]}) is not the end state's ({want}) — move the date in the chapters and "
+                          f"history/endstate.toml, or correct the trajectory")
+    return f"{len(arcs)} arcs"
+
+
+def check_enddate_r14(text: str, label: str, errors: list, warnings: list) -> str:
+    """R14's form, kept for blocks written before R17 (memoranda 045–047, MT05, R14, R16): the four stages, a line for every line of effort,
     a line for every threshold, at least three WITHOUT lines and one DATE matching history/endstate.toml.
     Return 'k/n' — lines of effort that reach a stage, of all."""
-    r = enddate_rules()
+    r = R14_ENDDATE
     stages = [s["id"] for s in r.get("stage", [])]
     loes = [x["id"] for x in r.get("line", [])]
     thr = [x["id"] for x in r.get("threshold", [])]
@@ -2647,6 +2726,11 @@ def check_enddate(text: str, label: str, errors: list, warnings: list) -> str:
 
 DEPARTURE_CONF = ("low", "medium", "high")
 
+# R14's stages, lines of effort and thresholds, frozen at R17 so that blocks written before it still read.
+R14_ENDDATE = {"stage": [{"id": f"S{i}"} for i in range(1, 5)],
+               "line": [{"id": f"L{i:02d}", "name": ""} for i in range(1, 13)],
+               "threshold": [{"id": f"T{i}"} for i in range(1, 5)]}
+
 
 def check_departure(f: list, line: str, label: str, errors: list, warnings: list, lead: int = 0):
     """A departure from what the structures produce (RULES A9c, R16): after `lead` leading fields (the judged rung in a
@@ -2663,14 +2747,12 @@ def check_departure(f: list, line: str, label: str, errors: list, warnings: list
 def enddate_pack_section() -> str:
     cur = read(HIST / "END-DATE.md").strip()
     r = enddate_rules()
-    st = "\n".join(f"- **{x['id']} · {x['name']}** — {x['text']}" for x in r.get("stage", []))
-    lo = "\n".join(f"- **{x['id']} · {x['name']}** — {x['includes']}" for x in r.get("line", []))
-    th = "\n".join(f"- **{x['id']} · {x['name']}** — {x['text']}" for x in r.get("threshold", []))
-    return ("## The end date: the derivation as it stands (history/END-DATE.md)\n\n"
-            + (demote(cur.split("\n", 1)[1] if cur.startswith("# ") else cur, 1) if cur else
-               "Not yet derived. Revision R14 Part 2 makes the first derivation; until then the date in history/endstate.toml was set at the gates its [[history]] names.")
-            + "\n\n## The end date: stages, lines of effort and thresholds (rules/ENDDATE.toml)\n\n### Stages\n" + (st or "None.")
-            + "\n\n### Lines of effort\n" + (lo or "None.") + "\n\n### Thresholds\n" + (th or "None."))
+    sd = "\n".join(f"- **{x['name']}** — {x['includes']}" for x in r.get("strand", []))
+    return ("## The end: the trajectory as it stands (history/END-DATE.md)\n\n*The last judgment, read as such and not as a base to "
+            "adjust (A9b, R17).*\n\n"
+            + (demote(cur.split("\n", 1)[1] if cur.startswith("# ") else cur, 1) if cur else "Not yet written.")
+            + "\n\n## The end: strands of the war the trajectory must have looked at (rules/ENDDATE.toml)\n\n*A reminder, not a form.*\n\n"
+            + (sd or "None."))
 
 
 def pack_enddate(tok: str):
@@ -2679,7 +2761,7 @@ def pack_enddate(tok: str):
     chapter digests of every phase, and the enemy's war."""
     lim = config()["limits"]
     keys = re.compile(r"Saigon|the fall|Xuan Loc|the belt|rains|Politburo|resolution|Phase VII|end state|rung \(|calendar", re.I)
-    parts = [f"# Context pack — {tok}: the end-date derivation\n\n*Generated by fie.py. Do not edit. Read with procedures/ENDDATE.md; "
+    parts = [f"# Context pack — {tok}: the trajectory and the end\n\n*Generated by fie.py. Do not edit. Read with procedures/ENDDATE.md; "
              f"read in full the chapters you will change (Phases VI and VII at least) before staging them.*"]
     parts.append("## End state and its history\n\n```toml\n" + read(HIST / "endstate.toml").strip() + "\n```")
     parts.append(enddate_pack_section())
@@ -2691,7 +2773,7 @@ def pack_enddate(tok: str):
                  + ("\n".join(l for l in drop_reversed(register_lines("positions.md")) if keys.search(l)) or "None."))
     parts.append("## Standing directives\n\n" + ("\n".join(register_lines("directives.md")) or "None."))
     parts.append("## Chapter digests\n\n*Exact extracts. The enemy's decisions in sequence are in build/ENEMY.md (`fie.py build`); read "
-                 "the parts you need for Stage 2.*\n\n" + "\n\n".join(chapter_digest(p) for p in phase_ids()))
+                 "the parts you need for Hanoi's decisions.*\n\n" + "\n\n".join(chapter_digest(p) for p in phase_ids()))
     text = "\n\n".join(parts) + "\n"
     if len(text) > config()["studies"]["pack_chars"]:
         print(f"WARNING: pack is {len(text):,} characters — read it in two passes")
@@ -2824,7 +2906,7 @@ def append_registers(text: str, tok: str, title: str):
     ed = block_bodies(text, "enddate")
     if ed and ed[0]:
         label_ = f"memorandum {tok}" if re.fullmatch(r"\d{3}", tok) else tok
-        write(HIST / "END-DATE.md", f"# The end date — the derivation as it stands after {label_}\n\n"
+        write(HIST / "END-DATE.md", f"# The end — the trajectory as it stands after {label_}\n\n"
               f"*Written by fie.py from the <!-- enddate --> block of {label_}; replaced by the next. Never edit by hand (RULES A9b, procedures/ENDDATE.md).*\n\n"
               + ed[0].strip() + "\n")
         print("Wrote history/END-DATE.md")
@@ -3029,14 +3111,14 @@ def cmd_review(a):
     es = load_toml(HIST / "endstate.toml")
     ed_texts = {n: t for n, t in texts.items() if block_bodies(t, "enddate")}
     for n, t in ed_texts.items():
-        check_enddate(t, f"{tok}/{n}", errors, warnings)
+        check_enddate(t, f"{tok}/{n}", errors, warnings, legacy=enddate_legacy(tok))
     if not ed_texts:
         if kind == "CP" and num >= ENDDATE_FROM_CP and texts.get("part2.md", "").strip():
-            errors.append(f"{tok}/part2.md: no <!-- enddate --> block — step 8c restates the end-date derivation (A9b)")
+            errors.append(f"{tok}/part2.md: no <!-- enddate --> block — step 8c writes the trajectory again (A9b)")
         elif kind == "MT" and num >= ENDDATE_FROM_MT and texts.get("part1.md", "").strip():
-            warnings.append(f"{tok}/part1.md: no <!-- enddate --> block — META Part 1 item 9 audits the end-date derivation; restate it where the audit changes it")
+            warnings.append(f"{tok}/part1.md: no <!-- enddate --> block — META Part 1 item 9 audits the trajectory; restate it where the audit changes it")
         elif tok == "R14" or (tok.startswith("R") and es.get("last_changed") == tok):
-            errors.append(f"{tok}: no <!-- enddate --> block — {'R14 Part 2 makes the first end-date derivation' if tok == 'R14' else 'a revision that changes the end state restates the derivation'} (A9b, procedures/ENDDATE.md)")
+            errors.append(f"{tok}: no <!-- enddate --> block — {'R14 Part 2 makes the first end-date derivation' if tok == 'R14' else 'a revision that changes the end state restates the trajectory'} (A9b, procedures/ENDDATE.md)")
     if es.get("last_changed") == tok and not any(h.get("by") == tok for h in es.get("history", [])):
         errors.append(f"endstate.toml: last_changed is {tok} but no [[history]] entry for it")
     if es.get("last_changed") == tok:

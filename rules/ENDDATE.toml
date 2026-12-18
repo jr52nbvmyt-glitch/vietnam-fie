@@ -1,134 +1,77 @@
-# Vietnam Force-Injection Exercise — the end date (RULES A9b, revision R14)
+# Vietnam Force-Injection Exercise — the end (RULES A9b, A9c; revision R17)
 #
-# The date of the end is derived, every time, in four stages taken in order, and read only from the last.
-# Every line of effort in the war is carried to the earliest stage its cumulative effect reaches, and the
-# thresholds that would move the date by a season are stated with the stack's distance from each.
-# procedures/ENDDATE.md says how. The derivation is written in an <!-- enddate --> … <!-- /enddate --> block:
+# The trajectory and the date of the end are the analyst's synthesis of the whole war, written forward
+# in time (procedures/ENDDATE.md). They are written in an <!-- enddate --> … <!-- /enddate --> block:
 #
-#   - S1 · <the balance: each side's fighting power entering the last campaigns, built from the ledger>
-#   - S2 · <Hanoi's decision: when, with what and for what the Politburo attacks, read from S1 and its own reasons>
-#   - S3 · <the campaigns: every gate fought from S1 and S2, and the length of each>
-#   - S4 · <the end: how the broken line becomes the fall, and the fall the end>
-#   - L05 · S1|S2|S3|S4|NONE · <its effect on the date> · <the mechanism; or what absorbed it, at which stage>
-#   - T1 · CROSSED|NOT CROSSED|OPEN · <the stack's distance from the threshold, and the evidence>
-#   - WITHOUT · L05 · <the date without this line> · <why>      (at least three: the lines that carry the most)
-#   - DERIVED · YYYY-MM-DD · <what the stages alone give>       (only where the judgment departs, RULES A9c)
-#   - DEPARTURE · <mechanism> · <evidence> · <the case against> · low|medium|high · <what would confirm or overturn it>
-#   - DATE · YYYY-MM-DD · <the window and the confidence>        (must match history/endstate.toml)
+#   - ARC · <span of time> · <the war in that span>        (at least three, in time order, to the end)
+#   - CARRIES · <what carries the war away from history, judged whole>
+#   - HOLDS · <what holds it to history, at full weight>
+#   - RANGE · <the plausible ends, with rough odds, and what would move the war toward each>
+#   - DATE · YYYY-MM-DD|none · <the window and the confidence>   (must match history/endstate.toml)
 #
-# The stages are the working; the date is the analyst's judgment shown against it (A9c, R16). Where the
-# judgment departs from what the stages produce, the block shows the DERIVED date and defends each
-# DEPARTURE in five parts. The order of the stages and the rule of campaigning seasons are defaults,
-# departed from only with that defence.
-#
-# The latest block becomes history/END-DATE.md. A line of effort is the war's, not a provision's: the
-# question each time is what everything in theater, along that line, from the year it begins, now does
-# to the end. Changing these stages, lines or thresholds is a change to the rules: the user's to make.
+# The strands below are a reminder of what the synthesis must have looked at, not a form to fill:
+# no strand needs a line of its own, none is carried to a stage, and none is priced in days. They
+# replace R14's twelve lines of effort, which R17 retired with its four stages, four thresholds and
+# three ablations. Changing them is a change to the rules: the user's to make.
 
 version = "1.0.9"
 
-[[stage]]
-id = "S1"
-name = "The balance"
-text = "Each side's fighting power entering the last campaigns, at the end of 1974 and again at the end of the 1975 rains, built line by line from the whole-war ledger and the end vectors: the PAVN in the South and its regeneration, the Front's southern base, cadre and command, stocks and throughput by month, outside aid; the RVNAF present for duty and its reserve, the fire, fuel and rounds it makes and is given, the countryside held and the regulars that frees, the government and the families, Washington's money and air power. Each line gives history's figure, this war's, and the years whose effects make the difference, or names the year and the mechanism by which they washed out"
-
-[[stage]]
-id = "S2"
-name = "Hanoi's decision"
-text = "When the Politburo attacks, with what, and for what objective, read from the Stage 1 balance as Hanoi would read it and from its own reasons (G3): the resolution of October 1974 and its plan for 1975-76, the decisions of March 1975, the resolution of October 1975 and the order of January 1976, and any the balance would add or remove. Decisions are made in campaigning seasons, so a balance that defers one moves the date by about a year, not by days. A whole-war effect reaches the date here or is absorbed here by a named mechanism"
-
-[[stage]]
-id = "S3"
-name = "The campaigns"
-text = "Each campaign fought from the Stage 1 balance and the Stage 2 decision: every gate on the way (the Highlands and I Corps in 1975; the coast and the plateau, Xuan Loc and its road, the capital's belt and the Delta in 1976), its length from everything that reaches it. A difference in the balance shows at every gate where the forces it touches fight, not only at the gate where the newest provision acts"
-
-[[stage]]
-id = "S4"
-name = "The end"
-text = "How a broken line becomes the fall of the capital and the fall the end of the war: the reserve, the families and the units raised in the lost provinces, the government, whether the Delta and IV Corps can fight on, Washington's last decisions, and the rains"
-
-# Lines of effort. Each names what it covers and where the record has looked for it before, so that it
-# is carried to the date every time and not only when a memorandum's provision sits on it.
-
-[[line]]
+[[strand]]
 id = "L01"
 name = "The North's war economy and the air war over it"
 includes = "Rolling Thunder and its successors, the restrikes and the means of rebuilding (E11, R13), the North's industry, power, transport and imports, the labour drawn into repair and air defence, the bombing halt as the record carries it, and what all of it left the North to spend in 1975-76"
 
-[[line]]
+[[strand]]
 id = "L02"
 name = "Supply: the Trail, the Cambodian route, the sea, and the stocks they built"
 includes = "tonnage arriving and lost by year, the stocks in the South by year and the year they were spent, Group 559's people and the sanctuaries, the barrier off the coast and the 130mm by the Chinese railway (EV043-8), and the month of the 1975 and 1976 campaigns each stock reaches"
 
-[[line]]
+[[strand]]
 id = "L03"
 name = "The enemy's manpower: the North's classes, the Front's recruits, the losses"
 includes = "the permanent losses and those taken alive, rallied or deserted, the southern recruits the Front never raised, the North's annual class and its replacements, the divisions held at home, and whether the whole was absorbed within the flows by 1975 (the ledger's test) or left the corps of 1975-76 thinner"
 
-[[line]]
+[[strand]]
 id = "L04"
 name = "The enemy's leadership, cadre and command"
 includes = "senior cadre and commanders taken or killed, the committees' collections and command by courier, the replacements the North sent south, COSVN and the B-2 Front, the staffs that planned 1975 and 1976, and what their quality did to the speed and shape of the last campaigns"
 
-[[line]]
+[[strand]]
 id = "L05"
 name = "Pacification: the hamlets, the VCI and the countryside's rice and recruits"
 includes = "who held the hamlets after dark by year and region, the VCI's administration, taxes and rice on both sides, land, ralliers, the territorials' posts, and what the Front's southern base could still give the main force in 1975-76: guides, porters, rice, recruits and the uprising Hanoi's plans counted on"
 
-[[line]]
+[[strand]]
 id = "L06"
 name = "The Delta"
 includes = "IV Corps as its own war: its posts, its territorials and its rice, the regular divisions it could or could not spare to the rest of the country in 1972, 1975 and 1976, the Hoa Hao, the cantonments of the families, and whether IV Corps could fight on after the capital"
 
-[[line]]
+[[strand]]
 id = "L07"
 name = "The RVNAF's strength: men, pay, families, training and leaders"
 includes = "strength present for duty and the reserve, desertion and the third choice of going home, pay and the Trust Fund, the families and the camps, the officer and NCO corps and the standing schools, the generals and the corps commanders, and the units raised in the provinces that were lost"
 
-[[line]]
+[[strand]]
 id = "L08"
 name = "The Republic's means: industry, fuel, arsenal, money"
-includes = "the industry of 1964, the oil and the refinery, the arsenal and its shells, the 1974 ration and what the Republic could make or keep under it, the piaster, and the rounds and fuel each gate of 1975-76 had"
+includes = "the industry of 1964, the oil and the refinery, the arsenal and its shells, the 1974 ration and what the Republic could make or keep under it, the piaster, and the rounds and fuel the Republic had in each campaign of 1975-76"
 
-[[line]]
+[[strand]]
 id = "L09"
 name = "The main-force war, 1964-71, and what each side carried out of it"
 includes = "the campaigns of 1965-67, Tet and its aftermath, Vietnamization and the drawdown, the cross-border war of 1970-71: not for their own outcomes, which the chapters hold, but for what each left the PAVN and the RVNAF to carry into 1972 and 1975"
 
-[[line]]
+[[strand]]
 id = "L10"
 name = "The battles of 1972 and the terms of 1973"
 includes = "the Easter Offensive and Linebacker, what each side lost and kept, the PAVN units and the ground left in the South under the agreement, the leopard spots, the 1973-74 land-grab war, and whether the RVNAF of 1975 was the army that held An Loc and Kontum or the one that came out of them"
 
-[[line]]
+[[strand]]
 id = "L11"
 name = "Washington: the clock, aid and air power"
-includes = "political tolerance, the agreements of 1973, the aid votes of 1973-76 and what they bought in time, the President's authority and the House's refusals, and the American decisions each stage of the end turns on"
+includes = "political tolerance, the agreements of 1973, the aid votes of 1973-76 and what they bought in time, the President's authority and the House's refusals, and the American decisions the end turns on"
 
-[[line]]
+[[strand]]
 id = "L12"
 name = "Outside powers"
 includes = "Moscow's and Beijing's aid by year and what each wanted from the end, the Sino-Soviet split inside the Politburo, Cambodia, Laos and Thailand as states with their own decisions, and the calendars they set (the Soviet Congress of February 1976)"
-
-# Thresholds: the discrete changes that would move the date by a season or more, or end the war otherwise.
-# Each derivation says whether the stack has crossed it and how far it stands from it.
-
-[[threshold]]
-id = "T1"
-name = "The rains of 1976"
-text = "The general assault on the capital not decided before the first rains of about 10 May 1976 in the eastern provinces: does the Politburo fight on into the rains against interior lines, or put the end back to the dry season of 1976-77; and whether a belt that breaks from behind makes the rains a threshold at all (DIRMT04-4)"
-
-[[threshold]]
-id = "T2"
-name = "The spring of 1975"
-text = "The collapse of I and II Corps in 1975 delayed about three weeks or more past history's, which put the assault on Saigon into the rains and the end into 1976 (POSMT01-3; crossed by memorandum 011, EVMT01-4): whether the stack now holds the collapse later still, or prevents part of it"
-
-[[threshold]]
-id = "T3"
-name = "Hanoi's resolution deferred a season"
-text = "The balance at the end of 1974 or at the end of the 1975 rains, as the Politburo would read it, deferring the resolution that launched the last offensive (October 1974 for 1975, October 1975 for 1976) by a campaigning season, or reducing its objective from the capital to the provinces: the threshold that summed whole-war effects cross, if any do"
-
-[[threshold]]
-id = "T4"
-name = "The belt holds from behind"
-text = "The capital's belt not breaking from behind through the families and the units raised in the lost provinces, so that the PAVN must take it in the field, at a cost and a length the record has not yet fought"
