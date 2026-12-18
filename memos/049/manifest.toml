@@ -1,0 +1,156 @@
+# Manifest for memorandum 049. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "049"
+title = "Bell UH-1Y Venom replacing every US and RVNAF UH-1, one for one"
+received = "2026-12-18"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["020", "041", "042", "047", "029", "035", "039", "045", "021"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P049a"
+designation = "Bell UH-1Y Venom utility helicopter, USMC 2026 configuration (two General Electric T700-GE-401C turboshafts, four-blade bearingless all-composite main rotor, NVG-compatible integrated glass cockpit, BRITE Star Block II FLIR turret with laser rangefinder and designator, Thales TopOwl helmet sight, AN/APR-39B(V)2 radar warning, AN/AAR-47(V)2 missile and laser warning, AN/ALE-47 dispenser, hover infrared suppression, AN/ARC-210 radios with SATCOM interface, five self-sealing crashworthy fuel cells, ten crashworthy seats or six litters; armed with two pintle guns from the M240D, GAU-17/A and GAU-16/A or GAU-21, and two 70mm rocket stations for the LAU-61, LAU-68, M260 and M261 with Hydra 70 and APKWS II), replacing on a one-for-one basis every UH-1 of every variant (UH-1A, B, C, D, E, F, H, L, M, N and P, slick, gunship, medevac, command-and-control and special-operations) in the US Army, Marine Corps, Navy and Air Force in the war and in the Vietnamese Air Force [U: 'All US and ARVN UH-1 replaced on 1:1 basis with UH-1Y'; reading: ARVN as the RVNAF, whose UH-1s the VNAF flew; US as the four armed services; Air America, the Australian and Korean Hueys and the user's provided units outside it]"
+category = "air"
+quantity = "one UH-1Y for every UH-1 on history's date and in history's unit [U]: about 250–300 in theater on 1 January 1964 [E: the Army's utility and medevac companies and the Utility Tactical Transport Helicopter Company in early 1964; low confidence], against history's 7,013 UH-1s that served in the war [S3]; about 500–550 in the VNAF's UH-1 squadrons at the 1972–73 peak [E: S4's 17 helicopter squadrons, UH-1 squadrons raised from 33 to 38 by Enhance Plus, and its 177 UH-1s]; the US fleet held at history's strength and kept supplied from CONUS [U: CONFIG provisions_sustained], a lost airframe built to order and in theater about 4–6 months after the loss once the 1:1 flow no longer covers it [E: E08's 3–4 months for an MH-47G, a line that built 11–15 UH-1Ys a lot (S7)]; the VNAF's after 29 March 1973 on the appropriation of the year (CONFIG)"
+ceiling_spaces = "~3,000–4,500 more US personnel in Vietnam than history's Huey force at the 1968–69 peak [E: the same four-man crews (S1), and about 1–1.5 more maintainers, armament and fuel handlers an aircraft for twin T700s, the FLIR, the defensive suite and the glass cockpit, on about 2,500–3,000 in theater]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "first flight 20 December 2001; IOC 8 August 2008; first deployment January 2009 with the 13th MEU; 160 built for the USMC, last delivered January 2019; line reopened 2021 for the Czech Republic [S2]"
+systems = ["SUSTAIN", "FIX", "STRIKE", "SECURE"]
+status = "active"
+
+[[push]]
+provision = "P049a"
+var = "US.casualties"
+dlow = -130
+dhigh = -100
+at = "P2"
+conf = "low"
+note = "100–130 fewer US killed by hostile action in 1967: Huey crews and the infantry aboard, a third fewer helicopters lost in the landing zone and on the approach, from twin-engine redundancy, a 23mm-tolerant rotor, self-sealing crashworthy cells and crashworthy seats, and 50 knots more speed through the gun belt; on history's 2,382 Huey crew dead over the war (S3); low confidence, it could be half or half again"
+
+[[push]]
+provision = "P049a"
+var = "MED.survival"
+dlow = 0.2
+dhigh = 0.4
+at = "P2"
+conf = "low"
+note = "two- to four-tenths of a point more of the wounded reaching care survive by 1967: Dustoff at 158 knots instead of about 110, at night under goggles and the FLIR, six litters, and a hoist pick-up the Huey could not make in the dark; most of the gain is in the minutes before care, which this variable only partly sees"
+
+[[push]]
+provision = "P049a"
+var = "LOG.helicopter_hours"
+dlow = 2
+dhigh = 3
+at = "P2"
+conf = "low"
+note = "2,000–3,000 more helicopter flying hours a month in the South by 1967, about 1.5–2.5 percent of the Huey fleet's hours [E: about 2,000–2,300 UH-1s in theater at 55–65 hours a month]: fewer airframes lost and in the depot for battle damage, and night hours the Huey did not fly; against it, a 2026 parts chain that held a 2015 squadron at 63 percent mission-capable (S6); the bigger gain is lift per hour, not hours"
+
+[[push]]
+provision = "P049a"
+var = "FIX.capability"
+dlow = 2
+dhigh = 4
+at = "P2"
+conf = "low"
+note = "2–4 points more of the located main-force units engaged before they break contact by 1967: a reaction company landed in the blocking position 25–35 percent sooner at the same radius, at full load in the heat, and at night; the finding half is untouched (A6)"
+
+[[push]]
+provision = "P049a"
+var = "STRIKE.responsiveness"
+dlow = -2
+dhigh = -1
+at = "P2"
+conf = "low"
+note = "one to two minutes off the median from troops in contact to fire from the helicopter gunship fire teams by 1967: the armed UH-1Y reaches the contact at 158 knots against the UH-1B and C gunship's 80–90, and its APKWS rockets hit the first time"
+
+[[push]]
+provision = "P049a"
+var = "AIR.losses"
+dlow = -45
+dhigh = -35
+at = "P4"
+conf = "low"
+note = "35–45 fewer US aircraft lost over the North and Laos in 1969–71, nearly all of them Hueys over Laos in Lam Son 719's lift and the Prairie Fire and SOG inserts; the 12.7mm and 23mm belts around the landing zones still kill helicopters, a third fewer of them"
+
+[[push]]
+provision = "P049a"
+var = "VNAF.capability.survivability"
+plow = -40
+phigh = -30
+at = "P5"
+conf = "low"
+note = "30–40 percent fewer VNAF helicopters lost per 1,000 sorties in 1972: the SA-7 Strela meets missile warning, flares and an IR-suppressed exhaust, and the 12.7mm a twin-engine helicopter with a tolerant rotor"
+
+[[push]]
+provision = "P049a"
+var = "VNAF.capability.lift"
+plow = -35
+phigh = -25
+at = "P6"
+conf = "low"
+note = "25–35 percent fewer VNAF helicopter flying hours a month by the end of 1974: a UH-1Y burns about a third more fuel an hour than a UH-1H and its 2026 parts cost many times the Huey's, inside a fixed and falling military-aid dollar and the 1974 fuel ration; counter-directional, and the largest single effect after 1973"
+
+[[push]]
+provision = "P049a"
+var = "RFPF.effectiveness.reaction"
+dlow = -0.4
+dhigh = -0.3
+at = "P4"
+conf = "low"
+note = "a third of an hour less for relief to reach an attacked outpost by 1971, where the relief comes by air: a heliborne reaction platoon that can fly at night under goggles and land by FLIR on an outpost's own pad"
+
+[[push]]
+provision = "P049a"
+var = "US.personnel_demand"
+dlow = 3
+dhigh = 4.5
+at = "P3"
+conf = "low"
+note = "3,000–4,500 more US personnel in Vietnam at the 1968 peak: maintainers, armament and avionics technicians and fuel handlers for twin turbines and a 2026 mission suite on 2,500–3,000 aircraft; the crews are history's"
+
+[[depend]]
+provision = "P049a"
+var = "LOG.distribution"
+note = "a third more JP fuel an hour at every forward refuelling point, carried by road, coastal shipping and Chinook"
+
+[[depend]]
+provision = "P049a"
+var = "LOG.ports"
+note = "fuel and 2026 spares from CONUS through the five ports and the air bridge"
+
+[[depend]]
+provision = "P049a"
+var = "VNAF.capability.maintenance"
+note = "a glass cockpit, a FLIR, a defensive suite and twin T700s maintained by Vietnamese technicians after 1973"
+
+[[depend]]
+provision = "P049a"
+var = "ARVN.self_sufficiency.maintenance"
+note = "the RVNAF's depot system of memorandum 047 decides how much of the VNAF's fleet flies after the Americans leave"
+
+[[depend]]
+provision = "P049a"
+var = "FIND.main_force"
+note = "an airmobile force lands faster only where someone has found the enemy"
+
+[[depend]]
+provision = "P049a"
+var = "INTL.communist_aid"
+note = "the SA-7, the 12.7mm and the 23mm the Soviet Union and China supply set the threat in the landing zone"
+
+[[depend]]
+provision = "P049a"
+var = "ENEMY.engagement_control"
+note = "the enemy still decides when to fight; faster lift shortens the time he has to decide"
+
+[[depend]]
+provision = "P049a"
+var = "US.political_tolerance"
+note = "fewer crews and passengers dead in helicopters is a casualty list Washington reads"
