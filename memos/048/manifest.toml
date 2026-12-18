@@ -1,0 +1,119 @@
+# Manifest for memorandum 048.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "048"
+title = "MARSOC (Marine Raiders) at full commitment, attached to MACV-JSOC"
+received = "2026-12-18"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["014", "017", "020", "021", "024", "032", "033", "040"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P048a"
+designation = "United States Marine Corps Forces, Special Operations Command (MARSOC), in its 2026 configuration and exclusively committed to Vietnam: the command element; the Marine Raider Regiment with its headquarters company and the 1st, 2nd and 3rd Marine Raider Battalions, each of four Marine Special Operations Companies of four 14-man Marine Special Operations Teams; the Marine Raider Support Group with its three Marine Raider Support Battalions (intelligence, communications, fires and joint terminal attack control, logistics, explosive ordnance disposal and multipurpose canine specialists), including the all-domain targeting increment of the Marine Corps growth plan of September 2026; with its 2026 equipment, which the user's replacements and removals of equipment do not touch; the Marine Raider Training Center remaining at Camp Lejeune as the selection, training and language pipeline; attached to the MACV Joint Special Operations Command of memorandum 014 (P014b) from its formation on 15 August 1964, beside SFOD-D, the Activity, the 160th SOAR, DEVGRU and the 75th Ranger Regiment, and under COMUSMACV's direct command before it; no organic aviation; borders on the record's present rules for MACV-JSOC's units (P021a, P021b, the user's 96-hour ruling of 7 Dec 2026); kept supplied and its losses replaced from CONUS"
+category = "ground"
+quantity = "the whole command less its training center, exclusively committed [U]; ~2,950–3,150 Marines, sailors and civilians in theater, of whom 48 Marine Special Operations Teams (672 men on the teams) in 12 companies of 3 battalions [S2] [D]; against ~3,500 personnel in all (S5) and 3,195 authorised (S1); kept supplied and topped up at a reasonable rate, its 2026 equipment replaced from CONUS with production and shipping times, its losses in men replaced through the Marine Raider Training Center's nine-month Individual Training Course at Camp Lejeune [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~2,800–3,000 military spaces, plus ~120–170 civilians [E: D2, S1's 2,994 military and 201 civilian authorised and S5's ~3,500, less the training center's cadre and students]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "MARSOC activated 24 February 2006 at Camp Lejeune (S1, S3); units redesignated Marine Raider 2014–15; the 2026 command, including the all-domain targeting increment announced in September 2026 (S5), is the reference configuration [U]"
+systems = ["FIND", "FIX", "STRIKE", "ADVISE", "SECURE", "SUBVERT", "INTERDICT"]
+status = "active"
+
+[[push]]
+provision = "P048a"
+var = "US.personnel_demand"
+dlow = 2.95
+dhigh = 3.15
+at = "P1"
+conf = "medium"
+note = "2,950–3,150 more US personnel in Vietnam from January 1964, the whole command less the training center at Camp Lejeune"
+
+[[push]]
+provision = "P048a"
+var = "FIND.vci"
+dlow = 0.03
+dhigh = 0.04
+at = "P2"
+conf = "low"
+note = "30–40 more listed cadre of district rank or above taken a year by 1967: Raider teams embedded with Provincial Reconnaissance Units, Vietnamese Marine reconnaissance and LLDB-led strike companies in the Delta and coastal provinces, working the combined task force's files (P012b, P040a) through partners who can walk into the hamlet; low confidence, it could plausibly be half or double"
+
+[[push]]
+provision = "P048a"
+var = "INFIL.sea"
+dlow = -150
+dhigh = -100
+at = "P2"
+conf = "low"
+note = "100–150 tons a year fewer reaching the enemy by sea and through Cambodian ports by 1967: Raider teams with Vietnamese partners raid the canal and river transfer points of the lower Delta and the An Xuyen and Kien Giang coast that the river leg of the Sihanoukville cargo and the last coastal junk traffic still use; most of this sea and river traffic was already closed or taxed by the Global Hawk, the barrier at Kompong Som (P043a) and DEVGRU's river watch (EV024-4), so the Raiders' share is small and partly the same tons"
+
+[[push]]
+provision = "P048a"
+var = "SANCT.cambodia"
+dlow = -1
+dhigh = -0.5
+at = "P2"
+conf = "low"
+note = "0.5–1 fewer main-force battalions based in Cambodia by 1967: partnered and unilateral raids and reconnaissance on the southern base areas along the Delta border (the Seven Mountains, the Parrot's Beak's southern face, Base Areas 704 and 709), where the other JSOC units are thinnest"
+
+[[push]]
+provision = "P048a"
+var = "ADVISE.leverage"
+dlow = 0.5
+dhigh = 1
+at = "P2"
+conf = "low"
+note = "0.5–1 point more of advisers' recommendations adopted, theater-wide, by 1967: the effect is concentrated in the 30–40 Vietnamese special and reconnaissance units the teams fight beside, which are a small share of the advisory effort"
+
+[[push]]
+provision = "P048a"
+var = "US.casualties"
+dlow = 35
+dhigh = 50
+at = "P2"
+conf = "low"
+note = "35–50 more Americans killed by hostile action in 1967: small teams fighting beside partner forces in contested hamlets and on the border, at night and often beyond quick reaction, against an enemy who fights back in companies; low confidence"
+
+[[push]]
+provision = "P048a"
+var = "POP.civilian_harm"
+dlow = 0.03
+dhigh = 0.05
+at = "P2"
+conf = "low"
+note = "30–50 more civilian dead and wounded a year by 1967 from partnered raids and called-in fires in populated Delta and coastal hamlets; low confidence"
+
+[[depend]]
+provision = "P048a"
+var = "LOG.helicopter_hours"
+note = "no organic aviation: insertion and extraction compete for the 160th SOAR's lift (P020a) with five other JSOC units, and fall back on Army and Marine aviation"
+
+[[depend]]
+provision = "P048a"
+var = "FIND.vci"
+note = "target files from the combined task force (P012b), the Activity (P017a) and the counter-network campaign (P040a)"
+
+[[depend]]
+provision = "P048a"
+var = "INTEL.penetration"
+note = "partnered operations leak through agents inside the Vietnamese units the teams fight beside"
+
+[[depend]]
+provision = "P048a"
+var = "STRIKE.responsiveness"
+note = "the teams' JTACs need fire on call: A-29, OA-1K, AC-130 and artillery"
+
+[[depend]]
+provision = "P048a"
+var = "POP.night_control"
+note = "partner forces and informant networks hold only where the hamlets are not owned by the Front after dark"
+
+[[depend]]
+provision = "P048a"
+var = "ARVN.leadership"
+note = "the partnered units are only as good as their Vietnamese officers"
