@@ -329,6 +329,7 @@
 - P043a (memo 043) pushes -1 to -0.5 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — half a point to a point fewer of the engagements of platoon size or larger begun by the enemy at the end of 1967: the B-2 Front's main force in III Corps and the upper Delta, short about a third of its external arms and ammunition in the dry season of 1966–67 (F043-21), rations its rounds and declines the second and third attacks of campaigns it would have pressed; Part 3 must show it in a dated event (DIRMT02-2) or withdraw it; low confidence
 - P045a (memo 045) pushes -1.5 to -1 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 1–1.5 points fewer of the engagements of platoon size or larger begun by the enemy, by the end of 1967: in I Corps' northern and western approaches and on the Highland border the fields take away the surprise of the approach march; in the rest of the South, where no field lies, nothing
 - P047b (memo 047) depends — the depots are targets: sappers chose Long Binh's ammunition point in February 1967
+- P049a (memo 049) depends — the enemy still decides when to fight; faster lift shortens the time he has to decide
 
 ## HANOI.will — Hanoi's commitment to armed reunification
 *Higher means more commitment.*
@@ -511,6 +512,7 @@
 - P045a (memo 045) pushes +0.3 to +0.5 [% of main-force contacts the allies initiate on units already located] by the end of P6 (low) — added in Part 2 under DIRMT03-2: 0.3–0.5 points more of main-force contacts begun on located units in the last campaign of 1975: the ARVN's I and II Corps sensor companies, alone from 1971, seed the approaches to Pleiku, Kontum and the My Chanh on aid nodes in the autumn of 1974 that are still listening in March 1975, and from late 1974 on Bien Hoa's AA cells in nodes the Republic builds that live weeks, not months (F045-8); bounded by the lithium cells of the ration and by commanders who read the warning (POSMT02-5)
 - P045a (memo 045) pushes +0.3 to +0.5 [% of main-force contacts the allies initiate on units already located] by the end of P7 (low) — added in Part 2 under DIRMT03-2: 0.3–0.5 points in the campaign of 1976: the II Corps company, withdrawn to Phan Rang and Long Khanh with the southern plateau, seeds the rubber and the Route 1–Route 20 approaches to Xuan Loc, and its acoustic posts give bearings on the 130mm batteries for the drones and the M777A2s (F045-3, POS039-1); low confidence
 - P045a (memo 045) depends — the fields cue and are confirmed by the Global Hawk's moving-target radar (P003b), the foliage radar and lidar (P036a, P036b), the Gray Eagles and Reapers (P018a, P018b) and the Palantir and Maven enterprise (P030c)
+- P049a (memo 049) depends — an airmobile force lands faster only where someone has found the enemy
 
 ## FIND.vci — Identifying the VCI
 *Higher means better ability to identify VCI members inside the population.*
@@ -610,6 +612,7 @@
 - P031b (memo 031) pushes +1 to +1.3 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 1.0–1.3 points more of located main-force units engaged before they break contact by 1967: during a fight the regiment's and division's HF and VHF nets to their battalions and their mortar and rocket fire-direction nets are jammed for the hours that matter, so the order to break contact travels by runner; the battalion fights on its own plan, which was always written to break contact without the radio, so the gain is small
 - P033a (memo 033) pushes +1 to +1.5 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 1–1.5 points more of the located main-force units engaged before they break contact by 1967: a Ranger company or battalion on the ground in blocking positions 1–3 hours after a Tier 1 raid, a drone or a road-watch team fixes a unit that would otherwise have slipped; the theater's conventional divisions carry the main share, so the regiment's own increment is small
 - P042a (memo 042) pushes +1 to +1.5 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 1-1.5 points more of located main-force units engaged before they break contact: the night withdrawal a regiment made at dusk is followed by platoons whose leaders can see, and the machine guns keep firing on what the gunners see; inside an orbit the aircraft sees the column and the platoon holds it (POS018-1)
+- P049a (memo 049) pushes +2 to +4 [% of located main-force units engaged before they break contact] by the end of P2 (low) — 2–4 points more of the located main-force units engaged before they break contact by 1967: a reaction company landed in the blocking position 25–35 percent sooner at the same radius, at full load in the heat, and at night; the finding half is untouched (A6)
 
 ## STRIKE.responsiveness — Speed from detection to effect
 *Higher means faster fires on located targets.*
@@ -663,6 +666,7 @@
 - P045a (memo 045) pushes -5 to -4 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 4–5 minutes less, for the narrow target type 'a truck or porter column located by a sensor string on a segment road or trail at night', from location to fire on it, against the record's radar-and-analyst cycle: classification on the node, a satellite report in seconds and machine cueing of the airborne gunship or Reaper, inside the segments' standing authority; diluted across the theater it moves the air-war study's national median by about 0.3–0.5 minutes
 - P045a (memo 045) depends — a sensor finds and counts; the toll is taken by the gunships, Reapers, Lancers and fighter-bombers already in the record (P015a, P018b, P034a), and without shooters on station the fields only measure
 - P048a (memo 048) depends — the teams' JTACs need fire on call: A-29, OA-1K, AC-130 and artillery
+- P049a (memo 049) pushes -2 to -1 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — one to two minutes off the median from troops in contact to fire from the helicopter gunship fire teams by 1967: the armed UH-1Y reaches the contact at 158 knots against the UH-1B and C gunship's 80–90, and its APKWS rockets hit the first time
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -746,6 +750,7 @@
 - P041e (memo 041) depends — the tanker saves aircraft only where fuel, not the enemy, was the limit
 - P045a (memo 045) pushes +1 to +2 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — added in Part 2: 1–2 more US aircraft lost over Laos in 1965–67 delivering spike nodes low where accuracy mattered, A-29Cs and fighter-bombers over the passes' 37mm and 57mm; the Reapers that sow from 18,000–22,000 feet are not counted here; the saving from strike aircraft sent to confirmed targets instead of trolling the roads is real and too small to judge against it (F045-9)
 - P045a (memo 045) depends — air delivery of spike nodes over the passes meets the 37mm and 57mm of the Trail; the delivery aircraft's losses set how often a field can be reseeded
+- P049a (memo 049) pushes -45 to -35 [US aircraft lost over the North and Laos in the phase] by the end of P4 (low) — 35–45 fewer US aircraft lost over the North and Laos in 1969–71, a judgment on a rate of a third of the helicopters lost to fire; the war of record holds Lam Son 719's 160,000 helicopter sorties and its American dead but no count of helicopters lost, so the figure rests on the rate (F049-2); nearly all of them Hueys over Laos in Lam Son 719's lift and the Prairie Fire and SOG inserts; the 12.7mm and 23mm belts around the landing zones still kill helicopters, a third fewer of them
 
 ## ARVN.effectiveness — ARVN combat effectiveness
 *Higher means more effective ARVN units in combat.*
@@ -896,6 +901,7 @@
 - P047b (memo 047) pushes +3 to +4 [% of the RVNAF's major equipment operational] by the end of P6 (low) on ARVN.self_sufficiency.maintenance — narrowed in Part 2 from 3–4.5: about 3–4 points more operational at the end of 1974: the parts reserve laid down before 1973 and the rebuild lines that return core assemblies hold up the fleet when the ration falls; the gain decays through 1975 as the reserve is drawn down
 - P047b (memo 047) pushes +2 to +3 [days of supply held at division level] by the end of P7 (low) on ARVN.self_sufficiency.logistics — added in Part 2 (DIRMT03-2): about 2–3 more days of supply at division level in III and IV Corps in March 1976: the corps magazines at Long Binh, Bien Hoa and Can Tho kept their share of the reserve through 1975, while II Corps' share was lost with Pleiku and Qui Nhon and I Corps' shipped south with SOUTHERN WALL; the long rounds the 130mm duel needs are not in it beyond the few hundred laid down before 1973; low confidence
 - P047b (memo 047) depends on ARVN.self_sufficiency.replacement — the logistics corps draws literate men the manoeuvre battalions also want
+- P049a (memo 049) depends on ARVN.self_sufficiency.maintenance — the RVNAF's depot system of memorandum 047 decides how much of the VNAF's fleet flies after the Americans leave
 
 ## RFPF.effectiveness — Regional and Popular Forces
 *Higher means more effective territorial forces.*
@@ -948,6 +954,7 @@
 - P044a (memo 044) depends — the Mobile Advisory Teams multiply what the territorial companies and platoons already are
 - P047b (memo 047) pushes +1 to +1.5 [% of attacked outposts that hold] by the end of P4 (low) on RFPF.effectiveness.outpost_defence — narrowed in Part 2 from 1–2 under A12b and for the overlap with the radio, the gunship and the monocular, which already decide most nights: about 1–1.5 points more of attacked RF and PF outposts hold at the end of 1971: the district depots keep each outpost's basic load of rounds, mortar bombs and wire full, so the post that is attacked on the twentieth night has not fired its stock on the tenth
 - P047b (memo 047) pushes +1 to +1.5 [% of attacked outposts that hold] by the end of P6 (low) on RFPF.effectiveness.outpost_defence — added in Part 2 (DIRMT03-2): about 1–1.5 points more of attacked RF and PF outposts hold at the end of 1974: under the ration of 1974 the district depot can see what each post holds and refills the post under attack first, so the posts of Chuong Thien and the Plain of Reeds do not run out of mortar bombs in the third week of a siege; low confidence
+- P049a (memo 049) pushes -0.4 to -0.3 [hours for relief to reach an attacked outpost] by the end of P4 (low) on RFPF.effectiveness.reaction — a third of an hour less for relief to reach an attacked outpost by 1971, where the relief comes by air: a heliborne reaction platoon that can fly at night under goggles and land by FLIR on an outpost's own pad
 
 ## VNAF.capability — South Vietnamese Air Force
 *Higher means more capable VNAF.*
@@ -971,6 +978,10 @@
 - P045a (memo 045) depends — transfer of delivery and relay to the VNAF, and the Republic's own electronics industry (P008b), set what survives of the system after the Americans leave
 - P047b (memo 047) pushes +2 to +3 [% of VNAF aircraft operational] by the end of P6 (low) on VNAF.capability.maintenance — added in Part 2: about 2–3 points more of the VNAF's aircraft operational at the end of 1974: the parts reserve for the A-29Cs, the UH-1s and the C-130s laid down before the cease-fire and found across the air bases by the national inventory, which history's VNAF of 1974 cannibalised blind; the A-29Cs' guided kits are not parts and are unchanged; low confidence
 - P047b (memo 047) depends — the VNAF's lift moves the reserve to cut-off garrisons once the Americans leave
+- P049a (memo 049) pushes -40% to -30% of history's figure by the end of P5 (low) on VNAF.capability.survivability — 30–40 percent fewer VNAF helicopters lost per 1,000 sorties in 1972: the SA-7 Strela meets missile warning, flares and an IR-suppressed exhaust, and the 12.7mm a twin-engine helicopter with a tolerant rotor
+- P049a (memo 049) pushes -20% to -14% of history's figure by the end of P6 (low) on VNAF.capability.lift — revised in Part 2 from Part 1's 25-35 percent: 14-20 percent fewer VNAF helicopter flying hours a month at the end of 1974 than a Huey VNAF on the same aid in this war; the Republic's own JP-4 from Nha Be (P023b) takes the third more fuel an hour off the aid dollar, and what is left is the 2026 depot parts (FLIR, warning sensors, blades, T700 hot sections, gearboxes) on the appropriation; each hour lands about 1.3-1.6 times a Huey's men, so the men landed a month are about 15-25 percent more, not less (F049-13, F049-14)
+- P049a (memo 049) pushes -4 to -3 [% of VNAF aircraft operational] by the end of P6 (low) on VNAF.capability.maintenance — added in Part 2: 3-4 points fewer of all VNAF aircraft operational at the end of 1974: the UH-1Ys are about two-fifths of the VNAF's aircraft and their FLIR turrets, missile-warning sensors and mission computers go back to American depots on the year's appropriation, where history's Huey was cannibalised and patched at Bien Hoa; P047b's parts reserve softens it and does not remove it (F049-13)
+- P049a (memo 049) depends on VNAF.capability.maintenance — a glass cockpit, a FLIR, a defensive suite and twin T700s maintained by Vietnamese technicians after 1973
 
 ## ADVISE.leverage — Advisory leverage
 *Higher means advisors can change more RVNAF decisions.*
@@ -1057,6 +1068,7 @@
 - P047c (memo 047) pushes +3.8 to +4.2 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — the element's own 3,800–4,200 soldiers and civilians in the Republic from 1964 to 1972
 - P047b (memo 047) pushes +0.4 to +0.6 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — added in Part 2: about 400–600 American logistics advisers and systems specialists with the Central Logistics Command, the corps sustainment commands and the depots at the end of 1967
 - P048a (memo 048) pushes +2.95 to +3.15 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 2,950–3,150 more US personnel in Vietnam from January 1964, the whole command less the training center at Camp Lejeune
+- P049a (memo 049) pushes +3 to +4.5 [US military personnel in Vietnam, thousands] by the end of P3 (low) — 3,000–4,500 more US personnel in Vietnam at the 1968 peak: maintainers, armament and avionics technicians and fuel handlers for twin turbines and a 2026 mission suite on 2,500–3,000 aircraft; the crews are history's
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -1110,6 +1122,7 @@
 - P042c (memo 042) pushes -80 to -66 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 66-80 fewer of 1967's Americans killed, revised in Part 2 from 110-140: the machine gunner's laser and illuminator on the final protective line and the close fight under canopy; the rifleman already aims through his CompM5 behind the monocular (Part 2 F042-2, F042-21)
 - P042c (memo 042) pushes -50 to -42 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P3 (low) — added in Part 2: 42-50 fewer of 1968's Americans killed, on the same mechanism in the night fights of Tet and the summer (Part 2 F042-21)
 - P048a (memo 048) pushes +35 to +50 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 35–50 more Americans killed by hostile action in 1967: small teams fighting beside partner forces in contested hamlets and on the border, at night and often beyond quick reaction, against an enemy who fights back in companies; low confidence
+- P049a (memo 049) pushes -130 to -100 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 100–130 fewer US killed by hostile action in 1967: Huey crews and the infantry aboard, a third fewer helicopters lost in the landing zone and on the approach, from twin-engine redundancy, a 23mm-tolerant rotor, self-sealing crashworthy cells and crashworthy seats, and 50 knots more speed through the gun belt; on history's 2,382 Huey crew dead over the war (S3); low confidence, it could be half or half again
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -1139,6 +1152,7 @@
 - P041d (memo 041) depends — the HSC's medical evacuation from coastal fights only shortens a path the Army's Dust Off already flies
 - P046a (memo 046) pushes -0.15 to -0.1 [% of wounded reaching medical care who survive] by the end of P2 (low) — 0.1–0.15 points fewer of the wounded reaching care survive with the removal alone: the C-141's litter flights to Japan, the Philippines and CONUS moved the stabilised and freed the hospitals in country for the newly wounded; without them the evacuation hospitals hold patients longer and the surgeons' beds fill in the surges; the effect is on bed space, not on the first hour, and it is small
 - P046b (memo 046) pushes +0.1 to +0.15 [% of wounded reaching medical care who survive] by the end of P2 (low) — 0.1–0.15 points more of the wounded reaching care survive by 1967, which only restores what the removal of the C-141 takes: the C-17 carries 36 litters and 54 sitting patients a flight against the C-141A's 80 or more litters, so moving the same stretcher cases out of the evacuation hospitals takes about twice the sorties, which a fleet of 284 can fly; the net of P046a and P046b is about nil, and the first hour is untouched
+- P049a (memo 049) pushes +0.2 to +0.4 [% of wounded reaching medical care who survive] by the end of P2 (low) — two- to four-tenths of a point more of the wounded reaching care survive by 1967: Dustoff at 158 knots instead of about 110, at night under goggles and the FLIR, six litters, and a hoist pick-up the Huey could not make in the dark; most of the gain is in the minutes before care, which this variable only partly sees
 
 ## LOG.ports — Port throughput
 *Higher means more port capacity and clearance.*
@@ -1167,6 +1181,7 @@
 - P047c (memo 047) pushes +30% to +40% of history's figure by the end of P1 (low) — about 30–40% more port clearance in the South in July 1965 than history's: Cam Ranh's second and third berths, Qui Nhon's first deep-draft pier and the Newport container berths begun in 1964 instead of 1965–66, so the build-up's ships meet working berths; low confidence, it could be half again either way
 - P047a (memo 047) pushes +6% to +8% of history's figure by the end of P2 (low) — about 6–8% more port clearance at the end of 1967: container berths discharge seven to ten times faster than break-bulk, cargo input is regulated to reception, and the 20-day berth waits of 1965 do not form; by 1967 history's ports had caught up, so the gain is small
 - P047a (memo 047) depends — containers and movement control need berths and cranes the element builds
+- P049a (memo 049) depends — fuel and 2026 spares from CONUS through the five ports and the air bridge
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*
@@ -1199,6 +1214,7 @@
 - P046c (memo 046) depends — time-sensitive cargo arriving at the aerial port still has to reach the unit; the last hundred miles and the requisition system decide how much of the 7–12 days is real
 - P047a (memo 047) pushes +6% to +8% of history's figure by the end of P2 (low) — about 6–8% more tonnage moved inland a day at the end of 1967: containers ride trucks from the berth to the forward depot without rehandling, joint movement control and in-transit visibility cut the lost and frustrated cargo, and the depots ship what is asked for rather than what is on hand
 - P047c (memo 047) depends — the depots are only as useful as Route 1, Route 19 and the coastal shipping that feed them
+- P049a (memo 049) depends — a third more JP fuel an hour at every forward refuelling point, carried by road, coastal shipping and Chinook
 
 ## LOG.helicopter_hours — Helicopter hours available
 *Higher means more lift hours available.*
@@ -1237,6 +1253,7 @@
 - P046c (memo 046) depends — the channel's largest customer is the helicopter fleet, whose grounded aircraft wait on engines, blades and transmissions
 - P047a (memo 047) pushes +0.5 to +0.7 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — about 500–700 more helicopter flying hours a month in 1967: the part that is in theater is found in hours instead of reordered from CONUS, and the deadline for parts shortens; counted net of the C-5M lane of memorandum 046, which carries parts not in theater
 - P048a (memo 048) depends — no organic aviation: insertion and extraction compete for the 160th SOAR's lift (P020a) with five other JSOC units, and fall back on Army and Marine aviation
+- P049a (memo 049) pushes +2 to +3 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 2,000–3,000 more helicopter flying hours a month in the South by 1967, about 1.5–2.5 percent of the Huey fleet's hours [E: about 2,000–2,300 UH-1s in theater at 55–65 hours a month]: fewer airframes lost and in the depot for battle damage, and night hours the Huey did not fly; against it, a 2026 parts chain that held a 2015 squadron at 63 percent mission-capable (S6); the bigger gain is lift per hour, not hours
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
@@ -1316,6 +1333,7 @@
 - P045a (memo 045) depends — the Laos fields end when American air over Laos ends; their survival after 1973 depends on what Congress allows
 - P046b (memo 046) depends — air deployment shortens the time between a decision in Washington and a brigade in the field, and so the time in which the decision can be argued
 - P047b (memo 047) depends on US.political_tolerance.congress — the war reserve is built from the aid of 1964–72 and the ration of 1974 is the appropriation's; the overhaul spends the money better and cannot raise it
+- P049a (memo 049) depends — fewer crews and passengers dead in helicopters is a casualty list Washington reads
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
@@ -1341,6 +1359,7 @@
 - P021b (memo 021) depends — Sihanouk's and Beijing's answer to the strikes decides how much moves through the port
 - P028b (memo 028) depends — Soviet and Chinese shipments to the North are counted from their own traffic; counting is not stopping
 - P043a (memo 043) depends — what the authority stops is the share of Soviet and Chinese aid that comes by sea; the aid itself is decided in Moscow and Beijing and moves to the rail
+- P049a (memo 049) depends — the SA-7, the 12.7mm and the 23mm the Soviet Union and China supply set the threat in the landing zone
 
 ## INTL.chinese_intervention_risk — Risk of Chinese intervention
 *Higher means greater risk.*
