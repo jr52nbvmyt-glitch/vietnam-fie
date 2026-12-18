@@ -8,7 +8,8 @@ version = "1.0.9"
 era_default = "2026"              # provisions are 2026 configurations unless the provision names another era
 campaign_opens = "1964-01-01"     # COMUSMACV's opening date; no provision acts before its arrival date
 default_arrival = "1964-01-01"    # arrival in theater when the provision message gives none
-parts_per_memo = 3                # Part 1 = §1 · Part 2 = §2–§3 · Part 3 = §4–§6
+parts_per_memo = 3                # Part 1 = §1 · Part 2 = §2–§3 · Part 3 = §4–§6 (Part 3 not written while war_method = "FORWARD")
+war_method = "FORWARD"           # R18 (provisional): FORWARD = the war is written whole, forward, by WAR runs (procedures/WAR.md) and a memorandum ends at Part 2 with its war brief; CHAPTERS = the method of R17 and before
 checkpoint_every = 10             # complete memoranda between checkpoints
 meta_every_checkpoints = 3        # a META after every third checkpoint
 body_count = "ESTIMATED"          # ESTIMATED = cite only as a reported figure with its inflation acknowledged, and give your own estimate beside it (A13)

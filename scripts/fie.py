@@ -52,7 +52,7 @@ CHANNELS = ["Displacement", "Bottleneck migration", "Own-force opportunity cost"
             "Cross-boundary feedback", "Open channel"]
 LAGS = ["immediate", "weeks", "months", "war-shaping"]
 CONSTRAINT_VALUES = ["MODELLED", "SUSPENDED"]
-WORK_RE = r"(?:\d{3}|CP\d{2}|MT\d{2}|ST\d{2}|R\d{2}|TNA)"
+WORK_RE = r"(?:\d{3}|CP\d{2}|MT\d{2}|ST\d{2}|R\d{2}|W\d{2}|TNA)"
 EVENT_HDR = re.compile(r"^## (EV" + WORK_RE + r"-\d+) · (.+)$", re.M)
 TAG_RE = re.compile(r"\[(U|S\d+|H\d*|E:[^\]\n]+|D|X-" + WORK_RE + r"|M\d{3}(?:·S\d+)?)\]")
 QTY_UNITS = (r"(?:km|kilometres?|kilometers?|m|metres?|meters?|mm|cm|nm|nmi|ft|feet|kg|t|tonnes?|tons?|lb|lbs|"
@@ -437,6 +437,8 @@ def work_dir(token: str) -> Path:
         return ROOT / "reviews" / token
     if re.fullmatch(r"R\d{2}", token):
         return ROOT / "revisions" / token
+    if re.fullmatch(r"W\d{2}", token):
+        return ROOT / "war" / token
     die(f"'{token}' is not a work token (NNN, CPnn, MTnn, STnn, Rnn or TNA)")
 
 
@@ -1373,12 +1375,17 @@ def open_work() -> tuple[str, str] | None:
     for t in memo_tokens():
         st = load_toml(work_dir(t) / "manifest.toml").get("status", "open")
         if st != "complete":
+            if st == "part2" and forward():
+                continue
             return ({"open": "part1", "part1": "part2", "part2": "part3"}[st], t)
     for base in [ROOT / "reviews", ROOT / "revisions"]:
         for d in sorted(base.glob("*")) if base.exists() else []:
             rt = d / "review.toml"
             if rt.exists() and load_toml(rt).get("status") != "complete":
                 return ("review", d.name)
+    for d in sorted((ROOT / "war").glob("W*")) if (ROOT / "war").exists() else []:
+        if (d / "war.toml").exists() and load_toml(d / "war.toml").get("status") != "complete":
+            return ("war", d.name)
     have = [p for p in phase_ids() if parse_events(parse_chapter(read(CHAP / f"{p}.md"))[2])]
     if 0 < len(have) < len(phase_ids()):
         return ("baseline", "000")
@@ -1415,6 +1422,8 @@ def cmd_boot(a):
             proc = ["PART1.md"]
         elif ow[0] == "baseline":
             proc = ["BASELINE.md"]
+        elif ow[0] == "war":
+            proc = ["WAR.md"]
         else:
             tok = ow[1]
             proc = [{"CP": "CHECKPOINT.md", "MT": "META.md", "TN": "TNA.md", "ST": "STUDY.md"}.get(tok[:2], "REVISIONS.md")]
@@ -1428,19 +1437,23 @@ def cmd_boot(a):
             print(f"\nCONTINUE resumes {ow[1]} at {ow[0]}.")
     else:
         proc = [{"baseline": "BASELINE.md", "tna": "TNA.md", "checkpoint": "CHECKPOINT.md", "meta": "META.md",
-                 "veto": "REVISIONS.md", "erratum": "REVISIONS.md", "study": "STUDY.md"}.get(cmd, "")]
+                 "veto": "REVISIONS.md", "erratum": "REVISIONS.md", "study": "STUDY.md", "war": "WAR.md"}.get(cmd, "")]
         if not proc[0]:
-            die(f"unknown command '{a.command}' (provision, continue, baseline, tna, checkpoint, meta, veto, erratum, study)")
+            die(f"unknown command '{a.command}' (provision, continue, baseline, tna, checkpoint, meta, veto, erratum, study, war)")
         if cmd == "study" and ow:
             print(f"\nNOTE: {ow[1]} is open ({ow[0]}). One piece of work at a time: ask the user whether to finish it first.")
     files = ["procedures/BOOTSTRAP.md", "rules/RULES.md", "rules/VOICE.md", "rules/CONFIG.toml", "schema/FORMATS.md"]
     if proc and proc[0] == "PART1.md":
         files.append("schema/VARIABLES.toml")
-    if proc and proc[0] in ("PART3.md", "CHECKPOINT.md", "META.md") and "ENDDATE.md" not in proc:
+    if proc and proc[0] == "PART2.md" and forward():
+        print("\nR18: this memorandum ends at Part 2, which closes with its '## War brief' (procedures/WAR.md §The war brief).")
+    if proc and proc[0] in ("PART3.md", "CHECKPOINT.md", "META.md") and "ENDDATE.md" not in proc and not forward():
         proc.append("ENDDATE.md")
     files += [f"procedures/{p}" for p in proc or []]
     for f in files:
         print("\n" + "=" * 30 + f" {f}\n" + read(ROOT / f))
+    if proc and proc[0] == "WAR.md":
+        print("\n" + "=" * 30 + " Provisions the war must be written with (all of them, R18)\n" + "\n".join(all_provision_ids()))
     if proc and proc[0] in ("PART1.md", "STUDY.md"):
         print("\n" + "=" * 30 + " Studies on file (studies/)\n" + ("\n".join(study_index_lines()) or "None yet."))
     if pack:
@@ -1519,6 +1532,16 @@ def cmd_status(_):
             nx = study_next_part(t)
             if nx:
                 print(f"IN PROGRESS: study run {t}, part {nx[0]} of {len(review_meta(t).get('area', []))} ({nx[1].get('name')}) — next is CONTINUE")
+    if forward():
+        wt = load_toml(HIST / "war.toml") if (HIST / "war.toml").exists() else {}
+        allp = all_provision_ids()
+        inn = set(wt.get("provisions", []))
+        pend = [x for x in allp if x not in inn]
+        print("War history (R18, written forward): " + (f"war/{wt['current']}/WAR.md, written with {len(inn & set(allp))} of {len(allp)} provisions" if wt.get("current") else "not yet written — send WAR")
+              + (f" · PENDING (not yet in the document; the next WAR run writes the war again with all provisions): {', '.join(pend)}" if pend else ""))
+        for d_ in sorted((ROOT / "war").glob("W*")) if (ROOT / "war").exists() else []:
+            if (d_ / "war.toml").exists() and load_toml(d_ / "war.toml").get("status") != "complete":
+                print(f"IN PROGRESS: war run {d_.name} — next is CONTINUE (procedures/WAR.md)")
     es = load_toml(HIST / "endstate.toml")
     print(f"End state: rung ({es.get('rung')}) {es.get('rung_label')} — {es.get('summary')}")
     ed_ = read(HIST / "END-DATE.md")
@@ -2954,9 +2977,16 @@ def cmd_check(a):
     sys.exit(1 if errors else 0)
 
 
+def forward() -> bool:
+    """R18 (provisional): the war is written forward, whole, by WAR runs; a memorandum ends at Part 2."""
+    return config().get("war_method", "CHAPTERS") == "FORWARD"
+
+
 def cmd_finish(a):
     tok, part = a.work, a.part
     m = manifest(tok)
+    if forward() and part == 3:
+        die("R18: Part 3 is not written while war_method = FORWARD — the memorandum ended at Part 2; the war is written by a WAR run")
     if part == 3:
         for pid in staged_chapters(tok):
             stamp_chapter(tok, pid, work_dir(tok) / "chapters" / f"{pid}.md")
@@ -2975,8 +3005,13 @@ def cmd_finish(a):
         append_registers(read(d / "part2.md"), tok, m.get("title", ""))
     else:
         append_registers(read(d / "part1.md"), tok, m.get("title", ""))
-    set_manifest_field(tok, "status", '"' + {1: "part1", 2: "part2", 3: "complete"}[part] + '"')
-    if part < 3:
+    last = 2 if forward() else 3
+    if forward() and part == 2:
+        append_study_entries(read(d / "part2.md"), tok, m.get("title", ""))
+        if not re.search(r"^## (?:§3\.W )?War brief", read(d / "part2.md"), flags=re.M):
+            print("WARNING: part2 has no '## War brief' section (R18) — the next WAR run reads it as a starting hint")
+    set_manifest_field(tok, "status", '"' + ({1: "part1", 2: "complete"} if last == 2 else {1: "part1", 2: "part2", 3: "complete"})[part] + '"')
+    if part < last:
         nxt = d / f"part{part + 1}.md"
         if not nxt.exists():
             phase_secs = "\n\n".join(f"## §4.{p['id']} {phase_heading(p)}" for p in phases())
@@ -2991,6 +3026,93 @@ def cmd_finish(a):
         print("Studies on this memorandum's variables: " + ", ".join(matching_studies(set(memo_vars(m)[0]) | memo_vars(m)[1])) + " — Part 2 judges against them")
     if not getattr(a, "push", False):
         print(f"Then: git add -A && git commit -m \"Memo {tok} Part {part}\" && git push origin main")
+
+
+# ----------------------------------------------------------------------------- the war, written forward (R18, provisional)
+
+WAR_EVENT = re.compile(r"^### (W\d{2})-(\d+) · (.+)$", re.M)
+
+
+def all_provision_ids() -> list[str]:
+    out = []
+    for t in memo_tokens():
+        m = load_toml(work_dir(t) / "manifest.toml")
+        if m.get("status") in ("part2", "complete"):
+            out += [p["id"] for p in m.get("provision", []) if p.get("id")]
+    return out
+
+
+def check_war(tok: str, text: str, errors: list, warnings: list):
+    body = strip_comments(text)
+    phases_ = [m for m in re.finditer(r"^## (Phase .+)$", body, flags=re.M)]
+    if not phases_:
+        errors.append("WAR.md: no '## Phase …' heading — the war is written in broad phases")
+    for i, ph in enumerate(phases_):
+        seg = body[ph.end(): phases_[i + 1].start() if i + 1 < len(phases_) else len(body)]
+        if not re.search(r"^### The hand-off", seg, flags=re.M):
+            errors.append(f"WAR.md: '{ph.group(1)[:60]}' does not end with '### The hand-off'")
+    seen, last_n, last_date = set(), 0, None
+    for m in WAR_EVENT.finditer(body):
+        run, n, rest = m.group(1), int(m.group(2)), m.group(3)
+        eid = f"{run}-{n}"
+        if run != tok:
+            errors.append(f"WAR.md: event {eid} does not carry this run's token {tok}")
+        if n <= last_n:
+            errors.append(f"WAR.md: event {eid} is out of order (after {tok}-{last_n})")
+        last_n = n
+        k = date_key(rest.split(" · ")[0])
+        if k is None:
+            warnings.append(f"WAR.md: {eid} has no recognisable date")
+        elif last_date and k < last_date:
+            warnings.append(f"WAR.md: {eid} ({rest.split(' · ')[0]}) starts before the event above it — check the order")
+        last_date = k or last_date
+        after = body[m.end(): m.end() + 4000].lstrip("\n")
+        bl = re.match(r"\*\*Because:\*\*(.+)", after)
+        if not bl:
+            errors.append(f"WAR.md: {eid} has no '**Because:**' line under its heading")
+        else:
+            for c in re.findall(r"\b" + tok + r"-(\d+)\b", bl.group(1)):
+                if int(c) >= n:
+                    errors.append(f"WAR.md: {eid}'s Because cites {tok}-{c}, which is not earlier — causes point backwards only")
+        seen.add(eid)
+    if len(seen) < 10:
+        warnings.append(f"WAR.md: only {len(seen)} events")
+    missing = [p for p in all_provision_ids() if not re.search(r"\b" + p + r"\b", body)]
+    if missing:
+        errors.append("WAR.md: the war is written with every provision, every time (R18); not named anywhere: " + ", ".join(missing))
+    check_tags(body, errors, "WAR.md", x_required=True)
+
+
+def cmd_war(a):
+    base = ROOT / "war"
+    if a.init:
+        ow = open_work()
+        if ow:
+            die(f"{ow[1]} is open ({ow[0]}): one piece of work at a time")
+        n = len([d for d in base.glob("W*") if d.is_dir()]) + 1 if base.exists() else 1
+        tok = f"W{n:02d}"
+        d = base / tok
+        write(d / "war.toml", f'work = "{tok}"\nstatus = "open"\nprovisions = [{", ".join(chr(34) + p + chr(34) for p in all_provision_ids())}]\n')
+        write(d / "WAR.md", f"<!-- {tok} -->\n# The war, written forward — {tok}\n")
+        print(f"Opened war/{tok}/ — write the whole war into war/{tok}/WAR.md (procedures/WAR.md)")
+        return
+    tok = a.work or ""
+    d = base / tok
+    if not re.fullmatch(r"W\d{2}", tok) or not (d / "war.toml").exists():
+        die("give the run, e.g. `fie.py war W01 --finish`")
+    errors, warnings = [], []
+    check_war(tok, read(d / "WAR.md"), errors, warnings)
+    report(errors, warnings, "")
+    if errors:
+        print("\nNot finished: fix the errors and run finish again.")
+        sys.exit(1)
+    wt = read(d / "war.toml")
+    write(d / "war.toml", re.sub(r'^status\s*=.*$', 'status = "complete"', wt, flags=re.M))
+    provs = load_toml(d / "war.toml").get("provisions", [])
+    write(HIST / "war.toml", f'# The war of record under R18: the latest complete WAR run. Written by fie.py only.\ncurrent = "{tok}"\nprovisions = [{", ".join(chr(34) + p + chr(34) for p in provs)}]\n')
+    print(f"\n{tok} finished. Send the user war/{tok}/WAR.md")
+    if a.push:
+        git_commit_push(f"{tok} finished: the war written forward")
 
 
 # ----------------------------------------------------------------------------- baseline and reviews
@@ -3555,7 +3677,7 @@ def main():
         p.add_argument("--push", action="store_true", help="after a clean finish, commit and push to main")
         p.set_defaults(f=fn)
     p = sp.add_parser("boot")
-    p.add_argument("command", help="provision | continue | baseline | tna | checkpoint | meta | veto | erratum | study")
+    p.add_argument("command", help="provision | continue | baseline | tna | checkpoint | meta | veto | erratum | study | war")
     p.set_defaults(f=cmd_boot)
     p = sp.add_parser("baseline")
     p.add_argument("--push", action="store_true")
@@ -3583,6 +3705,13 @@ def main():
     p.add_argument("--part", type=int, default=0)
     p.add_argument("--push", action="store_true")
     p.set_defaults(f=cmd_study)
+    p = sp.add_parser("war")
+    p.add_argument("work", nargs="?", default="")
+    p.add_argument("--push", action="store_true")
+    g = p.add_mutually_exclusive_group(required=True)
+    g.add_argument("--init", action="store_true")
+    g.add_argument("--finish", action="store_true")
+    p.set_defaults(f=cmd_war)
     p = sp.add_parser("grep")
     p.add_argument("words", nargs="+")
     p.add_argument("--max", type=int, default=60)
