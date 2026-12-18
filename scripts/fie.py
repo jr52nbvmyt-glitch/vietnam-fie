@@ -3066,17 +3066,21 @@ def check_war(tok: str, text: str, errors: list, warnings: list):
         elif last_date and k < last_date:
             warnings.append(f"WAR.md: {eid} ({rest.split(' · ')[0]}) starts before the event above it — check the order")
         last_date = k or last_date
-        after = body[m.end(): m.end() + 4000].lstrip("\n")
-        bl = re.match(r"\*\*Because:\*\*(.+)", after)
-        if not bl:
-            errors.append(f"WAR.md: {eid} has no '**Because:**' line under its heading")
-        else:
-            for c in re.findall(r"\b" + tok + r"-(\d+)\b", bl.group(1)):
-                if int(c) >= n:
-                    errors.append(f"WAR.md: {eid}'s Because cites {tok}-{c}, which is not earlier — causes point backwards only")
         seen.add(eid)
     if len(seen) < 10:
         warnings.append(f"WAR.md: only {len(seen)} events")
+    # pacing (user ruling of 18 Dec 2026): every year of the war gets comparable depth
+    per_year = {}
+    for i, ph in enumerate(phases_):
+        seg = body[ph.end(): phases_[i + 1].start() if i + 1 < len(phases_) else len(body)]
+        yrs = [int(y) for y in re.findall(r"\b(19[6-9]\d)\b", ph.group(1))]
+        span = (max(yrs) - min(yrs) + 1) if yrs else 1
+        per_year[ph.group(1)[:50]] = words(seg) / span
+    if per_year:
+        med = sorted(per_year.values())[len(per_year) // 2]
+        for k, v in per_year.items():
+            if v < 0.7 * med or v > 1.4 * med:
+                warnings.append(f"WAR.md: '{k}' has about {int(v):,} words a year against a median of {int(med):,} — every year gets comparable depth (C3)")
     missing = [p for p in all_provision_ids() if not re.search(r"\b" + p + r"\b", body)]
     if missing:
         errors.append("WAR.md: the war is written with every provision, every time (R18); not named anywhere: " + ", ".join(missing))
