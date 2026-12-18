@@ -4,7 +4,7 @@
 memo = "048"
 title = "MARSOC (Marine Raiders) at full commitment, attached to MACV-JSOC"
 received = "2026-12-18"
-status = "part1"
+status = "complete"
 version = "1.0.6"
 phases_changed = []
 links = ["014", "017", "020", "021", "024", "032", "033", "040"]

@@ -49,6 +49,7 @@
 - P044a (memo 044) pushes +0.7 to +1 [% of IV Corps' rural population in hamlets the GVN holds after dark] by the end of P4 (low) on POP.night_control.IV_corps — added in Part 2: 0.7–1 point more of the Delta's rural population held after dark at the end of 1971: from May 1967 history's CORDS holds the same posts, so what remains is the head start (posts taught two years earlier, teams on their second and third tours) and the honest survey's allocation of the Accelerated Pacification Campaign's effort to the hamlets that needed it; history's HES stood near its ceiling and the difference shows on the ground, not in the count
 - P044a (memo 044) pushes +0.7 to +1 [% of III Corps' rural population in hamlets the GVN holds after dark] by the end of P4 (low) on POP.night_control.III_corps — added in Part 2: 0.7–1 point more of III Corps' rural population held after dark at the end of 1971, the head start and the honest survey's allocation, as in the Delta
 - P044a (memo 044) depends — everything CORDS does in a hamlet needs the hamlet held at night first; in hamlets the Front holds after dark the teams can fund, count and advise but not build
+- P048a (memo 048) depends — partner forces and informant networks hold only where the hamlets are not owned by the Front after dark
 
 ## POP.displacement — Displacement and forced urbanisation
 *Higher means more refugees and more rural depopulation.*
@@ -94,6 +95,7 @@
 - P042b (memo 042) depends — added in Part 2: the man on the path at night is seen and can be identified or shot; which depends on the rules of the ambush and the leader who keeps them
 - P044a (memo 044) pushes -0.32 to -0.24 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 0.24–0.32 thousand fewer civilian dead and wounded a year in the South by 1967, net, revised in Part 2 from 3–4% of history's figure, which against a war of roughly 140,000 civilian casualties a year [S11] would have been several times any provision's effect: the harm cell and the district teams' fire-clearance check take about 0.35–0.45 thousand a year off allied artillery and air in populated ground, mostly harassing fire, against which the RD cadre and village officials sent into hamlets a year early draw about 0.1–0.15 thousand a year more of the Front's assassinations and mines (F044-6); overlaps the record's dwelling and single-source rules (POS018-3, POS036-3, POS040-3), counted after them; low confidence
 - P045a (memo 045) pushes +0.02 to +0.04 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — added in Part 2: 20–40 more civilian dead and wounded a year in the South by 1967 from fire on activations in the Highland border fields that were Jarai, Bahnar and Sedang hunters, woodcutters and swidden families moving at night, held down by the two-source rule (F045-13); the Lao and Cambodian dead beside the Trail's strings go on the whole-war ledger, not on this variable
+- P048a (memo 048) pushes +0.03 to +0.05 [civilian dead and wounded in the South from all sides' operations, thousands a year] by the end of P2 (low) — 30–50 more civilian dead and wounded a year by 1967 from partnered raids and called-in fires in populated Delta and coastal hamlets; low confidence
 
 ## POP.gvn_legitimacy — Legitimacy of the Saigon government in the countryside
 *Higher means more rural acceptance of the GVN.*
@@ -414,6 +416,7 @@
 - P043a (memo 043) pushes -4,000 to -3,300 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P2 (low) — 3,300–4,000 tons a year less reaching the enemy through Sihanoukville by 1967 than the record's: the Chinese and East European ships carrying the B-2 Front's arms are stopped in the Gulf of Thailand and in Cambodian waters and taken to An Thoi for search, and most arms cargo cannot be hidden from a search in port; about a third still gets through, hidden in general cargo on Cambodian and Free World hulls or moved overland from Laos; low confidence, it could plausibly be half or double
 - P043a (memo 043) pushes -32,000 to -26,000 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P7 (low) — 26,000–32,000 fewer tons of the 130mm ammunition, tank replacements and fuel landed by sea at Da Nang and Qui Nhon in the autumn of 1975 (EV011-3), revised in Part 2 on the reading of Washington: the barrier stood down at Haiphong on 27 January 1973 under the Paris Agreement and is re-imposed in September 1975 by a President with no other instrument (F043-19, EC043-5); Moscow does not escort, and the cargo comes by the Chinese railway and the coast road instead, about six to ten weeks later; the tons are delayed, not denied, and the push measures the sea, not the offensive; low confidence, it could plausibly be half or double, and on the likeliest reading about one chance in three that Washington does not re-impose the barrier at all. The P4 push of Part 1 (2,900–3,600 tons a year in 1969) is withdrawn from the vector: the port was closed at the end of 1971 in both wars, so the difference at the phase's end is nil, and the 1969 effect is carried in the events and the ledger
 - P043a (memo 043) depends — the record's watch on the sea, the RQ-4B orbits, E-2Ds and the Market Time line, tells the boarding ships which hull to stop
+- P048a (memo 048) pushes -150 to -100 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P2 (low) — 100–150 tons a year fewer reaching the enemy by sea and through Cambodian ports by 1967: Raider teams with Vietnamese partners raid the canal and river transfer points of the lower Delta and the An Xuyen and Kien Giang coast that the river leg of the Sihanoukville cargo and the last coastal junk traffic still use; most of this sea and river traffic was already closed or taxed by the Global Hawk, the barrier at Kompong Som (P043a) and DEVGRU's river watch (EV024-4), so the Raiders' share is small and partly the same tons
 
 ## SANCT.cambodia — Value of the Cambodian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -436,6 +439,7 @@
 - P038a (memo 038) pushes -0.7 to -0.5 [enemy main-force battalions based in Cambodia] by the end of P4 (low) — 0.5–0.7 fewer main-force battalions based in Cambodia at the end of 1971, revised down in Part 2 from 1–1.5 against the maritime study (P4 −4.7 to −3) and memorandum 037's 0.7–1, which the same deck's Intruders earned in MONSOON LAMP and which the Super Hornets now fly: the increment is GPS weapons on the LIDAR's and the radar's coordinates through the monsoon cloud in the Chup and Mimot rubber, on a rear dispersed since November 1964 (POS033-1); mostly saturated; low confidence (F038-5)
 - P040a (memo 040) depends — the committees and COSVN's sections in Cambodia are reachable under P021b and the 96-hour rule; the President's hold on the boxes within 30 km from March 1967 binds the parallel raid there
 - P043a (memo 043) depends — withdrawn as a push in Part 2 (Part 1 had 1.5–2 fewer battalions based in Cambodia by 1967): a shortage of rounds changes how hard the B-2 Front's battalions fight, not where they rest, and the maritime study and POS003-2 hold the sanctuary's value in the ground bar; Sihanouk's reaction to boardings in his waters decides whether the overland route through Laos and the Mekong replaces the port
+- P048a (memo 048) pushes -1 to -0.5 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — 0.5–1 fewer main-force battalions based in Cambodia by 1967: partnered and unilateral raids and reconnaissance on the southern base areas along the Delta border (the Seven Mountains, the Parrot's Beak's southern face, Base Areas 704 and 709), where the other JSOC units are thinnest
 
 ## SANCT.laos — Value of the Laotian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -539,6 +543,8 @@
 - P040a (memo 040) pushes +0.045 to +0.055 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — about 45–55 more VCI of district rank or above, already on a target list, taken a year by MACV-JSOC's units by 1967, and about 90–120 in 1966; revised down in Part 2 from Part 1's 110–150 in 1966 and 50–70 in 1967 against the stack and the unit: Part 1 measured its 110–150 in 1966 while the push is read at the end of Phase II, and about a fifth of the second and third men the same-night follow-on takes would have been taken the next night by the combined task force's own follow-on (EC012-7), which the record already counts; the gain that remains is the hours before the warning, and it falls in 1967 because the committees leave for Memot two to four months sooner (F040-1, F040-8); listed cadre only (DIRCP05-1), the men beneath them are on VCI.strength; low confidence, it could be half or double
 - P040a (memo 040) depends — the network map starts from the files of the district centres, the combined task force and Palantir; the concept multiplies a file, it does not replace one
 - P044a (memo 044) depends — CORDS houses the American advisers to Phung Hoang (P006a); its own information inputs are the hamlet files and the survey, not intelligence collection
+- P048a (memo 048) pushes +0.03 to +0.04 [VCI neutralised a year who were on a prior target list, district level or above, thousands] by the end of P2 (low) — 30–40 more listed cadre of district rank or above taken a year by 1967: Raider teams embedded with Provincial Reconnaissance Units, Vietnamese Marine reconnaissance and LLDB-led strike companies in the Delta and coastal provinces, working the combined task force's files (P012b, P040a) through partners who can walk into the hamlet; low confidence, it could plausibly be half or double
+- P048a (memo 048) depends — target files from the combined task force (P012b), the Activity (P017a) and the counter-network campaign (P040a)
 
 ## INTEL.penetration — Enemy penetration of the GVN and RVNAF
 *Higher means more enemy agents inside the GVN and RVNAF.*
@@ -579,6 +585,7 @@
 - P041b (memo 041) depends — the F-35C's sensor take is useful only as fast as the record's exploitation cells read it
 - P042a (memo 042) depends — captured and sold devices and cells give the enemy a view of the infrared beams
 - P047b (memo 047) depends — added in Part 2: an inventory that shows the whole reserve on one screen shows it to every enemy agent inside the Central Logistics Command; the counter-intelligence of memorandum 032 and the need-to-know rules decide how much he reads
+- P048a (memo 048) depends — partnered operations leak through agents inside the Vietnamese units the teams fight beside
 
 ## FIX.capability — Fixing an enemy who chooses whether to fight
 *Higher means better ability to hold an enemy in place once found.*
@@ -655,6 +662,7 @@
 - P042c (memo 042) depends — added in Part 2: the post's infrared mark is worth what the gunship or the guns overhead can do with it in the minutes the attack is forming
 - P045a (memo 045) pushes -5 to -4 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 4–5 minutes less, for the narrow target type 'a truck or porter column located by a sensor string on a segment road or trail at night', from location to fire on it, against the record's radar-and-analyst cycle: classification on the node, a satellite report in seconds and machine cueing of the airborne gunship or Reaper, inside the segments' standing authority; diluted across the theater it moves the air-war study's national median by about 0.3–0.5 minutes
 - P045a (memo 045) depends — a sensor finds and counts; the toll is taken by the gunships, Reapers, Lancers and fighter-bombers already in the record (P015a, P018b, P034a), and without shooters on station the fields only measure
+- P048a (memo 048) depends — the teams' JTACs need fire on call: A-29, OA-1K, AC-130 and artillery
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -815,6 +823,7 @@
 - P029b (memo 029) depends — a trained squad under an officer who will not patrol does not patrol
 - P035a (memo 035) pushes +2 to +3 [% of ARVN battalion commanders rated effective by their advisers] by the end of P4 (low) — points more battalion commanders rated effective by 1971: a major who can live on his pay can be relieved without ruining his family, and the officer who bought his post to recoup it has less to recoup
 - P042a (memo 042) depends — the binocular buys nothing for a platoon leader who does not leave the perimeter at night
+- P048a (memo 048) depends — the partnered units are only as good as their Vietnamese officers
 
 ## ARVN.desertion — RVNAF desertion
 *Higher means more desertion.*
@@ -998,6 +1007,7 @@
 - P035a (memo 035) depends — the donor's power to withhold disbursement is the lever that keeps the payroll honest
 - P042b (memo 042) depends — advisers and the trainers of night fighting make the device a habit and not a souvenir
 - P044a (memo 044) pushes +5 to +7 [% of advisers' recommendations their counterparts adopt] by the end of P2 (low) — 5–7 points more of advisers' recommendations adopted by province and district counterparts by the end of 1967: one American voice in each province holding the money, the commodities and the report to Saigon, instead of four agencies a chief could play against one another, and behind it the Aid Compliance Board's suspension (P001b); confidence lowered in Part 2 to low because no measured series exists for either war
+- P048a (memo 048) pushes +0.5 to +1 [% of advisers' recommendations their counterparts adopt] by the end of P2 (low) — 0.5–1 point more of advisers' recommendations adopted, theater-wide, by 1967: the effect is concentrated in the 30–40 Vietnamese special and reconnaissance units the teams fight beside, which are a small share of the advisory effort
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -1046,6 +1056,7 @@
 - P047a (memo 047) pushes -5 to -3.5 [US military personnel in Vietnam, thousands] by the end of P2 (low) — about 3,500–5,000 fewer Americans in the logistics tail at the end of 1967: a theater stock list capped near a quarter of history's 200,000 lines needs fewer depot and stock-control troops, containers need fewer port handlers; partly offset by the systems and movement-control staff
 - P047c (memo 047) pushes +3.8 to +4.2 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — the element's own 3,800–4,200 soldiers and civilians in the Republic from 1964 to 1972
 - P047b (memo 047) pushes +0.4 to +0.6 [US military personnel in Vietnam, thousands] by the end of P2 (medium) — added in Part 2: about 400–600 American logistics advisers and systems specialists with the Central Logistics Command, the corps sustainment commands and the depots at the end of 1967
+- P048a (memo 048) pushes +2.95 to +3.15 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 2,950–3,150 more US personnel in Vietnam from January 1964, the whole command less the training center at Camp Lejeune
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -1098,6 +1109,7 @@
 - P042b (memo 042) pushes -150 to -125 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P3 (low) — added in Part 2: 125-150 fewer of 1968's Americans killed: the first wave of Tet and the sapper attacks of May and August came at night against perimeters whose listening posts and gunners could see; checked against the signals warning of Tet (POS028-2), which put the bases on alert but could not see the wire; low confidence (Part 2 F042-21)
 - P042c (memo 042) pushes -80 to -66 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 66-80 fewer of 1967's Americans killed, revised in Part 2 from 110-140: the machine gunner's laser and illuminator on the final protective line and the close fight under canopy; the rifleman already aims through his CompM5 behind the monocular (Part 2 F042-2, F042-21)
 - P042c (memo 042) pushes -50 to -42 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P3 (low) — added in Part 2: 42-50 fewer of 1968's Americans killed, on the same mechanism in the night fights of Tet and the summer (Part 2 F042-21)
+- P048a (memo 048) pushes +35 to +50 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — 35–50 more Americans killed by hostile action in 1967: small teams fighting beside partner forces in contested hamlets and on the border, at night and often beyond quick reaction, against an enemy who fights back in companies; low confidence
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -1224,6 +1236,7 @@
 - P046c (memo 046) pushes +0.8 to +1.1 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 0.8–1.1 thousand more helicopter flying hours a month in the South in 1967: a dedicated channel for aircraft grounded for parts carries rotor blades, engines, transmissions and whole replacement UH-1s and CH-47s from Travis to Tan Son Nhut and Cam Ranh in about 26–32 hours, and an item in depot stock reaches its unit about 7–12 days after the demand rather than three to five weeks, so fewer helicopters stand down waiting; the in-country distribution and the requisition system remain the larger delay; low confidence, it could be half or half again
 - P046c (memo 046) depends — the channel's largest customer is the helicopter fleet, whose grounded aircraft wait on engines, blades and transmissions
 - P047a (memo 047) pushes +0.5 to +0.7 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — about 500–700 more helicopter flying hours a month in 1967: the part that is in theater is found in hours instead of reordered from CONUS, and the deadline for parts shortens; counted net of the C-5M lane of memorandum 046, which carries parts not in theater
+- P048a (memo 048) depends — no organic aviation: insertion and extraction compete for the 160th SOAR's lift (P020a) with five other JSOC units, and fall back on Army and Marine aviation
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
