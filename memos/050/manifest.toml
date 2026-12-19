@@ -4,7 +4,7 @@
 memo = "050"
 title = "Every USAF F-4, F-105, F-104, F-5 and A-7 removed from the war and replaced by 96 F-15EX Eagle II with AIM-9X, AIM-120C, Paveway II, JDAM, SDB, StormBreaker and Maverick"
 received = "2026-12-19"
-status = "part1"
+status = "complete"
 version = "1.0.6"
 phases_changed = []
 links = ["005", "013", "015", "019", "022", "028", "031", "034", "038", "041", "045"]
@@ -150,11 +150,11 @@ note = "2–3 points more out of action at the end of 1971: the diesel sets, gen
 [[push]]
 provision = "P050b"
 var = "TRAIL.tonnage_arriving"
-dlow = -700
-dhigh = -550
+dlow = -600
+dhigh = -480
 at = "P2"
 conf = "low"
-note = "550–700 tons a year less arriving in 1966–67: the GBU-53 StormBreaker finds and hits moving trucks by night and through monsoon cloud from 40 nautical miles on its millimetre-wave seeker, and the AGM-65D and G find them on infrared, on the roads, fords and passes where the canopy opens; under triple canopy neither the radar nor the pod sees a truck; net of the removal, about 100–150 tons a year less; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence"
+note = "revised in Part 2 from 550–700 (F050-9: the StormBreaker comes off the line memorandum 041 records as building hundreds a year, shared with the F-35C, so most of the wing's movers die to the GBU-12 on the Sniper's laser and the AGM-65 in clear air): 480–600 tons a year less arriving in 1966–67; about nil to 120 tons a year less net of the removal. As Part 1 had it: the GBU-53 StormBreaker finds and hits moving trucks by night and through monsoon cloud from 40 nautical miles on its millimetre-wave seeker, and the AGM-65D and G find them on infrared, on the roads, fords and passes where the canopy opens; under triple canopy neither the radar nor the pod sees a truck; net of the removal, about 100–150 tons a year less; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence"
 
 [[push]]
 provision = "P050b"
@@ -204,3 +204,67 @@ note = "the F-15EX needs concrete runways of about 8,000 ft and more, hardened o
 provision = "P050b"
 var = "STRIKE.responsiveness"
 note = "in the South the F-15EX kills only what a controller can see and mark (POS019-1); the OA-1K and A-29 controllers of memorandum 019 are its eyes"
+
+# ------------------------------------------------------------------ added in Part 2
+[[push]]
+provision = "P050a"
+var = "US.casualties"
+dlow = -55
+dhigh = -45
+at = "P2"
+conf = "low"
+note = "added in Part 2: 45–55 fewer Americans killed by hostile action in 1967 with the removal alone: the F-105 and F-4 aircrew of about 95–110 aircraft not lost over the North and Laos in 1967 (about two-fifths of the phase's 205–240) and about 10–15 not lost in the South, at about a third of the men aboard a fighter lost over defended ground killed, a third captured and a third recovered; the ground troops' cost of slower alert response in I and II Corps is judged inside the range and too small to separate (F050-11, F050-13); low confidence, it could be half or half again"
+
+[[push]]
+provision = "P050b"
+var = "US.casualties"
+dlow = 4
+dhigh = 6
+at = "P2"
+conf = "low"
+note = "added in Part 2: 4–6 more Americans killed by hostile action in 1967: the crews of the 6–8 F-15EX lost that year, two men to an aircraft, about a third killed (F050-11); low confidence"
+
+[[push]]
+provision = "P050a"
+var = "AIR.losses"
+dlow = -85
+dhigh = -70
+at = "P3"
+conf = "low"
+note = "added in Part 2: 70–85 fewer US aircraft lost over the North and Laos in 1968 with the removal alone: the F-105s and F-4s of the summer over Hanoi above the 19th parallel, the November–December packages that history's halt did not fly (R15) and the first weeks of Commando Hunt over the passes; the missions themselves pass to the F-15EX, the bombers and the decks; low confidence (F050-11)"
+
+[[push]]
+provision = "P050b"
+var = "AIR.losses"
+dlow = 4
+dhigh = 6
+at = "P3"
+conf = "low"
+note = "added in Part 2: 4–6 F-15EX lost over the North and Laos in 1968, most of them in the summer over the Hanoi gun belt and on the passes in November–December, at about the same rate a thousand sorties as 1965–67; low confidence"
+
+[[push]]
+provision = "P050a"
+var = "AIR.north_effect"
+dlow = -2.5
+dhigh = -2
+at = "P4"
+conf = "low"
+note = "added in Part 2: 2–2.5 points less of the North's 1964 power and bulk-fuel capacity out of action at the end of 1971 with the removal alone: in history's halt there was no campaign, but in this war's campaign of 1969–71 (R15) the F-4s flew most of the Air Force's restrikes of the two halls the North tried to raise in 1969 and of the diesel sets and drummed fuel; low confidence"
+
+[[push]]
+provision = "P050a"
+var = "TRAIL.tonnage_arriving"
+dlow = 500
+dhigh = 650
+at = "P4"
+conf = "low"
+note = "added in Part 2: 500–650 tons a year more arriving in 1969–71 with the removal alone: the F-4s' laser-guided night and day strikes of Commando Hunt, about a third of the panhandle's fighter sorties at the 1971 peak, are not flown; the gunships, Reapers, Lancers, Js and the Navy's night wings still work the segments (F050-5); a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence"
+
+[[push]]
+provision = "P050b"
+var = "TRAIL.tonnage_arriving"
+dlow = -600
+dhigh = -480
+at = "P4"
+conf = "low"
+note = "added in Part 2: 480–600 tons a year less arriving in 1969–71: the GBU-12 on the Sniper's laser, the AGM-65 and the rationed StormBreaker on moving trucks at night on the strings' and the radar's cues, at the 1971 peak of 150–200 trucks a night (EC050-3); it about cancels the removal in these years, because the Trail's open roads were then wider and busier and the coordinates bottleneck was off the desks (F045-7); low confidence"
