@@ -1,0 +1,206 @@
+# Manifest for memorandum 050. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "050"
+title = "Every USAF F-4, F-105, F-104, F-5 and A-7 removed from the war and replaced by 96 F-15EX Eagle II with AIM-9X, AIM-120C, Paveway II, JDAM, SDB, StormBreaker and Maverick"
+received = "2026-12-19"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["005", "013", "015", "019", "022", "028", "031", "034", "038", "041", "045"]
+
+[deviation]
+part1 = "P050a is a removal, not an injection. By the user's grant of 19 December 2026 every USAF F-4, F-105, F-104, F-5 and A-7 leaves the war and 96 F-15EX take their place; the F-8, A-4 and A-6 named in the grant were never USAF types, and by the user's ruling the same day (USAF types only) the Marine Corps keeps its own. As with the EB-66 of memorandum 031 and the C-141 of memorandum 046, the procedures cover adding forces, not removing historical ones, so P050a's sixteen fields are read as what the war loses: D1 what is removed, from whom and in what numbers; D2 the spaces released; D3 the weapons and roles that leave with it; D4 the sensors that leave; D9 what the VNAF loses; D13 the margin by which the replacement covers it; D14 what the removal does not take away; D15 what the removal gives back to the enemy; D16 the honest verdict on the loss."
+part2 = "none"
+part3 = "none"
+
+# ------------------------------------------------------------------ provisions
+[[provision]]
+id = "P050a"
+designation = "Removal from the war of every US Air Force McDonnell F-4 Phantom II (F-4C, F-4D, F-4E, and the F-4C Wild Weasel IV), Republic F-105 Thunderchief (F-105D, F-105F and the F-105F/G Wild Weasels), Lockheed F-104 Starfighter (F-104C, F-104D), Northrop F-5 (the 4503rd Tactical Fighter Squadron's F-5A/C of Skoshi Tiger) and LTV A-7D Corsair II, deleted from 1 January 1964 [U]; the Marine Corps' F-4B/J, F-8E, A-4 and A-6, the Navy's carrier types (already replaced by memoranda 037, 038 and 041) and the VNAF's own F-5s stay [U: the user's ruling of 19 December 2026, USAF types only]"
+category = "air"
+quantity = "every USAF aircraft of the five types [U]: in South Vietnam and Thailand 218 F-4 and 108 F-105 on 30 June 1968, 129 F-105 at their peak in June 1967 and 355 F-4 at theirs in June 1972 (studies/air-war [S1]); 12 F-5C of Skoshi Tiger at Bien Hoa from October 1965 [E: the 4503rd Tactical Fighter Squadron's evaluation strength]; about 24 F-104C at Da Nang in 1965 and Udorn in 1966–67 [E: one tactical fighter squadron of the 479th Tactical Fighter Wing on rotation]; 72 A-7D of the 354th Tactical Fighter Wing at Korat from October 1972 [E: three squadrons of 24]; lost in the war by history's count 445 F-4, 382 F-105, 14 F-104, 9 F-5 and 6 A-7D [S3]"
+ceiling_spaces = "about −3,000 to −3,800 in the Republic at the 1968 peak [E: D2, the F-4 squadrons of the 12th Tactical Fighter Wing at Cam Ranh Bay and the 366th at Da Nang with their maintenance and munitions people]; about −7,000 to −8,500 across Southeast Asia, Thailand included [E: D2, about 326 aircraft at about 20–24 men an aircraft with wing support]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "F-4C 1963-11 (USAF); F-105D 1960; F-104C 1958; F-5A 1964; A-7D 1970; the types flew in Southeast Asia 1964–73"
+systems = ["STRIKE", "INTERDICT", "FIX", "FIND"]
+status = "active"
+
+[[provision]]
+id = "P050b"
+designation = "Boeing F-15EX Eagle II, USAF, 2026 configuration: two General Electric F110-GE-129 afterburning turbofans of 29,500 lbf, digital fly-by-wire, Raytheon AN/APG-82(V)1 AESA radar, BAE Systems AN/ALQ-250 Eagle Passive/Active Warning and Survivability System (EPAWSS) with AN/ALE-47 dispensers, Advanced Display Core Processor II, Lockheed Martin AN/AAQ-33 Sniper XR targeting pod and Legion pod with AN/ASG-34 IRST21, Link 16, conformal fuel tanks, M61A1 20mm gun, pilot and weapon systems officer; armed with the AIM-9X Sidewinder, AIM-120C AMRAAM, GBU-10 and GBU-12 Paveway II, GBU-31 and GBU-38 JDAM, GBU-39/B Small Diameter Bomb, GBU-53/B StormBreaker and AGM-65 Maverick [U]"
+category = "air"
+quantity = "96 aircraft [U]; organised as the 4th Tactical Fighter Wing of four squadrons of 24 (333rd, 334th, 335th, 336th Tactical Fighter Squadrons) [E: the 2026 F-15E wing at Seymour Johnson and its squadrons, D1]; held at 96, losses replaced under CONFIG provisions_sustained, a new aircraft from the St. Louis line ferried to theater about 3–5 months after the loss [E: an airframe in production built to order and ferried with tankers, against E08's terms for aircraft built to order; low confidence]; weapons, pods, engines and spares from CONUS in the 4–8 weeks E06–E07 set for crated items"
+ceiling_spaces = "about 600–750 in the Republic from 1965 [E: D2, one squadron of 24 at Da Nang with its maintenance, munitions and intelligence people and a share of the base]; about 2,300–2,600 in Southeast Asia in all [E: D2, 96 aircraft at about 2.5 aircrew and 16–18 maintainers an aircraft, with the wing's munitions, intelligence, mission-planning and contractor support]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "2024-07 (initial operational capability, 142nd Wing, Oregon Air National Guard; first flight 2 February 2021, first delivery March 2021)"
+systems = ["STRIKE", "INTERDICT", "FIX", "FIND"]
+status = "active"
+
+# ------------------------------------------------------------------ P050a pushes (removal alone, other things equal)
+[[push]]
+provision = "P050a"
+var = "AIR.losses"
+dlow = -240
+dhigh = -205
+at = "P2"
+conf = "low"
+note = "205–240 fewer US aircraft lost over the North and Laos in August 1965–December 1967 with the removal alone: the F-105s and F-4s that carried most of the Air Force's bombs north and over the passes are not there to be shot down; the figure is history's 1965–67 losses of the two types over the North and Laos less the share the stack already saves on them (HAMMER FALL's MiGs, the call of the defences, the jammers); it is losses avoided by missions not flown, and Part 2 must weigh what those missions did; low confidence, it could be a fifth either way"
+
+[[push]]
+provision = "P050a"
+var = "AIR.losses"
+dlow = -85
+dhigh = -70
+at = "P4"
+conf = "low"
+note = "70–85 fewer US aircraft lost over the North and Laos in 1969–71 with the removal alone: in this war the bombing of the North never halts (E11, R15) and the record's 100–121 more losses than history's in those years are mostly F-4s over the North and the passes; without them the Air Force's share of that campaign is not flown; low confidence"
+
+[[push]]
+provision = "P050a"
+var = "AIR.losses"
+dlow = -90
+dhigh = -75
+at = "P5"
+conf = "low"
+note = "75–90 fewer US aircraft lost in 1972 with the removal alone: history's 1972 Air Force losses were overwhelmingly F-4s, to MiG-21s, SA-2s and guns in Freedom Train, Linebacker and Linebacker II and over the DMZ and An Loc fronts, and six A-7Ds from October; low confidence"
+
+[[push]]
+provision = "P050a"
+var = "AIR.north_effect"
+dlow = -3
+dhigh = -2.2
+at = "P2"
+conf = "low"
+note = "2.2–3 points less of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967 with the removal alone: the F-105 wings at Korat and Takhli and the F-4s flew the Air Force's daily restrikes of the rebuilt halls, transformer yards and tank farms that HAMMER FALL and the B-52Js opened; without them the restrike list waits for bombers and the Navy's decks; low confidence"
+
+[[push]]
+provision = "P050a"
+var = "TRAIL.tonnage_arriving"
+dlow = 450
+dhigh = 600
+at = "P2"
+conf = "low"
+note = "450–600 tons a year more arriving in the South in 1966–67 with the removal alone, about 2 per cent of the flow: the F-4 night and armed-reconnaissance sorties over Steel Tiger and Tiger Hound and the F-105s on the passes and fords are not flown; the gunships, the Reapers, the B-52Js and the B-1Bs still work the segments; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence"
+
+[[push]]
+provision = "P050a"
+var = "STRIKE.responsiveness"
+dlow = 0.6
+dhigh = 0.9
+at = "P2"
+conf = "low"
+note = "0.6–0.9 minutes more on the theater median from a located target to fire by the end of 1967 with the removal alone: the F-4 alert pairs on the pads at Da Nang and Cam Ranh Bay and the F-5Cs at Bien Hoa are gone, and immediate requests in I and II Corps wait for F-100s, A-1s, A-29s or the carriers; the controller's wait, not the fighter's, is still most of the minutes (POS019-1); low confidence"
+
+[[push]]
+provision = "P050a"
+var = "US.personnel_demand"
+dlow = -3.8
+dhigh = -3.0
+at = "P2"
+conf = "low"
+note = "3,000–3,800 fewer US military personnel in Vietnam at the end of 1967 with the removal alone: the F-4 squadrons of the 12th Tactical Fighter Wing at Cam Ranh Bay and the 366th at Da Nang, their maintainers, munitions handlers and wing support; the Thai bases' men are outside the count; low confidence"
+
+# ------------------------------------------------------------------ P050b pushes (96 F-15EX, other things equal)
+[[push]]
+provision = "P050b"
+var = "AIR.losses"
+dlow = 14
+dhigh = 18
+at = "P2"
+conf = "low"
+note = "14–18 F-15EX lost over the North and Laos in August 1965–December 1967: about 3,000 sorties a month bombing from 20,000–30,000 ft with GPS and glide weapons, above the guns aimed by eye, outside the SA-2's reach with the GBU-39 and GBU-53 and against a MiG force it outranges, at about 0.15–0.2 losses a thousand sorties; mostly to guns on the occasional low pass under weather, to SA-2s fired optically and to accidents; low confidence, it could be half or half again"
+
+[[push]]
+provision = "P050b"
+var = "AIR.losses"
+dlow = 6
+dhigh = 8
+at = "P4"
+conf = "low"
+note = "6–8 F-15EX lost over the North and Laos in 1969–71, flying the Air Force's share of the bombing that never halts in this war (E11, R15) from medium altitude with standoff weapons; low confidence"
+
+[[push]]
+provision = "P050b"
+var = "AIR.losses"
+dlow = 5
+dhigh = 7
+at = "P5"
+conf = "low"
+note = "5–7 F-15EX lost in 1972, against the densest defence of the war, the 1972 SA-2 belts and MiG-21s: EPAWSS, standoff glide weapons and the AIM-120C against MiGs that must close to see it keep the loss rate low, but the aircraft carries no missile-launch warning and the volume of SA-2s fired at Hanoi in December is the one place the risk rises; low confidence"
+
+[[push]]
+provision = "P050b"
+var = "AIR.north_effect"
+dlow = 1.6
+dhigh = 2.2
+at = "P2"
+conf = "low"
+note = "1.6–2.2 points more of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967: a flight of four F-15EX carries 32 GBU-39s or 16 GBU-31s and can restrike a dozen or more rebuilt halls, transformer yards and tank farms in one sortie through cloud, which takes back most of what the removal costs on the restrike list though with a third of the aircraft; low confidence"
+
+[[push]]
+provision = "P050b"
+var = "AIR.north_effect"
+dlow = 2
+dhigh = 3
+at = "P4"
+conf = "low"
+note = "2–3 points more out of action at the end of 1971: the diesel sets, generator halls and drummed fuel the North rebuilds with (E11) are many small aim points, which is the job the GBU-39 and the GBU-53's moving-target mode were built for; partly saturated by the bombers and the decks already on the list; low confidence"
+
+[[push]]
+provision = "P050b"
+var = "TRAIL.tonnage_arriving"
+dlow = -700
+dhigh = -550
+at = "P2"
+conf = "low"
+note = "550–700 tons a year less arriving in 1966–67: the GBU-53 StormBreaker finds and hits moving trucks by night and through monsoon cloud from 40 nautical miles on its millimetre-wave seeker, and the AGM-65D and G find them on infrared, on the roads, fords and passes where the canopy opens; under triple canopy neither the radar nor the pod sees a truck; net of the removal, about 100–150 tons a year less; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence"
+
+[[push]]
+provision = "P050b"
+var = "STRIKE.responsiveness"
+dlow = -0.5
+dhigh = -0.3
+at = "P2"
+conf = "low"
+note = "0.3–0.5 minutes off the theater median by the end of 1967: the Da Nang squadron's aircraft hold airborne alert over I Corps with eight GBU-39s and a Sniper pod, confirm the controller's mark and kill on the first pass; ninety-six aircraft cannot replace the presence of three hundred, so the net with the removal is about 0.3–0.4 minutes slower; low confidence"
+
+[[push]]
+provision = "P050b"
+var = "US.personnel_demand"
+dlow = 0.6
+dhigh = 0.75
+at = "P2"
+conf = "low"
+note = "600–750 more US military personnel in Vietnam from 1965: the 336th Tactical Fighter Squadron at Da Nang with its maintainers, munitions handlers, intelligence and mission planners and a share of the base; the wing's other three squadrons are in Thailand; low confidence"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P050b"
+var = "AIR.north_defences"
+note = "the F-15EX's loss rate rests on bombing from above the guns' reach and outside the SA-2's with glide weapons; a denser or relocated SA-2 belt, or MiGs flown low under GCI, raises it"
+
+[[depend]]
+provision = "P050b"
+var = "TRAIL.capacity"
+note = "what the StormBreaker and Maverick kill on the Trail is trucks in the open; the Trail's capacity and its repair crews set how much that matters (POSMT02-2)"
+
+[[depend]]
+provision = "P050b"
+var = "SANCT.laos"
+note = "the free-fire segments of memorandum 021 (P021c) decide where in the panhandle the F-15EX may strike movers without the embassy's validation"
+
+[[depend]]
+provision = "P050b"
+var = "LOG.ports"
+note = "munitions, fuel and spares come by sea through Sattahip, Cam Ranh Bay and Da Nang; the wing burns about 1,000–1,200 tons of jet fuel a day at full tempo"
+
+[[depend]]
+provision = "P050b"
+var = "LOG.engineers"
+note = "the F-15EX needs concrete runways of about 8,000 ft and more, hardened or revetted parking and secure munitions storage: Korat, Ubon and Da Nang have them from 1965, aluminium matting does not serve"
+
+[[depend]]
+provision = "P050b"
+var = "STRIKE.responsiveness"
+note = "in the South the F-15EX kills only what a controller can see and mark (POS019-1); the OA-1K and A-29 controllers of memorandum 019 are its eyes"
