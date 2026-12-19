@@ -1,0 +1,184 @@
+# Manifest for memorandum 051. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "051"
+title = "Every USAF F-100, F-102, B-57, F-111A and A-1 removed from the war and replaced by 144 F-16 Block 50 with AIM-9X, AIM-120C, Maverick, HARM and HTS, Paveway II, JDAM, SDB, APKWS and MALD"
+received = "2026-12-19"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["005", "015", "019", "021", "022", "031", "034", "038", "041", "045", "050"]
+
+[deviation]
+part1 = "P051a is a removal, not an injection. By the user's grant of 19 December 2026 every USAF F-100, F-102, B-57, F-111A and A-1 leaves the war and 144 F-16 Block 50 take their place. As with the EB-66 of memorandum 031, the C-141 of memorandum 046 and the fighters of memorandum 050, the procedures cover adding forces, not removing historical ones, so P051a's sixteen fields are read as what the war loses: D1 what is removed, from whom and in what numbers; D2 the spaces released; D3 the weapons and roles that leave with it; D4 the sensors that leave; D9 what the VNAF loses; D13 the margin by which the replacement covers it; D14 what the removal does not take away; D15 what the removal gives back to the enemy; D16 the honest verdict on the loss."
+part2 = "none"
+part3 = "none"
+
+# ------------------------------------------------------------------ provisions
+[[provision]]
+id = "P051a"
+designation = "Removal from the war of every US Air Force North American F-100 Super Sabre (F-100C, F-100D, F-100F, and the F-100F Wild Weasel I and Misty fast forward air controllers), Convair F-102A Delta Dagger (and TF-102A), Martin B-57 Canberra (B-57B, B-57C, B-57E, the RB-57E Patricia Lynn reconnaissance aircraft and the B-57G Tropic Moon III night intruders), General Dynamics F-111A and Douglas A-1 Skyraider (the 96 A-1E, A-1G and A-1H that memorandum 019 kept for the USAF's 1st Air Commando Wing), deleted from 1 January 1964 [U]; the VNAF's 144 kept A-1s, the Royal Australian Air Force's Canberra B.20s and every other service's aircraft stay [U: 'for USAF too'; E: the reading of memorandum 050's ruling, USAF types only]"
+category = "air"
+quantity = "every USAF aircraft of the five types [U]: F-100 at about 250–300 in South Vietnam at a time in 1967–68 in about fourteen to sixteen squadrons of four wings [E: the 3rd (Bien Hoa), 31st (Tuy Hoa), 35th (Phan Rang) and 37th (Phu Cat) Tactical Fighter Wings at about 18–20 aircraft a squadron], 490 at the type's Southeast Asian peak in 1969 by the Air Force museum's count [S2], over 360,000 combat sorties 1964–71 [S2]; B-57 about 20–24 in the 8th and 13th Bomb Squadrons from 1964 to 1969 [E: two squadrons of the 405th Fighter Wing; 20 flew the first Rolling Thunder strike, S3] and 16–18 B-57G at Ubon 1970–72 [S4]; F-102 about 6–12 on alert at Tan Son Nhut, Da Nang and Bien Hoa and later Udorn and Don Muang [E: detachments of four to six from the Pacific's interceptor squadrons]; F-111A 6 in Combat Lancer in March 1968 and about 48 at Takhli from September 1972 [S3] [E: two squadrons of the 474th Tactical Fighter Wing]; A-1 the 96 kept by memorandum 019 [M019]; lost in the war by history's count F-100 243, A-1 191, B-57 56, F-102 14, F-111A 11 [S5]"
+ceiling_spaces = "about −7,000 to −8,500 in the Republic at the 1968 peak [E: D2, about 250–300 F-100 and 20–24 B-57 and a few F-102 at about 20–24 men an aircraft with wing support, and the kept A-1 squadrons' in-country share]; about −1,500 to −2,000 more in Thailand [E: D2, the A-1s at Nakhon Phanom, the B-57Gs at Ubon, the F-111As at Takhli]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "F-100A 1954, F-100D 1956; F-102A 1956; B-57B 1954; F-111A 1967; A-1 1946 (USAF A-1E 1963); the types flew in Southeast Asia 1962–73"
+systems = ["STRIKE", "INTERDICT", "FIX", "FIND"]
+status = "active"
+
+[[provision]]
+id = "P051b"
+designation = "Lockheed Martin (General Dynamics) F-16CM/DM Fighting Falcon Block 50, USAF, 2026 configuration: one General Electric F110-GE-129 afterburning turbofan of 29,000 lbf, Northrop Grumman AN/APG-83 SABR AESA radar, Common Configuration Implementation Program avionics with Link 16 and helmet-mounted cueing, AN/AAQ-33 Sniper targeting pod, AN/ASQ-213A HARM Targeting System pod (R7), electronic-warfare pods and AN/ALE-47 dispensers, M61A1 20mm gun; armed with the AIM-9X Sidewinder, AIM-120C AMRAAM, AGM-65 Maverick, AGM-88C HARM, GBU-10 and GBU-12 Paveway II, GBU-31 and GBU-38 JDAM, GBU-39/B Small Diameter Bomb, APKWS laser-guided 70mm rockets and the ADM-160 Miniature Air-Launched Decoy [U]"
+category = "air"
+quantity = "144 aircraft [U]; organised as two wings of three squadrons of 24 [E: the 2026 Block 50 wings and squadrons, D1]: the 20th Tactical Fighter Wing (55th, 77th, 79th Tactical Fighter Squadrons) at Korat as the Wild Weasel and strike wing, and the 35th Tactical Fighter Wing (13th, 14th, 480th Tactical Fighter Squadrons) at Bien Hoa, Phan Rang and Phu Cat for the South; held at 144, losses replaced under CONFIG provisions_sustained, an airframe in the 2026 Block 70 line's tooling but built to the Block 50 standard to order and ferried about 4–6 months after the loss [E: E08's terms for aircraft built to order; low confidence]; weapons, pods, engines and spares from CONUS in the 4–8 weeks E06–E07 set for crated items"
+ceiling_spaces = "about 2,000–2,500 in the Republic from 1965 [E: D2, the 35th Wing's 72 aircraft at about 1.25 pilots and 18–22 maintainers, munitions and intelligence people an aircraft with a share of three bases]; about 3,800–4,500 in Southeast Asia in all [E: D2, the 20th Wing's 72 at Korat added]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "1994 (Block 50/52 initial operational capability [S1]); F-16A 1979; AN/APG-83 retrofit and AN/ALQ-257 IVEWS fielding 2020s"
+systems = ["STRIKE", "INTERDICT", "FIX", "FIND"]
+status = "active"
+
+# ------------------------------------------------------------------ P051a pushes (removal alone, other things equal)
+[[push]]
+provision = "P051a"
+var = "STRIKE.responsiveness"
+dlow = 1.1
+dhigh = 1.5
+at = "P2"
+conf = "low"
+note = "1.1–1.5 minutes more on the theater median from a located target to fire by the end of 1967 with the removal alone: the F-100 alert pads at Bien Hoa, Phan Rang, Tuy Hoa and Phu Cat flew most of the Air Force's immediate close support in II, III and IV Corps, and with memorandum 050's removal of the Da Nang and Cam Ranh Bay F-4s already in the record the controllers' immediate requests wait for the A-29Cs, the Marines, the carriers and the gunships; the controller's wait, not the fighter's, is still most of the minutes (POS019-1); low confidence"
+
+[[push]]
+provision = "P051a"
+var = "AIR.losses"
+dlow = -55
+dhigh = -45
+at = "P2"
+conf = "low"
+note = "45–55 fewer US aircraft lost over the North and Laos in August 1965–December 1967 with the removal alone: the F-100s over the Laotian panhandle (Steel Tiger, Tiger Hound and the Misty fast controllers from mid-1967) and in the early Rolling Thunder packages, the B-57s' night armed reconnaissance of the panhandle and the kept A-1s over Barrel Roll and as rescue escorts; losses avoided by missions not flown, which Part 2 must weigh against what those missions did; low confidence, it could be a fifth either way"
+
+[[push]]
+provision = "P051a"
+var = "AIR.losses"
+dlow = -14
+dhigh = -10
+at = "P5"
+conf = "low"
+note = "10–14 fewer US aircraft lost over the North and Laos in 1972 with the removal alone: the F-111As of Linebacker and Linebacker II (history lost six to hostile action) and the last A-1s over Laos; low confidence"
+
+[[push]]
+provision = "P051a"
+var = "TRAIL.tonnage_arriving"
+dlow = 250
+dhigh = 350
+at = "P2"
+conf = "low"
+note = "250–350 tons a year more arriving in the South in 1966–67 with the removal alone, about 1 per cent of the flow: the B-57s' night armed reconnaissance of the panhandle's roads, the F-100s' Steel Tiger and Tiger Hound strikes and the Misty controllers' finds, and the kept A-1s' Trail work; the gunships, the Reapers, the B-52Js and B-1Bs and the F-15EX still work the segments; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence"
+
+[[push]]
+provision = "P051a"
+var = "TRAIL.tonnage_arriving"
+dlow = 200
+dhigh = 280
+at = "P4"
+conf = "low"
+note = "200–280 tons a year more arriving in 1969–71 with the removal alone: the 16–18 B-57G Tropic Moon III night intruders at Ubon (1970–72) and the last F-100 and A-1 Trail strikes; low confidence"
+
+[[push]]
+provision = "P051a"
+var = "US.personnel_demand"
+dlow = -8.5
+dhigh = -7.0
+at = "P2"
+conf = "low"
+note = "7,000–8,500 fewer US military personnel in Vietnam at the end of 1967 with the removal alone: the F-100 squadrons of the 3rd, 31st, 35th and 37th Tactical Fighter Wings, the B-57s at Phan Rang, the F-102 alert detachments and the kept A-1s' in-country share, with their maintainers, munitions handlers and wing support; the Thai bases' men are outside the count; low confidence"
+
+# ------------------------------------------------------------------ P051b pushes (144 F-16 Block 50, other things equal)
+[[push]]
+provision = "P051b"
+var = "STRIKE.responsiveness"
+dlow = -1.0
+dhigh = -0.7
+at = "P2"
+conf = "low"
+note = "0.7–1.0 minutes off the theater median by the end of 1967: the 35th Wing's 72 aircraft hold ground and airborne alert over II, III and IV Corps with GBU-12s, GBU-38s and APKWS on the Sniper's laser and confirm a controller's mark and kill on the first pass; seventy-two cannot replace the presence of two hundred and fifty, so the net with the removal is about 0.3–0.6 minutes slower than the record before this memorandum; low confidence"
+
+[[push]]
+provision = "P051b"
+var = "AIR.losses"
+dlow = -14
+dhigh = -10
+at = "P2"
+conf = "low"
+note = "net 10–14 fewer US aircraft lost over the North and Laos in August 1965–December 1967: about 20–26 F-16s lost, mostly Weasels trading with SA-2 batteries and guns, against about 32–38 aircraft of the rest of the force (F-15EX, the carriers' wings, the Marines, the B-52Js) not lost because the AGM-88C, the HTS pod and the MALD make the SA-2 batteries shut down or die; the second figure is the one Part 2 must test; low confidence, it could be half or double"
+
+[[push]]
+provision = "P051b"
+var = "AIR.losses"
+dlow = -8
+dhigh = -5
+at = "P5"
+conf = "low"
+note = "net 5–8 fewer US aircraft lost over the North and Laos in 1972: the densest SA-2 belts of the war, worked by the Weasels with HARM and MALD ahead of the F-15EX, the B-52Js and the decks; about 6–9 F-16s lost; low confidence"
+
+[[push]]
+provision = "P051b"
+var = "AIR.north_effect"
+dlow = 0.6
+dhigh = 0.9
+at = "P2"
+conf = "low"
+note = "0.6–0.9 points more of the North's 1964 power and bulk-fuel capacity out of action at the end of 1967: the 20th Wing's strike sorties with GBU-31s and GBU-39s on the restrike list, and its Weasels opening the defended targets to the rest; a small share beside the bombers and the F-15EX; low confidence"
+
+[[push]]
+provision = "P051b"
+var = "TRAIL.tonnage_arriving"
+dlow = -420
+dhigh = -330
+at = "P2"
+conf = "low"
+note = "330–420 tons a year less arriving in 1966–67: APKWS rockets, GBU-12s on the Sniper's laser and AGM-65s on trucks in the open on the panhandle's roads, fords and passes by day and on the pod's infrared at night, in the free-fire segments of memorandum 021; under triple canopy the pod sees nothing; net of the removal about 80–100 tons a year less; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence"
+
+[[push]]
+provision = "P051b"
+var = "US.personnel_demand"
+dlow = 2.0
+dhigh = 2.5
+at = "P2"
+conf = "low"
+note = "2,000–2,500 more US military personnel in Vietnam from 1965: the 35th Tactical Fighter Wing's three squadrons at Bien Hoa, Phan Rang and Phu Cat with their maintainers, munitions handlers, intelligence and mission planners and a share of three bases; the 20th Wing is in Thailand; low confidence"
+
+# ------------------------------------------------------------------ depends
+[[depend]]
+provision = "P051b"
+var = "AIR.north_defences"
+note = "what the Weasels buy depends on the SA-2 battalions and their radars: the AGM-88C kills the Fan Song when it radiates, and the battery that stays dark is suppressed, not destroyed; the guns aimed by eye are untouched by HARM"
+
+[[depend]]
+provision = "P051b"
+var = "STRIKE.responsiveness"
+note = "in the South the F-16 kills only what a controller can see and mark (POS019-1); the OA-1K and A-29C controllers of memorandum 019 and the ground teams are its eyes"
+
+[[depend]]
+provision = "P051b"
+var = "TRAIL.capacity"
+note = "what the APKWS, Paveway and Maverick kill on the Trail is trucks in the open; the Trail's capacity and its repair crews set how much that matters (POSMT02-2)"
+
+[[depend]]
+provision = "P051b"
+var = "SANCT.laos"
+note = "the free-fire segments of memorandum 021 (P021c) decide where in the panhandle the F-16 may strike movers without the embassy's validation"
+
+[[depend]]
+provision = "P051b"
+var = "LOG.ports"
+note = "munitions, fuel and spares come by sea through Sattahip, Cam Ranh Bay and Saigon; the two wings burn about 900–1,100 tons of jet fuel a day at full tempo"
+
+[[depend]]
+provision = "P051b"
+var = "LOG.engineers"
+note = "the F-16 needs a concrete runway of about 8,000 ft, clean of debris for its belly inlet, with revetments and munitions storage: Bien Hoa, Phan Rang, Phu Cat and Korat have them from 1965–66, aluminium matting does not serve"
+
+[[depend]]
+provision = "P051b"
+var = "VNAF.capability"
+note = "the VNAF keeps its 144 A-1s, 128 A-29Cs and 48 OA-1Ks (memorandum 019); the F-16 does not transfer, so nothing it does in the South survives the American departure"
