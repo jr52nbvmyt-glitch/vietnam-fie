@@ -23,7 +23,7 @@ The repository is the record. The conversation is scratch. Nothing you need may 
 | `CONTINUE` or `C` | The next part of the work in progress: `PART2.md`, `PART3.md`, or the next part of a baseline, checkpoint, meta-checkpoint or study run |
 | `BASELINE` | `procedures/BASELINE.md` |
 | `TNA` | `procedures/TNA.md` |
-| `CHECKPOINT` | `procedures/CHECKPOINT.md` |
+| `CHECKPOINT` | `procedures/CHECKPOINT-FORWARD.md` while `war_method = "FORWARD"` (R18); `procedures/CHECKPOINT.md` otherwise |
 | `META` or `META-CHECKPOINT` | `procedures/META.md` |
 | `STUDY <two or three areas of the war>` | `procedures/STUDY.md` — one study per area, one part per thread |
 | `VETO <event ID>` | `procedures/REVISIONS.md` |
