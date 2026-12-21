@@ -10,6 +10,8 @@ The war is written fresh, from the campaign's opening, forward in time, **with e
 
 Earlier WAR documents, the chapters in `history/chapters/`, the memoranda and their cards, the studies and history's own record are **sources of fact**: what each provision is and can do, the figures the record has judged, what happened historically. None of them is a skeleton. An earlier document is an earlier judgment, read as such and not adjusted.
 
+**The analytical weight is here (R19).** Provision threads are written to be enjoyed, and leave the judgment of the war to this run. A memorandum from 054 on gives the run its specifications, its limits, its pushes, short findings and a war brief; it does not argue what the provision does to the war. The run does that arguing itself, for every provision and for all of them together, and does not take a short finding as a finished judgment. The stories in Parts 1 and 2 are illustrations: an imagined scene there is not an event, binds nothing here and is never evidence. The run may tell the same moment differently or not at all.
+
 ## How it is written
 
 1. **Open.** `python3 scripts/fie.py war --init` (it opens `war/Wnn/` with the list of every provision). Read `build/INDEX.md` whole, the cards (`build/cards/`) of the provisions whose details you need, Part 2 of every memorandum since the last run (its `## War brief`), the latest WAR document, and the chapters' and studies' passages you need for facts (`fie.py grep`). The war briefs are **starting hints only**: a brief names where its author thought the provision reached, and the reach is always wider. The run weighs every provision against the whole war and never relies on a brief's list.

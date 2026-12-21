@@ -1,6 +1,10 @@
 # Memorandum NNN — Part 2 of 3 · §2 Integration and second-order effects · §3 Changes to existing forces
 <!-- audit -->
 
+## The stories
+
+### TITLE
+
 ## §2 Part A — Integration
 
 ### Functional systems
@@ -8,14 +12,6 @@
 ### Compound pairings
 <!-- card:interactions -->
 <!-- /card -->
-
-### The find-to-fix chain against the main force
-
-### The identify-to-neutralise chain against the VCI
-
-### Dependence on SECURE
-
-### The ADVISE cluster
 
 ### Against the stack
 <!-- card:stack -->
@@ -61,3 +57,5 @@
 <!-- /card -->
 
 ## §3 Changes to existing forces
+
+## War brief

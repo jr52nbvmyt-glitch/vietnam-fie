@@ -23,7 +23,16 @@ The second version makes the same argument. It puts it on the ground, follows on
 
 ---
 
-## Analysis (Parts 1 and 2)
+## Stories (Parts 1 and 2, R19)
+
+- **Start inside something happening.** A person, an hour, a problem. The explanation can wait a paragraph.
+- **One detail nobody would guess** is worth ten that anyone would. The odd true fact is the best thing on the page.
+- **Somebody wants something and may not get it.** A scene with no doubt in it is a description.
+- **Let people talk**, briefly, the way tired people do.
+- **Stop when it is over.** No moral, no summary, no sentence saying why it mattered if the reader can see it.
+- **True is better than invented when both are available**, and the reader is always told which is which.
+
+## Working notes (Parts 1 and 2)
 
 - **Open with the verdict, in a sentence a colonel could repeat at dinner.** Then the reasoning.
 - **One concrete case per argument.** A hamlet, a district chief, a battalion, a night. If the argument cannot be shown anywhere, ask whether it is true.

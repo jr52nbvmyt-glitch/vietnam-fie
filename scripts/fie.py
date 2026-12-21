@@ -2257,6 +2257,30 @@ def check_manifest(tok: str, m: dict, errors: list, warnings: list):
             errors.append(f"manifest status_change: '{sc.get('provision')}' is not an earlier provision")
 
 
+STORY_FROM = {1: 55, 2: 54}    # R19: the first memorandum whose Part 1 and Part 2 open with '## The stories'
+
+
+def story_part(tok: str, part: int) -> bool:
+    return tok.isdigit() and part in STORY_FROM and int(tok) >= STORY_FROM[part]
+
+
+def check_stories(text: str, part: int, fl: dict, errors: list, warnings: list) -> str:
+    """R19: Parts 1 and 2 are read for enjoyment — stories first and most of the words. Returns the audit clause."""
+    body = section(text, 2, "The stories")
+    if body is None:
+        errors.append(f"part{part}: '## The stories' is missing — the part opens with stories (RULES R19)")
+        return "stories: none"
+    n_ = len([1 for _, b in sections(body, 3) if words(b) >= 80])
+    need = fl.get("stories_per_part", 4) - (1 if part == 1 else 0)
+    least = fl.get("story_share", 0.6) - (0.1 if part == 1 else 0)
+    share = words(body) / max(1, words(text))
+    if n_ < need:
+        warnings.append(f"part{part}: {n_} stories, below the floor of {need} (R19)")
+    if share < least:
+        warnings.append(f"part{part}: the stories are {share:.0%} of the words, below {least:.0%} (R19) — shorten the notes, do not pad the stories")
+    return f"stories: {n_} ({share:.0%} of the words)"
+
+
 def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list, str, dict]:
     c = config()
     fl = c["floors"]
@@ -2276,6 +2300,8 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
     desig = designations(text)
     dev = m.get("deviation", {}).get(f"part{part}", "none")
     prov_ids = [p.get("id") for p in m.get("provision", [])]
+    told = story_part(tok, part)
+    st_clause = check_stories(text, part, fl, errors, warnings) + " · " if told else ""
 
     if part == 1:
         secs = {re.search(r"— (P\d{3}[a-z])\s*$", h).group(1): b for h, b in sections(text, 2)
@@ -2312,9 +2338,9 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
         used = {int(n) for n in re.findall(r"\[S(\d+)\]", text)}
         for n in sorted(srcs - used):
             warnings.append(f"sources.md: [S{n}] is never cited")
-        if len(desig) < fl["designations_per_part"]:
+        if not told and len(desig) < fl["designations_per_part"]:
             warnings.append(f"part1: ~{len(desig)} distinct designations, below the floor of {fl['designations_per_part']} (A11)")
-        audit = (f"Audit — Memo {tok}, Part 1/3 · v{read(ROOT / 'VERSION').strip()} · provisions: {len(prov_ids)} ({', '.join(prov_ids)}) · "
+        audit = (f"Audit — Memo {tok}, Part 1/3 · v{read(ROOT / 'VERSION').strip()} · {st_clause}provisions: {len(prov_ids)} ({', '.join(prov_ids)}) · "
                  f"dossier fields: {', '.join(field_counts) or '-'} (floor {fl['dossier_fields']}) · tagged figures: {len(TAG_RE.findall(strip_comments(text)))} · "
                  f"untagged warnings: {len(unt)} · sources: {len(srcs)} · designations: ~{len(desig)} (floor {fl['designations_per_part']}) · "
                  f"variables pushed: {len({x.get('var') for x in m.get('push', [])})} · structural deviation: {dev}")
@@ -2347,10 +2373,10 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
                 errors.append(f"part2: channel '### {ch}' is missing")
             elif ch == "Open channel":
                 filled += 1 if words(chan[ch]) >= 10 else 0
-            elif words(chan[ch]) >= 25:
+            elif words(chan[ch]) >= (10 if told else 25):
                 filled += 1
             else:
-                warnings.append(f"part2: channel '{ch}' has under 25 words — content or a defended null of two sentences")
+                warnings.append(f"part2: channel '{ch}' has under {10 if told else 25} words — content or a defended null")
         if filled < fl["channels"]:
             warnings.append(f"part2: {filled} channels with content, below the floor of {fl['channels']}")
         fids = []
@@ -2381,7 +2407,7 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
             warnings.append("part2: §3 is under 150 words")
         if manifests(("complete",)) and "Prior provisions" not in s3 and not re.search(r"P\d{3}[a-z]", s3):
             warnings.append("part2: §3 names no earlier provision — the checklist includes every prior injected unit by name")
-        if len(desig) < fl["designations_per_part"]:
+        if not told and len(desig) < fl["designations_per_part"]:
             warnings.append(f"part2: ~{len(desig)} distinct designations, below the floor of {fl['designations_per_part']} (A11)")
         npush_, ndep_ = memo_vars(m)
         st_req = matching_studies(set(npush_) | ndep_)
@@ -2401,7 +2427,7 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
         loaded = re.search(r"<!-- loaded: (.*?) -->", pack)
         if not pack:
             warnings.append("part2: no context pack was built (fie.py pack NNN --part 2)")
-        audit = (f"Audit — Memo {tok}, Part 2/3 · v{read(ROOT / 'VERSION').strip()} · cards loaded: {loaded.group(1) if loaded else 'none'} · "
+        audit = (f"Audit — Memo {tok}, Part 2/3 · v{read(ROOT / 'VERSION').strip()} · {st_clause}cards loaded: {loaded.group(1) if loaded else 'none'} · "
                  f"channels: {filled}/10 (floor {fl['channels']}) · findings numbered: {len(fids)} · employment concepts: {len(live)}"
                  f"{f' + {len(aband)} abandoned' if aband else ''} (floor {need}) · counter-directional: "
                  f"{'yes' if re.search(r'· Counter-directional', text) else 'searched, none found'} · strongest positive: "

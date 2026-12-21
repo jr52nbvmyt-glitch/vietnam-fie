@@ -106,6 +106,8 @@ Register lines are bullets in the register's own format (see the head of each re
 
 **Part 1** — per provision: `## §1.<n> <Designation> — P005a`, then `### D1 · …` through `### D16 · …` (field names in `procedures/PART1.md`).
 
+**Parts 1 and 2 from R19** — `## The stories` first, one `### <title>` per story (Part 2 from memorandum 054, Part 1 from 055). In Part 2 the chain, SECURE and ADVISE headings are optional, and §3 lists only what changes.
+
 **Part 2** — `## §2 Part A — Integration` · `### Against the stack` (from memorandum 031, with its `card:stack` block) · `### Against the studies` when the pack loads a study (one `<!-- against <slug>: … -->` per study) · `### Employment concepts` with `#### EC005-1 · <name>` (add `(abandoned)` to the name of an abandoned concept) · `## §2 Part B — Channels` with one `### <channel>` per channel, named exactly: Displacement · Bottleneck migration · Own-force opportunity cost · Counterfactual erasure · Perverse effect · Anticipation · Enemy detection and learning · Enemy adaptation cost · Cross-boundary feedback · Open channel · `## §2 Part C — Counter-directional finding and strongest positive effect` · `## §2 Findings register` · `## §3 Changes to existing forces`.
 
 A finding is a paragraph that opens with its bold ID: `**F005-7** (SECURE) …`. The counter-directional finding opens `**F005-12 · Counter-directional** …`; the strongest positive `**F005-13 · Strongest positive** …`.

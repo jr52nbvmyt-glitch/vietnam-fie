@@ -11,8 +11,38 @@
 3. The pack (`build/packs/PACK-NNN-part2.md`) was printed by `boot`; it is already read. If step 2 added variables, rebuild it (`fie.py pack NNN --part 2`) and read the new routing and ledgers. It holds: the routing table, the standing directives, errata, the cards of the earlier memoranda that share the most world variables with this one, a ledger for every variable this provision touches, the settled positions on those variables (without an original a reversal in the pack replaces), the provision index in short form (ID, designation, quantity, systems, arrival, status; full lines in `build/INDEX.md`, or `fie.py grep <ID>`), the gap register, and — under *Studies on these variables* — the summary, current values, questions and since-entries of every study the provision touches.
 4. **Second net.** Run `fie.py grep` on two to four terms that this provision's effects travel through — terms from its negative specification and its depends, not its name (e.g. `refugee`, `helicopter hours`, `district chief`). Read the hits that bear on it. This is how interactions that routing missed get found.
 5. If a card lacks a figure, finding or concept you need, find the line with `fie.py grep` and read that part of `memos/MMM/`. Tag what you take `[M…]` (A3b).
-6. **Write `part2.md`** to the standard below, in one Write call.
+6. **Write `part2.md`** as *R19 — what Part 2 is now* asks, in one Write call.
 7. `python3 scripts/fie.py finish NNN --part 2 --push`, then send `build/memos/NNN/Part-2.md`, and close.
+
+## R19 — what Part 2 is now
+
+**Part 2 is read for enjoyment** (RULES R19). It opens with `## The stories`, which take most of its words. The working notes come after, compact, under the headings the script reads. Where the standard further down this file asks for more analysis than this section does, this section wins; the standard remains as the list of things worth thinking about, because good stories come out of them.
+
+### The stories (`## The stories`)
+
+Four to eight stories, each under its own `### <title>`, together at least three-fifths of the part's words (CONFIG `[floors]` `stories_per_part`, `story_share`). Choose what would make a reader look up from the page:
+
+- **True stories from history** that show why the provision matters: the person, the odd fact, the blunder, the argument somebody lost and was right about. Research them (about six searches or fetches), record them in `sources.md`, tag them.
+- **Imagined scenes in this war**, one person's point of view at a named place and hour, with something at stake and a turn in it. Let the provision work in some and fail in at least one.
+- **The enemy's side.** At least one story is told from across the line, by a person with reasons of his or her own.
+- **Meetings with earlier provisions.** The best interactions are shown happening, not listed.
+
+Say once, before the first story, which are true and which are imagined. Do not explain a story's lesson after telling it; one sentence is enough where the reader would otherwise miss it. Vary them in length, mood and setting. No finding IDs, variable names or provision IDs in a story.
+
+### The working notes
+
+Everything a WAR run needs and the script checks, as short as it can be and still be clear. About 1,500–2,500 words in all, for one provision.
+
+- `## §2 Part A — Integration`: a sentence or two on what it joins; the `card:interactions` lines; `### Against the stack` with a `card:stack` block of one line per push (the earlier sum, this push, whether it compounds or saturates) and one `- course ·` line; `### Against the studies` with one line and one marker per study; `### Employment concepts`, each a `#### ECNNN-k` heading with two to four sentences. The headings for the find-to-fix chain, the VCI chain, SECURE and ADVISE are used only where there is something to say.
+- `## §2 Part B — Channels`: all ten headings, each with a finding of one to three sentences or a one-sentence null.
+- `## §2 Part C`: the counter-directional finding and the strongest positive, a short paragraph each. Both are still searched for honestly.
+- `## §2 Findings register`: the `card:findings` table and the `card:concepts` line.
+- `## §3 Changes to existing forces`: only what changes, as a list; earlier provisions by ID where their employment changes. Unchanged forces are not listed.
+- `## War brief`: as `procedures/WAR.md` asks. It is the one place the notes are not squeezed.
+
+The steps above (refine the manifest, the second net, `finish`) stand. The end, the rung, the date and the decisive events are not judged here.
+
+## The full standard — for reference, where R19 does not say otherwise
 
 ## §2 — what it must do
 
