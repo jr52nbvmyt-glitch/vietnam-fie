@@ -4,7 +4,7 @@
 memo = "054"
 title = "305th Military Intelligence Battalion, attached to MACV and dedicated to the Trail"
 received = "2026-12-21"
-status = "part1"
+status = "complete"
 version = "1.0.9"
 phases_changed = []
 links = ["045", "036", "030", "028", "021", "029", "018", "003"]

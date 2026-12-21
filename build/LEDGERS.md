@@ -374,6 +374,7 @@
 - P045a (memo 045) depends — the size, redundancy and repair tempo of the Trail set the number of strings needed and the share of the flow any field can see
 - P050b (memo 050) depends — what the StormBreaker and Maverick kill on the Trail is trucks in the open; the Trail's capacity and its repair crews set how much that matters (POSMT02-2)
 - P051b (memo 051) depends — what the APKWS, Paveway and Maverick kill on the Trail is trucks in the open; the Trail's capacity and its repair crews set how much that matters (POSMT02-2)
+- P054a (memo 054) depends — the Trail's spare road and repair labour set the ceiling on anything better targeting can do
 
 ## TRAIL.tonnage_arriving — Tonnage arriving in the South
 *Higher means more tonnage reaching RVN and the border base areas.*
@@ -412,12 +413,15 @@
 - P051b (memo 051) pushes -420 to -330 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P2 (low) — 330–420 tons a year less arriving in 1966–67: APKWS rockets, GBU-12s on the Sniper's laser and AGM-65s on trucks in the open on the panhandle's roads, fords and passes by day and on the pod's infrared at night, in the free-fire segments of memorandum 021; under triple canopy the pod sees nothing; net of the removal about 80–100 tons a year less; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence
 - P052a (memo 052) depends — what the Trail delivers to the border sets the pressure on the border garrisons
 - P053a (memo 053) depends — the armour and the gun belts it fights arrive down the Trail
+- P054a (memo 054) pushes -1.5% to -1% of history's figure by the end of P2 (low) — 1-1.5 percent less of history's tonnage arriving by the end of 1967: strikes chosen by what a binh tram cannot quickly replace and timed to the hours its stores are full, on aircraft already in the record; the shooters within reach and the Trail's redundancy cap it
+- P054a (memo 054) pushes -1.5% to -1% of history's figure by the end of P4 (low) — 1-1.5 percent less of history's tonnage arriving in 1969-71: the fuel pipeline's pump stations and repair stocks, and the dry-season stockpiles, followed as one system; Group 559's spare road absorbs the rest
 
 ## INFIL.personnel — Personnel infiltration
 *Higher means more infiltrators arriving.*
 
 - P045a (memo 045) pushes -1.5% to -1% of history's figure by the end of P1 (low) — added in Part 2: 1–1.5% fewer infiltrators arriving in 1964 and the first half of 1965, of a flow history estimated at about 12,000 for 1964, actually about 9,000 [S9]: the foot trail was the strings' best ground and the North's least careful, but until the segments' authority of August 1964 and the Ghostriders' first Laotian nights there was little to strike them with; the count, not the toll, is the gain of these months
 - P045a (memo 045) pushes -2.5% to -2% of history's figure by the end of P2 (low) — 2–2.5% fewer infiltrators arriving in 1965–67, narrowed in Part 2 from 2–3%: on history's estimate of 58,000–90,000 for 1966 alone [S9], about 1,500–2,000 men a year in 1966–67 killed, crippled or turned back sick on the march, over history's loss en route of up to a fifth in 1966 (DIRMT03-7), when strings at the infiltration corridors' way-stations and river crossings put the Reapers and Ghostriders on groups of 30–60 at their halts (EC045-1, F045-16); the infantry trails run beside the truck roads and are the same choke points; the larger effect is the first honest count of men leaving the Trail; low confidence, it could be half or double
+- P054a (memo 054) pushes -0.7% to -0.5% of history's figure by the end of P2 (low) — 0.5-0.7 percent fewer infiltrators arriving by the end of 1967: way-stations struck when a group is due in them, from march tables rebuilt out of prisoners' and captured itineraries
 
 ## INFIL.sea — Seaborne and Sihanoukville infiltration
 *Higher means more supply arriving by sea or through Cambodian ports.*
@@ -436,6 +440,7 @@
 - P043a (memo 043) pushes -32,000 to -26,000 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P7 (low) — 26,000–32,000 fewer tons of the 130mm ammunition, tank replacements and fuel landed by sea at Da Nang and Qui Nhon in the autumn of 1975 (EV011-3), revised in Part 2 on the reading of Washington: the barrier stood down at Haiphong on 27 January 1973 under the Paris Agreement and is re-imposed in September 1975 by a President with no other instrument (F043-19, EC043-5); Moscow does not escort, and the cargo comes by the Chinese railway and the coast road instead, about six to ten weeks later; the tons are delayed, not denied, and the push measures the sea, not the offensive; low confidence, it could plausibly be half or double, and on the likeliest reading about one chance in three that Washington does not re-impose the barrier at all. The P4 push of Part 1 (2,900–3,600 tons a year in 1969) is withdrawn from the vector: the port was closed at the end of 1971 in both wars, so the difference at the phase's end is nil, and the 1969 effect is carried in the events and the ledger
 - P043a (memo 043) depends — the record's watch on the sea, the RQ-4B orbits, E-2Ds and the Market Time line, tells the boarding ships which hull to stop
 - P048a (memo 048) pushes -150 to -100 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P2 (low) — 100–150 tons a year fewer reaching the enemy by sea and through Cambodian ports by 1967: Raider teams with Vietnamese partners raid the canal and river transfer points of the lower Delta and the An Xuyen and Kien Giang coast that the river leg of the Sihanoukville cargo and the last coastal junk traffic still use; most of this sea and river traffic was already closed or taxed by the Global Hawk, the barrier at Kompong Som (P043a) and DEVGRU's river watch (EV024-4), so the Raiders' share is small and partly the same tons
+- P054a (memo 054) depends — what the sea and Sihanoukville no longer carry must come down the Trail, and the battalion's estimates must follow it
 
 ## SANCT.cambodia — Value of the Cambodian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -460,6 +465,7 @@
 - P043a (memo 043) depends — withdrawn as a push in Part 2 (Part 1 had 1.5–2 fewer battalions based in Cambodia by 1967): a shortage of rounds changes how hard the B-2 Front's battalions fight, not where they rest, and the maritime study and POS003-2 hold the sanctuary's value in the ground bar; Sihanouk's reaction to boardings in his waters decides whether the overland route through Laos and the Mekong replaces the port
 - P048a (memo 048) pushes -1 to -0.5 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — 0.5–1 fewer main-force battalions based in Cambodia by 1967: partnered and unilateral raids and reconnaissance on the southern base areas along the Delta border (the Seven Mountains, the Parrot's Beak's southern face, Base Areas 704 and 709), where the other JSOC units are thinnest
 - P052a (memo 052) pushes +5 to +7 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — revised in Part 2 from 6-9: five to seven more enemy main-force battalions based in Cambodia at the end of 1967: denied War Zones C and D, the Iron Triangle and the Highlands base areas inside the South, the B-3 and B-2 Fronts move their rear across the border, where the record's air, the 8 km pursuit and the JSOC raids reach them and its conventional forces do not; less than Part 1 because Military Region 5's and the B-3 Front's northern battalions go to Laos (Base Areas 609 and 611 and the A Shau's Laotian end) and some of the lowland battalions drop a tier into the hamlets rather than leave (Part 2 F052-4, F052-5)
+- P054a (memo 054) depends — the Trail's southern legs and the B-2 Front's base areas run through Cambodia, where a cut can fall below need
 
 ## SANCT.laos — Value of the Laotian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -489,6 +495,8 @@
 - P050b (memo 050) depends — the free-fire segments of memorandum 021 (P021c) decide where in the panhandle the F-15EX may strike movers without the embassy's validation
 - P051b (memo 051) depends — the free-fire segments of memorandum 021 (P021c) decide where in the panhandle the F-16 may strike movers without the embassy's validation
 - P052a (memo 052) depends — the base areas beyond the western border stay sanctuary; holding the border means facing them
+- P054a (memo 054) pushes +0.4 to +0.55 [enemy logistic personnel in Laos (Group 559 and attached), thousands] by the end of P2 (low) — 400-550 more of Group 559's people held in Laos by the end of 1967: more repair crews, guards and guns at the places the battalion learns to name
+- P054a (memo 054) depends — Group 559's people are its subject, its source of prisoners and documents, and the labour that undoes its work
 
 ## FIND.main_force — Finding the main force
 *Higher means better ability to locate PAVN and VC main-force units.*
@@ -536,6 +544,8 @@
 - P045a (memo 045) depends — the fields cue and are confirmed by the Global Hawk's moving-target radar (P003b), the foliage radar and lidar (P036a, P036b), the Gray Eagles and Reapers (P018a, P018b) and the Palantir and Maven enterprise (P030c)
 - P049a (memo 049) depends — an airmobile force lands faster only where someone has found the enemy
 - P053a (memo 053) depends — a gun team kills what someone has found; its own sight does not see through canopy
+- P054a (memo 054) pushes +0.3 to +0.4 [% of main-force contacts the allies initiate on units already located] by the end of P2 (low) — 0.3-0.4 points more of main-force contacts begun on a located unit by the end of 1967: a regiment followed from the binh tram that fed it to the base area it was due in, handed to the corps before it arrives
+- P054a (memo 054) depends — it analyses what others collect: the sensor strings, the radars, the drones, the readers of signals and the road-watch teams
 
 ## FIND.vci — Identifying the VCI
 *Higher means better ability to identify VCI members inside the population.*
@@ -612,6 +622,7 @@
 - P042a (memo 042) depends — captured and sold devices and cells give the enemy a view of the infrared beams
 - P047b (memo 047) depends — added in Part 2: an inventory that shows the whole reserve on one screen shows it to every enemy agent inside the Central Logistics Command; the counter-intelligence of memorandum 032 and the need-to-know rules decide how much he reads
 - P048a (memo 048) depends — partnered operations leak through agents inside the Vietnamese units the teams fight beside
+- P054a (memo 054) depends — its target lists are worthless the day they are read in Hanoi; what goes to a Vietnamese staff may be
 
 ## FIX.capability — Fixing an enemy who chooses whether to fight
 *Higher means better ability to hold an enemy in place once found.*
@@ -699,6 +710,8 @@
 - P051b (memo 051) pushes -1 to -0.7 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 0.7–1.0 minutes off the theater median by the end of 1967: the 35th Wing's 72 aircraft hold ground and airborne alert over II, III and IV Corps with GBU-12s, GBU-38s and APKWS on the Sniper's laser and confirm a controller's mark and kill on the first pass; seventy-two cannot replace the presence of two hundred and fifty, so the net with the removal is about 0.3–0.6 minutes slower than the record before this memorandum; low confidence
 - P051b (memo 051) depends — in the South the F-16 kills only what a controller can see and mark (POS019-1); the OA-1K and A-29C controllers of memorandum 019 and the ground teams are its eyes
 - P053a (memo 053) pushes -1.5 to -1 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 1-1.5 minutes off the median from troops in contact to effective fire from the helicopter gun teams by the end of 1967, against the armed UH-1Y: a turreted 20mm that fires on the first pass without a run-in, and a sight that finds the muzzle flash at night; against history's UH-1B and C the gap is wider, but memorandum 049 has counted that part
+- P054a (memo 054) pushes -1 to -0.7 [minutes from a located target to fire on it (median, by the target type named in the note)] by the end of P2 (low) — 0.7-1 minute off the median for a moving target on a Trail segment at night by the end of 1967: the park, ford or siding a convoy will use is worked up beforehand, so the analyst confirms a known place instead of studying a new one
+- P054a (memo 054) depends — a finding moves nothing until a Ghostrider, a Reaper or a bomber acts on it; the battalion owns no weapon
 
 ## AIR.north_effect — Effect of the air campaign against the North
 *Higher means more effect on the North's capacity and will.*
@@ -808,6 +821,7 @@
 - P051a (memo 051) pushes -30 to -24 [US aircraft lost over the North and Laos in the phase] by the end of P4 (low) — added in Part 2: 24–30 fewer US aircraft lost over the North and Laos in 1969–71 with the removal alone: the last F-100s and Mistys over the panhandle to 1970–71, the B-57Gs over the Trail and the kept A-1s over Barrel Roll and the Plain of Jars; low confidence
 - P051b (memo 051) pushes -10 to -7 [US aircraft lost over the North and Laos in the phase] by the end of P4 (low) — added in Part 2: net 7–10 fewer in 1969–71: about 10–13 F-16s lost against about 17–23 aircraft of the campaign over the North that never halts in this war (E11, R15) and of the panhandle packages not lost under the Weasels; low confidence
 - P053a (memo 053) pushes -10 to -8 [US aircraft lost over the North and Laos in the phase] by the end of P4 (low) — revised in Part 2 from Part 1's 10-13: 8-10 fewer US helicopters lost over Laos in 1969-71 than the record's war with its Cobras: about four or five of the Cobras of Lam Son 719, two of SOG's gunships, and two or three lift ships saved by guns killed from beyond their range; the war of record's guns round Tchepone are thinner than history's, so fewer remain to be saved (F053-6)
+- P054a (memo 054) pushes -3 to -2.2 [US aircraft lost over the North and Laos in the phase] by the end of P2 (low) — 2-3 fewer US aircraft lost over Laos from August 1965 to the end of 1967: a gun-position file kept by one body of men who know which emplacements are occupied; net of the guns drawn to the better targets
 
 ## ARVN.effectiveness — ARVN combat effectiveness
 *Higher means more effective ARVN units in combat.*
@@ -1151,6 +1165,7 @@
 - P051b (memo 051) pushes +2 to +2.5 [US military personnel in Vietnam, thousands] by the end of P2 (low) — 2,000–2,500 more US military personnel in Vietnam from 1965: the 35th Tactical Fighter Wing's three squadrons at Bien Hoa, Phan Rang and Phu Cat with their maintainers, munitions handlers, intelligence and mission planners and a share of three bases; the 20th Wing is in Thailand; low confidence
 - P052a (memo 052) pushes +40 to +55 [US military personnel in Vietnam, thousands] by the end of P2 (low) — about 40,000-55,000 more Americans in Vietnam at the end of 1967: the garrisons and mobile forces that hold the South's interior base areas and its western border, on top of the force the record already holds; low confidence, could be half if the RVNAF takes the border
 - P053a (memo 053) pushes +0.7 to +0.95 [US military personnel in Vietnam, thousands] by the end of P3 (low) — 700-950 more US personnel in Vietnam at the 1968 peak: maintainers, ordnance and avionics men, less the door gunners the armed UH-1Ys carried
+- P054a (memo 054) pushes +0.56 to +0.63 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 560-630 more US personnel in Vietnam, the headquarters and two companies at Tan Son Nhut with the forward teams; the third company, 240-270, is in Thailand and not counted here
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -1433,6 +1448,7 @@
 - P052a (memo 052) pushes -2 to -1 [% telling Gallup that sending troops to Vietnam was not a mistake] by the end of P3 (low) on US.political_tolerance.public — one to two points fewer Americans telling Gallup the war was not a mistake at the end of 1968: more men and more dead in remote garrisons whose purpose is a map; small, because the aim is defensive and plainly so
 - P052a (memo 052) depends — the doctrine is a commitment Washington can withdraw; the clock is modelled as historical (the user's answer)
 - P053a (memo 053) depends — after March 1973 its Hellfires and depot parts are lines in a military aid vote
+- P054a (memo 054) depends — MACV closes in March 1973 and American air over Laos ends the same year; the battalion's work ends with them
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
