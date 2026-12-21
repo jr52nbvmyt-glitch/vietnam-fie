@@ -1,0 +1,138 @@
+# Manifest for memorandum 054. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "054"
+title = "305th Military Intelligence Battalion, attached to MACV and dedicated to the Trail"
+received = "2026-12-21"
+status = "part1"
+version = "1.0.9"
+phases_changed = []
+links = ["045", "036", "030", "028", "021", "029", "018", "003"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P054a"
+designation = "305th Military Intelligence Battalion, 111th Military Intelligence Brigade, US Army Intelligence Center of Excellence, Fort Huachuca, in its 2026 form and in its entirety: the headquarters and Companies A, B and C, the faculty and cadre of the 13-week Intelligence Analyst course (MOS 35F) and the students under instruction, deployed as an all-source analysis battalion attached to MACV and dedicated to interdicting logistics on the Trail [U: '305th military intelligence battalion in entirety attached to MAC-V and dedicated to interdicting logistics on the trail'; the user's ruling of 21 December 2026: 'The real 305th: intelligence analysts', instructors and students deployed as a Trail analysis battalion with no drones, intercept gear or interrogators of its own]"
+category = "isr"
+quantity = "one battalion, whole [U]: about 800-900 people on arrival, of whom about 180-220 faculty, cadre and staff and about 620-680 students [E: D2, low confidence]; kept at strength from CONUS with trained analysts [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~800-900 on arrival, about 560-630 of them in RVN and 240-270 at Nakhon Phanom in Thailand [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "constituted 17 November 1950 as the 305th Communication Reconnaissance Battalion; redesignated the 305th Military Intelligence Battalion 1 February 1990 and activated in the Regular Army 18 May 1990 as a training battalion [S1]"
+systems = ["FIND", "INTERDICT", "STRIKE"]
+status = "active"
+
+[[push]]
+provision = "P054a"
+var = "TRAIL.tonnage_arriving"
+plow = -1.5
+phigh = -1
+at = "P2"
+conf = "low"
+note = "1-1.5 percent less of history's tonnage arriving by the end of 1967: strikes chosen by what a binh tram cannot quickly replace and timed to the hours its stores are full, on aircraft already in the record; the shooters within reach and the Trail's redundancy cap it"
+
+[[push]]
+provision = "P054a"
+var = "TRAIL.tonnage_arriving"
+plow = -1.5
+phigh = -1
+at = "P4"
+conf = "low"
+note = "1-1.5 percent less of history's tonnage arriving in 1969-71: the fuel pipeline's pump stations and repair stocks, and the dry-season stockpiles, followed as one system; Group 559's spare road absorbs the rest"
+
+[[push]]
+provision = "P054a"
+var = "INFIL.personnel"
+plow = -0.7
+phigh = -0.5
+at = "P2"
+conf = "low"
+note = "0.5-0.7 percent fewer infiltrators arriving by the end of 1967: way-stations struck when a group is due in them, from march tables rebuilt out of prisoners' and captured itineraries"
+
+[[push]]
+provision = "P054a"
+var = "FIND.main_force"
+dlow = 0.3
+dhigh = 0.4
+at = "P2"
+conf = "low"
+note = "0.3-0.4 points more of main-force contacts begun on a located unit by the end of 1967: a regiment followed from the binh tram that fed it to the base area it was due in, handed to the corps before it arrives"
+
+[[push]]
+provision = "P054a"
+var = "STRIKE.responsiveness"
+dlow = -1
+dhigh = -0.7
+at = "P2"
+conf = "low"
+note = "0.7-1 minute off the median for a moving target on a Trail segment at night by the end of 1967: the park, ford or siding a convoy will use is worked up beforehand, so the analyst confirms a known place instead of studying a new one"
+
+[[push]]
+provision = "P054a"
+var = "SANCT.laos"
+dlow = 0.4
+dhigh = 0.55
+at = "P2"
+conf = "low"
+note = "400-550 more of Group 559's people held in Laos by the end of 1967: more repair crews, guards and guns at the places the battalion learns to name"
+
+[[push]]
+provision = "P054a"
+var = "AIR.losses"
+dlow = -3
+dhigh = -2.2
+at = "P2"
+conf = "low"
+note = "2-3 fewer US aircraft lost over Laos from August 1965 to the end of 1967: a gun-position file kept by one body of men who know which emplacements are occupied; net of the guns drawn to the better targets"
+
+[[push]]
+provision = "P054a"
+var = "US.personnel_demand"
+dlow = 0.56
+dhigh = 0.63
+at = "P1"
+conf = "medium"
+note = "560-630 more US personnel in Vietnam, the headquarters and two companies at Tan Son Nhut with the forward teams; the third company, 240-270, is in Thailand and not counted here"
+
+[[depend]]
+provision = "P054a"
+var = "STRIKE.responsiveness"
+note = "a finding moves nothing until a Ghostrider, a Reaper or a bomber acts on it; the battalion owns no weapon"
+
+[[depend]]
+provision = "P054a"
+var = "TRAIL.capacity"
+note = "the Trail's spare road and repair labour set the ceiling on anything better targeting can do"
+
+[[depend]]
+provision = "P054a"
+var = "FIND.main_force"
+note = "it analyses what others collect: the sensor strings, the radars, the drones, the readers of signals and the road-watch teams"
+
+[[depend]]
+provision = "P054a"
+var = "SANCT.laos"
+note = "Group 559's people are its subject, its source of prisoners and documents, and the labour that undoes its work"
+
+[[depend]]
+provision = "P054a"
+var = "SANCT.cambodia"
+note = "the Trail's southern legs and the B-2 Front's base areas run through Cambodia, where a cut can fall below need"
+
+[[depend]]
+provision = "P054a"
+var = "INFIL.sea"
+note = "what the sea and Sihanoukville no longer carry must come down the Trail, and the battalion's estimates must follow it"
+
+[[depend]]
+provision = "P054a"
+var = "US.political_tolerance"
+note = "MACV closes in March 1973 and American air over Laos ends the same year; the battalion's work ends with them"
+
+[[depend]]
+provision = "P054a"
+var = "INTEL.penetration"
+note = "its target lists are worthless the day they are read in Hanoi; what goes to a Vietnamese staff may be"
