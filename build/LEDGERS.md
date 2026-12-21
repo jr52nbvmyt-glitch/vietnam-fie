@@ -56,6 +56,7 @@
 *Higher means more refugees and more rural depopulation.*
 
 - P035b (memo 035) depends — where the front gives way the cantonments become refugee columns
+- P055a (memo 055) depends — when a coast falls its people go to the water, and a shallow ship with a large flat deck is where they will be put
 
 ## POP.civilian_harm — Civilian harm from all sides' operations
 *Higher means more civilian deaths and injuries.*
@@ -289,6 +290,7 @@
 - P012b (memo 012) pushes -3..-1 [v1.0.6 scale] (low) — the local force and guerrillas lose the cadres who recruit, supply and direct them
 - P030b (memo 030) depends — local force and guerrilla sappers can cut a buried trunk where they hold the ground at night; the second route and the satellites carry the load while it is spliced
 - P042b (memo 042) pushes -5% to -4% of history's figure by the end of P4 (low) — 4-5% fewer local-force and guerrilla fighters by the end of 1971: the guerrilla's night movement between hamlets costs him more men to the PF ambush, and the hamlet youth he recruits sees it; guerrilla squads and district companies, not the main force
+- P055a (memo 055) depends — a mine in the Long Tau is fired by a man on the bank; no ship in the stream reaches him
 
 ## VC.main_force — VC main force
 *Higher means stronger southern main-force units.*
@@ -441,6 +443,9 @@
 - P043a (memo 043) depends — the record's watch on the sea, the RQ-4B orbits, E-2Ds and the Market Time line, tells the boarding ships which hull to stop
 - P048a (memo 048) pushes -150 to -100 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P2 (low) — 100–150 tons a year fewer reaching the enemy by sea and through Cambodian ports by 1967: Raider teams with Vietnamese partners raid the canal and river transfer points of the lower Delta and the An Xuyen and Kien Giang coast that the river leg of the Sihanoukville cargo and the last coastal junk traffic still use; most of this sea and river traffic was already closed or taxed by the Global Hawk, the barrier at Kompong Som (P043a) and DEVGRU's river watch (EV024-4), so the Raiders' share is small and partly the same tons
 - P054a (memo 054) depends — what the sea and Sihanoukville no longer carry must come down the Trail, and the battalion's estimates must follow it
+- P055a (memo 055) pushes -100 to -80 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P1 (low) — 80-100 tons a year fewer reaching the enemy by sea by mid-1965: about one more trawler of the 1964 season stopped, by a ship and a helicopter that can follow it into three fathoms where a destroyer turns away
+- P055a (memo 055) pushes -230 to -190 [tons a year reaching the enemy by sea and through Cambodian ports] by the end of P2 (low) — revised in Part 2 from 270-350, because Bangkok had already stopped most of the Thai coasters and P024a and P048a work the same creeks: 190-230 tons a year fewer by the end of 1967: ships of the quarantine's own in the Gulf of Thailand, shallow enough for the Kampot coast, with a radar drone on the coasters and lighters that work inside the destroyers; about a tenth of what still landed
+- P055a (memo 055) depends — the enemy's sea routes are the ships' work; by 1965 the trawlers are nearly gone and the rest goes through Sihanoukville
 
 ## SANCT.cambodia — Value of the Cambodian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -466,6 +471,7 @@
 - P048a (memo 048) pushes -1 to -0.5 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — 0.5–1 fewer main-force battalions based in Cambodia by 1967: partnered and unilateral raids and reconnaissance on the southern base areas along the Delta border (the Seven Mountains, the Parrot's Beak's southern face, Base Areas 704 and 709), where the other JSOC units are thinnest
 - P052a (memo 052) pushes +5 to +7 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — revised in Part 2 from 6-9: five to seven more enemy main-force battalions based in Cambodia at the end of 1967: denied War Zones C and D, the Iron Triangle and the Highlands base areas inside the South, the B-3 and B-2 Fronts move their rear across the border, where the record's air, the 8 km pursuit and the JSOC raids reach them and its conventional forces do not; less than Part 1 because Military Region 5's and the B-3 Front's northern battalions go to Laos (Base Areas 609 and 611 and the A Shau's Laotian end) and some of the lowland battalions drop a tier into the hamlets rather than leave (Part 2 F052-4, F052-5)
 - P054a (memo 054) depends — the Trail's southern legs and the B-2 Front's base areas run through Cambodia, where a cut can fall below need
+- P055a (memo 055) depends — the Gulf of Thailand station exists because the B-2 Front is fed through a Cambodian port nobody may strike
 
 ## SANCT.laos — Value of the Laotian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -1166,6 +1172,7 @@
 - P052a (memo 052) pushes +40 to +55 [US military personnel in Vietnam, thousands] by the end of P2 (low) — about 40,000-55,000 more Americans in Vietnam at the end of 1967: the garrisons and mobile forces that hold the South's interior base areas and its western border, on top of the force the record already holds; low confidence, could be half if the RVNAF takes the border
 - P053a (memo 053) pushes +0.7 to +0.95 [US military personnel in Vietnam, thousands] by the end of P3 (low) — 700-950 more US personnel in Vietnam at the 1968 peak: maintainers, ordnance and avionics men, less the door gunners the armed UH-1Ys carried
 - P054a (memo 054) pushes +0.56 to +0.63 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 560-630 more US personnel in Vietnam, the headquarters and two companies at Tan Son Nhut with the forward teams; the third company, 240-270, is in Thailand and not counted here
+- P055a (memo 055) pushes +0.28 to +0.32 [US military personnel in Vietnam, thousands] by the end of P1 (medium) — 280-320 more US personnel in Vietnam, the shore detachments that keep ten thinly crewed ships running; the crews are afloat and not counted here
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -1226,6 +1233,7 @@
 - P051b (memo 051) pushes -3 to -1 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — added in Part 2: 1–3 fewer Americans killed by hostile action in 1967: about 3–5 F-16 pilots killed over the North and the passes, against about 5–7 aircrew of the Air Force's other packages not killed because the Weasels are with them (F051-2); the APKWS's lives on the ground are inside F051-20's range; low confidence
 - P052a (memo 052) pushes +350 to +450 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — revised in Part 2 from 500-700: about 350-450 more Americans killed by hostile action in 1967, net: the border and base-area garrisons in the A Shau, on the Khe Sanh plateau and in the Highlands die by mortar, rocket, sapper, mine on the resupply road and the helicopter shot down in the monsoon, not by the set-piece siege the record's B-52Js and coordinate cell have already taken from the enemy (POS005-3; Dak To at 140-180 dead, W03-36), against fewer dead in the populated lowlands the enemy can no longer stage into from inside the South (Part 2 F052-7, F052-13)
 - P053a (memo 053) pushes -50 to -38 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — revised in Part 2 from Part 1's 45-60: 38-50 fewer US killed by hostile action in 1967: crews of two instead of four in the slots that were Hueys, and pinned companies and landing zones covered by a turreted cannon and guided weapons, net of the men the AC-130Js, OA-1Ks and night devices already save and of the dead at the arming points; low confidence, it could be half or double (F053-1, F053-9)
+- P055a (memo 055) pushes -3 to -2 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — revised in Part 2 from 4-6, the sweepers being already safer here than in history (P024a): 2-3 fewer Americans killed in 1967: unmanned boats take the sweeps in the wide reaches and the river mouths where a manned 57-foot sweeper would have gone, and a surgeon's helicopter stands closer to the coastal patrols
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -1288,6 +1296,8 @@
 - P050b (memo 050) depends — munitions, fuel and spares come by sea through Sattahip, Cam Ranh Bay and Da Nang; the wing burns about 1,000–1,200 tons of jet fuel a day at full tempo
 - P051b (memo 051) depends — munitions, fuel and spares come by sea through Sattahip, Cam Ranh Bay and Saigon; the two wings burn about 900–1,100 tons of jet fuel a day at full tempo
 - P053a (memo 053) depends — missiles, guided rockets and 2026 spares from CONUS by sea and air
+- P055a (memo 055) pushes +0.1% to +0.2% of history's figure by the end of P2 (low) — revised in Part 2 from 0.3-0.4, the record's river being hardly ever closed (P024a): 0.1-0.2 percent more cleared at Saigon by the end of 1967: fewer hours of the Long Tau closed for a mine or a rumour of one; the river's approaches and Vung Tau roads are swept, the narrow river itself still needs the small boats and the banks held
+- P055a (memo 055) depends — the ships live on distillate fuel, parts and technicians landed at Cam Ranh Bay and Subic, and their maintenance competes for the same piers
 
 ## LOG.distribution — In-country distribution
 *Higher means better road, rail and air distribution.*
@@ -1322,6 +1332,7 @@
 - P047c (memo 047) depends — the depots are only as useful as Route 1, Route 19 and the coastal shipping that feed them
 - P049a (memo 049) depends — a third more JP fuel an hour at every forward refuelling point, carried by road, coastal shipping and Chinook
 - P053a (memo 053) depends — JP fuel, 20mm, APKWS and Hellfire at forward arming and refuelling points, by road and Chinook
+- P055a (memo 055) depends — a part for a waterjet moves from CONUS to An Thoi by the same air and coastal lift as everything else
 
 ## LOG.helicopter_hours — Helicopter hours available
 *Higher means more lift hours available.*
@@ -1449,6 +1460,7 @@
 - P052a (memo 052) depends — the doctrine is a commitment Washington can withdraw; the clock is modelled as historical (the user's answer)
 - P053a (memo 053) depends — after March 1973 its Hellfires and depot parts are lines in a military aid vote
 - P054a (memo 054) depends — MACV closes in March 1973 and American air over Laos ends the same year; the battalion's work ends with them
+- P055a (memo 055) depends — the quarantine is worth what Washington will do when a master refuses to stop, and after August 1973 a warship off this coast may do little else
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*

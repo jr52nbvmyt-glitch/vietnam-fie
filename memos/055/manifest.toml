@@ -3,7 +3,7 @@
 memo = "055"
 title = "Ten Independence-class littoral combat ships with their helicopters and drones"
 received = "2026-12-21"
-status = "part1"
+status = "complete"
 version = "1.0.9"
 phases_changed = []
 links = ["043", "041", "037", "003", "024", "032", "021", "052"]
@@ -36,29 +36,29 @@ note = "80-100 tons a year fewer reaching the enemy by sea by mid-1965: about on
 [[push]]
 provision = "P055a"
 var = "INFIL.sea"
-dlow = -350
-dhigh = -270
+dlow = -230
+dhigh = -190
 at = "P2"
 conf = "low"
-note = "270-350 tons a year fewer by the end of 1967: ships of the quarantine's own in the Gulf of Thailand, shallow enough for the Kampot coast, with a radar drone on the coasters and lighters that work inside the destroyers; about a sixth of what still landed"
+note = "revised in Part 2 from 270-350, because Bangkok had already stopped most of the Thai coasters and P024a and P048a work the same creeks: 190-230 tons a year fewer by the end of 1967: ships of the quarantine's own in the Gulf of Thailand, shallow enough for the Kampot coast, with a radar drone on the coasters and lighters that work inside the destroyers; about a tenth of what still landed"
 
 [[push]]
 provision = "P055a"
 var = "LOG.ports"
-plow = 0.3
-phigh = 0.4
+plow = 0.1
+phigh = 0.2
 at = "P2"
 conf = "low"
-note = "0.3-0.4 percent more cleared at Saigon by the end of 1967: fewer hours of the Long Tau closed for a mine or a rumour of one; the river's approaches and Vung Tau roads are swept, the narrow river itself still needs the small boats and the banks held"
+note = "revised in Part 2 from 0.3-0.4, the record's river being hardly ever closed (P024a): 0.1-0.2 percent more cleared at Saigon by the end of 1967: fewer hours of the Long Tau closed for a mine or a rumour of one; the river's approaches and Vung Tau roads are swept, the narrow river itself still needs the small boats and the banks held"
 
 [[push]]
 provision = "P055a"
 var = "US.casualties"
-dlow = -6
-dhigh = -4
+dlow = -3
+dhigh = -2
 at = "P2"
 conf = "low"
-note = "4-6 fewer Americans killed in 1967: unmanned boats take the sweeps in the wide reaches and the river mouths where a manned 57-foot sweeper would have gone, and a surgeon's helicopter stands closer to the coastal patrols"
+note = "revised in Part 2 from 4-6, the sweepers being already safer here than in history (P024a): 2-3 fewer Americans killed in 1967: unmanned boats take the sweeps in the wide reaches and the river mouths where a manned 57-foot sweeper would have gone, and a surgeon's helicopter stands closer to the coastal patrols"
 
 [[push]]
 provision = "P055a"
