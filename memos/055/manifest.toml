@@ -1,0 +1,105 @@
+# Manifest for memorandum 055. status and phases_changed are set by fie.py.
+
+memo = "055"
+title = "Ten Independence-class littoral combat ships with their helicopters and drones"
+received = "2026-12-21"
+status = "part1"
+version = "1.0.9"
+phases_changed = []
+links = ["043", "041", "037", "003", "024", "032", "021", "052"]
+
+[deviation]
+part1 = "none"
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P055a"
+designation = "Independence-class littoral combat ship (LCS, even-numbered hulls, Austal USA), US Navy, 2026 configuration at the build standard of the last hulls, with its aviation detachment: aluminium trimaran of 418 ft drawing about 14 ft, Mk 110 57mm gun, SeaRAM, eight RGM-184A Naval Strike Missiles, Sea GIRAFFE radar, an 11,100 sq ft flight deck and a 15,200 sq ft mission bay; seven ships with the surface warfare mission package and three with the mine countermeasures package; each embarking one MH-60S Seahawk and one MQ-8C Fire Scout [U: '10x LCS of your choice of class, with associated aircraft to USN'; the class and the split of packages are COMUSMACV's choice]"
+category = "naval"
+quantity = "10 ships [U]; 10 MH-60S and 10 MQ-8C, one of each a ship [E: the class's standard air detachment]; 7 surface warfare and 3 mine countermeasures packages [E: D1]; kept at strength from CONUS [U: CONFIG provisions_sustained]"
+ceiling_spaces = "~280-320 in RVN, the maintenance and mission-package detachments at Cam Ranh Bay, Vung Tau and An Thoi [E: D2]; ~930-950 afloat in ten ships, with a second crew for each ship outside the theater [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "lead ship commissioned 16 January 2010; last of the class, USS Pierre (LCS-38), commissioned 15 November 2025"
+systems = ["INTERDICT", "FIND", "SUSTAIN"]
+status = "active"
+
+[[push]]
+provision = "P055a"
+var = "INFIL.sea"
+dlow = -100
+dhigh = -80
+at = "P1"
+conf = "low"
+note = "80-100 tons a year fewer reaching the enemy by sea by mid-1965: about one more trawler of the 1964 season stopped, by a ship and a helicopter that can follow it into three fathoms where a destroyer turns away"
+
+[[push]]
+provision = "P055a"
+var = "INFIL.sea"
+dlow = -350
+dhigh = -270
+at = "P2"
+conf = "low"
+note = "270-350 tons a year fewer by the end of 1967: ships of the quarantine's own in the Gulf of Thailand, shallow enough for the Kampot coast, with a radar drone on the coasters and lighters that work inside the destroyers; about a sixth of what still landed"
+
+[[push]]
+provision = "P055a"
+var = "LOG.ports"
+plow = 0.3
+phigh = 0.4
+at = "P2"
+conf = "low"
+note = "0.3-0.4 percent more cleared at Saigon by the end of 1967: fewer hours of the Long Tau closed for a mine or a rumour of one; the river's approaches and Vung Tau roads are swept, the narrow river itself still needs the small boats and the banks held"
+
+[[push]]
+provision = "P055a"
+var = "US.casualties"
+dlow = -6
+dhigh = -4
+at = "P2"
+conf = "low"
+note = "4-6 fewer Americans killed in 1967: unmanned boats take the sweeps in the wide reaches and the river mouths where a manned 57-foot sweeper would have gone, and a surgeon's helicopter stands closer to the coastal patrols"
+
+[[push]]
+provision = "P055a"
+var = "US.personnel_demand"
+dlow = 0.28
+dhigh = 0.32
+at = "P1"
+conf = "medium"
+note = "280-320 more US personnel in Vietnam, the shore detachments that keep ten thinly crewed ships running; the crews are afloat and not counted here"
+
+[[depend]]
+provision = "P055a"
+var = "INFIL.sea"
+note = "the enemy's sea routes are the ships' work; by 1965 the trawlers are nearly gone and the rest goes through Sihanoukville"
+
+[[depend]]
+provision = "P055a"
+var = "SANCT.cambodia"
+note = "the Gulf of Thailand station exists because the B-2 Front is fed through a Cambodian port nobody may strike"
+
+[[depend]]
+provision = "P055a"
+var = "LOG.ports"
+note = "the ships live on distillate fuel, parts and technicians landed at Cam Ranh Bay and Subic, and their maintenance competes for the same piers"
+
+[[depend]]
+provision = "P055a"
+var = "LOG.distribution"
+note = "a part for a waterjet moves from CONUS to An Thoi by the same air and coastal lift as everything else"
+
+[[depend]]
+provision = "P055a"
+var = "US.political_tolerance"
+note = "the quarantine is worth what Washington will do when a master refuses to stop, and after August 1973 a warship off this coast may do little else"
+
+[[depend]]
+provision = "P055a"
+var = "VC.local_force"
+note = "a mine in the Long Tau is fired by a man on the bank; no ship in the stream reaches him"
+
+[[depend]]
+provision = "P055a"
+var = "POP.displacement"
+note = "when a coast falls its people go to the water, and a shallow ship with a large flat deck is where they will be put"
