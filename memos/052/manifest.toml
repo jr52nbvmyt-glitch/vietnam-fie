@@ -1,0 +1,143 @@
+# Manifest for memorandum 052. Fill every field; `fie.py check` rejects blanks.
+# status and phases_changed are set by fie.py; leave them alone.
+
+memo = "052"
+title = "US doctrine of 1964: pacification and nation building in the South pursued together with the unification of all Vietnam under the Republic, the aim met at least by holding Saigon, Hanoi and Haiphong; ground war in the North authorised from the Gulf of Tonkin"
+received = "2026-12-21"
+status = "part1"
+version = "1.0.6"
+phases_changed = []
+links = ["001", "002", "006", "012", "013", "021", "044", "047"]
+
+[deviation]
+part1 = "P052a is a doctrine and a war aim, not a system. Its sixteen fields are read as an institutional provision (procedures/PART1.md): D3 instruments and authorities, D4 information inputs, D5 throughput and capacity, D6 the reporting chain and the interface with the GVN and RVNAF, D7 reach and security preconditions; and, because the aim carries a ground campaign in the North with it, D3, D5, D7, D8 and D10 also give the order of battle the aim needs, the ports and beaches it needs and the threat it meets. The doctrine creates no unit and no equipment; the forces it needs come from the historical force and the provision index (A3a)."
+part2 = "none"
+part3 = "none"
+
+[[provision]]
+id = "P052a"
+designation = "United States strategic doctrine for Vietnam, adopted 1 January 1964 [U]: the simultaneous pursuit of (1) pacification and nation building in the Republic of Vietnam and (2) the unification of the whole of Vietnam under the Republic, the aim satisfied at least by allied control of Saigon, Hanoi and Haiphong [U]; ground operations in the Democratic Republic of Vietnam authorised by Washington with the Gulf of Tonkin incident of 2-4 August 1964 as the trigger [U: the user's answer of 21 Dec 2026, option (b)]; American political tolerance still modelled as historical, so the commitment may erode [U: the same answer, option 2]"
+category = "institutional"
+quantity = "one doctrine, binding on MACV, CINCPAC, the Joint Chiefs, the Embassy and the US agencies in Vietnam [U]; executed with forces of the historical force and the provision index, the ground campaign in the North sized at about two corps of 6-8 US divisions with RVNAF and allied divisions alongside [E: D5, the Red River Delta's area and the PAVN's home strength]"
+ceiling_spaces = "none for the doctrine itself, beyond a planning staff of about 150-250 at MACV and CINCPAC [E: a joint operational planning group on the 2026 model]; the ground campaign it authorises draws about 170,000-200,000 more US spaces by the end of 1968 [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
+arrival = "1964-01-01"
+in_service = "no real-world counterpart; nearest precedents NSC 81/1 (9 Sep 1950, the crossing of the 38th parallel to unify Korea) and CORDS (9 May 1967)"
+systems = ["SECURE", "ADVISE", "STRIKE", "SUSTAIN"]
+status = "active"
+
+[[push]]
+provision = "P052a"
+var = "US.personnel_demand"
+dlow = 170
+dhigh = 200
+at = "P3"
+conf = "low"
+note = "about 170,000-200,000 more Americans in Vietnam at the end of 1968: the two corps of the Red River Delta campaign, their logistics tail through Haiphong and the beaches, and the garrison of the held cities, on top of a southern force the pacification half does not release; low confidence because the date of the landing is MACV's and the WAR run's"
+
+[[push]]
+provision = "P052a"
+var = "INTL.chinese_intervention_risk"
+dlow = 150
+dhigh = 180
+at = "P2"
+conf = "low"
+note = "about 150,000-180,000 more Chinese military personnel in the North by the end of 1967 than history's peak of about 170,000: the June 1965 undertaking that Chinese troops would be Hanoi's strategic reserve if American ground forces invaded is called on, and line divisions follow the engineers and anti-aircraft divisions; low confidence: Peking could commit far more or hold at the Red River"
+
+[[push]]
+provision = "P052a"
+var = "PAVN.strength_south"
+plow = -30
+phigh = -25
+at = "P3"
+conf = "low"
+note = "a quarter to three-tenths fewer PAVN troops in the South and the border base areas at the end of 1968: the threat to the Red River Delta holds the strategic reserve and recalls divisions home; low confidence, the North could as well throw more south to force the invasion's abandonment"
+
+[[push]]
+provision = "P052a"
+var = "US.casualties"
+dlow = 2500
+dhigh = 3000
+at = "P3"
+conf = "low"
+note = "about 2,500-3,000 more Americans killed by hostile action in 1968, the landings, the Delta's dikes and the cities, less the fighting in the South the recalled divisions do not do; could be double if the Chinese fight"
+
+[[push]]
+provision = "P052a"
+var = "POP.night_control"
+dlow = 1
+dhigh = 2
+at = "P2"
+conf = "low"
+note = "one to two points more of the rural population held after dark by the end of 1967: pacification co-equal in priority and money with the main-force war from 1964, so the RVNAF's territorial mission and the province programmes are resourced before the divisions arrive; small because land reform, the police, Phoenix and CORDS from 1965 already hold most of it"
+
+[[push]]
+provision = "P052a"
+var = "GVN.admin_capacity"
+dlow = 3
+dhigh = 5
+at = "P2"
+conf = "low"
+note = "three to five points more of villages with a resident elected council by the end of 1967: nation building named as a war aim puts the village elections and their money in the Embassy's and MACV's first line from 1964 rather than 1967"
+
+[[push]]
+provision = "P052a"
+var = "INTL.communist_aid"
+plow = 20
+phigh = 25
+at = "P2"
+conf = "low"
+note = "a fifth to a quarter more Soviet and Chinese aid to the North in 1967: a declared aim of ending the DRV makes its survival the patrons' own stake"
+
+[[push]]
+provision = "P052a"
+var = "US.political_tolerance.public"
+dlow = -4
+dhigh = -2
+at = "P3"
+conf = "low"
+note = "two to four points fewer Americans telling Gallup the war was not a mistake at the end of 1968: a war of conquest with a Chinese army across the river and a larger draft; a rally after the landings is likely and short"
+
+[[depend]]
+provision = "P052a"
+var = "US.political_tolerance"
+note = "the doctrine is a commitment Washington can withdraw; the clock is modelled as historical (the user's answer)"
+
+[[depend]]
+provision = "P052a"
+var = "HANOI.will"
+note = "an aim to end the DRV leaves Hanoi nothing to settle for; its will is fixed at rung 4 and the doctrine removes any lower rung"
+
+[[depend]]
+provision = "P052a"
+var = "LOG.ports"
+note = "Haiphong's port and the beaches of Thanh Hoa and Nam Dinh must be opened and cleared under fire"
+
+[[depend]]
+provision = "P052a"
+var = "LOG.distribution"
+note = "the southern pacification force and the northern army compete for the same lift"
+
+[[depend]]
+provision = "P052a"
+var = "AIR.north_effect"
+note = "the bombing of the North (P013a) sets the state of the Delta's power, fuel and transport the invasion meets"
+
+[[depend]]
+provision = "P052a"
+var = "AIR.north_defences"
+note = "the guns and SA-2 battalions of the Red River Delta are the landing's first threat"
+
+[[depend]]
+provision = "P052a"
+var = "ARVN.effectiveness"
+note = "the RVNAF must hold the South's territorial war and take part in the North's"
+
+[[depend]]
+provision = "P052a"
+var = "GVN.political_stability"
+note = "unification under the Republic needs a Saigon government the North's population can be governed by"
+
+[[depend]]
+provision = "P052a"
+var = "ADVISE.leverage"
+note = "nation building rides on the advisers' leverage over province and district"
