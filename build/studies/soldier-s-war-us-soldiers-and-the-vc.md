@@ -1,5 +1,5 @@
 # Study: The soldier's war: US soldiers and the VC (`studies/soldier-s-war-us-soldiers-and-the-vc.md`)
-*Written ST05 · reflects the record after memo 051 · last folded — · tags: US.casualties, US.unit_quality, MED.survival, ENEMY.engagement_control, FIX.capability, FIND.main_force, VC.main_force, VC.local_force, VC.recruitment, SUBVERT.defection, POP.civilian_harm*
+*Written ST05 · reflects the record after memo 051 · last folded — · tags: US.casualties, US.unit_quality, MED.survival, ENEMY.engagement_control, FIX.capability, FIND.main_force, VC.main_force, VC.local_force, VC.recruitment, SUBVERT.defection, POP.civilian_harm · RE-RUN ADVISED: CP11: the study was written against W03, which W04 has replaced as the war of record: the American force stands at about 445,000 and not 340,000 at its height, American dead are about 42,300 and not 23,000-27,000, and the doctrine's garrisons (memorandum 052) and the Vipers (053) are absent from it*
 
 ## Summary — the state of the area now
 

@@ -6,8 +6,8 @@ tags = ["US.casualties", "US.unit_quality", "MED.survival", "ENEMY.engagement_co
 written = "ST05"     # the study run that wrote this text
 as_of = "051"       # the last memorandum the text reflects
 folded = ""          # the last checkpoint (or revision) that folded since-entries into the text
-rerun = false        # set by a checkpoint when the study has drifted enough to need a fresh STUDY run
-rerun_reason = ""
+rerun = true        # set by a checkpoint when the study has drifted enough to need a fresh STUDY run
+rerun_reason = "CP11: the study was written against W03, which W04 has replaced as the war of record: the American force stands at about 445,000 and not 340,000 at its height, American dead are about 42,300 and not 23,000-27,000, and the doctrine's garrisons (memorandum 052) and the Vipers (053) are absent from it"
 
 # The study's own judgments, for variables and facets that are NOT headline variables (those live in the
 # chapters' end vectors and are judged there with an amend file). One table per phase, as at the phase's end

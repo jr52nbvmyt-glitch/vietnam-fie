@@ -1,5 +1,5 @@
 # Study: US and ARVN small arms and individual weapons against the enemy's and against history (`studies/us-and-arvn-small-arms-and-individual-weapons-ag.md`)
-*Written ST03 · reflects the record after memo 024 · last folded CP06 · tags: ARVN.effectiveness, RFPF.effectiveness, ARVN.self_sufficiency, ENEMY.engagement_control, FIX.capability, US.casualties, VC.main_force, VC.local_force, INTL.communist_aid · RE-RUN ADVISED: CP08: eleven since-entries (memoranda 025–036); memoranda 026 and 027 replaced the armour, the M60, the M79, the sniper rifle and the shotgun that the study still teaches, it has no Primer or Inventory under R06, and memorandum 035's outpost value was re-judged at CP08*
+*Written ST03 · reflects the record after memo 024 · last folded CP06 · tags: ARVN.effectiveness, RFPF.effectiveness, ARVN.self_sufficiency, ENEMY.engagement_control, FIX.capability, US.casualties, VC.main_force, VC.local_force, INTL.communist_aid · RE-RUN ADVISED: CP11: the war of record (W04) arms the squads with memoranda 025-027 and 042's kit, which replaced the armour, the M60, the M79, the sniper rifle and the shotgun that the study still teaches, and loses weapons with the provinces of 1975-78. The study has no Primer or Inventory (R06). 24 since-entries wait*
 
 ## Summary — the state of the area now
 

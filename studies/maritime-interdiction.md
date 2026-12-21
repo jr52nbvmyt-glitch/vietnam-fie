@@ -7,7 +7,7 @@ written = "ST01"     # the study run that wrote this text
 as_of = "024"
 folded = "CP06"
 rerun = true
-rerun_reason = "R03 retired the −10..+10 scale and the 21 values withdrawn at CP03 are still unjudged; CP06 folded memoranda 018–024 and carried five values in units, settled Q-1's date and Q-4's scope, and still advises a fresh STUDY of this area, the most overdue in the record (DIRMT02-3): it needs a Primer and Inventory (R06), the riverine war of G-19 and the sea of 1976"
+rerun_reason = "CP11: the war of record (W04) carries a quarantine from January 1965 to December 1976 that put the North's heavy arms on China's railway, about 650,000 tons by sea in 1977, and the sea evacuations of Hue and Da Nang, none of which the study knows. It is the most overdue study in the record (DIRMT02-3) and lacks a Primer and Inventory (R06). 11 since-entries wait"
 
 # The study's own judgments, for variables and facets that are NOT headline variables (those live in the
 # chapters' end vectors and are judged there with an amend file). One table per phase, as at the phase's end

@@ -7,7 +7,7 @@ written = "ST03"     # the study run that wrote this text
 as_of = "024"
 folded = "CP06"
 rerun = true
-rerun_reason = "CP08: eleven since-entries (memoranda 025–036); memoranda 026 and 027 replaced the armour, the M60, the M79, the sniper rifle and the shotgun that the study still teaches, it has no Primer or Inventory under R06, and memorandum 035's outpost value was re-judged at CP08 (POSCP08-2)"
+rerun_reason = "CP11: the war of record (W04) arms the squads with memoranda 025-027 and 042's kit, which replaced the armour, the M60, the M79, the sniper rifle and the shotgun that the study still teaches, and loses weapons with the provinces of 1975-78. The study has no Primer or Inventory (R06). 24 since-entries wait"
 
 # The study's own judgments, for variables and facets that are NOT headline variables (those live in the
 # chapters' end vectors and are judged there with an amend file). One table per phase, as at the phase's end

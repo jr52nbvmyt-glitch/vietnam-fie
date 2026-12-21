@@ -7,7 +7,7 @@ written = "ST04"     # the study run that wrote this text
 as_of = "024"
 folded = "CP06"
 rerun = true
-rerun_reason = "CP08: twelve since-entries (memoranda 025–036) and a drift of 53 points at the midpoint; memorandum 031 replaced the EB-66 with the EA-37B, memorandum 034 added the B-1B and CP08 put it in the war from 1964 (POSCP08-1, REVCP08-1), so a fold would rewrite the study's account of the North, the Trail and electronic warfare in every phase; Q-10 (where the VNAF's aircraft went at the fall) is open"
+rerun_reason = "CP11: the war of record (W04) replaces the study's air war. The North is bombed without a halt from March 1965 to 15 January 1973 and there is no Linebacker II; the Air Force's fighters, the carrier wings and the gunships are those of memoranda 037, 038, 041, 050, 051 and 053; and the VNAF fights alone from 1974 to 1980. 27 since-entries wait"
 
 # The study's own judgments, for variables and facets that are NOT headline variables (those live in the
 # chapters' end vectors and are judged there with an amend file). One table per phase, as at the phase's end

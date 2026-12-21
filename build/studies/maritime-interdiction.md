@@ -1,5 +1,5 @@
 # Study: maritime interdiction (`studies/maritime-interdiction.md`)
-*Written ST01 · reflects the record after memo 024 · last folded CP06 · tags: INFIL.sea, SANCT.cambodia, TRAIL.tonnage_arriving, ENEMY.regeneration, INTL.communist_aid · RE-RUN ADVISED: R03 retired the −10..+10 scale and the 21 values withdrawn at CP03 are still unjudged; CP06 folded memoranda 018–024 and carried five values in units, settled Q-1's date and Q-4's scope, and still advises a fresh STUDY of this area, the most overdue in the record: it needs a Primer and Inventory (R06), the riverine war of G-19 and the sea of 1976*
+*Written ST01 · reflects the record after memo 024 · last folded CP06 · tags: INFIL.sea, SANCT.cambodia, TRAIL.tonnage_arriving, ENEMY.regeneration, INTL.communist_aid · RE-RUN ADVISED: CP11: the war of record (W04) carries a quarantine from January 1965 to December 1976 that put the North's heavy arms on China's railway, about 650,000 tons by sea in 1977, and the sea evacuations of Hue and Da Nang, none of which the study knows. It is the most overdue study in the record and lacks a Primer and Inventory (R06). 11 since-entries wait*
 
 ## Summary — the state of the area now
 
