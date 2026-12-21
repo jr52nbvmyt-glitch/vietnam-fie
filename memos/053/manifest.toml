@@ -4,14 +4,14 @@
 memo = "053"
 title = "Bell AH-1Z Viper replacing every US and RVNAF UH-1 gunship and every AH-1, one for one"
 received = "2026-12-21"
-status = "part1"
+status = "complete"
 version = "1.0.9"
 phases_changed = []
 links = ["049", "015", "018", "019", "020", "041", "047", "050", "051", "045", "039"]
 
 [deviation]
 part1 = "none"
-part2 = "none"
+part2 = "none. Part 2 revises seven of Part 1's pushes downward against the stack (FIX.capability, US.casualties, AIR.losses, anti_armor in P5 and P6, outpost_defence, civilian_harm) and adds three: anti_armor in P7, fire_support in P6 and VNAF lift in P6."
 part3 = "none"
 
 [[provision]]
@@ -37,47 +37,47 @@ note = "1-1.5 minutes off the median from troops in contact to effective fire fr
 [[push]]
 provision = "P053a"
 var = "FIX.capability"
-dlow = 1
-dhigh = 1.5
+dlow = 0.7
+dhigh = 1
 at = "P2"
 conf = "low"
-note = "1-1.5 points more of the located main-force units engaged before they break contact by the end of 1967: a gun team that stays about two hours and shoots out to several kilometres closes the open ground behind a unit already found; canopy and clinging defeat it, and the finding half is untouched (A6)"
+note = "revised in Part 2 from Part 1's 1-1.5 against the stack and the soldier's-war study's +12 to +15: 0.7-1 point more of the located main-force units engaged before they break contact by the end of 1967: a gun team that stays about two hours closes the open ground behind a unit already found; canopy and clinging defeat it, and the Gray Eagle and the night air assault already claim most of the open ground (F053-1)"
 
 [[push]]
 provision = "P053a"
 var = "US.casualties"
-dlow = -60
-dhigh = -45
+dlow = -50
+dhigh = -38
 at = "P2"
 conf = "low"
-note = "45-60 fewer US killed by hostile action in 1967: gunship crews of two instead of four in the slots that were Hueys, twin engines and a tolerant rotor, and landing zones and pinned companies covered by a turreted cannon and guided weapons; low confidence, it could be half or double"
+note = "revised in Part 2 from Part 1's 45-60: 38-50 fewer US killed by hostile action in 1967: crews of two instead of four in the slots that were Hueys, and pinned companies and landing zones covered by a turreted cannon and guided weapons, net of the men the AC-130Js, OA-1Ks and night devices already save and of the dead at the arming points; low confidence, it could be half or double (F053-1, F053-9)"
 
 [[push]]
 provision = "P053a"
 var = "AIR.losses"
-dlow = -13
-dhigh = -10
+dlow = -10
+dhigh = -8
 at = "P4"
 conf = "low"
-note = "10-13 fewer US helicopters lost over Laos in 1969-71 than the record's war with its Cobras: about half of the eight to ten Cobras that fall in Lam Son 719's 30-40 helicopters (history's share, 26 AH-1Gs, S8), a few of SOG's gunships, and three or four lift ships saved by guns killed from beyond their range"
+note = "revised in Part 2 from Part 1's 10-13: 8-10 fewer US helicopters lost over Laos in 1969-71 than the record's war with its Cobras: about four or five of the Cobras of Lam Son 719, two of SOG's gunships, and two or three lift ships saved by guns killed from beyond their range; the war of record's guns round Tchepone are thinner than history's, so fewer remain to be saved (F053-6)"
 
 [[push]]
 provision = "P053a"
 var = "ARVN.effectiveness.anti_armor"
-dlow = 3
-dhigh = 4
+dlow = 2.5
+dhigh = 3.3
 at = "P5"
 conf = "low"
-note = "3-4 points more of the PAVN's armoured attacks stopped short of their objective without US air in 1972: the VNAF's own AH-1Z flights with Hellfire at Kontum, An Loc and the My Chanh; the American AH-1Zs, which kill more tanks, are US air and outside this measure; a judgment on about 110-130 VNAF aircraft with about half flying"
+note = "revised in Part 2 from Part 1's 3-4: 2.5-3.3 points more of the PAVN's armoured attacks stopped short of their objective without US air in 1972: the VNAF's own AH-1Z flights with Hellfire at Kontum, An Loc and the My Chanh, net of about a fifth of the same tanks already claimed by the A-29Cs and the 155s' RAAMS (F053-3)"
 
 [[push]]
 provision = "P053a"
 var = "ARVN.effectiveness.anti_armor"
-dlow = 2
-dhigh = 3
+dlow = 1.5
+dhigh = 2
 at = "P6"
 conf = "low"
-note = "2-3 points more of the PAVN's armoured attacks stopped short in 1973-75: the same flights on a missile stock and a parts line that ride the year's appropriation, against a thicker SA-7 and 23mm belt"
+note = "revised in Part 2 from Part 1's 2-3: 1.5-2 points more of the PAVN's armoured attacks stopped short in 1973-75: about 65-75 flyable aircraft and half that with every system working, on a missile stock three Vietnamese fleets share (F053-8)"
 
 [[push]]
 provision = "P053a"
@@ -118,11 +118,11 @@ note = "1-1.5 points more of the RVNAF's fire support delivered by its own guns 
 [[push]]
 provision = "P053a"
 var = "RFPF.effectiveness.outpost_defence"
-dlow = 0.5
-dhigh = 0.8
+dlow = 0.3
+dhigh = 0.4
 at = "P4"
 conf = "low"
-note = "0.5-0.8 points more of the attacked outposts that hold by 1971: a VNAF or US gun team at the wire at night between the AC-130s' visits; mostly overlapped by memorandum 015"
+note = "revised in Part 2 from Part 1's 0.5-0.8: 0.3-0.4 points more of the attacked outposts that hold by 1971, the cloudy nights when no AC-130 can work and a gun team can; the rest is already claimed by memoranda 015 and 042"
 
 [[push]]
 provision = "P053a"
@@ -136,11 +136,38 @@ note = "700-950 more US personnel in Vietnam at the 1968 peak: maintainers, ordn
 [[push]]
 provision = "P053a"
 var = "POP.civilian_harm"
-dlow = -0.6
-dhigh = -0.4
+dlow = -0.3
+dhigh = -0.22
 at = "P2"
 conf = "low"
-note = "400-600 fewer civilian dead and wounded a year by 1967, against the rockets and door guns it replaces: guided rockets and an aimed cannon on the hedgerow and not the hamlet; the 20mm shell bursts and more night gun runs take back part of it"
+note = "revised in Part 2 from Part 1's 0.4-0.6: 220-300 fewer civilian dead and wounded a year by 1967, because the armed UH-1Y in the same slot already fired the guided rocket; what is new is an aimed cannon for the door guns, and a sight that identifies, net of 20mm bursts and more night gun runs (F053-12)"
+
+[[push]]
+provision = "P053a"
+var = "ARVN.effectiveness.anti_armor"
+dlow = 1
+dhigh = 1.4
+at = "P7"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): 1-1.4 points more of the PAVN's armoured attacks stopped short in the offensive of 1976: about 50-60 flyable AH-1Zs and 25-30 with every system working, flying below the SA-6 and dying to the 23mm and the SA-7 (F053-4)"
+
+[[push]]
+provision = "P053a"
+var = "ARVN.self_sufficiency.fire_support"
+dlow = 0.5
+dhigh = 0.7
+at = "P6"
+conf = "low"
+note = "added in Part 2 (DIRMT03-2): 0.5-0.7 points more of the RVNAF's fire support delivered by its own guns and aircraft in 1974-75: cannon and unguided rockets mostly, the missiles held for tanks"
+
+[[push]]
+provision = "P053a"
+var = "VNAF.capability.lift"
+plow = -4
+phigh = -3
+at = "P6"
+conf = "low"
+note = "added in Part 2: 3-4 percent less VNAF helicopter lift at the end of 1974 and in 1975: the armed UH-1Y in the gunship slot could drop its pods and carry eight men or six litters and the AH-1Z cannot, net of the parts a grounded AH-1Z gives a UH-1Y (F053-19)"
 
 [[depend]]
 provision = "P053a"
@@ -201,6 +228,11 @@ note = "the SA-7, 23mm and later missiles and the T-54s themselves come from Mos
 provision = "P053a"
 var = "TRAIL.tonnage_arriving"
 note = "the armour and the gun belts it fights arrive down the Trail"
+
+[[depend]]
+provision = "P053a"
+var = "VNAF.capability.lift"
+note = "added in Part 2: an attack helicopter's flight needs lift ships for its fuel, its missiles and its downed crews"
 
 [[depend]]
 provision = "P053a"
