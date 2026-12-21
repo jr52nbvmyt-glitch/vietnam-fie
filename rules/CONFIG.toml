@@ -55,9 +55,9 @@ provisions_sustained = "PRESENT"  # All provisions are reasonably sustained: eve
 # ---------------------------------------------------------------------------
 [floors]
 dossier_fields = 16                  # D1–D16 per provision (Part 1)
-stories_per_part = [2, 3]            # R20: fewest and most stories under "## The stories" in Parts 1 and 2
+stories_per_part = [2, 3]            # R20: fewest and most stories under "## The stories" in Part 2 (Part 1 has none, R21)
 story_words = 900                    # R20: a story shorter than this is flagged; the guide is about 1,000 or more
-story_share = 0.6                    # R19: the stories' share of Part 2's words (half in Part 1)
+story_share = 0.6                    # R19: the stories' share of Part 2's words
 channels = 9                         # of the 10 channels, content or a defended null (Part 2); the open channel may be empty
 employment_concepts = 2              # per provision, plus any tried and abandoned
 designations_per_part = 20           # distinct real designations per part (A11); counted approximately by the script

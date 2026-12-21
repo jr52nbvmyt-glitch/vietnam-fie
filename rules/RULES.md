@@ -19,14 +19,16 @@ From revision R18 (18 December 2026, on the user's instruction, and provisional:
 
 ## R19 — PROVISIONS ARE STORIES, THE WAR IS THE ANALYSIS (overrides what it names)
 
-From revision R19 (21 December 2026, on the user's instruction) the two kinds of document do two different jobs. **Parts 1 and 2 of a provision are read for enjoyment**: they show what the provision is and does through stories and things that catch the attention. **The war of record is where the judgment is made** (`procedures/WAR.md`): what the provision does to the course of the war is reasoned there, with every other provision, at full rigour.
+From revision R19 (21 December 2026, on the user's instruction) the two kinds of document do two different jobs. **Part 1 describes the provision** (R21, below). **Part 2 is read for enjoyment**: it shows what the provision does through stories and things that catch the attention. **The war of record is where the judgment is made** (`procedures/WAR.md`): what the provision does to the course of the war is reasoned there, with every other provision, at full rigour.
 
-- **Stories lead and take most of the page, and they are few and long** (R20: two or three to a part, about 1,000 words or more each). Each part opens with `## The stories`: true ones from history, told with their sources, and imagined ones set in this war. The working notes follow, compact, for the next WAR run and for the script.
+- **Stories lead and take most of the page, and they are few and long** (R20: two or three, about 1,000 words or more each). Part 2 opens with `## The stories`: true ones from history, told with their sources, and imagined ones set in this war. The working notes follow, compact, for the next WAR run and for the script.
 - **True and imagined are never confused.** A true story is history's, sourced and tagged. An imagined scene has invented people in it and says once, in the part, that its people are invented. An imagined scene is an illustration, not an event: it enters no register, binds no WAR run and is never cited as evidence.
 - **The honesty rules hold inside a story** (A3, A3a, A3b, A13). A specification is still sourced, an estimate still tagged, and a modest provision is not made to look decisive because the scene is good. A story may show the provision failing.
 - **The trajectory is left alone.** Parts 1 and 2 do not argue rungs, end states or dates, and do not test the war's decisive events. They say in the war brief where to look.
-- **Relaxed for Parts 1 and 2:** A9, A9a (the stack is a few lines on the card), C1, C3 and C6 for everything outside the stories, and the floor on designations. A dossier field or a channel may be a sentence or two. A finding is one or two sentences. Nothing that a WAR run needs is dropped: the manifest's pushes, the specifications, what the provision cannot do, the findings and the war brief are all still written.
+- **Relaxed for Part 2:** A9, A9a (the stack is a few lines on the card), C1, C3 and C6 for everything outside the stories, and the floor on designations. A channel may be a sentence or two. A finding is one or two sentences. Nothing that a WAR run needs is dropped: the manifest's pushes, the specifications, what the provision cannot do, the findings and the war brief are all still written.
 - **Unchanged:** everything R18 says of the war, WAR runs and checkpoints, which carry the whole analytical weight.
+
+**R21 — Part 1 is for describing the provision** (21 December 2026, on the user's instruction; from memorandum 056). Part 1 has no stories section and no imagined scenes. It is the dossier: a short opening, then the sixteen fields written in full, sourced, readable and exact (C1, C3, A10a), with the floor on designations as before R19. The stories are Part 2's, by R19 and R20 as they stand. A9 and A9a are not argued in Part 1.
 
 ---
 

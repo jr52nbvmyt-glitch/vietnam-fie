@@ -1,10 +1,6 @@
 # Memorandum NNN — Part 1 of 3 · §1 Provision dossier
 <!-- audit -->
 
-## The stories
-
-### TITLE
-
 ## §1.1 DESIGNATION — PNNNa
 
 ### D1 · Designation, manufacturer, in-service date, quantity, unit organisation

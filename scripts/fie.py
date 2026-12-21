@@ -2258,13 +2258,16 @@ def check_manifest(tok: str, m: dict, errors: list, warnings: list):
 
 
 STORY_FROM = {1: 55, 2: 54}    # R19: the first memorandum whose Part 1 and Part 2 open with '## The stories'
+PART1_PLAIN_FROM = 56         # R21: from here Part 1 describes the provision and has no stories
 
 
 LONG_STORIES_FROM = 55        # R20: two or three long stories a part
 
 
 def story_part(tok: str, part: int) -> bool:
-    return tok.isdigit() and part in STORY_FROM and int(tok) >= STORY_FROM[part]
+    if not tok.isdigit() or part not in STORY_FROM or int(tok) < STORY_FROM[part]:
+        return False
+    return part != 1 or int(tok) < PART1_PLAIN_FROM
 
 
 def check_stories(text: str, part: int, fl: dict, errors: list, warnings: list, long_: bool = True) -> str:
@@ -2314,6 +2317,8 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
     prov_ids = [p.get("id") for p in m.get("provision", [])]
     told = story_part(tok, part)
     st_clause = check_stories(text, part, fl, errors, warnings, long_=int(tok) >= LONG_STORIES_FROM) + " · " if told else ""
+    if part == 1 and tok.isdigit() and int(tok) >= PART1_PLAIN_FROM and section(text, 2, "The stories") is not None:
+        errors.append("part1: '## The stories' does not belong in Part 1 — it describes the provision; the stories are Part 2's (RULES R21)")
 
     if part == 1:
         secs = {re.search(r"— (P\d{3}[a-z])\s*$", h).group(1): b for h, b in sections(text, 2)

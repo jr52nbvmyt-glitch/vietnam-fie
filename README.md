@@ -9,7 +9,7 @@ Why it is built this way: [DESIGN.md](DESIGN.md).
 
 | You send | You get back |
 |---|---|
-| A provision — any description of units, weapons, systems, programmes or capabilities | **Part 1:** stories of the thing itself, then §1, a compact dossier |
+| A provision — any description of units, weapons, systems, programmes or capabilities | **Part 1:** §1, the dossier that describes the provision |
 | `CONTINUE` | **Part 2:** stories of it in this war, then short working notes (§2, §3) and the war brief |
 | `CONTINUE` | **Part 3:** §4 the course of the war and the revised phases, §5, §6 — plus the updated **War History** and **Trajectory Log** |
 
