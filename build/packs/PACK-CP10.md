@@ -243,6 +243,8 @@ This is a starting hint for the next WAR run. It names where I expect the Raider
 - **E09** · E09 — The war-long ledger of MT03 Part 2 left out nine lines: the leadership lost with the senior cadre, the opening strike, the men held in Laos and on the Cambodian route, the Front's lost … · memos: 001, 002, 006, 009, 012, 013, 017, 020, 021, 023, 024, 025, 028, 030
 - **E10** · E10 — The MQ-25As carried the Fords' tanking from the first strikes of 1965, not from March 1966; and three other places where memorandum 041's wing reached the war late or not at all · memos: 041
 - **E11** · E11 — HAMMER FALL's target list is never closed: what the North rebuilds is restruck, and the equipment it rebuilds with is a target · memos: 013, 022, 038, 041, CP06, CP09
+- **E12** · E12 — History's toll at Ba Chuc is about 3,157 killed, not 1,500–3,000 · memos: W03
+- **E13** · E13 — W03's American dead at the end of 1969 contradict its own yearly figures · memos: W03
 
 ## End state on file (to be set from the war of record in Part 2)
 

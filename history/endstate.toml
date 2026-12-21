@@ -2,15 +2,15 @@
 # A memo or review that changes it sets last_changed and appends a [[history]] entry.
 # rung: a | b | c | d | e (A9), or "off" with off_ladder naming the outcome (G5).
 
-rung = "b"
-rung_label = "Dependent survival"
+rung = "d"
+rung_label = "Self-sustaining defence"
 off_ladder = ""
-summary = "A delayed collapse: a reprieve of a year and twenty-five days. The year was bought in March 1975, when a President in Washington who had not fallen, a President in Saigon who would not give ground, the Republic's own fuel and rounds and garrisons that could hold turned history's rout into a five-week siege of the Highlands and an ordered withdrawal from I Corps, and the Politburo, offered no double collapse, put Saigon back a season. The Republic held III and IV Corps, the coast from Nha Trang south and the southern plateau through the rains under Thieu: a rump with interior lines, its own refinery, arsenal and 155mm shells, an army paid through a United Nations trust fund, a held Delta and most of its soldiers' families moved out of the line, and no American air power. In the dry season of 1976 five PAVN corps took the coast and the plateau in March and spent six weeks on Xuan Loc, so that the general assault on the capital came seven weeks behind Hanoi's plan and close to the rains; the belt held in the field on its own rounds, broke from behind on 10 May through the families still behind the PAVN's line, and the government lost its nerve when the eastern sector fell back, the House having refused the bombers on 15 April. Saigon falls on 25 May 1976, low confidence, between about mid-May and late June, with about one chance in five that the assault stalls in the rains and the end goes to the dry season of 1976–77; IV Corps lays down its arms on 27 May with a full magazine it could not fight on and did bargain with."
-saigon_falls = "yes"             # yes | no | open
-saigon_falls_date = "1976-05-25"
-us_combat_forces = "Withdrawn by March 1973 under the Paris Peace Accords; American combat in Indochina ended by law on 15 August 1973"
-hanoi_posture = "Committed to armed reunification throughout; in March 1975 it put the offensive on Saigon back to the dry season of 1975–76, and took Saigon on 25 May 1976 in the Ho Chi Minh Campaign"
-last_changed = "R17"
+summary = "Provisional, low confidence: set from the war of record (W03) by CP10, which advises a fresh WAR run before the next memorandum because the course after 1972 rests on judgments the audit found unweighed (CP10 F-1 to F-4). A Republic that survives, smaller, behind a front. The Americans left in March 1973 and their combat ended by law in August; the Republic was then struck by a PAVN corps at Phuoc Long, which it threw back in January 1975, and at Ban Me Thuot, which became a divided city. In the General Offensive of 1976 it lost Quang Tri, the western Highlands and Tay Ninh and held Hue, Da Nang, the coast, the Delta and Saigon, Xuan Loc holding seven weeks to the rains. From 1 January 1977 the United Nations pay fund and the American quarantine at sea ended together: the Republic paid its army about four-fifths of the old rate from its own oil and taxes, and Soviet ships rebuilt the North's army through Haiphong. In the General Offensive of 1978 it lost Hue and everything north of the Hai Van pass, Binh Dinh, Ban Me Thuot and Tay Ninh again, and held Da Nang, the southern coast, III and IV Corps and the capital under 130mm fire, with no American aircraft, the House having refused them twice. In December 1978 Hanoi turned west against the Khmer Rouge with about ten divisions while China broke with it. At the end of 1978 the Republic holds about three-quarters of its people and three-fifths of its territory, the insurgency is banditry in most of the country, and the North has neither abandoned reunification nor been exhausted. The war has not ended; the war of record stops there. On the ladder: (d), contested, because the Republic has defeated the North's offensives' aims without American combat participation while giving ground in each, and the trend of 1976–78 runs against it."
+saigon_falls = "open"             # yes | no | open
+saigon_falls_date = ""
+us_combat_forces = "Withdrawn by 29 March 1973 under the Paris agreement; American combat in Indochina ended by law on 15 August 1973; the House refused the President American air power against the general offensives on 3 February 1976 and 8 February 1978 (W03)"
+hanoi_posture = "Committed to armed reunification throughout and not exhausted; a five-year timetable from October 1973 (provisional, CP10 F-1), general offensives in January 1976 and January 1978, and in December 1978 an invasion of Cambodia that puts off the conquest of the South for at least a year (W03)"
+last_changed = "CP10"
 
 [[history]]
 by = "000"
@@ -71,3 +71,8 @@ reason = "Meta-checkpoint MT05 carried memorandum 047's end-1974 weight through 
 by = "R17"
 rung = "b"
 reason = "The end judged again as a whole, as the war unfolds in time, under the method of revision R17 (RULES A9b), in place of R14's stages, lines of effort, thresholds and gates. The date stands at 25 May 1976 for reasons none of the record's day-counts at Xuan Loc gave: the year was made in March 1975 at the top, the weeks of 1976 by the whole of the Republic's last army and means, and the end by its fault lines, its government and the five corps. The window widens to about mid-May to late June 1976, with about one chance in five that the general assault stalls in the rains and the end goes to the dry season of 1976-77 (REVR17-1, POSR17-1). Rung (b) stands on condition b2 alone."
+
+[[history]]
+by = "CP10"
+rung = "d"
+reason = "The first checkpoint under R18 sets the end state from the war of record, war/W03/WAR.md, written forward with all 112 provisions, in place of the chapter-era end of R17 (Saigon falling on 25 May 1976), which W03 does not contain. The war of record has not ended at its last hand-off (December 1978): the Republic has survived two general offensives without American combat participation, losing ground in each, and Hanoi has turned on Cambodia. Rung (d) on the test, contested and low confidence, and provisional: CP10 Part 1 found the course after 1972 resting on a one-sided enemy decision (F-1), an unweighed fault line of soldiers' families behind the PAVN's line (F-2) and losses departing from the record's settled sums (F-3, F-4), and advises a fresh WAR run before the next memorandum."
