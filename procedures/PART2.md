@@ -20,14 +20,14 @@
 
 ### The stories (`## The stories`)
 
-Four to eight stories, each under its own `### <title>`, together at least three-fifths of the part's words (CONFIG `[floors]` `stories_per_part`, `story_share`). Choose what would make a reader look up from the page:
+**Two or three long stories** (R20), each under its own `### <title>` and each about 1,000–2,500 words, together at least three-fifths of the part's words (CONFIG `[floors]` `stories_per_part`, `story_words`, `story_share`). Depth, not variety: pick the best two or three and stay in each long enough for people to be known, for things to go wrong and for the ending to be earned. Good material that does not make the choice is left out, not squeezed in as a short extra. Choose from what would make a reader look up from the page:
 
 - **True stories from history** that show why the provision matters: the person, the odd fact, the blunder, the argument somebody lost and was right about. Research them (about six searches or fetches), record them in `sources.md`, tag them.
-- **Imagined scenes in this war**, one person's point of view at a named place and hour, with something at stake and a turn in it. Let the provision work in some and fail in at least one.
-- **The enemy's side.** At least one story is told from across the line, by a person with reasons of his or her own.
+- **Imagined scenes in this war**, one person's point of view at a named place and hour, with something at stake and a turn in it. Somewhere in the part the provision fails or falls short.
+- **The enemy's side.** One story, or a long stretch of one, is told from across the line, by a person with reasons of his or her own.
 - **Meetings with earlier provisions.** The best interactions are shown happening, not listed.
 
-Say once, before the first story, which are true and which are imagined. Do not explain a story's lesson after telling it; one sentence is enough where the reader would otherwise miss it. Vary them in length, mood and setting. No finding IDs, variable names or provision IDs in a story.
+Say once, before the first story, which are true and which are imagined. Do not explain a story's lesson after telling it; one sentence is enough where the reader would otherwise miss it. Vary them in mood and setting. No finding IDs, variable names or provision IDs in a story.
 
 ### The working notes
 

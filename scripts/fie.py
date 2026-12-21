@@ -2260,18 +2260,30 @@ def check_manifest(tok: str, m: dict, errors: list, warnings: list):
 STORY_FROM = {1: 55, 2: 54}    # R19: the first memorandum whose Part 1 and Part 2 open with '## The stories'
 
 
+LONG_STORIES_FROM = 55        # R20: two or three long stories a part
+
+
 def story_part(tok: str, part: int) -> bool:
     return tok.isdigit() and part in STORY_FROM and int(tok) >= STORY_FROM[part]
 
 
-def check_stories(text: str, part: int, fl: dict, errors: list, warnings: list) -> str:
+def check_stories(text: str, part: int, fl: dict, errors: list, warnings: list, long_: bool = True) -> str:
     """R19: Parts 1 and 2 are read for enjoyment — stories first and most of the words. Returns the audit clause."""
     body = section(text, 2, "The stories")
     if body is None:
         errors.append(f"part{part}: '## The stories' is missing — the part opens with stories (RULES R19)")
         return "stories: none"
-    n_ = len([1 for _, b in sections(body, 3) if words(b) >= 80])
-    need = fl.get("stories_per_part", 4) - (1 if part == 1 else 0)
+    told_ = [(h, words(b)) for h, b in sections(body, 3) if words(b) >= 80]
+    n_ = len(told_)
+    if long_:
+        need, most = fl.get("stories_per_part", [2, 3])
+        if n_ > most:
+            warnings.append(f"part{part}: {n_} stories, more than {most} — fewer and longer (R20): keep the best and drop the rest")
+        for h, w in told_:
+            if w < fl.get("story_words", 900):
+                warnings.append(f"part{part}: the story '{h}' has {w} words, below {fl.get('story_words', 900)} — fewer and longer (R20)")
+    else:
+        need = 4        # memorandum 054 Part 2, written under R19 before R20
     least = fl.get("story_share", 0.6) - (0.1 if part == 1 else 0)
     share = words(body) / max(1, words(text))
     if n_ < need:
@@ -2301,7 +2313,7 @@ def check_part(tok: str, part: int, stamping: bool = False) -> tuple[list, list,
     dev = m.get("deviation", {}).get(f"part{part}", "none")
     prov_ids = [p.get("id") for p in m.get("provision", [])]
     told = story_part(tok, part)
-    st_clause = check_stories(text, part, fl, errors, warnings) + " · " if told else ""
+    st_clause = check_stories(text, part, fl, errors, warnings, long_=int(tok) >= LONG_STORIES_FROM) + " · " if told else ""
 
     if part == 1:
         secs = {re.search(r"— (P\d{3}[a-z])\s*$", h).group(1): b for h, b in sections(text, 2)

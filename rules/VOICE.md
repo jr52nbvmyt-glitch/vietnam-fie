@@ -25,6 +25,7 @@ The second version makes the same argument. It puts it on the ground, follows on
 
 ## Stories (Parts 1 and 2, R19)
 
+- **Few and long (R20).** Two or three to a part. Stay with the same people through more than one scene.
 - **Start inside something happening.** A person, an hour, a problem. The explanation can wait a paragraph.
 - **One detail nobody would guess** is worth ten that anyone would. The odd true fact is the best thing on the page.
 - **Somebody wants something and may not get it.** A scene with no doubt in it is a description.
