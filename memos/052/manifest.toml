@@ -4,19 +4,19 @@
 memo = "052"
 title = "US doctrine of 1964: pacification and nation building pursued together with holding every part of the Republic south of the DMZ"
 received = "2026-12-21"
-status = "part1"
+status = "complete"
 version = "1.0.6"
 phases_changed = []
 links = ["001", "002", "006", "012", "021", "044", "047"]
 
 [deviation]
 part1 = "This Part 1 replaces the first Part 1 of memorandum 052 (commit 7041af2, 21 Dec 2026), rewritten on the user's instruction of the same day ('Rerun part 1. Change goal to maintaining control of everything south of the DMZ instead'): the aim of unifying Vietnam and holding Hanoi and Haiphong is withdrawn and never entered the war, and the lifting of north_ground that came with it is restored to its earlier setting in rules/CONFIG.toml. P052a is a doctrine and a war aim, not a system: its sixteen fields are read as an institutional provision (procedures/PART1.md), D3 instruments and authorities, D4 information inputs, D5 throughput and capacity, D6 the reporting chain and the interface with the GVN and RVNAF, D7 reach and security preconditions; D5, D7, D8 and D10 also give the forces the territorial commitment needs. The doctrine creates no unit and no equipment (A3a), so it names few real designations."
-part2 = "none"
+part2 = "none. Part 2 reads P052a with erratum E14 (the user's clarification of 21 Dec 2026). It revises three of Part 1's pushes against the stack: US.casualties to 350-450 (POS005-3 and the record's border battles), GVN.admin_capacity to 2-3 (saturation with P044a) and SANCT.cambodia to 5-7 (part of the interior base areas' rear goes to Laos and part down a tier)."
 part3 = "none"
 
 [[provision]]
 id = "P052a"
-designation = "United States strategic doctrine for Vietnam, adopted 1 January 1964 [U]: the simultaneous pursuit of (1) pacification and nation building in the Republic of Vietnam and (2) the maintenance of allied control over the whole of the Republic's territory south of the Demilitarized Zone, every province, district and base area included, ceding none [U: the user's instruction of 21 Dec 2026]; American political tolerance modelled as historical, so the commitment may erode [U: the user's answer of 21 Dec 2026, option 2]; no change to any ground constraint beyond the Republic's borders"
+designation = "United States strategic doctrine for Vietnam, adopted 1 January 1964 [U]: the simultaneous pursuit of (1) pacification and nation building in the Republic of Vietnam and (2) the maintenance of allied control over the whole of the Republic's territory south of the Demilitarized Zone, every province, district and base area included, ceding none [U: the user's instruction of 21 Dec 2026]; American political tolerance modelled as historical, so the commitment may erode [U: the user's answer of 21 Dec 2026, option 2]; no change to any ground constraint beyond the Republic's borders; the attrition and interruption of the main force kept at their earlier priority and every operation beyond the borders that CONFIG allows kept in use [U: the user's clarification of 21 Dec 2026, erratum E14]"
 category = "institutional"
 quantity = "one doctrine, binding on MACV, CINCPAC, the Joint Chiefs, the Embassy and the US agencies in Vietnam [U]; executed with the historical force and the provision index; its territorial line needs a standing border and base-area force of about two to three US division equivalents beyond the record's force from 1966 [E: D2, the base areas inside the South and the border from the DMZ to the Delta]"
 ceiling_spaces = "none for the doctrine itself, beyond a planning staff of about 50-100 at MACV [E: a plans cell]; its territorial line draws about 40,000-55,000 more US spaces by the end of 1967 [E: D2]; no ceiling (CONFIG troop_ceiling = NONE)"
@@ -46,29 +46,29 @@ note = "one to two points more of II Corps's rural population held after dark by
 [[push]]
 provision = "P052a"
 var = "GVN.admin_capacity"
-dlow = 3
-dhigh = 5
+dlow = 2
+dhigh = 3
 at = "P2"
 conf = "low"
-note = "three to five points more of villages with a resident elected council by the end of 1967: nation building named as a war aim puts the village elections and their money in the Embassy's and MACV's first line from 1964 rather than 1967"
+note = "revised in Part 2 from 3-5: two to three points more of villages with a resident elected council by the end of 1967: nation building named as a war aim brings the Embassy's pressure for village elections forward from the decree of 1966 to 1965 in the held provinces, so the councils of the spring of 1967 sit on a year's practice; it saturates with P044a, whose province teams already fund and protect the councils (Part 2 F052-2)"
 
 [[push]]
 provision = "P052a"
 var = "SANCT.cambodia"
-dlow = 6
-dhigh = 9
+dlow = 5
+dhigh = 7
 at = "P2"
 conf = "low"
-note = "six to nine more enemy main-force battalions based in Cambodia at the end of 1967: denied War Zones C and D, the Iron Triangle and the Highlands base areas inside the South, the B-3 and B-2 Fronts move their rear across the border, where the record's air and JSOC raids reach them and its conventional forces do not"
+note = "revised in Part 2 from 6-9: five to seven more enemy main-force battalions based in Cambodia at the end of 1967: denied War Zones C and D, the Iron Triangle and the Highlands base areas inside the South, the B-3 and B-2 Fronts move their rear across the border, where the record's air, the 8 km pursuit and the JSOC raids reach them and its conventional forces do not; less than Part 1 because Military Region 5's and the B-3 Front's northern battalions go to Laos (Base Areas 609 and 611 and the A Shau's Laotian end) and some of the lowland battalions drop a tier into the hamlets rather than leave (Part 2 F052-4, F052-5)"
 
 [[push]]
 provision = "P052a"
 var = "US.casualties"
-dlow = 500
-dhigh = 700
+dlow = 350
+dhigh = 450
 at = "P2"
 conf = "low"
-note = "about 500-700 more Americans killed by hostile action in 1967: border and base-area garrisons in the A Shau, on the Khe Sanh plateau and in the Highlands, which the enemy can choose to besiege, against fewer dead in the populated lowlands the enemy can no longer stage into from inside the South"
+note = "revised in Part 2 from 500-700: about 350-450 more Americans killed by hostile action in 1967, net: the border and base-area garrisons in the A Shau, on the Khe Sanh plateau and in the Highlands die by mortar, rocket, sapper, mine on the resupply road and the helicopter shot down in the monsoon, not by the set-piece siege the record's B-52Js and coordinate cell have already taken from the enemy (POS005-3; Dak To at 140-180 dead, W03-36), against fewer dead in the populated lowlands the enemy can no longer stage into from inside the South (Part 2 F052-7, F052-13)"
 
 [[push]]
 provision = "P052a"

@@ -50,6 +50,7 @@
 - P044a (memo 044) pushes +0.7 to +1 [% of III Corps' rural population in hamlets the GVN holds after dark] by the end of P4 (low) on POP.night_control.III_corps — added in Part 2: 0.7–1 point more of III Corps' rural population held after dark at the end of 1971, the head start and the honest survey's allocation, as in the Delta
 - P044a (memo 044) depends — everything CORDS does in a hamlet needs the hamlet held at night first; in hamlets the Front holds after dark the teams can fund, count and advise but not build
 - P048a (memo 048) depends — partner forces and informant networks hold only where the hamlets are not owned by the Front after dark
+- P052a (memo 052) pushes +1 to +2 [% of II Corps' rural population in hamlets the GVN holds after dark] by the end of P2 (low) on POP.night_control.II_corps — one to two points more of II Corps's rural population held after dark by the end of 1967, the corps that binds: pacification co-equal from 1964, and the Highlands and coastal base areas (An Lao, Do Xa, the Kim Son and Suoi Ca) no longer left to the enemy as the record's war left them; small because land reform, the police, Phoenix and CORDS already hold most of it, and the border garrisons draw battalions the hamlets could have used
 
 ## POP.displacement — Displacement and forced urbanisation
 *Higher means more refugees and more rural depopulation.*
@@ -166,6 +167,7 @@
 - P029c (memo 029) depends — the district chief controls the PF's recruiting and release to the centre
 - P035a (memo 035) depends — province pay offices and post offices must exist and be open for family pay to reach the hamlet
 - P044a (memo 044) pushes +3.5 to +5 [% of villages with an elected council resident in the village] by the end of P2 (low) — 3.5–5 points more of villages with an elected council resident in the village by the end of 1967: the province teams fund and protect the village councils elected in the spring of 1967 on Saigon's decree, and the councils sit in villages the posts already hold; the decree and the elections are Saigon's, not the provision's
+- P052a (memo 052) pushes +2 to +3 [% of villages with an elected council resident in the village] by the end of P2 (low) — revised in Part 2 from 3-5: two to three points more of villages with a resident elected council by the end of 1967: nation building named as a war aim brings the Embassy's pressure for village elections forward from the decree of 1966 to 1965 in the held provinces, so the councils of the spring of 1967 sit on a year's practice; it saturates with P044a, whose province teams already fund and protect the councils (Part 2 F052-2)
 
 ## GVN.corruption — Corruption and diversion
 *Higher means more corruption.*
@@ -297,6 +299,7 @@
 
 - P004c (memo 004) depends — PAVN infantry with RPD and PK is the enemy the belt-fed squad gun must match in the meeting engagement
 - P013a (memo 013) pushes -1..+0 [v1.0.6 scale] (low) — The Politburo reads the opening strike as the prelude to an invasion and holds two to four divisions at home through 1965–66; the dispatch south is delayed by months, not cancelled (F013-13)
+- P052a (memo 052) depends — the size of the force the North can bring to the border decides what holding every province costs
 
 ## ENEMY.engagement_control — Enemy control of engagements
 *Higher means the enemy decides more often whether, when and where battle happens.*
@@ -330,6 +333,7 @@
 - P045a (memo 045) pushes -1.5 to -1 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — 1–1.5 points fewer of the engagements of platoon size or larger begun by the enemy, by the end of 1967: in I Corps' northern and western approaches and on the Highland border the fields take away the surprise of the approach march; in the rest of the South, where no field lies, nothing
 - P047b (memo 047) depends — the depots are targets: sappers chose Long Binh's ammunition point in February 1967
 - P049a (memo 049) depends — the enemy still decides when to fight; faster lift shortens the time he has to decide
+- P052a (memo 052) pushes +1 to +3 [% of engagements of platoon size or larger that the enemy initiates] by the end of P2 (low) — one to three points more of platoon-size and larger engagements initiated by the enemy in 1967: fixed garrisons on the border and in the base areas offer him targets he may attack at a time of his choosing from his Cambodian and Laotian sanctuaries
 
 ## HANOI.will — Hanoi's commitment to armed reunification
 *Higher means more commitment.*
@@ -340,6 +344,7 @@
 - P013a (memo 013) depends — Whether a blow to capacity reaches the Politburo's will is the provision's whole wager
 - P023b (memo 023) depends — a richer Republic changes Hanoi's arithmetic of time in both directions: the prize grows, and so does the cost of waiting
 - P043a (memo 043) depends — Hanoi's answer to the loss of Haiphong and Sihanoukville is a question of route and cost, not of aim
+- P052a (memo 052) depends — an aim to hold every province does not touch Hanoi's commitment; it sets where Hanoi must fight to pursue it
 
 ## TRAIL.capacity — Trail system capacity
 *Higher means more throughput capacity on the Trail.*
@@ -403,6 +408,7 @@
 - P051a (memo 051) pushes +250 to +350 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P2 (low) — 250–350 tons a year more arriving in the South in 1966–67 with the removal alone, about 1 per cent of the flow: the B-57s' night armed reconnaissance of the panhandle's roads, the F-100s' Steel Tiger and Tiger Hound strikes and the Misty controllers' finds, and the kept A-1s' Trail work; the gunships, the Reapers, the B-52Js and B-1Bs and the F-15EX still work the segments; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence
 - P051a (memo 051) pushes +200 to +280 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P4 (low) — 200–280 tons a year more arriving in 1969–71 with the removal alone: the 16–18 B-57G Tropic Moon III night intruders at Ubon (1970–72) and the last F-100 and A-1 Trail strikes; low confidence
 - P051b (memo 051) pushes -420 to -330 [tons a year arriving in the South and the border base areas by the Trail (contested CIA and Air Force estimates)] by the end of P2 (low) — 330–420 tons a year less arriving in 1966–67: APKWS rockets, GBU-12s on the Sniper's laser and AGM-65s on trucks in the open on the panhandle's roads, fords and passes by day and on the pod's infrared at night, in the free-fire segments of memorandum 021; under triple canopy the pod sees nothing; net of the removal about 80–100 tons a year less; a measured loss in transit, never a shortage in the South (POSMT02-2); low confidence
+- P052a (memo 052) depends — what the Trail delivers to the border sets the pressure on the border garrisons
 
 ## INFIL.personnel — Personnel infiltration
 *Higher means more infiltrators arriving.*
@@ -450,6 +456,7 @@
 - P040a (memo 040) depends — the committees and COSVN's sections in Cambodia are reachable under P021b and the 96-hour rule; the President's hold on the boxes within 30 km from March 1967 binds the parallel raid there
 - P043a (memo 043) depends — withdrawn as a push in Part 2 (Part 1 had 1.5–2 fewer battalions based in Cambodia by 1967): a shortage of rounds changes how hard the B-2 Front's battalions fight, not where they rest, and the maritime study and POS003-2 hold the sanctuary's value in the ground bar; Sihanouk's reaction to boardings in his waters decides whether the overland route through Laos and the Mekong replaces the port
 - P048a (memo 048) pushes -1 to -0.5 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — 0.5–1 fewer main-force battalions based in Cambodia by 1967: partnered and unilateral raids and reconnaissance on the southern base areas along the Delta border (the Seven Mountains, the Parrot's Beak's southern face, Base Areas 704 and 709), where the other JSOC units are thinnest
+- P052a (memo 052) pushes +5 to +7 [enemy main-force battalions based in Cambodia] by the end of P2 (low) — revised in Part 2 from 6-9: five to seven more enemy main-force battalions based in Cambodia at the end of 1967: denied War Zones C and D, the Iron Triangle and the Highlands base areas inside the South, the B-3 and B-2 Fronts move their rear across the border, where the record's air, the 8 km pursuit and the JSOC raids reach them and its conventional forces do not; less than Part 1 because Military Region 5's and the B-3 Front's northern battalions go to Laos (Base Areas 609 and 611 and the A Shau's Laotian end) and some of the lowland battalions drop a tier into the hamlets rather than leave (Part 2 F052-4, F052-5)
 
 ## SANCT.laos — Value of the Laotian sanctuary to the enemy
 *Higher means more useful to the enemy.*
@@ -478,6 +485,7 @@
 - P045a (memo 045) depends — the fields lie in Laos and their worth depends on the segment authority (P021c) and the 96-hour raids that reseed them (CONFIG laos_ground)
 - P050b (memo 050) depends — the free-fire segments of memorandum 021 (P021c) decide where in the panhandle the F-15EX may strike movers without the embassy's validation
 - P051b (memo 051) depends — the free-fire segments of memorandum 021 (P021c) decide where in the panhandle the F-16 may strike movers without the embassy's validation
+- P052a (memo 052) depends — the base areas beyond the western border stay sanctuary; holding the border means facing them
 
 ## FIND.main_force — Finding the main force
 *Higher means better ability to locate PAVN and VC main-force units.*
@@ -841,6 +849,7 @@
 - P042a (memo 042) pushes +1.5 to +2 [% of company-and-below contacts the ARVN initiates] by the end of P4 (low) on ARVN.effectiveness.small_unit — 1.5-2 points more of company-and-below contacts initiated by the ARVN by the end of 1971: the squad and platoon leader with depth perception and both eyes on the ground move the unit at night and place its guns
 - P042a (memo 042) pushes +0.6 to +0.8 [% of company-and-below contacts the ARVN initiates] by the end of P7 (low) on ARVN.effectiveness.small_unit — added in Part 2 (DIRMT03-2): 0.6-0.8 points more of company-and-below contacts the ARVN initiated in 1976: the 18th Division's and the Airborne's leaders' binoculars, about half of them working on cells from Bien Hoa and the last aid deliveries, at Xuan Loc and Hung Nghia (Part 2 F042-10)
 - P042c (memo 042) depends on ARVN.effectiveness.fire_coordination — the infrared pointer marks targets for gunships and aircraft with goggles
+- P052a (memo 052) depends — the RVNAF must take over the border and the base areas when the Americans leave
 
 ## ARVN.leadership — RVNAF officer selection and quality
 *Higher means better officers, selected on merit.*
@@ -996,6 +1005,7 @@
 - P047b (memo 047) pushes +1 to +1.5 [% of attacked outposts that hold] by the end of P4 (low) on RFPF.effectiveness.outpost_defence — narrowed in Part 2 from 1–2 under A12b and for the overlap with the radio, the gunship and the monocular, which already decide most nights: about 1–1.5 points more of attacked RF and PF outposts hold at the end of 1971: the district depots keep each outpost's basic load of rounds, mortar bombs and wire full, so the post that is attacked on the twentieth night has not fired its stock on the tenth
 - P047b (memo 047) pushes +1 to +1.5 [% of attacked outposts that hold] by the end of P6 (low) on RFPF.effectiveness.outpost_defence — added in Part 2 (DIRMT03-2): about 1–1.5 points more of attacked RF and PF outposts hold at the end of 1974: under the ration of 1974 the district depot can see what each post holds and refills the post under attack first, so the posts of Chuong Thien and the Plain of Reeds do not run out of mortar bombs in the third week of a siege; low confidence
 - P049a (memo 049) pushes -0.4 to -0.3 [hours for relief to reach an attacked outpost] by the end of P4 (low) on RFPF.effectiveness.reaction — a third of an hour less for relief to reach an attacked outpost by 1971, where the relief comes by air: a heliborne reaction platoon that can fly at night under goggles and land by FLIR on an outpost's own pad
+- P052a (memo 052) depends — the territorial forces hold the hamlets the doctrine's pacification line claims
 
 ## VNAF.capability — South Vietnamese Air Force
 *Higher means more capable VNAF.*
@@ -1061,6 +1071,7 @@
 - P042b (memo 042) depends — advisers and the trainers of night fighting make the device a habit and not a souvenir
 - P044a (memo 044) pushes +5 to +7 [% of advisers' recommendations their counterparts adopt] by the end of P2 (low) — 5–7 points more of advisers' recommendations adopted by province and district counterparts by the end of 1967: one American voice in each province holding the money, the commodities and the report to Saigon, instead of four agencies a chief could play against one another, and behind it the Aid Compliance Board's suspension (P001b); confidence lowered in Part 2 to low because no measured series exists for either war
 - P048a (memo 048) pushes +0.5 to +1 [% of advisers' recommendations their counterparts adopt] by the end of P2 (low) — 0.5–1 point more of advisers' recommendations adopted, theater-wide, by 1967: the effect is concentrated in the 30–40 Vietnamese special and reconnaissance units the teams fight beside, which are a small share of the advisory effort
+- P052a (memo 052) depends — nation building rides on the advisers' leverage over province and district
 
 ## US.personnel_demand — Demand on US personnel spaces
 *Higher means more spaces consumed.*
@@ -1115,6 +1126,7 @@
 - P050b (memo 050) pushes +0.6 to +0.75 [US military personnel in Vietnam, thousands] by the end of P2 (low) — 600–750 more US military personnel in Vietnam from 1965: the 336th Tactical Fighter Squadron at Da Nang with its maintainers, munitions handlers, intelligence and mission planners and a share of the base; the wing's other three squadrons are in Thailand; low confidence
 - P051a (memo 051) pushes -8.5 to -7 [US military personnel in Vietnam, thousands] by the end of P2 (low) — 7,000–8,500 fewer US military personnel in Vietnam at the end of 1967 with the removal alone: the F-100 squadrons of the 3rd, 31st, 35th and 37th Tactical Fighter Wings, the B-57s at Phan Rang, the F-102 alert detachments and the kept A-1s' in-country share, with their maintainers, munitions handlers and wing support; the Thai bases' men are outside the count; low confidence
 - P051b (memo 051) pushes +2 to +2.5 [US military personnel in Vietnam, thousands] by the end of P2 (low) — 2,000–2,500 more US military personnel in Vietnam from 1965: the 35th Tactical Fighter Wing's three squadrons at Bien Hoa, Phan Rang and Phu Cat with their maintainers, munitions handlers, intelligence and mission planners and a share of three bases; the 20th Wing is in Thailand; low confidence
+- P052a (memo 052) pushes +40 to +55 [US military personnel in Vietnam, thousands] by the end of P2 (low) — about 40,000-55,000 more Americans in Vietnam at the end of 1967: the garrisons and mobile forces that hold the South's interior base areas and its western border, on top of the force the record already holds; low confidence, could be half if the RVNAF takes the border
 
 ## US.casualties — US casualty rate
 *Higher means more US killed and wounded.*
@@ -1173,6 +1185,7 @@
 - P050b (memo 050) pushes +4 to +6 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — added in Part 2: 4–6 more Americans killed by hostile action in 1967: the crews of the 6–8 F-15EX lost that year, two men to an aircraft, about a third killed (F050-11); low confidence
 - P051a (memo 051) pushes -20 to -10 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — added in Part 2: 10–20 fewer Americans killed by hostile action in 1967 with the removal alone: about 28–35 aircrew of the F-100s, B-57s and kept A-1s not lost over the South and Laos that year, less about 12–20 more infantry dead where the alert pair from an F-100 pad would have come and now does not, in II and III Corps (F051-12, F051-20); low confidence, it could be half or double
 - P051b (memo 051) pushes -3 to -1 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — added in Part 2: 1–3 fewer Americans killed by hostile action in 1967: about 3–5 F-16 pilots killed over the North and the passes, against about 5–7 aircrew of the Air Force's other packages not killed because the Weasels are with them (F051-2); the APKWS's lives on the ground are inside F051-20's range; low confidence
+- P052a (memo 052) pushes +350 to +450 [US killed by hostile action in the calendar year in which the phase ends (Phase I: 1965)] by the end of P2 (low) — revised in Part 2 from 500-700: about 350-450 more Americans killed by hostile action in 1967, net: the border and base-area garrisons in the A Shau, on the Khe Sanh plateau and in the Highlands die by mortar, rocket, sapper, mine on the resupply road and the helicopter shot down in the monsoon, not by the set-piece siege the record's B-52Js and coordinate cell have already taken from the enemy (POS005-3; Dak To at 140-180 dead, W03-36), against fewer dead in the populated lowlands the enemy can no longer stage into from inside the South (Part 2 F052-7, F052-13)
 
 ## US.unit_quality — US unit quality
 *Higher means better US units.*
@@ -1306,6 +1319,7 @@
 - P047a (memo 047) pushes +0.5 to +0.7 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — about 500–700 more helicopter flying hours a month in 1967: the part that is in theater is found in hours instead of reordered from CONUS, and the deadline for parts shortens; counted net of the C-5M lane of memorandum 046, which carries parts not in theater
 - P048a (memo 048) depends — no organic aviation: insertion and extraction compete for the 160th SOAR's lift (P020a) with five other JSOC units, and fall back on Army and Marine aviation
 - P049a (memo 049) pushes +2 to +3 [helicopter flying hours a month in the South, thousands] by the end of P2 (low) — 2,000–3,000 more helicopter flying hours a month in the South by 1967, about 1.5–2.5 percent of the Huey fleet's hours [E: about 2,000–2,300 UH-1s in theater at 55–65 hours a month]: fewer airframes lost and in the depot for battle damage, and night hours the Huey did not fly; against it, a 2026 parts chain that held a 2015 squadron at 63 percent mission-capable (S6); the bigger gain is lift per hour, not hours
+- P052a (memo 052) depends — remote garrisons live by helicopter in the monsoon
 
 ## LOG.engineers — Engineer capacity
 *Higher means more engineer effort available.*
@@ -1388,6 +1402,8 @@
 - P046b (memo 046) depends — air deployment shortens the time between a decision in Washington and a brigade in the field, and so the time in which the decision can be argued
 - P047b (memo 047) depends on US.political_tolerance.congress — the war reserve is built from the aid of 1964–72 and the ration of 1974 is the appropriation's; the overhaul spends the money better and cannot raise it
 - P049a (memo 049) depends — fewer crews and passengers dead in helicopters is a casualty list Washington reads
+- P052a (memo 052) pushes -2 to -1 [% telling Gallup that sending troops to Vietnam was not a mistake] by the end of P3 (low) on US.political_tolerance.public — one to two points fewer Americans telling Gallup the war was not a mistake at the end of 1968: more men and more dead in remote garrisons whose purpose is a map; small, because the aim is defensive and plainly so
+- P052a (memo 052) depends — the doctrine is a commitment Washington can withdraw; the clock is modelled as historical (the user's answer)
 
 ## US.credibility_gap — The credibility gap
 *Higher means wider gap between what MACV reports and what the press reports.*
@@ -1464,3 +1480,4 @@
 - P011a (memo 011) pushes +1..+3 [v1.0.6 scale] (low) — Hanoi reads American paralysis in 1973–74 from Watergate; without it the threat of the B-52s returning is less obviously empty, though Case–Church still binds
 - P013b (memo 013) pushes -1..+2 [v1.0.6 scale] (low) — No pauses removes the bargaining chips Washington spent on pauses that bought nothing; it also removes the gestures that kept the allies quiet
 - P028b (memo 028) depends — Hanoi's instructions to its delegation in Paris and its traffic with Moscow and Beijing are read; whether that strengthens the position is Washington's to use
+- P052a (memo 052) depends — a doctrine that cedes no territory rejects a ceasefire in place that leaves the PAVN holding ground in the South
