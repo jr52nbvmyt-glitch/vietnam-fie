@@ -1,0 +1,10 @@
+work = "ST05"
+kind = "ST"
+status = "complete"
+after_memo = "051"
+done = [1]
+
+[[area]]
+slug = "soldier-s-war-us-soldiers-and-the-vc"
+name = "The soldier's war: US soldiers and the VC"
+rerun = false
